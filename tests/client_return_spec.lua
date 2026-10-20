@@ -117,6 +117,57 @@ Events.OnServerCommand.fire('RVInterior', 'serverEnterInterior', {playerId = 6, 
 assert(players[0].moves == 0 and players[0].messages[1] == 'UI_cantEnter')
 print('client return regressions passed')
 
+-- Busy loaded areas must not add a frame of return delay for every unrelated vehicle.
+-- The vehicle arriving in a later snapshot must still be found, using canonical room identity.
+players, leave, inspect = fixture()
+players[0].square = {}
+RVInterior.addInterior('Base.TestRV', {1000, 1000, 0})
+RVInterior.shareInterior('Base.TestVariant', 'Base.TestRV')
+local loaded, checked, entered = {}, 0, 0
+for i = 1, 160 do
+    loaded[i] = {getScript = function()
+        checked = checked + 1
+        return {getFullName = function() return 'Base.Unsupported' end}
+    end}
+end
+local target = {
+    getScript = function() return {
+        getFullName = function() return 'Base.TestVariant' end,
+        getPassengerCount = function() return 1 end,
+    } end,
+    getModData = function() return {rvInterior = {interiorInstance = 1}} end,
+    isSeatInstalled = function() return true end,
+    isSeatOccupied = function() return false end,
+    getPassengerPosition = function() return {getOffset = function() return {} end} end,
+    enter = function() entered = entered + 1 end,
+    getId = function() return 42 end,
+}
+RVInterior.getLoadedVehicles = function()
+    local snapshot = {}
+    for i, vehicle in ipairs(loaded) do snapshot[i] = vehicle end
+    return snapshot
+end
+triggerEvent = function() end
+getTimestampMs = function() return 0 end
+leave(6)
+Events.OnPlayerUpdate.fire(players[1])
+assert(checked == 0, 'another local player performed return-search work')
+Events.OnPlayerUpdate.fire(players[0])
+assert(checked <= 8 and entered == 0, 'return scan exceeded its per-update budget')
+loaded[#loaded + 1] = target -- Already-taken snapshots must not hide newly streamed vehicles forever.
+local updates = 1
+while Events.OnPlayerUpdate.count() > 0 and updates < 60 do
+    local checkedBefore = checked
+    Events.OnPlayerUpdate.fire(players[0])
+    assert(checked - checkedBefore <= 8, 'return scan exceeded its per-update budget')
+    updates = updates + 1
+end
+assert(entered == 1 and updates <= 45 and Events.OnPlayerUpdate.count() == 0,
+       'busy-area return delayed completion or lost a vehicle streamed during the search')
+local _, finished = inspect()
+assert(finished == 1 and #players[0].messages == 0, 'successful return did not finish exactly once')
+print('bounded busy-area return search regressions passed (' .. updates .. ' player updates)')
+
 -- Radial wrappers preserve the original menu and perform RV eligibility work once.
 players = fixture()
 local eligibilityChecks, slices = 0, 0

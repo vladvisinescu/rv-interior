@@ -369,12 +369,19 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
             loadedVehicles = RVInterior.getLoadedVehicles()
             vehicleIndex = 1
         end
-        local vehicle = loadedVehicles[vehicleIndex]
-        if not vehicle then return end
-        vehicleIndex = vehicleIndex + 1
-        if not doesVehicleMatch(vehicle, arguments.vehicleName, arguments.interiorInstance) then
-            return
+        -- A single vehicle per frame adds seconds in busy areas after streaming has finished.
+        -- Check a small bounded batch without holding a native iterator across updates.
+        local vehicle
+        for _ = 1, 8 do
+            local candidate = loadedVehicles[vehicleIndex]
+            if not candidate then break end
+            vehicleIndex = vehicleIndex + 1
+            if doesVehicleMatch(candidate, arguments.vehicleName, arguments.interiorInstance) then
+                vehicle = candidate
+                break
+            end
         end
+        if not vehicle then return end
         local seat = playerSeats[player:getOnlineID()] or vehicle:getScript():getPassengerCount() - 1
         while seat >= 0 and (not vehicle:isSeatInstalled(seat) or vehicle:isSeatOccupied(seat)) do
             if seat == playerSeats[player:getOnlineID()] then
