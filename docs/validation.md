@@ -7,10 +7,13 @@ with the Mac Homebrew compiler, checks deployment-script syntax and runs focused
 Lua regression specs when present. These checks do not load maps, validate the
 Java bridge, reproduce Kahlua, or verify multiplayer.
 
-## Native checks — gameplay pending
+## Native checks — partial single-player pass
 
-The first native smoke run is recorded in docs/native-20261020.md: menu/world
-startup succeeded, original interior map metadata loading failed.
+Dated results are recorded in docs/native-20261020.md. The original map load
+failure is resolved by conversion. The school-bus slice now passes native V entry,
+visible custom room loading, save/reload inside, translated Exit/return, room light
+operation and controlled battery-to-generator-to-battery synchronization. Two buses
+receive different rooms. This does not certify every case below.
 
 Use a disposable world in PZ Testing, with only the required vehicle pack and
 this repair fork enabled. Keep the original RV Interior disabled. The optional

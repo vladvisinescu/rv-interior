@@ -2,7 +2,7 @@
 if isClient() then return end
 
 local modDataName = "rvInteriorMod"
-local batteryChargeToFuel = 100 -- the %age of fuel the generator gets for a fully-charged battery.
+local batteryChargeToFuel = 10 -- litres in the native B42.21 hidden generator at full battery charge.
 
 -- ModData access functions
 
@@ -66,7 +66,13 @@ local allCommandHandlers = {
 
 local function onClientCommand(module, command, player, arguments)
     local handers = allCommandHandlers[module]
-    if not handers or not handers[command] or not player or type(arguments) ~= "table" then return end
+    if not handers or not handers[command] or not player then return end
+    -- B42 delivers an empty client command table as nil. Only these two commands have no payload.
+    if arguments == nil and module == "RVInterior" and
+            (command == "clientFinishEnterInterior" or command == "clientStartExitInterior") then
+        arguments = {}
+    end
+    if type(arguments) ~= "table" then return end
     if module == "RVInteriorAdmin" then
         -- A hidden client menu is not an authority check. Server debug must never grant a remote client admin.
         if not player:isAccessLevel("admin") and (isServer() or not isDebugEnabled()) then return end
@@ -93,6 +99,13 @@ Events.OnClientCommand.Add(onClientCommand)
 ---@param batteryCharge nil | number The current battery charge, if available.
 ---@param fuelLevel nil | number The current generator fuel level, if available.
 local function synchBatteryAndGenerator(interiorData, batteryCharge, fuelLevel)
+    if interiorData.powerVersion == nil then
+        -- Upstream records generator fuel as 0..100 percent; B42 uses 0..10 litres.
+        -- Convert both the baseline and pending usage once, preserving battery charge/usage.
+        if interiorData.fuelLevel then interiorData.fuelLevel = interiorData.fuelLevel / 10 end
+        if interiorData.fuelUsage then interiorData.fuelUsage = interiorData.fuelUsage / 10 end
+        interiorData.powerVersion = 2
+    end
     if fuelLevel and not interiorData.fuelLevel and interiorData.batteryCharge then
         -- Special case: a freshly created generator's fuel should be set purely based on batteryCharge.
         fuelLevel = interiorData.batteryCharge * batteryChargeToFuel
@@ -138,7 +151,7 @@ end
 local function getBatteryCharge(vehicle)
     local battery = getConnectedBattery(vehicle)
     if battery then
-        return battery:getUsedDelta()
+        return battery:getCurrentUsesFloat()
     else
         return 0
     end
@@ -667,7 +680,8 @@ local function syncOnTheHour()
     checkModData()
     -- We don't want to sync a potentially large number of vehicles in a single function call, so check one vehicle at
     -- a time in an OnTick closure, with a delay.
-    local vehicleIndex = 0
+    local loadedVehicles = RVInterior.getLoadedVehicles()
+    local vehicleIndex = 1
     local delay = 0
     local hourlyClosure
     hourlyClosure = function()
@@ -676,12 +690,11 @@ local function syncOnTheHour()
             return
         end
         delay = 10
-        local allVehicles = getCell():getVehicles()
-        if vehicleIndex >= allVehicles:size() then
+        if vehicleIndex > #loadedVehicles then
             -- We've checked all currently in-memory vehicles, so we're done.
             Events.OnTick.Remove(hourlyClosure)
         else
-            synchBatteryAndGeneratorIfBothLoaded(allVehicles:get(vehicleIndex))
+            synchBatteryAndGeneratorIfBothLoaded(loadedVehicles[vehicleIndex])
             vehicleIndex = vehicleIndex + 1
         end
     end

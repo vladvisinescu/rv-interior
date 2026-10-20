@@ -21,6 +21,9 @@ checks for meaningful changes.
   both together. Keep the repair preview disabled until explicitly requested.
 - Do not introduce dependencies on the user's other projects. Use Lua and
   supported PZ formats; no Java extensions or external runtime dependencies.
+  User-approved exception (2026-10-20): a development-only Java launcher may
+  invoke the converter bundled with the isolated game. Compiler downloads and
+  generated classes stay under ignored .local/; only Lua/native assets ship.
 - Verify uncertain APIs against the isolated installed game or primary sources.
   Keep Kahlua compatibility; host Lua is not the PZ runtime.
 - Validate server access, vehicle identity, proximity, occupancy, locks and

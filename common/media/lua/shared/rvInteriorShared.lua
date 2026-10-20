@@ -226,3 +226,13 @@ RVInterior.canEnterFromBack = function(vehicleName, canEnter)
     end
     RVInterior.canEnterFromBackList[vehicleName] = canEnter
 end
+-- B42.21 exposes loaded vehicles as a Set, not the old indexed list. Snapshot
+-- it once per bounded pass; never retain a live iterator across game ticks.
+RVInterior.getLoadedVehicles = function()
+    local result = {}
+    local iterator = getCell():getVehicles():iterator()
+    while iterator:hasNext() do
+        result[#result + 1] = iterator:next()
+    end
+    return result
+end

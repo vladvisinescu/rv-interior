@@ -1,0 +1,7 @@
+{
+  "Sandbox_RVInterior": "RV Interior",
+  "Sandbox_RVInterior_SafeZombieDistance": "Минимальное расстояние для зомби",
+  "Sandbox_RVInterior_SafeZombieDistance_tooltip": "Зомби на этом расстоянии или ближе к игроку не позволят ему проникнуть внутрь автомобиля (0 = отключено).",
+  "Sandbox_RVInterior_NotWhenChased": "Предотвратить проникновение во время погони",
+  "Sandbox_RVInterior_NotWhenChased_tooltip": "Зомби, которые в настоящее время преследуют игрока, не позволят ему проникнуть внутрь автомобиля, независимо от расстояния."
+}

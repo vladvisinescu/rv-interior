@@ -5,8 +5,9 @@ Zomboid 42.21.0 Mac installation and the Steam Deck's Proton installation.
 Repository: https://github.com/vladvisinescu/rv-interior (private).
 
 This is a development baseline, not a working B42 release. A native smoke test
-confirmed that B42 rejects the original interior map format; conversion is still
-required. See docs/native-20261020.md for the observed results. Keep the preview disabled until explicitly testing it in a
+confirmed that B42 rejects the original interior map format. The working maps
+have now been converted using the bundled game converter, with full edge coverage.
+Native gameplay checks are in progress. See docs/native-20261020.md for the observed results. Keep the preview disabled until explicitly testing it in a
 new, disposable world. Do not enable the original RV Interior alongside it:
 upstream runtime globals, map name, tile definition and persistence names are
 still shared. Do not add it to gameplay saves.
@@ -43,3 +44,10 @@ worlds, or launch the game. Individual destinations can be selected with
 Commit and push validated iterations to private `origin/main`; report any
 failed validation, sync or push. Runtime tests remain separate from host Lua
 checks. Read `AGENTS.md`, `UPSTREAM.md`, and `docs/compatibility.md` before work.
+
+
+Native single-player checkpoint (2026-10-20, isolated Build 42.21.0): the supported
+school bus can enter its converted room, save/reload inside and return. Native room
+lighting and controlled battery accounting work; two buses receive separate rooms.
+This remains a development preview, with water, controller, towing/recovery and
+multiplayer checks outstanding. See docs/native-20261020.md for exact scope.

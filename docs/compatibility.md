@@ -102,11 +102,46 @@ matching too, rather than online-ID modulo arithmetic.
 
 Research identified the game's built-in zombie.pot.POT converter and a public
 example of invoking it: https://github.com/Unjammer/PZ_B41toB42-Converter . No
-third-party executable or source from that project has been incorporated. Use
-of a small development-only Java helper is awaiting the user's choice; the mod
-itself remains Lua and native PZ assets.
+third-party executable or source from that project has been incorporated. The user approved the development-only helper on 2026-10-20. The original
+compiled maps have now been converted with the game-native converter; see
+docs/map-conversion.md. The mod itself remains Lua and native PZ assets.
 
 Character-death cleanup now removes that character's pending return and driving
 callbacks without disturbing another local player. Additional host cases cover
 repeated room entry preserving one allocation and singleplayer debug tools
 remaining available.
+
+## Build 42 conversion and API repair — 2026-10-20
+
+Converted all original map extents with the bundled engine converter, preserving
+world coordinates. Coverage checks detected the converter's truncated far edges;
+the launcher now extends its iteration bounds before conversion. Two corrected
+runs produce identical output hashes. Nothing compiled ships with the mod.
+
+The B42.21 translation loader uses JSON dictionaries, so the seven bundled
+locales now have UI.json and Sandbox.json instead of legacy text files. Native
+entry exposed the removed player:isNPC and battery:getUsedDelta APIs; the guard
+is optional and battery reads use getCurrentUsesFloat. Entry/return now use the
+native player:teleportTo function instead of removed setLx/setLy/setLz methods.
+Host checks cover player selection/return and battery-preserving entry; dated
+native results are recorded separately.
+
+
+## Native transition and power follow-up — 2026-10-20
+
+B42's native sendClientCommand delivers an empty table as nil. The strict command
+boundary rejected finish-entry and start-exit, preventing generator startup and
+return. Only those two payload-free commands now normalize nil to an empty table;
+entry/admin requests still require their payload. A session-only native trace
+confirmed this behavior, and host regressions cover both allowed and rejected cases.
+
+The hidden native generator reports getMaxFuel() = 10 litres. The upstream
+0..100 percentage scale caused setFuel(100) to clamp to ten, then recorded the
+90-unit difference as consumption. Battery-to-generator accounting now uses ten
+litres per full battery. Unversioned upstream fuelLevel/fuelUsage values convert
+from percent to litres exactly once, marked powerVersion=2; batteryCharge and
+batteryUsage remain unchanged. Host checks preserve pending changes on both sides,
+check five-percent battery drain for half a litre, and reject double accounting.
+This is a record migration, not certification of an imported B41 gameplay save.
+The earlier unversioned B42 investigation world contains deliberately disposable
+power state; validate fresh allocations with the final repair.

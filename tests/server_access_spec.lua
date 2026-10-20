@@ -118,3 +118,93 @@ setDedicated(false)
 request('RVInteriorAdmin', 'clientSetAssignedNumber', {vehicleId = 123, interiorInstance = 2})
 assert(vehicle.data.rvInterior.interiorInstance == 2 and #responses == 1)
 print('singleplayer admin and repeated allocation regressions passed')
+
+-- B42 battery items expose getCurrentUsesFloat, not the removed getUsedDelta.
+player, vehicle, data, responses, request = fixture()
+local battery = {charge = 0.65}
+function battery:getCurrentUsesFloat() return self.charge end
+function battery:setUsedDelta(value) self.charge = value end
+local part = {getCategory = function() return 'Battery' end, getInventoryItem = function() return battery end}
+function vehicle:getPartById(id) if id == 'Battery' then return part end end
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(responses[1].command == 'serverEnterInterior')
+assert(data.rvInteriorMod.interiors['Base.TestRV'].interiorData[1].batteryCharge == 0.65)
+assert(battery.charge == 0.65, 'entry changed the battery charge')
+print('Build 42 battery entry regression passed')
+
+-- Native B42 turns empty command tables into nil. Exit must still reach the return path;
+-- payload-bearing entry/admin commands must continue rejecting missing data.
+player, vehicle, data, responses, request = fixture()
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+RVInterior.calculatePlayerInteriorInstance = function()
+    return {vehicleName = 'Base.TestRV', interiorInstance = 1}
+end
+getSquare = function() return nil end -- unloaded generator: use the persisted room state
+request('RVInterior', 'clientStartExitInterior', nil)
+assert(responses[2].command == 'serverLeaveInterior')
+assert(responses[2].args.x == 10 and responses[2].args.y == 20)
+local callbacks = {}
+Events.OnTick = {Add = function(fn) callbacks[#callbacks + 1] = fn end, Remove = function() end}
+request('RVInterior', 'clientFinishEnterInterior', nil)
+assert(#callbacks == 1, 'empty finish-entry request never started generator loading')
+local count = #responses
+request('RVInterior', 'clientStartEnterInterior', nil)
+request('RVInteriorAdmin', 'clientResetVehicle', nil)
+assert(#responses == count and vehicle.data.rvInterior.interiorInstance == 1)
+print('Build 42 empty command and return dispatch regressions passed')
+
+-- Native B42 generators clamp fuel to ten litres. A full battery must not become
+-- a phantom 90% loss when the next entry observes that clamp.
+local function poweredRoom()
+    local p, v, d, r, send = fixture()
+    local b = {charge = 0.65}
+    function b:getCurrentUsesFloat() return self.charge end
+    function b:setUsedDelta(value) self.charge = value end
+    function v:getPartById() return {getCategory = function() return 'Battery' end,
+                                   getInventoryItem = function() return b end} end
+    local g = {fuel = 0}
+    function g:getFuel() return self.fuel end
+    function g:setFuel(value) self.fuel = math.min(10, math.max(0, value)) end
+    function g:setActivated(value) self.active = value end
+    function g:setSurroundingElectricity() end
+    function g:setConnected() end
+    function g:setCondition() end
+    instanceof = function(obj, name) return obj == g and name == 'IsoGenerator' end
+    getSquare = function() return {getObjects = function() return {
+        size = function() return 1 end, get = function() return g end,
+    } end} end
+    local pending
+    Events.OnTick = {Add = function(fn) pending = fn end, Remove = function() pending = nil end}
+    RVInterior.calculatePlayerInteriorInstance = function()
+        return {vehicleName = 'Base.TestRV', interiorInstance = 1}
+    end
+    return v, b, g, d, send, function() assert(pending); pending(); assert(not pending) end
+end
+local bus, bat, gen, records, send, tick = poweredRoom()
+send('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+send('RVInterior', 'clientFinishEnterInterior', nil); tick()
+assert(gen.fuel == 6.5 and gen.active and bat.charge == 0.65)
+gen.fuel = 6
+send('RVInterior', 'clientStartExitInterior', nil)
+send('RVInterior', 'clientFinishExitInterior', {vehicleId = 123})
+assert(math.abs(bat.charge - 0.60) < 1e-9, 'half-litre consumption did not drain five percent')
+send('RVInterior', 'clientFinishExitInterior', {vehicleId = 123})
+assert(math.abs(bat.charge - 0.60) < 1e-9, 'repeated synchronization double-counted consumption')
+
+-- Preserve a legacy baseline plus pending changes from both sides across migration.
+bus, bat, gen, records, send, tick = poweredRoom()
+bus.data.rvInterior = {interiorInstance = 1}
+ModData.add('rvInteriorMod', {interiors = {['Base.TestRV'] = {interiorCount = 1, interiorData = {
+    [1] = {batteryCharge = 0.8, batteryUsage = 0.2, fuelLevel = 60, fuelUsage = 10}
+}}}})
+bat.charge = 0.8; gen.fuel = 6
+send('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(math.abs(bat.charge - 0.7) < 1e-9, 'legacy pending fuel usage lost in migration')
+send('RVInterior', 'clientFinishEnterInterior', nil); tick()
+assert(math.abs(gen.fuel - 4) < 1e-9, 'legacy pending battery usage lost in migration')
+send('RVInterior', 'clientStartExitInterior', nil)
+send('RVInterior', 'clientFinishExitInterior', {vehicleId = 123})
+local saved = records.rvInteriorMod.interiors['Base.TestRV'].interiorData[1]
+assert(saved.powerVersion == 2 and math.abs(saved.fuelLevel - 4) < 1e-9)
+assert(math.abs(bat.charge - 0.7) < 1e-9, 'legacy state converted more than once')
+print('Build 42 litre accounting and legacy power migration regressions passed')

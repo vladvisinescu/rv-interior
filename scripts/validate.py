@@ -24,9 +24,28 @@ for row in manifest['files']:
     if len(data) != row['bytes'] or hashlib.sha256(data).hexdigest() != row['sha256']:
         raise SystemExit(f"Upstream reference changed: {row['path']}")
 
+map_manifest_path = ROOT / 'docs/map-conversion.json'
+if map_manifest_path.is_file():
+    converted = json.loads(map_manifest_path.read_text())
+    map_root = ROOT / 'common/media/maps/vehicle_interior'
+    if {p.name for p in map_root.iterdir() if p.is_file()} != {r['path'] for r in converted['files']}:
+        raise SystemExit('Converted map inventory changed')
+    for row in converted['files']:
+        data = (map_root / row['path']).read_bytes()
+        if len(data) != row['bytes'] or hashlib.sha256(data).hexdigest() != row['sha256']:
+            raise SystemExit(f"Converted map checksum mismatch: {row['path']}")
+for payload in ('common', '42'):
+    for path in (ROOT / payload).rglob('*'):
+        if path.is_file() and path.suffix in ('.java', '.class', '.jar'):
+            raise SystemExit(f'Development Java tooling leaked into runtime payload: {path}')
+
 files = sorted((ROOT / 'common').rglob('*.lua')) + sorted((ROOT / '42').rglob('*.lua'))
-translations = sorted((ROOT / 'common/media/lua/shared/Translate').rglob('*.txt'))
-for path in files + translations:
+translations = sorted((ROOT / 'common/media/lua/shared/Translate').rglob('*.json'))
+for path in translations:
+    entries = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(entries, dict) or not all(isinstance(k, str) and isinstance(v, str) for k, v in entries.items()):
+        raise SystemExit(f'Invalid translation dictionary: {path}')
+for path in files:
     subprocess.run([str(LUAC), '-p', str(path)], check=True)
 for path in sorted((ROOT / 'scripts').glob('*.sh')):
     subprocess.run(['/bin/bash', '-n', str(path)], check=True)

@@ -93,7 +93,7 @@ function ISVehicleMenu.showRadialMenu(player)
 end
 
 function RVInterior.addRadialMenu(player)
-    if player:isNPC() then return end
+    if not player or (player.isNPC and player:isNPC()) then return end
     local vehicle = ISVehicleMenu.getVehicleToInteractWith(player)
     if not vehicle then return end
     local vehicleName = vehicle:getScript():getFullName()
@@ -215,14 +215,8 @@ end
 --- Jump to the vehicle entry point
 local function sendPlayerToEntryCoordinates(player, vehicleName, interiorInstance)
     local coordinates = RVInterior.getInteriorCoordinates(vehicleName, interiorInstance)
-    -- Current coordinates
-    player:setX(coordinates.x + 0.5)
-    player:setY(coordinates.y + 0.5)
-    player:setZ(coordinates.z)
-    -- Last coordinates, for movement calculation purposes
-    player:setLx(player:getX())
-    player:setLy(player:getY())
-    player:setLz(player:getZ())
+    -- The native B42 teleport updates current/previous coordinates and streaming.
+    player:teleportTo(coordinates.x + 0.5, coordinates.y + 0.5, coordinates.z)
     -- Change facing
     player:faceLocation(coordinates.x, coordinates.y - 1)
 end
@@ -331,18 +325,14 @@ local exitCleanups = {}
 --- Handle the player leaving an interior
 serverCommandHandlers.serverLeaveInterior = function(player, arguments)
     if exitCleanups[player] then exitCleanups[player]() end
-    player:setX(arguments.x)
-    player:setY(arguments.y)
-    player:setZ(arguments.z)
-    player:setLx(arguments.x)
-    player:setLy(arguments.y)
-    player:setLz(arguments.z)
+    player:teleportTo(arguments.x, arguments.y, arguments.z)
     if arguments.isBoat and TickControl and TickControl.main then
         -- Disable Aquatsar's onTick which makes players in water get wet etc.
         Events.OnTick.Remove(TickControl.main)
     end
     local retries = 500
-    local vehicleIndex = 0
+    local vehicleIndex = 1
+    local loadedVehicles = {}
     local playerLeftInteriorClosure
     local function cleanupExit()
         if arguments.isBoat and TickControl and TickControl.main then
@@ -365,13 +355,12 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
         local square = player:getCurrentSquare()
         if square == nil then return end
         -- Try to locate the correct vehicle as they're loaded into memory.
-        local allVehicles = getCell():getVehicles()
-        if allVehicles:size() == 0 then
-            return
-        elseif vehicleIndex >= allVehicles:size() then
-            vehicleIndex = 0
+        if vehicleIndex > #loadedVehicles then
+            loadedVehicles = RVInterior.getLoadedVehicles()
+            vehicleIndex = 1
         end
-        local vehicle = allVehicles:get(vehicleIndex)
+        local vehicle = loadedVehicles[vehicleIndex]
+        if not vehicle then return end
         vehicleIndex = vehicleIndex + 1
         if not doesVehicleMatch(vehicle, arguments.vehicleName, arguments.interiorInstance) then
             return
@@ -412,10 +401,7 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
                     trunkX = partPos:getX()
                     trunkY = partPos:getY()
                 end
-                player:setX(trunkX)
-                player:setY(trunkY)
-                player:setLx(trunkX)
-                player:setLy(trunkY)
+                player:teleportTo(trunkX, trunkY, player:getZ())
             else
                 -- They'll end up outside (clipped into) the vehicle.
                 print("RVInterior WARNING: player exiting an interior didn't find an installed unoccupied seat.")

@@ -21,7 +21,9 @@ local function fixture()
     Events = setmetatable({}, { __index = function(t, key)
         local value = event(); rawset(t, key, value); return value
     end })
-    RVInterior = { vehicleHasInteriorParameters = function(v) return v ~= nil end }
+    RVInterior = nil
+    dofile("common/media/lua/shared/rvInteriorShared.lua")
+    RVInterior.vehicleHasInteriorParameters = function(v) return v ~= nil end
     ISVehicleMenu = {
         showRadialMenu = function() end,
         showRadialMenuOutside = function() end,
@@ -39,8 +41,9 @@ local function fixture()
         player.getPlayerNum = function(self) return self.slot end
         player.Say = function(self, message) self.messages[#self.messages + 1] = message end
         player.getCurrentSquare = function(self) return self.square end
-        for _, name in ipairs({'X', 'Y', 'Z', 'Lx', 'Ly', 'Lz'}) do
-            player['set' .. name] = function(self, value) self[name] = value; self.moves = self.moves + 1 end
+        function player:teleportTo(x, y, z)
+            self.X, self.Y, self.Z = x, y, z
+            self.moves = self.moves + 1
         end
         players[slot - 1] = player
     end
@@ -49,7 +52,9 @@ local function fixture()
     local vehicleLookups = 0
     getCell = function()
         vehicleLookups = vehicleLookups + 1
-        return { getVehicles = function() return { size = function() return 0 end } end }
+        return { getVehicles = function() return { iterator = function()
+            return {hasNext = function() return false end}
+        end } end }
     end
     local acknowledgements = 0
     sendClientCommand = function() acknowledgements = acknowledgements + 1 end
@@ -66,11 +71,11 @@ end
 -- Online IDs with a different remainder must still reach the correct local slot.
 local players, leave = fixture()
 leave(6)
-assert(players[0].moves == 6 and players[1].moves == 0, 'command targeted wrong split-screen player')
+assert(players[0].moves == 1 and players[1].moves == 0, 'command targeted wrong split-screen player')
 leave(11)
-assert(players[1].moves == 6 and Events.OnPlayerUpdate.count() == 2)
+assert(players[1].moves == 1 and Events.OnPlayerUpdate.count() == 2)
 leave(999)
-assert(players[0].moves == 6 and players[1].moves == 6, 'unknown online ID moved a local player')
+assert(players[0].moves == 1 and players[1].moves == 1, 'unknown online ID moved a local player')
 Events.OnServerCommand.fire('RVInterior', 'serverLeaveInterior', nil)
 
 -- Missing map squares must time out; another local player's updates must not consume the budget.
@@ -179,3 +184,8 @@ assert(Events.OnPlayerUpdate.count() == 1, 'dead character retained its wait or 
 for _ = 1, 500 do Events.OnPlayerUpdate.fire(players[1]) end
 assert(Events.OnPlayerUpdate.count() == 0 and #players[1].messages == 1)
 print('character lifecycle cleanup regressions passed')
+
+-- Build 42 players no longer expose the old isNPC method.
+players = fixture()
+assert(RVInterior.addRadialMenu(players[0]) == nil)
+print('Build 42 player compatibility regression passed')
