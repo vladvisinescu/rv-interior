@@ -105,3 +105,8 @@ example of invoking it: https://github.com/Unjammer/PZ_B41toB42-Converter . No
 third-party executable or source from that project has been incorporated. Use
 of a small development-only Java helper is awaiting the user's choice; the mod
 itself remains Lua and native PZ assets.
+
+Character-death cleanup now removes that character's pending return and driving
+callbacks without disturbing another local player. Additional host cases cover
+repeated room entry preserving one allocation and singleplayer debug tools
+remaining available.

@@ -80,6 +80,8 @@ request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
 assert(vehicle.data.rvInterior.interiorInstance == 1)
 assert(data.rvInteriorMod.interiors['Base.TestRV'].interiorCount == 1)
 assert(responses[1].command == 'serverEnterInterior')
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(data.rvInteriorMod.interiors['Base.TestRV'].interiorCount == 1, 'repeated entry duplicated the room allocation')
 
 local function rejectedEntry(configure)
     local p, v, d, r, send = fixture()
@@ -108,3 +110,11 @@ vehicle.driver = {}; vehicle.speed = 10
 request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
 assert(vehicle.data.rvInterior and responses[1].command == 'serverEnterInterior')
 print('server access regressions passed')
+
+-- Singleplayer debug tools remain usable, without relying on multiplayer privileges.
+local setDedicated
+player, vehicle, data, responses, request, setDedicated = fixture()
+setDedicated(false)
+request('RVInteriorAdmin', 'clientSetAssignedNumber', {vehicleId = 123, interiorInstance = 2})
+assert(vehicle.data.rvInterior.interiorInstance == 2 and #responses == 1)
+print('singleplayer admin and repeated allocation regressions passed')

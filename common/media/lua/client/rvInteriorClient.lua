@@ -482,13 +482,22 @@ local function watchIfPlayerDriving(player)
                 Events.OnPlayerUpdate.Remove(updateDrivingVehicleClosure)
             end
         end
-        drivingUpdates[vehicle] = updateDrivingVehicleClosure
+        drivingUpdates[vehicle] = {player = player, callback = updateDrivingVehicleClosure}
         Events.OnPlayerUpdate.Add(updateDrivingVehicleClosure)
     end
 end
 
 Events.OnEnterVehicle.Add(watchIfPlayerDriving)
 Events.OnSwitchVehicleSeat.Add(watchIfPlayerDriving)
+Events.OnPlayerDeath.Add(function(player)
+    if exitCleanups[player] then exitCleanups[player]() end
+    for vehicle, watcher in pairs(drivingUpdates) do
+        if watcher.player == player then
+            Events.OnPlayerUpdate.Remove(watcher.callback)
+            drivingUpdates[vehicle] = nil
+        end
+    end
+end)
 
 ------------------------------------------------------------------------------------------------------------------------
 -- Other events

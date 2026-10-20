@@ -161,3 +161,21 @@ Events.OnServerCommand.fire('RVInteriorAdmin', 'serverResetVehicle', {playerId =
 Events.OnServerCommand.fire('RVInteriorAdmin', 'serverResetVehicle', nil)
 assert(#players[0].messages == 1 and #players[1].messages == 0)
 print('admin reply routing regressions passed')
+
+-- A dead character stops producing update events: clear its waits without touching another local player.
+players, leave = fixture()
+local vehicleForDeath = {
+    isDriver = function() return true end,
+    getSquare = function() return {} end,
+    getCurrentSpeedKmHour = function() return 0 end,
+}
+players[0].getVehicle = function() return vehicleForDeath end
+Events.OnEnterVehicle.fire(players[0])
+leave(6)
+leave(11)
+assert(Events.OnPlayerUpdate.count() == 3)
+Events.OnPlayerDeath.fire(players[0])
+assert(Events.OnPlayerUpdate.count() == 1, 'dead character retained its wait or driving callback')
+for _ = 1, 500 do Events.OnPlayerUpdate.fire(players[1]) end
+assert(Events.OnPlayerUpdate.count() == 0 and #players[1].messages == 1)
+print('character lifecycle cleanup regressions passed')
