@@ -1,0 +1,66 @@
+# RV Interior Repair
+
+Private repair fork of RV Interior 1.4.14 by Maxwelt and RobRendell, targeting
+Project Zomboid Build 42.21.0 first. Preserve upstream attribution. Read
+UPSTREAM.md and docs/compatibility.md. Keep this project independent from
+CamperVanUI, ZomBoy and KnoxDeck: their gameplay rules and branding do not
+apply here. This project intentionally uses walkable interior maps and
+teleportation; preserve the original experience before adding new features.
+
+## Source and compatibility
+
+- Workshop downloads and vanilla game files are read-only references.
+- Never edit upstream/; its manifest must remain byte-for-byte verifiable.
+- Edit common/ and 42/ for the working main payload. The vanilla addon remains
+  reference-only until explicitly packaged and tested.
+- Preserve persisted rvInterior and rvInteriorMod data until there is a tested
+  migration plan. Never key durable ownership solely by a session vehicle ID.
+- Original and repair copies share runtime namespaces and assets: never enable
+  both together. Keep the repair preview disabled until explicitly requested.
+- Do not introduce dependencies on the user's other projects. Use Lua and
+  supported PZ formats; no Java extensions or external runtime dependencies.
+- Verify uncertain APIs against the isolated installed game or primary sources.
+  Keep Kahlua compatibility; host Lua is not the PZ runtime.
+- Validate server access, vehicle identity, proximity, occupancy, locks and
+  movement at the authoritative mutation boundary. Network/persistent values
+  must be plain Lua data. Preserve SP and MP paths, with separate verification.
+- Entry/exit must have bounded loading waits, clear failure/recovery and no
+  callback leaks. Never leave a player stranded silently. Preserve safehouses,
+  cargo, battery charge, room ownership and reconnect/save behavior.
+- Avoid unrelated refactors. Preserve other radial entries and input bindings.
+  Keep mouse/keyboard and controller support readable at 1280x800.
+- Do not pretend unloaded rooms or vehicles are fully simulated. Bound work,
+  gate recurring diagnostics and measure before optimizing.
+
+## Workflow
+
+1. Inspect the Git state and relevant code; make small reviewable changes.
+2. Run ./scripts/validate.sh and focused regression tests for meaningful fixes.
+3. For payload changes run ./scripts/sync-previews.sh; it copies only common/
+   and 42/ to the isolated Mac sandbox and known Deck Proton destination and
+   verifies checksums. Do not change enabled-mod lists automatically.
+4. Commit and push working validated iterations to private origin/main. Inspect
+   remote changes before pushing; never force-push over user work.
+5. Report what changed, checks run, pending runtime checks, deployment results
+   and pushed commit. A successful host check is not an in-game result.
+
+Use /opt/homebrew/bin/lua and /opt/homebrew/bin/luac; verify availability.
+Meaningful host specs live in tests/; do not write tests that mirror source.
+
+Mac runtime checks use /Users/visinescu/Applications/PZ Testing only; read its
+AGENTS.md before use. Copy only this mod's common/ and 42/ snapshots into
+UserData/mods/RVInteriorRepair. Do not modify the normal game, original Workshop
+payloads, copied third-party mods, or gameplay saves. Do not launch the game
+without explicit instruction; test using disposable sandbox worlds.
+
+Deck SSH alias: steamdeck. Steam root: /home/deck/.local/share/Steam.
+App: 108600. Proton userdata: steamapps/compatdata/108600/pfx/drive_c/users/
+steamuser/Zomboid beneath that Steam root. Destination: mods/RVInteriorRepair.
+Keep deletion scoped to its two exact common/ and 42/ payload directories.
+The script checks Steam and Proton paths and reports enabled status. Never
+use /home/deck/Zomboid/mods. If unreachable, report that the Deck may be off,
+asleep or disconnected and ask the user to check it; do not guess new paths.
+Deployment never launches the game. Keep previews disabled unless asked.
+
+No publishing is authorized. Never create a Workshop publishing identity,
+make the repository public, or apply a new license to upstream material.

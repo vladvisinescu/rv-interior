@@ -1,0 +1,44 @@
+# RV Interior Repair
+
+Private repair project for RV Interior 1.4.14, targeting the isolated Project
+Zomboid 42.21.0 Mac installation and the Steam Deck's Proton installation.
+Repository: https://github.com/vladvisinescu/rv-interior (private).
+
+This is a development baseline, not a working B42 release. No in-game checks
+have passed yet. Keep the preview disabled until explicitly testing it in a
+new, disposable world. Do not enable the original RV Interior alongside it:
+upstream runtime globals, map name, tile definition and persistence names are
+still shared. Do not add it to gameplay saves.
+
+Unlike Camper Van UI, this separate project intentionally preserves RV
+Interior's walkable mapped rooms and teleportation. It does not depend on
+Camper Van UI, Zom-Boy, KnoxDeck, or NeatUI. Preserve the original design first;
+redesigns and integrations require a separate decision.
+
+## Source and layout
+
+- `upstream/`: untouched Workshop snapshot, original metadata and optional
+  vanilla addon, plus a SHA-256 inventory. Never edit this reference tree.
+- `common/media/`: working copy of the original main payload.
+- `42/`: B42 development metadata and original poster/icon; mod ID
+  `RVInteriorRepair` separates selection from the original mod.
+- `scripts/`: local validation and guarded preview deployment.
+- `tests/`: focused host regression checks as repairs are implemented.
+- `docs/`: compatibility investigation, validation scope and handoff notes.
+
+The vanilla addon is preserved under `upstream/` but is not yet packaged as an
+active addon. The initial working Lua, maps and assets are unchanged from
+upstream. A B42 folder structure alone does not convert old map data or verify
+engine APIs.
+
+## Development loop
+
+Run `./scripts/validate.sh`, then `./scripts/sync-previews.sh` to synchronize
+only `common/` and `42/` to the isolated Mac sandbox and the Steam Deck. Both
+copies are checksum verified. The scripts never enable the mod, modify saved
+worlds, or launch the game. Individual destinations can be selected with
+`--mac` or `--deck`; `scripts/deploy-steamdeck.sh` selects the Deck.
+
+Commit and push validated iterations to private `origin/main`; report any
+failed validation, sync or push. Runtime tests remain separate from host Lua
+checks. Read `AGENTS.md`, `UPSTREAM.md`, and `docs/compatibility.md` before work.

@@ -1,0 +1,65 @@
+# B42 compatibility investigation
+
+Target: the user's isolated Mac Build 42.21.0 snapshot. Initial status:
+upstream imported; runtime compatibility unverified. No gameplay save migration
+or production use is authorized by the setup.
+
+## Findings from the subscribed 1.4.14 source
+
+The main mod has 38 Lua files and 40 interior-map cells. Vehicle registrations
+use fixed world entry coordinates and a 5-by-5 allocation grid with 60-tile
+spacing. Room identity is stored under vehicle ModData.rvInterior and global
+rvInteriorMod. Retain these contracts until migration tests exist.
+
+Power synchronizes a hidden interior IsoGenerator with a native vehicle Battery
+item, or the towing vehicle's battery. This differs intentionally from Camper
+Van UI's independent camper batteries. Do not silently change this behavior.
+
+The client wraps both native vehicle radial functions by calling the previous
+implementation first. Both functions still exist in the installed B42 Lua.
+The B42 game also still uses Vector3f.new and the three-argument IsoGenerator
+constructor; their presence alone does not prove this mod's calls work.
+
+### Map format is an early investigation gate
+
+The imported 75_40.lotheader begins with `00 00 00 00`; the installed B42 vanilla
+61_53.lotheader begins with `LOTH` and version 1. The installed vanilla map.info
+states 8-by-8 chunks and 256-by-256 cells. This establishes a different on-disk
+format, not by itself the absence of engine legacy support. Confirm the loader's
+legacy behavior before deciding whether conversion is required. The downloaded
+payload has no editable TMX/TBX/PZW map sources, only compiled map data and art.
+Do not assume relabeling the folder or rescaling entry coordinates converts it.
+
+### Entry/exit weaknesses to repair and test
+
+- serverEnterInterior re-fetches the current nearby vehicle instead of using a
+  validated transition identity; disappearance can cause a nil access.
+- Commands select a local player via `onlineID % 4`, which needs replacement
+  with an actual local-player lookup for split-screen and MP correctness.
+- Return loading waits do not consume their retry budget while the square is
+  nil, allowing an unbounded OnPlayerUpdate callback.
+- Enter/exit boat compatibility accesses TickControl.main without first checking
+  TickControl itself.
+- The server entry handler checks safehouses but leaves important movement,
+  occupancy, rear-door and proximity checks to the client. Audit all mutation
+  commands and admin commands before claiming multiplayer safety.
+- Generator creation, charge/fuel synchronization, B42 fluids, tile definitions,
+  old vehicle scripts and loaded/unloaded behavior need native experiments.
+
+## Milestones
+
+1. Reproducible source baseline, metadata, provenance, local checks and preview
+   deployment. No claims of a playable B42 port.
+2. Verify map loading and custom tiles in a disposable world, with one explicitly
+   supported vehicle available in the sandbox. Identify exact B42 loader/API
+   failures. Add safe entry, exit, timeout/recovery and transition regressions.
+3. Vehicle/room ownership across save/reload, parked/moved/towed vehicles,
+   occupied/full seats, failed loading, missing vehicle and recovery.
+4. Native power, batteries, sinks/roof water collection and interior inventory.
+5. Controller/input compatibility, optional vanilla addon, then multiplayer
+   authority, reconnects, safehouses and multiple independent vehicles.
+
+## Validation record
+
+Record host results separately from native runtime results. All in-game checks
+are pending until a dated entry says otherwise. See docs/validation.md.
