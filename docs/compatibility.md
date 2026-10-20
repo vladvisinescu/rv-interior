@@ -145,3 +145,22 @@ check five-percent battery drain for half a litre, and reject double accounting.
 This is a record migration, not certification of an imported B41 gameplay save.
 The earlier unversioned B42 investigation world contains deliberately disposable
 power state; validate fresh allocations with the final repair.
+
+
+## KI5 Step-Van integration and requested Deck trial — 2026-10-20
+
+Added exact identities for the installed '85 Chevrolet Step-Van, 26 Expanded
+variants and SWAT. Existing Chevy/SWAT map pools, native parts and rear-only
+entry rules are retained. Standard, Library and SWAT round trips passed in the
+isolated Mac world; all 28 definitions load in native ScriptManager. Other
+Expanded variants are template/registration checks, not individually played.
+See installed-ki5-20261020.md for the full read-only KI5 inventory and remaining
+integration candidates.
+
+After the user explicitly requested enabling the repair in their latest Deck
+save, the complete Sandbox/2026-10-05_21-22-57 save was archived and all 2,781
+files verified against their source hashes. Only its mods.txt was then changed
+to add RVInteriorRepair. The default mod list, map metadata, databases and other
+save files are unchanged. The original RV Interior was not enabled. The game
+was not launched; Deck/controller runtime behavior remains a user check.
+Backup location and archive checksum are in deck-enable-20261020.json.

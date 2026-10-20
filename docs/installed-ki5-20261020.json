@@ -1,0 +1,1130 @@
+{
+  "mods": [
+    {
+      "mod": "82oshkoshM911",
+      "name": "'82 Oshkosh M911",
+      "workshop": "2618213077",
+      "version": "42.20",
+      "vehicles": {
+        "Base.TrailerM129van": {
+          "file": "2618213077/mods/82oshkoshM911/42.20/media/scripts/vehicles/TrailerM129van.txt",
+          "registered_before_stepvan_repair": [
+            "Base.TrailerM128van",
+            "true"
+          ]
+        },
+        "Base.82oshkoshM911B": {
+          "file": "2618213077/mods/82oshkoshM911/42.20/media/scripts/vehicles/82oshkoshM911B.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.82oshkoshM911Burnt": {
+          "file": "2618213077/mods/82oshkoshM911/42.20/media/scripts/vehicles/82oshkoshM911Burnt.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerM747lowbed": {
+          "file": "2618213077/mods/82oshkoshM911/42.20/media/scripts/vehicles/TrailerM747lowbed.txt",
+          "registered_before_stepvan_repair": [
+            "Base.Trailersemi",
+            "true"
+          ]
+        },
+        "Base.TrailerM128van": {
+          "file": "2618213077/mods/82oshkoshM911/42.20/media/scripts/vehicles/TrailerM128van.txt",
+          "registered_before_stepvan_repair": [
+            "Base.TrailerM128van",
+            "true"
+          ]
+        },
+        "Base.TrailerM967tanker": {
+          "file": "2618213077/mods/82oshkoshM911/42.20/media/scripts/vehicles/TrailerM967tanker.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerM127stake": {
+          "file": "2618213077/mods/82oshkoshM911/42.20/media/scripts/vehicles/TrailerM127stake.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.82oshkoshM911": {
+          "file": "2618213077/mods/82oshkoshM911/42.20/media/scripts/vehicles/82oshkoshM911.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "92amgeneralM998",
+      "name": "'92 AM General M998 + M101A3 Trailer",
+      "workshop": "2642541073",
+      "version": "42.13",
+      "vehicles": {
+        "Base.92amgeneralM998": {
+          "file": "2642541073/mods/92amgeneralM998/42.13/media/scripts/vehicles/92amgeneralM998.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerM101A3cargo": {
+          "file": "2642541073/mods/92amgeneralM998/42.13/media/scripts/vehicles/TrailerM101A3cargo.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.92amgeneralM998Burnt": {
+          "file": "2642541073/mods/92amgeneralM998/42.13/media/scripts/vehicles/92amgeneralM998Burnt.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "92amgeneralM998extra",
+      "name": "'92 AM General M998 + M101A3 Trailer Extra Textures",
+      "workshop": "2642541073",
+      "version": "42.0",
+      "vehicles": {}
+    },
+    {
+      "mod": "97bushmaster",
+      "name": "'97 ADI Bushmaster",
+      "workshop": "2897390033",
+      "version": "42.13",
+      "vehicles": {
+        "Base.97bushAmbulance": {
+          "file": "2897390033/mods/97bushmaster/42.13/media/scripts/vehicles/97bushAmbulance.txt",
+          "registered_before_stepvan_repair": [
+            "Base.93c10vanambulance",
+            "true"
+          ]
+        },
+        "Base.97bushmaster": {
+          "file": "2897390033/mods/97bushmaster/42.13/media/scripts/vehicles/97bushmaster.txt",
+          "registered_before_stepvan_repair": [
+            "Base.chevystepvanswat",
+            "true"
+          ]
+        }
+      }
+    },
+    {
+      "mod": "69camaro",
+      "name": "'69 Chevrolet Camaro",
+      "workshop": "2991201484",
+      "version": "42.13",
+      "vehicles": {
+        "Base.69camaroRS": {
+          "file": "2991201484/mods/69camaro/42.13/media/scripts/vehicles/69camaroRS.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.69camaroSS": {
+          "file": "2991201484/mods/69camaro/42.13/media/scripts/vehicles/69camaroSS.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "67gt500",
+      "name": "'67 Shelby GT500 + Eleanor",
+      "workshop": "3026723485",
+      "version": "42.13",
+      "vehicles": {
+        "Base.67gt500e": {
+          "file": "3026723485/mods/67gt500/42.13/media/scripts/vehicles/67gt500e.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.67gt500": {
+          "file": "3026723485/mods/67gt500/42.13/media/scripts/vehicles/67gt500.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "87fordB700",
+      "name": "'87 Ford B700/F700 Trucks",
+      "workshop": "3110911330",
+      "version": "42.20",
+      "vehicles": {
+        "Base.87fordB700school": {
+          "file": "3110911330/mods/87fordB700/42.20/media/scripts/vehicles/87fordB700school.txt",
+          "registered_before_stepvan_repair": [
+            "Base.schoolbus",
+            "nil"
+          ]
+        },
+        "Base.87fordF700bank": {
+          "file": "3110911330/mods/87fordB700/42.20/media/scripts/vehicles/87fordF700bank.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.87fordF700swat": {
+          "file": "3110911330/mods/87fordB700/42.20/media/scripts/vehicles/87fordF700swat.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.87fordB700prison": {
+          "file": "3110911330/mods/87fordB700/42.20/media/scripts/vehicles/87fordB700prison.txt",
+          "registered_before_stepvan_repair": [
+            "Base.schoolbus",
+            "nil"
+          ]
+        },
+        "Base.87fordB700military": {
+          "file": "3110911330/mods/87fordB700/42.20/media/scripts/vehicles/87fordB700military.txt",
+          "registered_before_stepvan_repair": [
+            "Base.schoolbus",
+            "nil"
+          ]
+        },
+        "Base.87fordF700box": {
+          "file": "3110911330/mods/87fordB700/42.20/media/scripts/vehicles/87fordF700box.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "76chevyKseries",
+      "name": "'76 Chevrolet K series",
+      "workshop": "3161951724",
+      "version": "42.20",
+      "vehicles": {
+        "Base.76chevyC30CCwrecker": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyC30CCwrecker.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK30CCwrecker": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK30CCwrecker.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK10fd": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK10fd.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyC30SCwrecker": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyC30SCwrecker.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK30SCwrecker": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK30SCwrecker.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevySuburban": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevySuburban.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK20.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK30CCdually": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK30CCdually.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK10spirit": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK10spirit.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevySuburban2": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevySuburban2.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20BigRed": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK20BigRed.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK30SCdually": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK30SCdually.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK30CC": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK30CC.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20fd": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK20fd.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK10": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK10.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyBlazer": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyBlazer.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20utility": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK20utility.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK30CCfd": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK30CCfd.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK30CCduallyS": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK30CCduallyS.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK30CCutility": {
+          "file": "3161951724/mods/76chevyKseries/42.20/media/scripts/vehicles/76chevyK30CCutility.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "76chevyKseriesExpanded",
+      "name": "'76 Chevrolet K series Expanded",
+      "workshop": "3161951724",
+      "version": "42.20",
+      "vehicles": {
+        "Base.76chevyK10mccoy": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20brickingIt": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20callowayLandscaping": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20helton": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20kimblesCon": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20marchRidgeCon": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20weldingCamille": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20yingsWood": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20fossoil": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.76chevyK20kyLumber": {
+          "file": "3161951724/mods/76chevyKseriesExpanded/42.20/media/scripts/vehicles/professionVehicles_76chevyKseriesExpanded.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "damnlib",
+      "name": "that DAMN Library",
+      "workshop": "3171167894",
+      "version": "42.20",
+      "vehicles": {}
+    },
+    {
+      "mod": "80manKat1",
+      "name": "'80 MAN KAT1",
+      "workshop": "3248388837",
+      "version": "42.0",
+      "vehicles": {
+        "Base.80manKat1": {
+          "file": "3248388837/mods/80manKat1/42.0/media/scripts/vehicles/80manKat1.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "KI5trailers",
+      "name": "Trailers!",
+      "workshop": "3330403100",
+      "version": "42.13",
+      "vehicles": {
+        "Base.TrailerKI5utilitySmall": {
+          "file": "3330403100/mods/KI5trailers/42.13/media/scripts/vehicles/TrailerKI5utilitySmall.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerKI5utilityLarge": {
+          "file": "3330403100/mods/KI5trailers/42.13/media/scripts/vehicles/TrailerKI5utilityLarge.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerKI5livestock": {
+          "file": "3330403100/mods/KI5trailers/42.13/media/scripts/vehicles/TrailerKI5livestock.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerKI5utilityMedium": {
+          "file": "3330403100/mods/KI5trailers/42.13/media/scripts/vehicles/TrailerKI5utilityMedium.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerKI5cargoLarge": {
+          "file": "3330403100/mods/KI5trailers/42.13/media/scripts/vehicles/TrailerKI5cargoLarge.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerKI5cargoMedium": {
+          "file": "3330403100/mods/KI5trailers/42.13/media/scripts/vehicles/TrailerKI5cargoMedium.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.TrailerKI5cargoSmall": {
+          "file": "3330403100/mods/KI5trailers/42.13/media/scripts/vehicles/TrailerKI5cargoSmall.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "77firebird",
+      "name": "'77 Pontiac Firebird",
+      "workshop": "3346905070",
+      "version": "42.13",
+      "vehicles": {
+        "Base.77firebirdES": {
+          "file": "3346905070/mods/77firebird/42.13/media/scripts/vehicles/77firebirdES.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.77firebirdTA": {
+          "file": "3346905070/mods/77firebird/42.13/media/scripts/vehicles/77firebirdTA.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.77firebirdFR": {
+          "file": "3346905070/mods/77firebird/42.13/media/scripts/vehicles/77firebirdFR.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.77firebird": {
+          "file": "3346905070/mods/77firebird/42.13/media/scripts/vehicles/77firebird.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "82porsche911",
+      "name": "'82 Porsche 911",
+      "workshop": "3379334330",
+      "version": "42.13",
+      "vehicles": {
+        "Base.82porsche911sc": {
+          "file": "3379334330/mods/82porsche911/42.13/media/scripts/vehicles/82porsche911sc.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.82porsche911turbo": {
+          "file": "3379334330/mods/82porsche911/42.13/media/scripts/vehicles/82porsche911turbo.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.82porsche911rwb": {
+          "file": "3379334330/mods/82porsche911/42.13/media/scripts/vehicles/82porsche911rwb.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.82porsche911targa": {
+          "file": "3379334330/mods/82porsche911/42.13/media/scripts/vehicles/82porsche911targa.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "89defender",
+      "name": "'89 LAND ROVER Defender",
+      "workshop": "3570973322",
+      "version": "42.20",
+      "vehicles": {
+        "Base.Trailer89defender": {
+          "file": "3570973322/mods/89defender/42.20/media/scripts/vehicles/Trailer89defender.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.89defender90": {
+          "file": "3570973322/mods/89defender/42.20/media/scripts/vehicles/89defender90.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.89defender130": {
+          "file": "3570973322/mods/89defender/42.20/media/scripts/vehicles/89defender130.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.89defender110": {
+          "file": "3570973322/mods/89defender/42.20/media/scripts/vehicles/89defender110.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.89defender110utility": {
+          "file": "3570973322/mods/89defender/42.20/media/scripts/vehicles/89defender110utility.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.89defenderWolf": {
+          "file": "3570973322/mods/89defender/42.20/media/scripts/vehicles/89defenderWolf.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.89defender90utility": {
+          "file": "3570973322/mods/89defender/42.20/media/scripts/vehicles/89defender90utility.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "85chevyStepVan",
+      "name": "'85 Chevrolet Step-Van",
+      "workshop": "3614034284",
+      "version": "42.13",
+      "vehicles": {
+        "Base.85chevyStepVan": {
+          "file": "3614034284/mods/85chevyStepVan/42.13/media/scripts/vehicles/85chevyStepVan.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanSWAT": {
+          "file": "3614034284/mods/85chevyStepVan/42.13/media/scripts/vehicles/85chevyStepVanSWAT.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "85chevyStepVanExpanded",
+      "name": "'85 Chevrolet Step-Van Expanded",
+      "workshop": "3614034284",
+      "version": "42.20",
+      "vehicles": {
+        "Base.85chevyStepVanButchers": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanLibrary": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanPropane": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanFlorist": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanMasonry": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanBlacksmith": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanSeHospitality": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanDelirosPlonkies": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanTheCompleteRepair": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanSePaintingServices": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanLvAirportCatering": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanPostal": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanUsLogistics": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanMarineBites": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanRandys": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanLvMotorshop": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanGenuine": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanHerald": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanScarletOak": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanJorgensen": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanSmartCut": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanTimelessGlass": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanZippeeMarket": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanCitrusWave": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanMrHuangsLaundry": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.85chevyStepVanSunBallz": {
+          "file": "3614034284/mods/85chevyStepVanExpanded/42.20/media/scripts/vehicles/professionVehicles_85chevyStepVanExpanded.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "KI5campers",
+      "name": "Campers!",
+      "workshop": "3670064951",
+      "version": "42.20",
+      "vehicles": {
+        "Base.Trailer54FlyingCloud22": {
+          "file": "3670064951/mods/KI5campers/42.20/media/scripts/vehicles/Trailer54FlyingCloud22.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.Trailer61Astrodome": {
+          "file": "3670064951/mods/KI5campers/42.20/media/scripts/vehicles/Trailer61Astrodome.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.Trailer87Scamp16": {
+          "file": "3670064951/mods/KI5campers/42.20/media/scripts/vehicles/Trailer87Scamp16.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.Trailer61Airflyte": {
+          "file": "3670064951/mods/KI5campers/42.20/media/scripts/vehicles/Trailer61Airflyte.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.Trailer87Scamp13": {
+          "file": "3670064951/mods/KI5campers/42.20/media/scripts/vehicles/Trailer87Scamp13.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.Trailer61Bambi16": {
+          "file": "3670064951/mods/KI5campers/42.20/media/scripts/vehicles/Trailer61Bambi16.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "69fordMustang",
+      "name": "'69 Ford Mustang",
+      "workshop": "3756938756",
+      "version": "42.13",
+      "vehicles": {
+        "Base.69fordMustangTBC": {
+          "file": "3756938756/mods/69fordMustang/42.13/media/scripts/vehicles/69fordMustangTBC.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.69fordMustangUBC": {
+          "file": "3756938756/mods/69fordMustang/42.13/media/scripts/vehicles/69fordMustangUBC.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.69fordMustangBoss302": {
+          "file": "3756938756/mods/69fordMustang/42.13/media/scripts/vehicles/69fordMustangBoss302.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.69fordMustangMach1": {
+          "file": "3756938756/mods/69fordMustang/42.13/media/scripts/vehicles/69fordMustangMach1.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.69fordMustangEV6": {
+          "file": "3756938756/mods/69fordMustang/42.13/media/scripts/vehicles/69fordMustangEV6.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.69fordMustangBoss429": {
+          "file": "3756938756/mods/69fordMustang/42.13/media/scripts/vehicles/69fordMustangBoss429.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "69fordMustangExtra",
+      "name": "'69 Ford Mustang Extra Textures",
+      "workshop": "3756938756",
+      "version": "42.13",
+      "vehicles": {}
+    },
+    {
+      "mod": "70chevelle",
+      "name": "'70 Chevrolet Chevelle / El Camino",
+      "workshop": "3766571591",
+      "version": "42.20",
+      "vehicles": {
+        "Base.70chevelleSedan": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70chevelleSedan.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.70chevelleWagonSS": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70chevelleWagonSS.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.70chevelleWagon": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70chevelleWagon.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.70chevelleCoupeSSL6": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70chevelleCoupeSSL6.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.70chevelleCoupe": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70chevelleCoupe.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.70chevelleCoupeSS": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70chevelleCoupeSS.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.70elCaminoSS": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70elCaminoSS.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.70elCamino": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70elCamino.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.70chevelleWagonSSnomad": {
+          "file": "3766571591/mods/70chevelle/42.20/media/scripts/vehicles/70chevelleWagonSSnomad.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "83gmcGseriesVans",
+      "name": "'83 GMC G-Series Vans",
+      "workshop": "3799732653",
+      "version": "42.20",
+      "vehicles": {
+        "Base.83gmcG1500lwb": {
+          "file": "3799732653/mods/83gmcGseriesVans/42.20/media/scripts/vehicles/83gmcG1500lwb.txt",
+          "registered_before_stepvan_repair": null
+        },
+        "Base.83gmcG1500aTeam": {
+          "file": "3799732653/mods/83gmcGseriesVans/42.20/media/scripts/vehicles/83gmcG1500aTeam.txt",
+          "registered_before_stepvan_repair": null
+        }
+      }
+    },
+    {
+      "mod": "83gmcVanduraATeam",
+      "name": "'83 GMC Vandura A-Team Van",
+      "workshop": "3799732653",
+      "version": "42.20",
+      "vehicles": {}
+    }
+  ],
+  "registry": {
+    "Base.BoatSailingYacht_Ground": [
+      "Base.BoatSailingYacht",
+      "nil"
+    ],
+    "Base.TrailerHomeHartman": [
+      "Base.TrailerHomeHartman",
+      "nil"
+    ],
+    "Base.SC_FordF700MacTools": [
+      "Base.f700box",
+      "true"
+    ],
+    "Base.97bushmaster": [
+      "Base.chevystepvanswat",
+      "true"
+    ],
+    "Base.93G10fossoil": [
+      "Base.93G10van",
+      "true"
+    ],
+    "Base.schoolbusshort": [
+      "Base.schoolbusshort",
+      "nil"
+    ],
+    "Base.80f350ambulance": [
+      "Base.86econolineambulance",
+      "true"
+    ],
+    "Base.93vanduraspiffo": [
+      "Base.chevystepvan",
+      "true"
+    ],
+    "Base.93G10vanlectromax": [
+      "Base.93G10van",
+      "true"
+    ],
+    "Base.TrailerTSMega": [
+      "Base.TrailerTSMega",
+      "true"
+    ],
+    "Base.88navistarboxknoxdistillery": [
+      "Base.88navistarbox",
+      "true"
+    ],
+    "Base.86bounder": [
+      "Base.86bounder",
+      "nil"
+    ],
+    "Base.93vandura": [
+      "Base.chevystepvan",
+      "true"
+    ],
+    "Base.86econolineambulance": [
+      "Base.86econolineambulance",
+      "true"
+    ],
+    "Base.93fl70box": [
+      "Base.f700box",
+      "true"
+    ],
+    "Base.SC_FordF700Greenes": [
+      "Base.f700box",
+      "true"
+    ],
+    "Base.SC_G30Mail": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.87rtsbus": [
+      "Base.schoolbus",
+      "nil"
+    ],
+    "Base.ATA_VanDeRumba": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.88W900swat": [
+      "Base.88W900swat",
+      "nil"
+    ],
+    "Base.SC_G30VanNormal": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.SC_FordF700GigaMart": [
+      "Base.f700box",
+      "true"
+    ],
+    "Base.TrailerM747lowbed": [
+      "Base.Trailersemi",
+      "true"
+    ],
+    "Base.93vanduramassgenfacvo": [
+      "Base.chevystepvan",
+      "true"
+    ],
+    "Base.87fordB700military": [
+      "Base.schoolbus",
+      "nil"
+    ],
+    "Base.isoContainer4": [
+      "Base.isoContainer2",
+      "true"
+    ],
+    "Base.86fordE150mm": [
+      "Base.86fordE150",
+      "true"
+    ],
+    "Base.SC_G30McCoy": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.86fordE150slide": [
+      "Base.86fordE150",
+      "true"
+    ],
+    "Base.prisonbus_jefferson": [
+      "Base.schoolbus",
+      "nil"
+    ],
+    "Base.SC_G30BoxVan": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.87gmcarmouredcar": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.ATA_Luton": [
+      "Base.isuzubox",
+      "true"
+    ],
+    "Base.93vandurashortspiffo": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.TrailerHomeExplorer": [
+      "Base.TrailerHomeExplorer",
+      "nil"
+    ],
+    "Base.93c10vanshortlectromax": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.87gmcc7000ambulance": [
+      "Base.93c10boxambulance",
+      "true"
+    ],
+    "Base.TrailerM129van": [
+      "Base.TrailerM128van",
+      "true"
+    ],
+    "Base.86fordE150long": [
+      "Base.93G10van",
+      "true"
+    ],
+    "Base.SC_FordF700ArmoredPolice": [
+      "Base.86fordE150",
+      "true"
+    ],
+    "Base.93G10Scarlet": [
+      "Base.93G10van",
+      "true"
+    ],
+    "Base.BoatSailingYacht": [
+      "Base.BoatSailingYacht",
+      "nil"
+    ],
+    "Base.93vanduraScarlet": [
+      "Base.chevystepvan",
+      "true"
+    ],
+    "Rotators.SemiTruckBox": [
+      "Base.Trailersemi",
+      "true"
+    ],
+    "Base.93G10massgenfacvo": [
+      "Base.93G10van",
+      "true"
+    ],
+    "Base.TrailerM128van": [
+      "Base.TrailerM128van",
+      "true"
+    ],
+    "Base.chevystepvan": [
+      "Base.chevystepvan",
+      "true"
+    ],
+    "Base.BoatMotor_Ground": [
+      "Base.BoatMotor",
+      "nil"
+    ],
+    "Base.88navistarboxspiffo": [
+      "Base.88navistarbox",
+      "true"
+    ],
+    "Base.86econoline": [
+      "Base.86fordE150",
+      "true"
+    ],
+    "Base.88navistarboxlectromax": [
+      "Base.88navistarbox",
+      "true"
+    ],
+    "Base.86fordE150pd": [
+      "Base.86fordE150",
+      "true"
+    ],
+    "Base.86fordE150dnd": [
+      "Base.86fordE150",
+      "true"
+    ],
+    "Base.Trailersemi": [
+      "Base.Trailersemi",
+      "true"
+    ],
+    "Base.93G10KnoxDisti": [
+      "Base.93G10van",
+      "true"
+    ],
+    "Base.ATAPrisonBus": [
+      "Base.ATAPrisonBus",
+      "nil"
+    ],
+    "Base.93c10boxambulance": [
+      "Base.93c10boxambulance",
+      "true"
+    ],
+    "Base.93FL70swat": [
+      "Base.87macktruckswat",
+      "nil"
+    ],
+    "Base.93G10van": [
+      "Base.93G10van",
+      "true"
+    ],
+    "Base.93frieghtlignerambulance": [
+      "Base.93c10boxambulance",
+      "true"
+    ],
+    "Base.ATAPetyarbuiltSleeperLong": [
+      "Rotators.SemiTruck",
+      "nil"
+    ],
+    "Base.TrailerHome": [
+      "Base.TrailerHome",
+      "nil"
+    ],
+    "Base.ATAPetyarbuiltSleeper": [
+      "Rotators.SemiTruck",
+      "nil"
+    ],
+    "Base.SC_FordF700ArmoredBank": [
+      "Base.86fordE150",
+      "true"
+    ],
+    "Base.87fordB700school": [
+      "Base.schoolbus",
+      "nil"
+    ],
+    "Rotators.SemiTrailerVan": [
+      "Base.88w900",
+      "true"
+    ],
+    "Base.88w900massgenfacvo": [
+      "Base.88w900",
+      "true"
+    ],
+    "Base.88w900scarletdist": [
+      "Base.88w900",
+      "true"
+    ],
+    "Base.isuzuboxelec": [
+      "Base.isuzubox",
+      "true"
+    ],
+    "Base.88w900fossoil": [
+      "Base.88w900",
+      "true"
+    ],
+    "Base.88navistarbox": [
+      "Base.88navistarbox",
+      "true"
+    ],
+    "Base.prisonbus_meade": [
+      "Base.schoolbus",
+      "nil"
+    ],
+    "Base.88navistarboxmail": [
+      "Base.88navistarbox",
+      "true"
+    ],
+    "Base.87macktruckbox": [
+      "Base.f700box",
+      "true"
+    ],
+    "Base.f700box": [
+      "Base.f700box",
+      "true"
+    ],
+    "Base.93frieghtlignerambulancefire": [
+      "Base.93c10boxambulance",
+      "true"
+    ],
+    "Rotators.SemiTruck": [
+      "Rotators.SemiTruck",
+      "nil"
+    ],
+    "Base.93vanduraKnoxDisti": [
+      "Base.chevystepvan",
+      "true"
+    ],
+    "Base.86econolinerv": [
+      "Base.86econolinerv",
+      "nil"
+    ],
+    "Base.schoolbus": [
+      "Base.schoolbus",
+      "nil"
+    ],
+    "Base.isuzuboxfood": [
+      "Base.isuzubox",
+      "true"
+    ],
+    "Base.DoubleDeckerBus": [
+      "Base.DoubleDeckerBus",
+      "nil"
+    ],
+    "Base.88w900firedept": [
+      "Base.88W900swat",
+      "nil"
+    ],
+    "Base.chevystepvanswat": [
+      "Base.chevystepvanswat",
+      "true"
+    ],
+    "Base.SC_FordF700BoxTruck": [
+      "Base.f700box",
+      "true"
+    ],
+    "Base.87rtsbusshort": [
+      "Base.schoolbusshort",
+      "nil"
+    ],
+    "Base.isoContainer2": [
+      "Base.isoContainer2",
+      "true"
+    ],
+    "Base.Trailermovingbig": [
+      "Base.Trailermovingbig",
+      "true"
+    ],
+    "Base.Trailercamperscamp": [
+      "Base.Trailercamperscamp",
+      "nil"
+    ],
+    "Base.93vandurafossoil": [
+      "Base.chevystepvan",
+      "true"
+    ],
+    "Base.86econolineflorist": [
+      "Base.86fordE150",
+      "true"
+    ],
+    "Base.isuzubox": [
+      "Base.isuzubox",
+      "true"
+    ],
+    "Base.ATASchoolBus": [
+      "Base.ATASchoolBus",
+      "nil"
+    ],
+    "Base.87fordB700prison": [
+      "Base.schoolbus",
+      "nil"
+    ],
+    "Base.88w900": [
+      "Base.88w900",
+      "true"
+    ],
+    "Base.93vandurashort": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.BoatMotor": [
+      "Base.BoatMotor",
+      "nil"
+    ],
+    "Base.93c10vanambulance": [
+      "Base.93c10vanambulance",
+      "true"
+    ],
+    "Base.97bushAmbulance": [
+      "Base.93c10vanambulance",
+      "true"
+    ],
+    "Base.SC_G30VanWindowless": [
+      "Base.93vandurashort",
+      "true"
+    ],
+    "Base.ATAArmyBus": [
+      "Base.ATAArmyBus",
+      "nil"
+    ],
+    "Base.87macktruckswat": [
+      "Base.87macktruckswat",
+      "nil"
+    ],
+    "Base.86fordE150": [
+      "Base.86fordE150",
+      "true"
+    ]
+  }
+}

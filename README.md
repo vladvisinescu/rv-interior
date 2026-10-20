@@ -51,3 +51,9 @@ school bus can enter its converted room, save/reload inside and return. Native r
 lighting and controlled battery accounting work; two buses receive separate rooms.
 This remains a development preview, with water, controller, towing/recovery and
 multiplayer checks outstanding. See docs/native-20261020.md for exact scope.
+
+
+KI5 '85 Chevrolet Step-Van support now covers standard, 26 Expanded identities
+and SWAT. Standard/Library/SWAT were tested on the isolated Mac. Use the unlocked
+rear-door V menu; this retains RV Interior's existing rear-entry rule. See
+docs/installed-ki5-20261020.md for tested scope and other installed KI5 candidates.

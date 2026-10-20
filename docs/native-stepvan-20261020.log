@@ -1,0 +1,36 @@
+LOG  : Lua          f:21995> RVSTEPIN	null:floors_interior_tilesandwood_01_18:floors_interior_tilesandwood_01_18:zombie.iso.IsoObject@4190b0eb	zombie.iso.areas.IsoRoom@1e544fe5	5	true
+LOG  : Lua          f:26987> RVSTEPOUT	10785	9788	nil	5
+LOG  : Lua          f:35231> RVEXPOUT	10775.9375	9772.9296875
+LOG  : Lua          f:39195> RVTESTLOCKS	true	false
+LOG  : Lua          f:41070> RVSWATIN	15	null:location_shop_greenes_01_33:location_shop_greenes_01_33:zombie.iso.IsoObject@2b4f43c	zombie.iso.areas.IsoRoom@5ab9719	true
+LOG  : Lua          f:43843> RVSWATOUT	10767	9772
+LOG  : Lua          f:46699> RVEXPIN	nil	null:floors_interior_tilesandwood_01_18:floors_interior_tilesandwood_01_18:zombie.iso.IsoObject@6dcc66a5	zombie.iso.areas.IsoRoom@29c42d16	true
+LOG  : Lua          f:49752> RVEXPFINAL	10776	9772
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanSePaintingServices	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanMrHuangsLaundry	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanTimelessGlass	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanGenuine	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanCitrusWave	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanZippeeMarket	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanMarineBites	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanPostal	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanMasonry	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanLibrary	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanSeHospitality	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanBlacksmith	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanScarletOak	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanButchers	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanRandys	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanLvMotorshop	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanLvAirportCatering	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanFlorist	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanUsLogistics	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanSunBallz	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanSmartCut	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanPropane	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanTheCompleteRepair	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanHerald	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVan	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanJorgensen	2
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanSWAT	10
+LOG  : Lua          f:50878> RVSTSCRIPT	Base.85chevyStepVanDelirosPlonkies	2

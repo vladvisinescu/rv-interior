@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-20",
+  "host": "steamdeck",
+  "save": "Sandbox/2026-10-05_21-22-57",
+  "enabled": "RVInteriorRepair",
+  "scope": "save-specific mods.txt only",
+  "backup": "/home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/Backups/RVInteriorRepair/20261020T211643Z/2026-10-05_21-22-57.tar.gz",
+  "backup_sha256": "6c241731ef57cac2ed8457eca3d3b6eb2f4dd36918fdbc579319a290d4329949",
+  "files_verified": 2781,
+  "default_mod_list_changed": false,
+  "game_launched": false,
+  "runtime_on_deck": "pending user check"
+}

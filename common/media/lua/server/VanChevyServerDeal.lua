@@ -16,3 +16,38 @@ for i=1,#sharedVehicles do
     RVInterior.shareInterior(sharedVehicles[i], vehicleName)
     RVInterior.canEnterFromBack(sharedVehicles[i], true)
 end
+
+-- KI5 B42.21 Step-Van scripts use new names; retain the existing Chevy room pool.
+local ki5StepVans = {
+    "Base.85chevyStepVan",
+    "Base.85chevyStepVanBlacksmith",
+    "Base.85chevyStepVanButchers",
+    "Base.85chevyStepVanCitrusWave",
+    "Base.85chevyStepVanDelirosPlonkies",
+    "Base.85chevyStepVanFlorist",
+    "Base.85chevyStepVanGenuine",
+    "Base.85chevyStepVanHerald",
+    "Base.85chevyStepVanJorgensen",
+    "Base.85chevyStepVanLibrary",
+    "Base.85chevyStepVanLvAirportCatering",
+    "Base.85chevyStepVanLvMotorshop",
+    "Base.85chevyStepVanMarineBites",
+    "Base.85chevyStepVanMasonry",
+    "Base.85chevyStepVanMrHuangsLaundry",
+    "Base.85chevyStepVanPostal",
+    "Base.85chevyStepVanPropane",
+    "Base.85chevyStepVanRandys",
+    "Base.85chevyStepVanScarletOak",
+    "Base.85chevyStepVanSeHospitality",
+    "Base.85chevyStepVanSePaintingServices",
+    "Base.85chevyStepVanSmartCut",
+    "Base.85chevyStepVanSunBallz",
+    "Base.85chevyStepVanTheCompleteRepair",
+    "Base.85chevyStepVanTimelessGlass",
+    "Base.85chevyStepVanUsLogistics",
+    "Base.85chevyStepVanZippeeMarket",
+}
+for _, name in ipairs(ki5StepVans) do
+    RVInterior.shareInterior(name, vehicleName)
+    RVInterior.canEnterFromBack(name, true)
+end
