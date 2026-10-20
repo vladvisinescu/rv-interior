@@ -114,8 +114,8 @@ function RVInterior.addRadialMenu(player)
 end
 
 function RVInterior.showRadialMenu(player)
-    if not RVInterior.addRadialMenu(player) then return end
     local _vehicle, vehicleName, menu, texture = RVInterior.addRadialMenu(player)
+    if not _vehicle then return end
     if player:isSeatedInVehicle() then
         if not RVInterior.canEnterFromBackList[vehicleName] then
             menu:addSlice(getText("UI_enterrvinterior"), texture, onPlayerEnterInterior, player)
@@ -125,8 +125,8 @@ end
 
 function ISVehicleMenu.showRadialMenuOutside(player)
     RVInterior.old_ISVehicleMenu_showRadialMenuOutside(player)
-    if not RVInterior.addRadialMenu(player) then return end
     local vehicle, vehicleName, menu, texture = RVInterior.addRadialMenu(player)
+    if not vehicle then return end
     if RVInterior.canEnterFromBackList[vehicleName] then
         local part = vehicle:getUseablePart(player)
         if not part then return end
@@ -194,9 +194,15 @@ local function onServerCommand(module, command, arguments)
         return
     end
     if serverCommandHandlers[command] then
-        -- This peculiar expression works to get the player on this client from the onlineID in both SP and MP
-        local player = getSpecificPlayer(arguments.playerId % 4)
-        serverCommandHandlers[command](player, arguments)
+        if type(arguments) ~= "table" or type(arguments.playerId) ~= "number" then return end
+        -- Online IDs are not local split-screen slots. Only target an actual local player.
+        for playerNum = 0, getNumActivePlayers() - 1 do
+            local player = getSpecificPlayer(playerNum)
+            if player and player:getOnlineID() == arguments.playerId then
+                serverCommandHandlers[command](player, arguments)
+                return
+            end
+        end
     end
 end
 
@@ -251,9 +257,13 @@ local playerSeats = {}
 --- Handle the player entering a vehicle interior
 serverCommandHandlers.serverEnterInterior = function(player, arguments)
     local vehicle = ISVehicleMenu.getVehicleToInteractWith(player)
+    if not RVInterior.vehicleHasInteriorParameters(vehicle) then
+        player:Say(getText("UI_cantEnter"))
+        return
+    end
     local vehicleName = vehicle:getScript():getFullName()
     playerSeats[player:getOnlineID()] = vehicle:getSeat(player)
-    if arguments.isBoat and TickControl.main then
+    if arguments.isBoat and TickControl and TickControl.main then
         -- Disable Aquatsar's onTick which makes players in water get wet etc.
         Events.OnTick.Remove(TickControl.main)
     end
@@ -294,7 +304,7 @@ serverCommandHandlers.serverEnterInterior = function(player, arguments)
             end
             return
         end
-        if arguments.isBoat and TickControl.main then
+        if arguments.isBoat and TickControl and TickControl.main then
             -- Re-enable Aquatsar's onTick
             Events.OnTick.Add(TickControl.main)
         end
@@ -315,37 +325,45 @@ local function doesVehicleMatch(vehicle, vehicleName, interiorInstance)
     return modData and interiorInstance == modData.interiorInstance
 end
 
+-- One return-loading callback per local player, including repeated server responses.
+local exitCleanups = {}
+
 --- Handle the player leaving an interior
 serverCommandHandlers.serverLeaveInterior = function(player, arguments)
+    if exitCleanups[player] then exitCleanups[player]() end
     player:setX(arguments.x)
     player:setY(arguments.y)
     player:setZ(arguments.z)
     player:setLx(arguments.x)
     player:setLy(arguments.y)
     player:setLz(arguments.z)
-    if arguments.isBoat and TickControl.main then
+    if arguments.isBoat and TickControl and TickControl.main then
         -- Disable Aquatsar's onTick which makes players in water get wet etc.
         Events.OnTick.Remove(TickControl.main)
     end
     local retries = 500
     local vehicleIndex = 0
     local playerLeftInteriorClosure
-    playerLeftInteriorClosure = function ()
-        -- Wait until at least the tile they're now on has loaded before trying to find the vehicle.
-        local square = player:getCurrentSquare()
-        if square == nil then
-            return
+    local function cleanupExit()
+        if arguments.isBoat and TickControl and TickControl.main then
+            Events.OnTick.Add(TickControl.main)
         end
-        -- Check if we've been trying for too long, and give up if so.
+        Events.OnPlayerUpdate.Remove(playerLeftInteriorClosure)
+        exitCleanups[player] = nil
+    end
+    exitCleanups[player] = cleanupExit
+    playerLeftInteriorClosure = function (updatedPlayer)
+        if updatedPlayer ~= player or exitCleanups[player] ~= cleanupExit then return end
+        -- Loading an absent square consumes the same bounded budget as searching vehicles.
         retries = retries - 1
         if retries <= 0 then
-            print("RVInterior WARNING: serverLeaveInterior unable to find vehicle, giving up.")
-            if arguments.isBoat and TickControl.main then
-                -- Re-enable Aquatsar's onTick
-                Events.OnTick.Add(TickControl.main)
-            end
-            Events.OnPlayerUpdate.Remove(playerLeftInteriorClosure)
+            print("[RVInteriorRepair] Return loading timed out; stopped searching for the vehicle.")
+            cleanupExit()
+            player:Say(getText("UI_rvInteriorReturnFailed"))
+            return
         end
+        local square = player:getCurrentSquare()
+        if square == nil then return end
         -- Try to locate the correct vehicle as they're loaded into memory.
         local allVehicles = getCell():getVehicles()
         if allVehicles:size() == 0 then
@@ -403,14 +421,10 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
                 print("RVInterior WARNING: player exiting an interior didn't find an installed unoccupied seat.")
             end
         end
-        if arguments.isBoat and TickControl.main then
-            -- Re-enable Aquatsar's onTick
-            Events.OnTick.Add(TickControl.main)
-        end
+        cleanupExit()
         sendClientCommand(player, "RVInterior", "clientFinishExitInterior",
                 { vehicleId = vehicle:getId() })
         pushNearbyZombies(player)
-        Events.OnPlayerUpdate.Remove(playerLeftInteriorClosure)
     end
     Events.OnPlayerUpdate.Add(playerLeftInteriorClosure)
 end

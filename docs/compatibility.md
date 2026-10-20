@@ -63,3 +63,17 @@ Do not assume relabeling the folder or rescaling entry coordinates converts it.
 
 Record host results separately from native runtime results. All in-game checks
 are pending until a dated entry says otherwise. See docs/validation.md.
+
+## First repair iteration — 2026-10-20
+
+Host regression coverage now exercises online-ID routing for two local players,
+unknown IDs, missing vehicles at entry, unloaded-square and missing-vehicle
+return timeouts, duplicate return responses, optional boat callbacks and radial
+eligibility calls. Repairs bound the return wait even while no square loads,
+stop work immediately on timeout, tell the player about the failure, and replace
+an earlier wait for the same local player. Radial eligibility now runs once per
+menu opening rather than twice. Native behavior is still pending.
+
+Inspection of the installed game archive also found legacy-related loader
+identifiers (VERSION0, bgHasCell300 and hasCell300). Do not assume old compiled
+maps need conversion solely from their header difference; verify actual loading.

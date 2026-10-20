@@ -27,8 +27,8 @@ redesigns and integrations require a separate decision.
 - `docs/`: compatibility investigation, validation scope and handoff notes.
 
 The vanilla addon is preserved under `upstream/` but is not yet packaged as an
-active addon. The initial working Lua, maps and assets are unchanged from
-upstream. A B42 folder structure alone does not convert old map data or verify
+active addon. The initial import preserved Lua, maps and assets unchanged; subsequent
+repair commits are documented in docs/compatibility.md. A B42 folder structure alone does not convert old map data or verify
 engine APIs.
 
 ## Development loop

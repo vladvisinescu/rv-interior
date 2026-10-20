@@ -1,4 +1,5 @@
 UI_EN = {
+    UI_rvInteriorReturnFailed = "The vehicle area did not finish loading. Return stopped; check the area before moving.",
     UI_enterrvinterior = "Enter",
     UI_cantEnter = "I can't enter.",
     UI_zombiesChasing = "There are zombies after me!",
