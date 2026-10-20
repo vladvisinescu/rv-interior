@@ -1,0 +1,4 @@
+# Preserve the byte-exact Workshop reference on every checkout.
+upstream/** -text
+# Working copies retain the original CRLF endings for small upstream diffs.
+common/media/lua/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
