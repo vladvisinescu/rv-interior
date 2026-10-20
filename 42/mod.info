@@ -3,6 +3,6 @@ id=RVInteriorRepair
 description=Private development fork of RV Interior 1.4.14 by Maxwelt and RobRendell. B42 compatibility is under development; use disposable test saves only.
 poster=poster.png
 icon=icon.png
-pack=rvinterior
+pack=rvinterior2x
 tiledef=rvinterior 446
 versionMin=42.21.0

@@ -27,6 +27,10 @@ Use a disposable world in PZ Testing, with only the required vehicle pack and
 this repair fork enabled. Keep the original RV Interior disabled. The optional
 vanilla addon is not active yet.
 
+Step-Van cargo-box wall clipping now passes a fresh native Mac launch after
+selecting the bundled 2x texture pack explicitly. See
+box-rendering-20261021.md for the reproduction, isolated final change and scope.
+
 - Main-menu mod discovery and correct custom tile/map loading.
 - V radial preserves existing entries; keyboard/mouse and controller paths.
 - Enter and return beside the same vehicle without errors or trapped players.
