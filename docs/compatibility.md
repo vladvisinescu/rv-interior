@@ -180,3 +180,16 @@ Native Mac checks passed map setup/reload, previously unvisited Step-Van room
 loading, generator creation/recreation, save/reload inside, correct-van return
 and preserved 65-percent battery charge. Four Lua host specs and one Python spec
 pass. See existing-save-20261021.md for evidence, recovery and remaining limits.
+
+## Optional radial shortcuts — 2026-10-21
+
+The client exposes enterInterior(player) and exitInterior(player), referencing
+the same guarded requests used by the native RV menus. These are optional UI
+entry points, with no dependency on another mod and no persistence changes.
+Knox Deck/RadialReach can identify the actual enabled RV entry callback and
+reuse it after fresh native menu validation. Its RV room-light shortcut uses
+the current loaded room's switches and vanilla onToggleLight, preserving the
+normal walk/toggle action. Larger muted hints use the game's controller glyph
+style. Host request, eligibility, room-change and controller-layout checks pass;
+native controller and switch reachability checks for this iteration remain
+pending user gameplay verification.

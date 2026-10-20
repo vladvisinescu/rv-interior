@@ -75,6 +75,9 @@ local function onPlayerEnterInterior(player)
     end
 end
 
+-- Optional UI integrations can reuse the same guarded request as the native radial.
+RVInterior.enterInterior = onPlayerEnterInterior
+
 -- Loads the textures.
 local function loadRVInteriorTextures()
     getTexture("media/textures/rvInteriorEnter.png")       -- Radial Menu UI - enter (normal)
@@ -151,6 +154,9 @@ local function onPlayerSelectExit(player)
     end
     sendClientCommand(player, "RVInterior","clientStartExitInterior", {})
 end
+
+-- This remains independent of any particular UI mod and retains the normal server path.
+RVInterior.exitInterior = onPlayerSelectExit
 
 local function addExitOption(playerId, context)
     local player = getSpecificPlayer(playerId)

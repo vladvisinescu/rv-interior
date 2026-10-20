@@ -292,3 +292,19 @@ assert(Events.OnPlayerUpdate.count() == 1, 'repeated entry leaked callbacks')
 Events.OnPlayerDeath.fire(players[0])
 assert(Events.OnPlayerUpdate.count() == 0, 'death leaked entry callback')
 print('existing-save and missing-room entry recovery regressions passed')
+
+-- Optional UIs reuse the native guarded requests, including map checks and standing up on exit.
+players, _, inspect = fixture()
+getWorld = function() return {getMap = function() return 'Muldraugh, KY' end} end
+RVInterior.enterInterior(players[0])
+local _, sent = inspect()
+assert(sent == 0 and players[0].moves == 0 and players[0].messages[1] == 'UI_rvInteriorMapNotSelected',
+       'optional entry bypassed the native missing-map guard')
+local seatedOnGround = true
+players[0].isSitOnGround = function() return seatedOnGround end
+players[0].setSitOnGround = function(_, value) seatedOnGround = value end
+RVInterior.exitInterior(players[0])
+_, sent = inspect()
+assert(sent == 1 and not seatedOnGround and players[0].moves == 0,
+       'optional exit must stand up and request the normal authoritative return')
+print('optional UI guarded entry/exit request regressions passed')
