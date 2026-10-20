@@ -5,7 +5,9 @@ Project Zomboid Build 42.21.0 first. Preserve upstream attribution. Read
 UPSTREAM.md and docs/compatibility.md. Keep this project independent from
 CamperVanUI, ZomBoy and KnoxDeck: their gameplay rules and branding do not
 apply here. This project intentionally uses walkable interior maps and
-teleportation; preserve the original experience before adding new features.
+teleportation; preserve the original experience before adding new features. The user also authorizes practical performance and
+maintainability improvements beyond bug fixes; preserve behavior and add focused
+checks for meaningful changes.
 
 ## Source and compatibility
 
@@ -50,8 +52,11 @@ Meaningful host specs live in tests/; do not write tests that mirror source.
 Mac runtime checks use /Users/visinescu/Applications/PZ Testing only; read its
 AGENTS.md before use. Copy only this mod's common/ and 42/ snapshots into
 UserData/mods/RVInteriorRepair. Do not modify the normal game, original Workshop
-payloads, copied third-party mods, or gameplay saves. Do not launch the game
-without explicit instruction; test using disposable sandbox worlds.
+payloads, copied third-party mods, or gameplay saves. The user authorized autonomous in-game checks for this repair work on
+2026-10-20: launching this isolated sandbox is allowed. Use new, clearly named
+disposable test worlds, back up and restore temporary test preferences, and
+leave production saves untouched. This does not authorize launching the normal
+game or a Deck session.
 
 Deck SSH alias: steamdeck. Steam root: /home/deck/.local/share/Steam.
 App: 108600. Proton userdata: steamapps/compatdata/108600/pfx/drive_c/users/

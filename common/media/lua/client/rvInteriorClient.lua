@@ -439,20 +439,28 @@ local function sendUpdateVehiclePosition(vehicle)
     end
 end
 
+local drivingUpdates = {}
 local function watchIfPlayerDriving(player)
     local vehicle = player:getVehicle()
-    -- If they're in the driver's seat, start watching them for movement.
+    if not vehicle or drivingUpdates[vehicle] then return end
+    -- OnEnterVehicle and OnSwitchVehicleSeat can both report the same driver.
     if vehicle:isDriver(player) then
         local delay = 0
         local lastSentTile
         local updateDrivingVehicleClosure
-        updateDrivingVehicleClosure = function()
+        updateDrivingVehicleClosure = function(updatedPlayer)
+            if updatedPlayer ~= player then return end
             -- Only check for updates once every 100 ticks.
             if delay > 0 then
                 delay = delay - 1
                 return
             end
             delay = 100
+            if not vehicle:getSquare() then
+                drivingUpdates[vehicle] = nil
+                Events.OnPlayerUpdate.Remove(updateDrivingVehicleClosure)
+                return
+            end
             local speed = math.abs(vehicle:getCurrentSpeedKmHour())
             -- If the vehicle starts moving, update positions immediately and every 70 meters.
             -- If the vehicle stops after previously moving, also update positions.
@@ -470,9 +478,11 @@ local function watchIfPlayerDriving(player)
             end
             -- If they're no longer driving and the vehicle is stationary, stop updating the vehicle position.
             if not vehicle:isDriver(player) and not lastSentTile then
+                drivingUpdates[vehicle] = nil
                 Events.OnPlayerUpdate.Remove(updateDrivingVehicleClosure)
             end
         end
+        drivingUpdates[vehicle] = updateDrivingVehicleClosure
         Events.OnPlayerUpdate.Add(updateDrivingVehicleClosure)
     end
 end

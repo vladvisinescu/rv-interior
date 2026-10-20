@@ -25,7 +25,8 @@ for row in manifest['files']:
         raise SystemExit(f"Upstream reference changed: {row['path']}")
 
 files = sorted((ROOT / 'common').rglob('*.lua')) + sorted((ROOT / '42').rglob('*.lua'))
-for path in files:
+translations = sorted((ROOT / 'common/media/lua/shared/Translate').rglob('*.txt'))
+for path in files + translations:
     subprocess.run([str(LUAC), '-p', str(path)], check=True)
 for path in sorted((ROOT / 'scripts').glob('*.sh')):
     subprocess.run(['/bin/bash', '-n', str(path)], check=True)
@@ -34,4 +35,4 @@ for path in specs:
     subprocess.run([str(LUA), '-e', 'unpack = unpack or table.unpack', str(path)],
                    cwd=ROOT, check=True)
 print(f'[RVInteriorRepair] Upstream hashes verified; {len(files)} Lua files parsed; '
-      f'{len(specs)} host specs passed. Native checks remain separate.')
+      f'{len(translations)} translation tables parsed; {len(specs)} host specs passed. Native checks remain separate.')

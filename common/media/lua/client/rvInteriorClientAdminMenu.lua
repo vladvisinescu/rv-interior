@@ -125,8 +125,14 @@ local function adminMenuOnServerCommand(module, command, arguments)
 		return
 	end
 	if adminServerCommandHandlers[command] then
-		local player = getSpecificPlayer(arguments.playerId % 4)
-		adminServerCommandHandlers[command](player, arguments)
+        if type(arguments) ~= "table" or type(arguments.playerId) ~= "number" then return end
+        for playerNum = 0, getNumActivePlayers() - 1 do
+            local player = getSpecificPlayer(playerNum)
+            if player and player:getOnlineID() == arguments.playerId then
+                adminServerCommandHandlers[command](player, arguments)
+                return
+            end
+        end
 	end
 end
 

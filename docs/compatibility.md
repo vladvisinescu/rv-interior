@@ -25,8 +25,8 @@ constructor; their presence alone does not prove this mod's calls work.
 The imported 75_40.lotheader begins with `00 00 00 00`; the installed B42 vanilla
 61_53.lotheader begins with `LOTH` and version 1. The installed vanilla map.info
 states 8-by-8 chunks and 256-by-256 cells. This establishes a different on-disk
-format, not by itself the absence of engine legacy support. Confirm the loader's
-legacy behavior before deciding whether conversion is required. The downloaded
+format, not by itself the absence of engine legacy support. The native test on 2026-10-20 confirms the loader rejects these maps with
+`invalid chunk width 10x10`; conversion is required for this game snapshot. The downloaded
 payload has no editable TMX/TBX/PZW map sources, only compiled map data and art.
 Do not assume relabeling the folder or rescaling entry coordinates converts it.
 
@@ -77,3 +77,31 @@ menu opening rather than twice. Native behavior is still pending.
 Inspection of the installed game archive also found legacy-related loader
 identifiers (VERSION0, bgHasCell300 and hasCell300). Do not assume old compiled
 maps need conversion solely from their header difference; verify actual loading.
+
+## Second repair iteration — 2026-10-20
+
+The server now rejects unauthenticated RVInteriorAdmin requests even when a
+multiplayer server runs in debug mode; validates room-number bounds and target
+vehicles; and applies native occupancy, rear-part access/lock and driver-motion
+checks before allocating a room. Singleplayer debug administration remains
+available. These are host regression results, not MP certification.
+
+Repeated driver/seat events now share one vehicle movement watcher, which is
+removed when a parked driver leaves or the vehicle is unloaded. Watchers ignore
+updates for other local players. The original delayed updates for rolling
+vehicles after the driver leaves are preserved.
+
+See docs/native-20261020.md for the actual B42 map-format failure and the limits
+of the native smoke run.
+
+Sandbox translation tables in seven bundled locales were missing Lua table
+separators. These have been repaired, and the host validator now parses all 14
+translation tables alongside the Lua sources. Native translation display still
+needs a follow-up check. Administrative replies now use actual local-player
+matching too, rather than online-ID modulo arithmetic.
+
+Research identified the game's built-in zombie.pot.POT converter and a public
+example of invoking it: https://github.com/Unjammer/PZ_B41toB42-Converter . No
+third-party executable or source from that project has been incorporated. Use
+of a small development-only Java helper is awaiting the user's choice; the mod
+itself remains Lua and native PZ assets.

@@ -125,3 +125,39 @@ assert(eligibilityChecks == 1 and slices == 1, 'inside radial repeated eligibili
 ISVehicleMenu.showRadialMenuOutside(players[0])
 assert(eligibilityChecks == 2, 'outside radial repeated eligibility work')
 print('radial eligibility regressions passed')
+
+-- Repeated driver/seat events must not create overlapping background movement watchers.
+players = fixture()
+local driving, loaded = true, true
+local drivenVehicle = {
+    isDriver = function() return driving end,
+    getSquare = function() if loaded then return {} end end,
+    getCurrentSpeedKmHour = function() return 0 end,
+}
+players[0].getVehicle = function() return drivenVehicle end
+Events.OnEnterVehicle.fire(players[0])
+Events.OnSwitchVehicleSeat.fire(players[0])
+Events.OnEnterVehicle.fire(players[0])
+assert(Events.OnPlayerUpdate.count() == 1, 'driver events accumulated background callbacks')
+driving = false
+Events.OnPlayerUpdate.fire(players[0])
+assert(Events.OnPlayerUpdate.count() == 0, 'parked vehicle watcher survived after its driver left')
+driving = true
+Events.OnEnterVehicle.fire(players[0])
+assert(Events.OnPlayerUpdate.count() == 1, 'driver watcher could not restart')
+loaded = false
+Events.OnPlayerUpdate.fire(players[0])
+assert(Events.OnPlayerUpdate.count() == 0, 'unloaded vehicle retained its watcher')
+players[0].getVehicle = function() return nil end
+Events.OnEnterVehicle.fire(players[0])
+print('movement watcher regressions passed')
+
+-- Administrative responses must use the same actual local-player routing.
+players = fixture()
+dofile('common/media/lua/client/rvInteriorClientAdminMenu.lua')
+Events.OnServerCommand.fire('RVInteriorAdmin', 'serverResetVehicle', {playerId = 6})
+assert(players[0].messages[1] == 'UI_rvdebug_isreset' and #players[1].messages == 0)
+Events.OnServerCommand.fire('RVInteriorAdmin', 'serverResetVehicle', {playerId = 999})
+Events.OnServerCommand.fire('RVInteriorAdmin', 'serverResetVehicle', nil)
+assert(#players[0].messages == 1 and #players[1].messages == 0)
+print('admin reply routing regressions passed')

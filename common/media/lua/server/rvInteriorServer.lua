@@ -66,9 +66,20 @@ local allCommandHandlers = {
 
 local function onClientCommand(module, command, player, arguments)
     local handers = allCommandHandlers[module]
-    if handers and handers[command] then
-        handers[command](player, arguments)
+    if not handers or not handers[command] or not player or type(arguments) ~= "table" then return end
+    if module == "RVInteriorAdmin" then
+        -- A hidden client menu is not an authority check. Server debug must never grant a remote client admin.
+        if not player:isAccessLevel("admin") and (isServer() or not isDebugEnabled()) then return end
+        if type(arguments.vehicleId) ~= "number" then return end
+        local vehicle = getVehicleById(arguments.vehicleId)
+        if not RVInterior.vehicleHasInteriorParameters(vehicle) then return end
+        if command == "clientSetAssignedNumber" or command == "clientAdminTeleport" then
+            local instance = arguments.interiorInstance
+            if type(instance) ~= "number" or instance ~= math.floor(instance) or
+                    instance < 1 or instance > RVInterior.interiorSquare * RVInterior.interiorSquare then return end
+        end
     end
+    handers[command](player, arguments)
 end
 
 Events.OnClientCommand.Add(onClientCommand)
@@ -160,11 +171,24 @@ end
 --- Handle players entering vehicles
 clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
     local vehicleId = arguments.vehicleId
+    if type(vehicleId) ~= "number" then return end
     local vehicle = getVehicleById(vehicleId)
     if vehicle == nil then
         print("RVInterior ERROR: player tried to enter interior for unknown vehicleId ", vehicleId)
         return
     end
+    if not RVInterior.vehicleHasInteriorParameters(vehicle) then return end
+    local occupiedVehicle = player:getVehicle()
+    if occupiedVehicle ~= vehicle then
+        if occupiedVehicle or vehicle:isTrunkLocked() then return end
+        local vehicleName = vehicle:getScript():getFullName()
+        if not RVInterior.canEnterFromBackList[vehicleName] then return end
+        -- The native usable-part lookup enforces the rear interaction range on the server too.
+        local part = vehicle:getUseablePart(player)
+        if not part or (part:getId() ~= "TrunkDoor" and part:getId() ~= "DoorRear" and
+                part:getId() ~= "DoorRearLeft" and part:getId() ~= "DoorRearRight") then return end
+    end
+    if vehicle:isDriver(player) and math.abs(vehicle:getCurrentSpeedKmHour()) >= 0.2 then return end
     if RVInterior.isPlayerTrespassingInInterior(vehicle, player) then
         -- This shouldn't happen, since we check for safehouses in the client, but you can't trust the client.
         print("RVInterior WARNING: player ", player:getFullName(),
@@ -493,6 +517,7 @@ adminClientCommandHandlers.clientSetAssignedNumber = function(player, arguments)
         vehicle:getModData().rvInterior = {interiorInstance = arguments.interiorInstance};
     end
     local vehicleName = RVInterior.getVehicleName(vehicle:getScript():getFullName());
+    checkModData(vehicleName)
     local interiorCount = ModData.get(modDataName).interiors[vehicleName].interiorCount;
     sendServerCommandTo(player,'RVInteriorAdmin', 'serverGetAssignedNumber',
             {arguments.interiorInstance, interiorCount});

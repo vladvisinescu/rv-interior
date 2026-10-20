@@ -7,7 +7,10 @@ with the Mac Homebrew compiler, checks deployment-script syntax and runs focused
 Lua regression specs when present. These checks do not load maps, validate the
 Java bridge, reproduce Kahlua, or verify multiplayer.
 
-## Native checks — all pending
+## Native checks — gameplay pending
+
+The first native smoke run is recorded in docs/native-20261020.md: menu/world
+startup succeeded, original interior map metadata loading failed.
 
 Use a disposable world in PZ Testing, with only the required vehicle pack and
 this repair fork enabled. Keep the original RV Interior disabled. The optional

@@ -4,8 +4,9 @@ Private repair project for RV Interior 1.4.14, targeting the isolated Project
 Zomboid 42.21.0 Mac installation and the Steam Deck's Proton installation.
 Repository: https://github.com/vladvisinescu/rv-interior (private).
 
-This is a development baseline, not a working B42 release. No in-game checks
-have passed yet. Keep the preview disabled until explicitly testing it in a
+This is a development baseline, not a working B42 release. A native smoke test
+confirmed that B42 rejects the original interior map format; conversion is still
+required. See docs/native-20261020.md for the observed results. Keep the preview disabled until explicitly testing it in a
 new, disposable world. Do not enable the original RV Interior alongside it:
 upstream runtime globals, map name, tile definition and persistence names are
 still shared. Do not add it to gameplay saves.
