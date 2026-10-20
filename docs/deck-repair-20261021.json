@@ -1,0 +1,29 @@
+{
+  "changed": true,
+  "save": "/home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/Saves/Sandbox/2026-10-05_21-22-57",
+  "backup": "/home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/Backups/RVInteriorRepair/20261020T221952Z-map-setup-u6t_zfdf/2026-10-05_21-22-57.tar.gz",
+  "backup_sha256": "c85a05e69c3254ed06cfa5ddf400a15ba08ea52273b9e9ddfc4d03dd49959ded",
+  "verified_files": 2781,
+  "changed_files": [
+    "map_ver.bin"
+  ],
+  "repair_enabled_global": true,
+  "repair_enabled_save": true,
+  "original_rv_enabled": false,
+  "game_launched": false,
+  "payload_commit": "1572001",
+  "character": [
+    [
+      "Mason Peyton",
+      7142.14306640625,
+      6133.4404296875,
+      0.0,
+      0
+    ]
+  ],
+  "changed_save_files": [
+    "map_ver.bin",
+    "mods.txt"
+  ],
+  "deck_runtime": "pending user gameplay verification"
+}

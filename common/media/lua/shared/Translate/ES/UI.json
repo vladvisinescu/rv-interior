@@ -7,7 +7,6 @@
   "UI_vehicleMoving": "¡Todavía estoy conduciendo!",
   "UI_exitrvinterior": "Salir",
   "UI_noFreeInteriors": "No hay más interiores disponibles para este tipo de vehículo.",
-  "UI_rvInteriorMapsMissing": "El mapa interior no se ha cargado. ¿Volver al vehículo ahora?",
   "UI_optionscreen_binding_RV_INTERIOR_ENTER": "Entrar o salir del interior",
   "UI_rvdebug_menu": "[DEPURAR] RV Interior",
   "UI_rvdebug_sit": "Siéntese (o espere) en el vehículo para depurar.",

@@ -89,5 +89,25 @@ sprites; interior floor/room geometry is present.
 Four Lua host specs plus one Python spec pass, including the failure paths,
 split-screen callback ownership, energy-preserving generator recreation and
 backup/map-list preservation. Host checks do not certify MP or controller input.
-Deck deployment and gameplay recheck remain separate operations. The isolated
-game was closed and default.txt/options.ini restored byte-for-byte afterward.
+The isolated game was closed and default.txt/options.ini restored byte-for-byte
+afterward.
+
+## Requested Deck deployment and cleanup, 2026-10-21
+
+After the user quit the Deck game normally, the repaired payload was deployed
+and checksum verified. The offline tool verified a new full 2,781-file backup
+before preparing the restored save's map chain. Separate backed-up changes
+enabled RVInteriorRepair globally and in Mason Peyton's save; neither original
+RV Interior ID is enabled. The character remains alive at the original
+7142.14306640625, 6133.4404296875, 0 position. See deck-repair-20261021.json for
+backup paths and hashes. No Deck game was launched; gameplay verification is
+pending the user's next session.
+
+Cleanup removed an unused missing-map modal translation from all seven locales
+and the obsolete empty test placeholder, and refreshed stale validation/status
+documentation. No backup or build artifacts were found in the shipped payload.
+An obsolete 436-MB temporary conversion staging folder and duplicate local raw
+Mac phase logs were moved to recoverable macOS Trash under
+RVInteriorRepair-cleanup-20261021. Full save recovery archives, the failed Deck
+session evidence, immutable upstream sources and reproducible converter tools
+were retained. Final Mac and Deck payload checksums match after cleanup.

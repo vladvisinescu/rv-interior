@@ -7,7 +7,6 @@
   "UI_vehicleMoving": "Я все ще за кермом!",
   "UI_exitrvinterior": "Вихід",
   "UI_noFreeInteriors": "Для цього типу автомобіля більше немає доступних інтер'єрів.",
-  "UI_rvInteriorMapsMissing": "Мапа салону не завантажилася. Повернутись до машини зараз?",
   "UI_optionscreen_binding_RV_INTERIOR_ENTER": "Вхід або вихід із салону",
   "UI_rvdebug_menu": "[НАЛАГОДЖЕННЯ] RV Interior",
   "UI_rvdebug_sit": "Сядьте (або зачекайте) у транспортному засобі для налагодження.",

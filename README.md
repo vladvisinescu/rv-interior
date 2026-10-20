@@ -4,11 +4,12 @@ Private repair project for RV Interior 1.4.14, targeting the isolated Project
 Zomboid 42.21.0 Mac installation and the Steam Deck's Proton installation.
 Repository: https://github.com/vladvisinescu/rv-interior (private).
 
-This is a development baseline, not a working B42 release. A native smoke test
-confirmed that B42 rejects the original interior map format. The working maps
-have now been converted using the bundled game converter, with full edge coverage.
-Native gameplay checks are in progress. See docs/native-20261020.md for the observed results. Keep the preview disabled until explicitly testing it in a
-new, disposable world. Do not enable the original RV Interior alongside it:
+This is a private development preview. Native Mac checks cover school-bus and
+Step-Van entry/return, power, save/reload inside, and existing-save map setup.
+The original compiled maps have been converted using the bundled game converter
+with full edge coverage. See docs/validation.md for tested scope and remaining
+checks. Keep the preview disabled unless explicitly testing it. Do not enable
+the original RV Interior alongside it:
 upstream runtime globals, map name, tile definition and persistence names are
 still shared. Existing saves require explicit preparation and a verified full
 backup; enabling the mod alone does not select its interior map. The requested
@@ -39,8 +40,8 @@ engine APIs.
 
 Run `./scripts/validate.sh`, then `./scripts/sync-previews.sh` to synchronize
 only `common/` and `42/` to the isolated Mac sandbox and the Steam Deck. Both
-copies are checksum verified. The scripts never enable the mod, modify saved
-worlds, or launch the game. Individual destinations can be selected with
+copies are checksum verified. Deployment scripts never enable the mod, modify
+saved worlds, or launch the game. Individual destinations can be selected with
 `--mac` or `--deck`; `scripts/deploy-steamdeck.sh` selects the Deck.
 
 Commit and push validated iterations to private `origin/main`; report any

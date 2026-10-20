@@ -2,9 +2,10 @@
 
 ## Host checks
 
-`./scripts/validate.sh` verifies immutable upstream hashes, parses working Lua
-with the Mac Homebrew compiler, checks deployment-script syntax and runs focused
-Lua regression specs when present. These checks do not load maps, validate the
+`./scripts/validate.sh` verifies immutable upstream and converted-map hashes,
+parses 38 working Lua files and 14 JSON translation dictionaries, checks deployment
+script syntax, and runs four Lua specs plus one Python save-setup spec. These
+checks do not load maps, validate the
 Java bridge, reproduce Kahlua, or verify multiplayer.
 
 ## Native checks — partial single-player pass
@@ -14,6 +15,13 @@ failure is resolved by conversion. The school-bus slice now passes native V entr
 visible custom room loading, save/reload inside, translated Exit/return, room light
 operation and controlled battery-to-generator-to-battery synchronization. Two buses
 receive different rooms. This does not certify every case below.
+
+Standard, Library Expanded and SWAT KI5 Step-Vans also passed native round trips;
+the other supported Expanded identities are registration/template checks. The
+existing-save repair passed map-chain preparation/reload, fresh room streaming,
+generator creation and energy-preserving recreation, save/reload inside and
+correct-van return with preserved battery charge. See
+docs/existing-save-20261021.md and its selected native log for exact scope.
 
 Use a disposable world in PZ Testing, with only the required vehicle pack and
 this repair fork enabled. Keep the original RV Interior disabled. The optional
