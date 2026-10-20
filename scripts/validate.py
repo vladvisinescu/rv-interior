@@ -53,5 +53,8 @@ specs = sorted((ROOT / 'tests').glob('*_spec.lua'))
 for path in specs:
     subprocess.run([str(LUA), '-e', 'unpack = unpack or table.unpack', str(path)],
                    cwd=ROOT, check=True)
+python_specs = sorted((ROOT / 'tests').glob('*_spec.py'))
+for path in python_specs:
+    subprocess.run(['python3', str(path)], cwd=ROOT, check=True)
 print(f'[RVInteriorRepair] Upstream hashes verified; {len(files)} Lua files parsed; '
-      f'{len(translations)} translation tables parsed; {len(specs)} host specs passed. Native checks remain separate.')
+      f'{len(translations)} translation tables parsed; {len(specs)} Lua and {len(python_specs)} Python host specs passed. Native checks remain separate.')

@@ -1,0 +1,12 @@
+LOG  : Lua          f:19210> RVBLOCKED	10724	9998	nil	false
+LOG  : Lua          f:1303> RVPREPARED	true	vehicle_interior;Muldraugh, KY	10724	9998
+LOG  : Lua          f:7738> RVMIGRATEDROOM	24720	12360	zombie.iso.areas.IsoRoom@1beabc2b	8
+LOG  : Lua          f:10502> RVPOWER65	6.498000144958496	true
+LOG  : Lua          f:12379> RVRECREATEFIX	true	6.498000144958496	6.5	true
+LOG  : Lua          f:1357> RVPERSIST	true	zombie.iso.areas.IsoRoom@628dfc03	null:floors_interior_tilesandwood_01_18:floors_interior_tilesandwood_01_18:zombie.iso.IsoObject@7832c941
+LOG  : Lua          f:4282> RVPOWERRELOAD	6.5	true
+LOG  : Lua          f:5338> RVPOWERRELOAD	6.5	true
+LOG  : Lua          f:8460> RVAFTERRELOADRETURN	10720.537109375	10009.599609375	BaseVehicle{  Name:null,  ID:4 }
+LOG  : Lua          f:9425> RVBATTERY	255	8	0.6499999761581421
+LOG  : Lua          f:9425> RVBATTERY	254	14	0
+LOG  : Lua          f:11845> RVRETURNVEHICLE	Base.85chevyStepVan	8	255

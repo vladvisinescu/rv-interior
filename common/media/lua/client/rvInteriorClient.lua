@@ -32,6 +32,10 @@ end
 
 -- Callback to signal the server that a player is trying to enter a vehicle interior
 local function onPlayerEnterInterior(player)
+    if not RVInterior.isInteriorMapSelected() then
+        player:Say(getText("UI_rvInteriorMapNotSelected"))
+        return
+    end
     -- Turns out you can exit a vehicle while still interacting with the radial menu, so re-check validity.
     local vehicle = ISVehicleMenu.getVehicleToInteractWith(player)
     if not RVInterior.vehicleHasInteriorParameters(vehicle) then
@@ -212,6 +216,10 @@ serverCommandHandlers.serverNoFreeInteriors = function(player)
     player:Say(getText("UI_noFreeInteriors"))
 end
 
+serverCommandHandlers.serverInteriorMapMissing = function(player)
+    player:Say(getText("UI_rvInteriorMapNotSelected"))
+end
+
 --- Jump to the vehicle entry point
 local function sendPlayerToEntryCoordinates(player, vehicleName, interiorInstance)
     local coordinates = RVInterior.getInteriorCoordinates(vehicleName, interiorInstance)
@@ -248,8 +256,14 @@ local function pushNearbyZombies(player)
 end
 
 local playerSeats = {}
+local entryCleanups = {}
 --- Handle the player entering a vehicle interior
 serverCommandHandlers.serverEnterInterior = function(player, arguments)
+    if not RVInterior.isInteriorMapSelected() then
+        player:Say(getText("UI_rvInteriorMapNotSelected"))
+        return
+    end
+    if entryCleanups[player] then entryCleanups[player]() end
     local vehicle = ISVehicleMenu.getVehicleToInteractWith(player)
     if not RVInterior.vehicleHasInteriorParameters(vehicle) then
         player:Say(getText("UI_cantEnter"))
@@ -270,41 +284,36 @@ serverCommandHandlers.serverEnterInterior = function(player, arguments)
     sendPlayerToEntryCoordinates(player, vehicleName, arguments.interiorInstance)
     -- Wait for things to load before telling the server that we've entered.
     local retries = 500
+    local coordinates = RVInterior.getInteriorCoordinates(vehicleName, arguments.interiorInstance)
     local playerEnteredInteriorClosure
-    playerEnteredInteriorClosure = function()
+    local function cleanupEntry()
+        Events.OnPlayerUpdate.Remove(playerEnteredInteriorClosure)
+        entryCleanups[player] = nil
+        if arguments.isBoat and TickControl and TickControl.main then
+            Events.OnTick.Add(TickControl.main)
+        end
+    end
+    entryCleanups[player] = cleanupEntry
+    playerEnteredInteriorClosure = function(updatedPlayer)
+        if updatedPlayer ~= player or entryCleanups[player] ~= cleanupEntry then return end
+        retries = retries - 1
         -- After a player has entered an interior, wait until at least the tile they're on has loaded and then tell
         -- the server to update the fuel in the generator.
         local square = player:getCurrentSquare()
-        if square == nil then
-            retries = retries - 1
-            if retries == 0 then
-                -- The interior map is not present - ask the player if they want to return to the vehicle.
-                local mapsMissingDialogCallback = function (_this, button)
-                    if button.internal == "YES" then
-                        onPlayerSelectExit(player)
-                        Events.OnPlayerUpdate.Remove(playerEnteredInteriorClosure)
-                    else
-                        -- Reset the retries counter
-                        retries = 500
-                    end
-                end
-                local mapsMissingDialog = ISModalDialog:new(0, 0, 250, 150,
-                        getText("UI_rvInteriorMapsMissing"), true, nil, mapsMissingDialogCallback)
-                mapsMissingDialog:initialise()
-                mapsMissingDialog:addToUIManager()
-                if JoypadState.players[player:getPlayerNum()+1] then
-                    setJoypadFocus(player:getPlayerNum(), mapsMissingDialog)
-                end
+        if not square or square:getZ() ~= coordinates.z or
+                math.abs(square:getX() - coordinates.x) > 1 or
+                math.abs(square:getY() - coordinates.y) > 1 or
+                not square:getFloor() or not square:getRoom() then
+            if retries <= 0 then
+                cleanupEntry()
+                player:Say(getText("UI_rvInteriorEntryFailed"))
+                onPlayerSelectExit(player)
             end
             return
         end
-        if arguments.isBoat and TickControl and TickControl.main then
-            -- Re-enable Aquatsar's onTick
-            Events.OnTick.Add(TickControl.main)
-        end
+        cleanupEntry()
         sendClientCommand(player, "RVInterior", "clientFinishEnterInterior", {})
         pushNearbyZombies(player)
-        Events.OnPlayerUpdate.Remove(playerEnteredInteriorClosure)
     end
     Events.OnPlayerUpdate.Add(playerEnteredInteriorClosure)
 end
@@ -324,6 +333,7 @@ local exitCleanups = {}
 
 --- Handle the player leaving an interior
 serverCommandHandlers.serverLeaveInterior = function(player, arguments)
+    if entryCleanups[player] then entryCleanups[player]() end
     if exitCleanups[player] then exitCleanups[player]() end
     player:teleportTo(arguments.x, arguments.y, arguments.z)
     if arguments.isBoat and TickControl and TickControl.main then
@@ -476,6 +486,7 @@ end
 Events.OnEnterVehicle.Add(watchIfPlayerDriving)
 Events.OnSwitchVehicleSeat.Add(watchIfPlayerDriving)
 Events.OnPlayerDeath.Add(function(player)
+    if entryCleanups[player] then entryCleanups[player]() end
     if exitCleanups[player] then exitCleanups[player]() end
     for vehicle, watcher in pairs(drivingUpdates) do
         if watcher.player == player then

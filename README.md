@@ -10,7 +10,9 @@ have now been converted using the bundled game converter, with full edge coverag
 Native gameplay checks are in progress. See docs/native-20261020.md for the observed results. Keep the preview disabled until explicitly testing it in a
 new, disposable world. Do not enable the original RV Interior alongside it:
 upstream runtime globals, map name, tile definition and persistence names are
-still shared. Do not add it to gameplay saves.
+still shared. Existing saves require explicit preparation and a verified full
+backup; enabling the mod alone does not select its interior map. The requested
+private Deck trial and its repair are documented in docs/existing-save-20261021.md.
 
 Unlike Camper Van UI, this separate project intentionally preserves RV
 Interior's walkable mapped rooms and teleportation. It does not depend on
@@ -57,3 +59,9 @@ KI5 '85 Chevrolet Step-Van support now covers standard, 26 Expanded identities
 and SWAT. Standard/Library/SWAT were tested on the isolated Mac. Use the unlocked
 rear-door V menu; this retains RV Interior's existing rear-entry rule. See
 docs/installed-ki5-20261020.md for tested scope and other installed KI5 candidates.
+
+Existing-save protection now rejects entry before teleporting when the interior
+map is absent. The offline setup tool changes only the saved map chain after a
+verified full backup. Fresh generator creation, energy-preserving recreation,
+entry, save/reload inside and return passed in the isolated Mac game; see
+docs/existing-save-20261021.md. Deck and multiplayer results remain separate.

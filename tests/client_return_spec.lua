@@ -18,6 +18,7 @@ local function event()
 end
 
 local function fixture()
+    getWorld = function() return {getMap = function() return 'vehicle_interior;Muldraugh, KY' end} end
     Events = setmetatable({}, { __index = function(t, key)
         local value = event(); rawset(t, key, value); return value
     end })
@@ -189,3 +190,54 @@ print('character lifecycle cleanup regressions passed')
 players = fixture()
 assert(RVInterior.addRadialMenu(players[0]) == nil)
 print('Build 42 player compatibility regression passed')
+
+-- An enabled mod alone is insufficient: reject stale server entry before moving or exiting a seat.
+players = fixture()
+getWorld = function() return {getMap = function() return 'Muldraugh, KY' end} end
+Events.OnServerCommand.fire('RVInterior', 'serverEnterInterior', {playerId = 6, interiorInstance = 1})
+assert(players[0].moves == 0 and players[0].messages[1] == 'UI_rvInteriorMapNotSelected')
+assert(Events.OnPlayerUpdate.count() == 0)
+
+-- A procedural floor, stale square, nil square, or wrong local player's updates must not finish entry.
+local function entering()
+    local ps, _, counts = fixture()
+    RVInterior.addInterior('Base.TestRV', {1000, 1000, 0})
+    local vehicle = {getScript = function() return {getFullName = function() return 'Base.TestRV' end} end,
+                     getSeat = function() return -1 end, exit = function() end}
+    ISVehicleMenu.getVehicleToInteractWith = function() return vehicle end
+    getPlayerVehicleDashboard = function() return {setVehicle = function() end} end
+    ps[0].faceLocation = function() end
+    ps[0].isSitOnGround = function() return false end
+    local function enter()
+        Events.OnServerCommand.fire('RVInterior', 'serverEnterInterior', {playerId = 6, interiorInstance = 1})
+    end
+    enter()
+    return ps, counts, enter
+end
+players, inspect = entering()
+players[0].square = {getX = function() return 1000 end, getY = function() return 1000 end,
+                     getZ = function() return 0 end, getFloor = function() return {} end,
+                     getRoom = function() return nil end}
+for _ = 1, 600 do Events.OnPlayerUpdate.fire(players[1]) end
+local _, acknowledgementsBefore = inspect()
+assert(Events.OnPlayerUpdate.count() == 1 and acknowledgementsBefore == 0)
+for _ = 1, 500 do Events.OnPlayerUpdate.fire(players[0]) end
+local _, commands = inspect()
+assert(commands == 1 and Events.OnPlayerUpdate.count() == 0, 'failed entry did not request one automatic return')
+assert(players[0].messages[1] == 'UI_rvInteriorEntryFailed')
+
+players, inspect = entering()
+players[0].square = {getX = function() return 1000 end, getY = function() return 1000 end,
+                     getZ = function() return 0 end, getFloor = function() return {} end,
+                     getRoom = function() return {} end}
+getTimestampMs = function() return 0 end
+Events.OnPlayerUpdate.fire(players[0])
+_, commands = inspect()
+assert(commands == 1 and Events.OnPlayerUpdate.count() == 0, 'valid interior did not finish entry')
+local enterAgain
+players, inspect, enterAgain = entering()
+enterAgain()
+assert(Events.OnPlayerUpdate.count() == 1, 'repeated entry leaked callbacks')
+Events.OnPlayerDeath.fire(players[0])
+assert(Events.OnPlayerUpdate.count() == 0, 'death leaked entry callback')
+print('existing-save and missing-room entry recovery regressions passed')

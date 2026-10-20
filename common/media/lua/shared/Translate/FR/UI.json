@@ -21,5 +21,7 @@
   "UI_rvdebug_manual_assign_dialog": "Sélectionnez le nouveau numéro intérieur pour ce véhicule (* = déjà utilisé).",
   "UI_rvdebug_reset": "Rendre l'intérieur actuel de ce véhicule à nouveau disponible.",
   "UI_rvdebug_reset_confirm": "Cela supprimera l'affectation d'intérieur existante de ce véhicule, donc la prochaine fois que quelqu'un entrera dans son intérieur, il ira à la place dans un intérieur disponible au hasard.\n\nCela rendra également l'intérieur (dans son état actuel) disponible à être découvert par les joueurs qui entreront ce type de véhicule à l'avenir.\n\nContinuer?",
-  "UI_rvdebug_isreset": "Intérieur du véhicule mis à disposition pour la découverte et réinitialisation du véhicule afin de ne plus avoir aucune affectation d'intérieur."
+  "UI_rvdebug_isreset": "Intérieur du véhicule mis à disposition pour la découverte et réinitialisation du véhicule afin de ne plus avoir aucune affectation d'intérieur.",
+  "UI_rvInteriorMapNotSelected": "La carte des intérieurs manque dans cette sauvegarde. Quittez le jeu et préparez la sauvegarde avant d'entrer.",
+  "UI_rvInteriorEntryFailed": "L'intérieur ne s'est pas chargé correctement. Retour au véhicule."
 }

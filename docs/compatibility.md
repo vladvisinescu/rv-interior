@@ -164,3 +164,19 @@ to add RVInteriorRepair. The default mod list, map metadata, databases and other
 save files are unchanged. The original RV Interior was not enabled. The game
 was not launched; Deck/controller runtime behavior remains a user check.
 Backup location and archive checksum are in deck-enable-20261020.json.
+
+## Existing-save repair — 2026-10-21
+
+The Deck trial revealed that mods.txt activation leaves an existing save's map
+chain unchanged. The user's save was fully restored and the failed session
+preserved separately. Entry now rejects missing map selection before allocation
+or teleportation, and validates room/floor loading with bounded automatic return.
+Fresh generators require a real B42 inventory item; native exceptions now stop
+their tick callback and cannot block exit. Generator recreation preserves stored
+energy instead of treating an empty new object as battery consumption.
+
+The backup-first offline map setup changes only map_ver.bin and is idempotent.
+Native Mac checks passed map setup/reload, previously unvisited Step-Van room
+loading, generator creation/recreation, save/reload inside, correct-van return
+and preserved 65-percent battery charge. Four Lua host specs and one Python spec
+pass. See existing-save-20261021.md for evidence, recovery and remaining limits.

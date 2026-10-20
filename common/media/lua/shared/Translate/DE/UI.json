@@ -21,5 +21,7 @@
   "UI_rvdebug_manual_assign_dialog": "Wählen Sie die neue Innenraumnummer für dieses Fahrzeug (* = bereits verwendet).",
   "UI_rvdebug_reset": "Stellen Sie den aktuellen Innenraum dieses Fahrzeugs wieder zur Verfügung.",
   "UI_rvdebug_reset_confirm": "Dadurch wird die bestehende Innenzuweisung dieses Fahrzeugs entfernt, sodass jemand, wenn er das nächste Mal den Innenraum betritt, stattdessen einen zufällig verfügbaren Innenraum betritt.\n\nDadurch wird der Innenraum (in seinem aktuellen Zustand) auch für die Entdeckung durch Spieler zugänglich gemacht Geben Sie diesen Fahrzeugtyp in Zukunft ein.\n\nWeiter?",
-  "UI_rvdebug_isreset": "Fahrzeuginnenraum zur Entdeckung verfügbar gemacht und Fahrzeug so zurückgesetzt, dass es keine Innenzuweisung hat."
+  "UI_rvdebug_isreset": "Fahrzeuginnenraum zur Entdeckung verfügbar gemacht und Fahrzeug so zurückgesetzt, dass es keine Innenzuweisung hat.",
+  "UI_rvInteriorMapNotSelected": "In diesem Spielstand fehlt die RV-Innenraumkarte. Spiel beenden und den Spielstand vor dem Betreten vorbereiten.",
+  "UI_rvInteriorEntryFailed": "Der Innenraum wurde nicht sicher geladen. Rückkehr zum Fahrzeug."
 }

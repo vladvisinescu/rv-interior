@@ -6,6 +6,18 @@ if RVInterior == nil then
     }
 end
 
+-- Enabling a mod on an existing save does not update that save's map chain.
+-- Check the active world, not the enabled-mod list, before allocating/entering a room.
+RVInterior.isInteriorMapSelected = function()
+    local world = getWorld()
+    local maps = world and world:getMap()
+    if type(maps) ~= "string" then return false end
+    for map in string.gmatch(maps, "[^;]+") do
+        if map == "vehicle_interior" then return true end
+    end
+    return false
+end
+
 --- Associate a set of 25 interior maps with the given vehicle baseName.  The interior maps should be arranged in a 5x5
 --- grid, repeating every 60 tiles.
 ---@param vehicleName string The vehicle name, as returned by vehicle:getScript():getFullName.

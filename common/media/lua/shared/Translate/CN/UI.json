@@ -21,5 +21,7 @@
   "UI_rvdebug_manual_assign_dialog": "为此车辆选择新的内部编号（* = 已在使用中）。",
   "UI_rvdebug_reset": "使这辆车的当前内饰再次可用。",
   "UI_rvdebug_reset_confirm": "这将从该车辆中删除现有的内部分配，因此下次有人进入其内部时，他们将转而前往随机可用的内部。\n\n它还将使内部（在其当前状态下）可供玩家发现将来输入此车辆类型。\n\n继续吗？",
-  "UI_rvdebug_isreset": "车辆内部可供发现，车辆重置为没有内部分配。"
+  "UI_rvdebug_isreset": "车辆内部可供发现，车辆重置为没有内部分配。",
+  "UI_rvInteriorMapNotSelected": "此存档缺少房车内部地图。请退出游戏并准备好存档后再进入。",
+  "UI_rvInteriorEntryFailed": "内部地图未能安全加载。正在返回车辆。"
 }

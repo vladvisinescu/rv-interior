@@ -191,6 +191,10 @@ clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
         return
     end
     if not RVInterior.vehicleHasInteriorParameters(vehicle) then return end
+    if not RVInterior.isInteriorMapSelected() then
+        sendServerCommandTo(player, "RVInterior", "serverInteriorMapMissing")
+        return
+    end
     local occupiedVehicle = player:getVehicle()
     if occupiedVehicle ~= vehicle then
         if occupiedVehicle or vehicle:isTrunkLocked() then return end
@@ -271,6 +275,7 @@ local function findAndCleanGeneratorsAtCoords(coordinates, wantGenerator)
         return false
     end
     local result = not wantGenerator
+    local created = false
     local objects = square:getObjects()
     if objects then
         for index = objects:size() - 1, 0, -1 do
@@ -288,13 +293,16 @@ local function findAndCleanGeneratorsAtCoords(coordinates, wantGenerator)
     if wantGenerator then
         if not result then
             -- If no generator was found and wantGenerator is true, create one
-            result = IsoGenerator.new(nil, square:getCell(), square)
+            local item = instanceItem("Base.Generator")
+            if not item then return false end
+            result = IsoGenerator.new(item, square:getCell(), square)
+            created = true
         end
         -- Ensure the generator is connected, and reset its condition so it's always functional.
         result:setConnected(true)
         result:setCondition(100)
     end
-    return result
+    return result, created
 end
 
 local function getInteriorGenerator(vehicleName, interiorInstance)
@@ -307,7 +315,18 @@ local function getInteriorGenerator(vehicleName, interiorInstance)
     end
     -- Find or create an existing generator.  Also clean up from previous bug which created multiple generators
     local coordinates = RVInterior.getGeneratorCoordinates(vehicleName, interiorInstance)
-    return findAndCleanGeneratorsAtCoords(coordinates, true)
+    local generator, created = findAndCleanGeneratorsAtCoords(coordinates, true)
+    if generator and created then
+        -- Recreating a missing hidden generator is not fuel consumption. Restore its persisted
+        -- baseline before normal synchronization applies any pending battery use.
+        local data = getInteriorModData(vehicleName, interiorInstance)
+        if data and data.fuelLevel then
+            local fuel = data.fuelLevel
+            if data.powerVersion == nil then fuel = fuel / 10 end
+            generator:setFuel(fuel)
+        end
+    end
+    return generator
 end
 
 --- Handle the updating of an interior's generator when a player enters
@@ -322,18 +341,24 @@ clientCommandHandlers.clientFinishEnterInterior = function(player)
     local retries = 20
     local updateGeneratorClosure
     updateGeneratorClosure = function()
-        local generator = getInteriorGenerator(interior.vehicleName, interior.interiorInstance)
+        -- Consume the budget before calling native code. Exceptions must not leave a ticking callback.
+        retries = retries - 1
+        local ok, generator = pcall(getInteriorGenerator, interior.vehicleName, interior.interiorInstance)
+        if not ok then
+            Events.OnTick.Remove(updateGeneratorClosure)
+            print("RVInterior ERROR: generator initialization stopped: " .. tostring(generator))
+            return
+        end
         if not generator then
             -- Generator tile is not yet loaded, try again next tick or give up.
-            retries = retries - 1
             if retries <= 0 then
                 print("RVInterior WARNING: clientFinishEnterInterior was unable to access the interior's generator, giving up.")
                 Events.OnTick.Remove(updateGeneratorClosure)
             end
             return
         end
-        updateInteriorGenerator(interior.vehicleName, interior.interiorInstance, generator)
         Events.OnTick.Remove(updateGeneratorClosure)
+        updateInteriorGenerator(interior.vehicleName, interior.interiorInstance, generator)
     end
     Events.OnTick.Add(updateGeneratorClosure)
 end
@@ -348,7 +373,12 @@ clientCommandHandlers.clientStartExitInterior = function (player)
     end
     -- Synchronise generator fuel with battery charge
     local interiorData
-    local generator = getInteriorGenerator(interior.vehicleName, interior.interiorInstance)
+    -- A broken power source must never prevent returning to the vehicle.
+    local ok, generator = pcall(getInteriorGenerator, interior.vehicleName, interior.interiorInstance)
+    if not ok then
+        print("RVInterior WARNING: leaving without generator synchronization: " .. tostring(generator))
+        generator = nil
+    end
     if generator then
         interiorData = updateInteriorGenerator(interior.vehicleName, interior.interiorInstance, generator)
     else

@@ -1,4 +1,5 @@
 local function fixture()
+    getWorld = function() return {getMap = function() return 'vehicle_interior;Muldraugh, KY' end} end
     local commandHandler
     Events = {
         OnClientCommand = {Add = function(fn) commandHandler = fn end},
@@ -208,3 +209,62 @@ local saved = records.rvInteriorMod.interiors['Base.TestRV'].interiorData[1]
 assert(saved.powerVersion == 2 and math.abs(saved.fuelLevel - 4) < 1e-9)
 assert(math.abs(bat.charge - 0.7) < 1e-9, 'legacy state converted more than once')
 print('Build 42 litre accounting and legacy power migration regressions passed')
+
+-- An existing save without the map must fail before allocation, battery work or teleport.
+player, vehicle, data, responses, request = fixture()
+getWorld = function() return {getMap = function() return 'Brandenburg, KY;Muldraugh, KY' end} end
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(vehicle.data.rvInterior == nil and next(data) == nil)
+assert(#responses == 1 and responses[1].command == 'serverInteriorMapMissing')
+getWorld = function() return {getMap = function() return 'not_vehicle_interior;Muldraugh, KY' end} end
+assert(not RVInterior.isInteriorMapSelected(), 'substring matched the wrong map')
+
+-- Fresh native generators require a real item. Constructor exceptions must not leak tick callbacks,
+-- and a broken generator must not prevent returning to persisted vehicle coordinates.
+player, vehicle, data, responses, request = fixture()
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+RVInterior.calculatePlayerInteriorInstance = function() return {vehicleName = 'Base.TestRV', interiorInstance = 1} end
+local pending = {}
+Events.OnTick = {Add = function(fn) pending[fn] = true end, Remove = function(fn) pending[fn] = nil end}
+getSquare = function() return {getCell = function() return {} end, getObjects = function() return {
+    size = function() return 0 end,
+} end} end
+local nativeItem = {}
+instanceItem = function(name) assert(name == 'Base.Generator'); return nativeItem end
+local attempts = 0
+IsoGenerator = {new = function(item)
+    assert(item == nativeItem, 'native constructor received a nil/wrong item')
+    attempts = attempts + 1
+    error('simulated native constructor failure')
+end}
+request('RVInterior', 'clientFinishEnterInterior', nil)
+local callback = next(pending)
+assert(callback); callback()
+assert(not next(pending) and attempts == 1, 'native exception leaked generator callback')
+request('RVInterior', 'clientStartExitInterior', nil)
+assert(responses[#responses].command == 'serverLeaveInterior' and responses[#responses].args.x == 10)
+
+-- Missing item definitions use a bounded wait rather than passing nil to native code.
+instanceItem = function() return nil end
+request('RVInterior', 'clientFinishEnterInterior', nil)
+callback = next(pending)
+for _ = 1, 20 do callback() end
+assert(not next(pending) and attempts == 2, 'missing item caused native calls or an unbounded wait')
+print('existing-save admission and generator failure recovery regressions passed')
+
+-- Recreating the hidden generator must preserve its recorded energy rather than reporting
+-- an empty new object as a full battery's worth of consumption.
+bus, bat, gen, records, send, tick = poweredRoom()
+getSquare = function() return {getCell = function() return {} end, getObjects = function() return {
+    size = function() return 0 end,
+} end} end
+instanceItem = function() return nativeItem end
+IsoGenerator = {new = function(item) assert(item == nativeItem); gen.fuel = 0; return gen end}
+send('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+send('RVInterior', 'clientFinishEnterInterior', nil); tick()
+assert(gen.fuel == 6.5 and gen.active)
+send('RVInterior', 'clientFinishEnterInterior', nil); tick()
+assert(gen.fuel == 6.5 and gen.active, 'recreation lost the saved energy baseline')
+send('RVInterior', 'clientFinishExitInterior', {vehicleId = 123})
+assert(bat.charge == 0.65, 'generator recreation emptied the vehicle battery')
+print('fresh generator creation and energy-preserving recreation regressions passed')
