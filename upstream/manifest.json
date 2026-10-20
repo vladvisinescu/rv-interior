@@ -1,0 +1,946 @@
+{
+  "workshop_id": "2822286426",
+  "version": "1.4.14",
+  "files": [
+    {
+      "path": "RV_Interior/icon.png",
+      "sha256": "a202fe377d1d2bd5db8a6ab2bbfa44d14109e9b746f8fae27c3c437a704d9f98",
+      "bytes": 2056
+    },
+    {
+      "path": "RV_Interior/media/lua/client/rvInteriorClient.lua",
+      "sha256": "4b2a0ef4c0a9d1ace20c09ae161a884abe5d11c2defcf2ca9c2ea3c3eae8524a",
+      "bytes": 22744
+    },
+    {
+      "path": "RV_Interior/media/lua/client/rvInteriorClientAdminMenu.lua",
+      "sha256": "a99800566079acff8263ee5e1ad64827fe6e4318500b0964e0b4bbdcb1ad5561",
+      "bytes": 8170
+    },
+    {
+      "path": "RV_Interior/media/lua/server/ATAArmyBusServerDeal.lua",
+      "sha256": "140bfd350425de111c3a90c79969455274312550c6633ec1c749b6ad8b702843",
+      "bytes": 1107
+    },
+    {
+      "path": "RV_Interior/media/lua/server/ATAPrisonBusServerDeal.lua",
+      "sha256": "fc2607b484931443a843e9f985d3bc1a50a0bb083da7b01eb34da87c0f7a0f6f",
+      "bytes": 1129
+    },
+    {
+      "path": "RV_Interior/media/lua/server/ATASchoolBusServerDeal.lua",
+      "sha256": "e232053ef71f1aac7612a4cfdcc5d15ed4844206f351d339e129c164d74fbdcd",
+      "bytes": 1129
+    },
+    {
+      "path": "RV_Interior/media/lua/server/AmbulanceBoxServerDeal.lua",
+      "sha256": "08775bf4780a67a388041347552e66daf171bf1e8f479d49f780474d9d49e99e",
+      "bytes": 461
+    },
+    {
+      "path": "RV_Interior/media/lua/server/AmbulanceC10ServerDeal.lua",
+      "sha256": "b0a02707b2f417563907a57de56597279d383c47b784a03f3fefda8a997ab653",
+      "bytes": 378
+    },
+    {
+      "path": "RV_Interior/media/lua/server/AmbulanceEconolineServerDeal.lua",
+      "sha256": "5c4c3f274624ec9361978051080c426f7d823b73bdb271f482b53ee494632dae",
+      "bytes": 381
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BoatMotorServerDeal.lua",
+      "sha256": "983701b489765464c600e89b29ebc10612e3b484ac1da8fac131365c78586f89",
+      "bytes": 1400
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BoatSailingYachtServerDeal.lua",
+      "sha256": "965669487b0af969237579b7fbfe5e597441912ec0ba39998c7ebbdb8729f2a0",
+      "bytes": 1671
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BounderServerDeal.lua",
+      "sha256": "e402885821459c3f45e672cd1faae1a1b8296d7261af755f983099cdbe25553c",
+      "bytes": 1082
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BoxF700ServerDeal.lua",
+      "sha256": "cf2c2c2e60b3570b3185bcb85b2a6ad0619cc3f4492473d2eab40d11da8f94b5",
+      "bytes": 522
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BoxIsuzuServerDeal.lua",
+      "sha256": "8c4760fe53ceeb814393e1db7eea1280837e0f7af73fb3e4232cc180861e9bfd",
+      "bytes": 414
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BoxNavistarServerDeal.lua",
+      "sha256": "8545deaaa0ab8cd832d2ba4c66d43f225728393327f343a6d1531887aaa3e7bd",
+      "bytes": 485
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BusDoubleDeckerServerDeal.lua",
+      "sha256": "298539d6cc5071e218caf1e3b5adb669bf201d1c4acc5ff01a6e15606920862f",
+      "bytes": 114
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BusSchoolServerDeal.lua",
+      "sha256": "21a64f3060c505a62fc35bf458b2aad34e9c5efa545b69b29a537d006cb65e37",
+      "bytes": 1544
+    },
+    {
+      "path": "RV_Interior/media/lua/server/BusSchoolshortServerDeal.lua",
+      "sha256": "49a443fe492d6f83d69fb7ada89fc15d9254273ee8497a84dc3f746a9517f280",
+      "bytes": 1306
+    },
+    {
+      "path": "RV_Interior/media/lua/server/ContainerServerDeal.lua",
+      "sha256": "53c33d0397f7aabc1047710a466dbc31e07b80c1261e90f83caca4d695613be9",
+      "bytes": 371
+    },
+    {
+      "path": "RV_Interior/media/lua/server/EconolineServerDeal.lua",
+      "sha256": "83ca3439b02e3d7a1c759d4431385edf08e471f5b846fde5624b0b781146aad6",
+      "bytes": 1112
+    },
+    {
+      "path": "RV_Interior/media/lua/server/SwatTruckServerDeal.lua",
+      "sha256": "22d30c8ea8b8a7c1aee19715f460df06356e43e8eb3a3a6ae975bc4778f25457",
+      "bytes": 265
+    },
+    {
+      "path": "RV_Interior/media/lua/server/SwatVanServerDeal.lua",
+      "sha256": "9921931427e3ef0b2a688a6ba2841fe1816849caee238d6f45b35cbc56da1b98",
+      "bytes": 373
+    },
+    {
+      "path": "RV_Interior/media/lua/server/SwatW900ServerDeal.lua",
+      "sha256": "9e050e49822d867e2917b8e2862f1912cffc836eba57210fd10e2ab7cb63d273",
+      "bytes": 264
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailerHomeExplorerServerDeal.lua",
+      "sha256": "389cd243677c15f7b29256264ca146232d462d8e61f78e47ca46859b2ae01eaa",
+      "bytes": 1281
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailerHomeHartmanServerDeal.lua",
+      "sha256": "95944a293e5f74a27d7a5466e566117fe86ebe756d29d3377a6de1bbf1bd755b",
+      "bytes": 1272
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailerHomeServerDeal.lua",
+      "sha256": "d5887850c293346e85610998ea32b5eac6d9adef48915648429f6a616163b727",
+      "bytes": 1185
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailerM128ServerDeal.lua",
+      "sha256": "f3c3b539f91e05c112496f309d9d19ab9e650e9c35e009aa0644c83f1467f11c",
+      "bytes": 374
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailerMegaServerDeal.lua",
+      "sha256": "e49ffa5132a8f3673796349e754f5c69e93e08640e9d5942c5dde64c1f54fdb8",
+      "bytes": 159
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailerMovingServerDeal.lua",
+      "sha256": "f8dfab87f1c4ece4c1023359db55c899b72990afb37bbdf4f7c3d39a8964110f",
+      "bytes": 164
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailerSemiServerDeal.lua",
+      "sha256": "105f92a9154dac0150181118b8095c8dd54c16f8d46a28cb9810163711566252",
+      "bytes": 403
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailerW900ServerDeal.lua",
+      "sha256": "9835f391a66379ab6776d0d4d6932c73216fa71dc7fa400f49b4ce32e131b1be",
+      "bytes": 459
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TrailercamperServerDeal.lua",
+      "sha256": "8642e564cbaa70fdaddb0703f959da2818d0da9a5ba311bc8fdc324b7ec1fd4a",
+      "bytes": 1173
+    },
+    {
+      "path": "RV_Interior/media/lua/server/TruckSemiServerDeal.lua",
+      "sha256": "411171a7dee2becb81062da3b6a1241b7d2b854085bc0a68827030099512fe1d",
+      "bytes": 314
+    },
+    {
+      "path": "RV_Interior/media/lua/server/VanChevyServerDeal.lua",
+      "sha256": "ed83fd49e14763137a02cd030ed255ff9bddb0a72c2f30e8554dac04402e78d0",
+      "bytes": 522
+    },
+    {
+      "path": "RV_Interior/media/lua/server/VanFordServerDeal.lua",
+      "sha256": "e4c9aaa2ddc52d8f7b65d199b8206ecd6e83f88101b34615098d491152e68dad",
+      "bytes": 584
+    },
+    {
+      "path": "RV_Interior/media/lua/server/VanG10ServerDeal.lua",
+      "sha256": "502ec36bab72241c573fb783722cf38ac2cfeb7bc98a2045bac67cac577f91ac",
+      "bytes": 509
+    },
+    {
+      "path": "RV_Interior/media/lua/server/VanShortServerDeal.lua",
+      "sha256": "0f452bb9035ca5d4e1c5cada227b85c2a50a57ee9b01550668c6b02f39e1a917",
+      "bytes": 611
+    },
+    {
+      "path": "RV_Interior/media/lua/server/rvInteriorServer.lua",
+      "sha256": "07e9cb348cddd77d1e50d44e515287fb406f228ea1771cf2b42ca96517671da4",
+      "bytes": 31639
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/CN/Sandbox_CN.txt",
+      "sha256": "ba0ef367d3cbd8c0505e1527b1404fd9aff4eab99016143f727fc104d8c0a057",
+      "bytes": 475
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/CN/UI_CN.txt",
+      "sha256": "5947b9aec7861183b4171e0f191d1f7b1d0ebff3643038cd47a10650cf00e673",
+      "bytes": 1654
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/DE/Sandbox_DE.txt",
+      "sha256": "6d377a0e48146af2b88d7b037df65fd97b3066b175f81120316717d6d772b815",
+      "bytes": 593
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/DE/UI_DE.txt",
+      "sha256": "e04207b2d2653be0a58b7c824b8011a9fb472f71813fcc171d1f5f233f6ba3c1",
+      "bytes": 2150
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/EN/Sandbox_EN.txt",
+      "sha256": "dc7f06db11a421d0f7f0c1bb5ab9e0528459885d7e1da26ffba01abc8d834735",
+      "bytes": 528
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/EN/UI_EN.txt",
+      "sha256": "ffb7c0f5a061c3bcc11c527e25638fb809fb1b0577ca3038822d57a5d2ae9861",
+      "bytes": 1865
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/ES/Sandbox_ES.txt",
+      "sha256": "0284032e6e53968f2d879489f9c82aa500dfb840c0743797b335a9e04f4744e0",
+      "bytes": 568
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/ES/UI_ES.txt",
+      "sha256": "f33ae36790669d5950d679bb30deb7ef81ce0b5b694bedd2c8b0bd5279b12f23",
+      "bytes": 2053
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/FR/Sandbox_FR.txt",
+      "sha256": "57ce7723e3efc9c9e2619fc68a1ebb73530cd78e24b9326067e69a13fca1aa94",
+      "bytes": 592
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/FR/UI_FR.txt",
+      "sha256": "63a9bbf45ffd4bb9c251615d8e09c5bed7d76bb77ecd865fd380b2eaee8ae12b",
+      "bytes": 2100
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/RU/Sandbox_RU.txt",
+      "sha256": "eebf440b5bc493b36d74a428387891599a7db175b269650afe3e8df298961573",
+      "bytes": 558
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/RU/UI_RU.txt",
+      "sha256": "e0f40dd88870b8fff334ac28375a154f78304e7e752484b07f4747491cd3f0c5",
+      "bytes": 1991
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/UA/Sandbox_UA.txt",
+      "sha256": "923344cc0014819a4d04ed72a9ad49165f5f0e8ba3d9367b7d041ee2bac5957e",
+      "bytes": 534
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/Translate/UA/UI_UA.txt",
+      "sha256": "63477bbe32e7872abffc10de0bb1997bfac659cfc953b28fe07f7f851d6b7c7d",
+      "bytes": 1988
+    },
+    {
+      "path": "RV_Interior/media/lua/shared/rvInteriorShared.lua",
+      "sha256": "9f86f9dccffdbdabbca743fdff024c4b7d4c5f28193cc8a9c8a8ca8f8e931d74",
+      "bytes": 11210
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/75_40.lotheader",
+      "sha256": "0cd35b6949e0cb988a9a4329a33ab9aa06bb5b902487b5832fca1eced1024693",
+      "bytes": 3629
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/75_41.lotheader",
+      "sha256": "588a60f5697ebefe282f9a9e52fdb32107b599f53734c4213825d557f251b647",
+      "bytes": 10087
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/75_42.lotheader",
+      "sha256": "7718c4277a001299f521e0aef72d3ee8ed7122cb46bb8e260a84a6a5bb800d8f",
+      "bytes": 3133
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/75_43.lotheader",
+      "sha256": "5307dd3e34cda35cf4e12d33f7e33411f8e01a51de5dcf2d1ff4bbd0c8000e87",
+      "bytes": 5824
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/75_44.lotheader",
+      "sha256": "72a683bb89a614b5af1b97339379265495837d30b604762c3061ba078ee6fe5f",
+      "bytes": 11551
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/76_40.lotheader",
+      "sha256": "27a39d629b27fc969e30c9b184a044e8412b1682172d42e3d52bc76756e4f0ec",
+      "bytes": 3121
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/76_41.lotheader",
+      "sha256": "bc83f3d375c53e5987e48cad0f68795c67d0ec5adba00b81d61b67464f5d5ec7",
+      "bytes": 4845
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/76_42.lotheader",
+      "sha256": "3c2d56a542c73f46cd0ad35cb491f57665b5ed19ef2d4390a91e029b8773194d",
+      "bytes": 3495
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/76_43.lotheader",
+      "sha256": "33c88929d6f49c223652d15c0708e219eb4bae1f71532b9fa6ee876f66b43161",
+      "bytes": 5287
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/76_44.lotheader",
+      "sha256": "4d05a486abecf46f7021489282fbb235e4cfa2fe6470c92575985d9c24db4c9b",
+      "bytes": 3888
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/77_40.lotheader",
+      "sha256": "662f2ea18baf427b92b4f9b42572d0650d8fad61f845c291c5859961da9daed6",
+      "bytes": 3003
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/77_41.lotheader",
+      "sha256": "43a4bb5ffdb8772b5805a0b78c3fe4a99a2559a293438211a9e414aeaa2555f9",
+      "bytes": 3061
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/77_42.lotheader",
+      "sha256": "0bd67def1cc15d750e9714ab564a466e405395562f3563b6513954a1ea8bee64",
+      "bytes": 5435
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/77_43.lotheader",
+      "sha256": "753476d9cf1aff283b6157bf152928c6a1e570ff8929ee1a7a6b730b74934e92",
+      "bytes": 8875
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/77_44.lotheader",
+      "sha256": "2be3c1d5607bb82ec7d96592ec523a046f18f85476dd1a6f6b95e68a60676f01",
+      "bytes": 3878
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/78_40.lotheader",
+      "sha256": "5f36f6b205e7267cf5801f3da380601142278e9d6c807f64242784a4a96d3c43",
+      "bytes": 3166
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/78_41.lotheader",
+      "sha256": "29d7bfff032c097f6ac4077443bc3d6da800d1ad5db9df84b4e637b69080c31d",
+      "bytes": 3991
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/78_42.lotheader",
+      "sha256": "9292eab9e941bf300c0109e4d5676caaa741caa585c9a079d03e10773a49ea48",
+      "bytes": 4258
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/78_43.lotheader",
+      "sha256": "1676caaa774d8f8ec709d66baa3cf6a5dbf480462b980bbab9663a4427c0fe19",
+      "bytes": 4333
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/78_44.lotheader",
+      "sha256": "4f8b9bf297d1db9ca7b36c2b666ee212e238fe618dba68aae6cf30de3eca3e4d",
+      "bytes": 4333
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/79_40.lotheader",
+      "sha256": "a45950164080c46874b08d40a06782e1341fa15b7f2ebc20e6fd84f04fb41c10",
+      "bytes": 3695
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/79_41.lotheader",
+      "sha256": "f390d77fe625c8531074e876203f3656ba6481d51740a7e38eca64a84817e1bb",
+      "bytes": 3386
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/79_42.lotheader",
+      "sha256": "93de35002c4bf1cee2d0d1e7d92c2427b32f226594722c6eaf981a259c6cc729",
+      "bytes": 3353
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/79_43.lotheader",
+      "sha256": "2f255c4693382734286f55f1314f778eecc3dd22d271f3c02267ce930d6a7a34",
+      "bytes": 3215
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/79_44.lotheader",
+      "sha256": "c83d331821fcd19831c447b169e7627ec6e723a61e080f19492aaaaaa41f8e1f",
+      "bytes": 3295
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/80_40.lotheader",
+      "sha256": "5d202c1760d65b93f3901c3b49b59a0c994b70e3100be64f2c55ffa4035c2f60",
+      "bytes": 3732
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/80_41.lotheader",
+      "sha256": "d74c7fedd319aa66342eb4266adf58dcab0ea56f73d23611f42c4e0cdc8c9953",
+      "bytes": 3359
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/80_42.lotheader",
+      "sha256": "e72d1e16790bb94eb0b5b0271116d94d5b2f6ed71dcebfc8755d60df72a7a1b1",
+      "bytes": 3325
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/80_43.lotheader",
+      "sha256": "f4f13c1f2f399555c150e5cc926799f11b4c654cf56e8417098ff20b08ff6776",
+      "bytes": 3077
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/80_44.lotheader",
+      "sha256": "a756bc6f450a7df0b244bae74f119d82e6903dca6143d1aaf17843e160cbf5d4",
+      "bytes": 3129
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/81_40.lotheader",
+      "sha256": "6489f98a3dcf3150a15a5f5e1716e99e3c565a5c137f29bae4fac255b8bfb91a",
+      "bytes": 4723
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/81_41.lotheader",
+      "sha256": "ef3872126b510e93dd7b8aeffff73fc989f3cda1c9f9786953f416e87aca9682",
+      "bytes": 3315
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/81_42.lotheader",
+      "sha256": "324c93a7026e70f99b904c4c0c4274fabc94ab12d6bafbc80a9419d1e62d233d",
+      "bytes": 3315
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/81_43.lotheader",
+      "sha256": "ea18e8d2bbf3bd72bd5394841064f726a4825c48d1434c55026a32f57291fd86",
+      "bytes": 3315
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/81_44.lotheader",
+      "sha256": "d76f09f035873a7b0d063bef6f6b58813a478a0335e1e4e61672a2e406a6d42d",
+      "bytes": 3499
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/82_40.lotheader",
+      "sha256": "be487f5edbc6adc40840cda3d3bc312a761c8519a124df3958d1f07d93435254",
+      "bytes": 3461
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/82_41.lotheader",
+      "sha256": "48e641231cbf6cadbb8635b73e95635b64d8edef75a5c60fcc7f1062b68e95a5",
+      "bytes": 3461
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/82_42.lotheader",
+      "sha256": "8b9960bb365fe66154fe54ba1bbea6e9a8ace9bf060f2d1aff1a7e6d07e0d190",
+      "bytes": 1013
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/82_43.lotheader",
+      "sha256": "8b9960bb365fe66154fe54ba1bbea6e9a8ace9bf060f2d1aff1a7e6d07e0d190",
+      "bytes": 1013
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/82_44.lotheader",
+      "sha256": "8b9960bb365fe66154fe54ba1bbea6e9a8ace9bf060f2d1aff1a7e6d07e0d190",
+      "bytes": 1013
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_75_40.bin",
+      "sha256": "f7ca45ea739149259bf59ed7edbca4fdab719f31dec3e3163184e078f95cdf25",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_75_41.bin",
+      "sha256": "e02fbfdf5167f7eb42ba53e541153a2e9ee1e73c004e292b59ec88c781728977",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_75_42.bin",
+      "sha256": "fcdf5acba9be1ae57a08fd4fa66d6f9295c5949667c1d7404121fe3f5c625d00",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_75_43.bin",
+      "sha256": "920bcd60123dbf6045bf4454cedd62539ea52abdcadafcad776c9f37bacfab96",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_75_44.bin",
+      "sha256": "3d43c4e67a7ca4a0de3663366fdd4814dd2bf6631fd3419eb584b4b892a37eb0",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_76_40.bin",
+      "sha256": "25d472101f1e6648c28894a7d92705fbd3b2e8f5f576bbcbeb21fd4598aa8bf3",
+      "bytes": 5902
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_76_41.bin",
+      "sha256": "6646a9494cd79ee4d3660f521b50c1a974b0d1017182e575955e24a4c9829bca",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_76_42.bin",
+      "sha256": "72a51d4a9659985edc3d468be9b45fa4402cd11c677f2eeb5ab1fd10f81466af",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_76_43.bin",
+      "sha256": "0271a7fb0a9c284d8aeb277ea7f068d778297986db1b4da961817155a31315f5",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_76_44.bin",
+      "sha256": "534386fa513f287ebdc5797c806c34c8a672c749c5b0817d2d60d2e507f1eff6",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_77_40.bin",
+      "sha256": "c998195a4ee7566479252538107db628022c36b2aa77d4a4855bf1ab2aff54c2",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_77_41.bin",
+      "sha256": "0f89df5c1f917da87efb7921ea5de8e30e840490daa8fc79d4b5a134f7ce4ba9",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_77_42.bin",
+      "sha256": "aab81179118cd52106213c8f116e59f493ae275db4842bf4556b53657f440987",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_77_43.bin",
+      "sha256": "19b8fa24a3984ac2c5d4bdd07bd885eeba129248b29213c83b02860d6c44b4ce",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_77_44.bin",
+      "sha256": "5a55b64f91879aace23ce6e4b7ebe4164033c5cee396586f02f54c8013e59bb3",
+      "bytes": 5902
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_78_40.bin",
+      "sha256": "f897f3cb420423c0d891c692a09f44ae6ce9e93d95d1e7a9018e5f67a7549d10",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_78_41.bin",
+      "sha256": "fb9ba5e3b501ba156d773c5f26b1f65097e3c4f38f31d8758dac8bdf3e506dac",
+      "bytes": 5902
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_78_42.bin",
+      "sha256": "c8cfb6c5ba87b2966994435b9dd2d83bc92f452a3659bf43d237d9fddba1be42",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_78_43.bin",
+      "sha256": "5424ec1d86d7ccc355cc7a6e5433c6da75b09fb81b02cba950de8c6b3c13d551",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_78_44.bin",
+      "sha256": "f9d89525a4d93db8b7251a82eb81a86c9b09b184b4d6c836b5019bcd2378f2ad",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_79_40.bin",
+      "sha256": "667730a47c1205735fec2c16fdb627fc4d5fbef7abed48931ca8c7984d883cc5",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_79_41.bin",
+      "sha256": "0f815e466386ceffd2507db98348d4c5a48b35650edf49e9822e0d6e4a9e84fb",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_79_42.bin",
+      "sha256": "cf6221f473cf80815efac3497b88f41bbf1efed5b2d80f6873c7825323abde18",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_79_43.bin",
+      "sha256": "a109662dba259c4c20228b2b60a5ac899ef7ee633dde137cf2469d608317a179",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_79_44.bin",
+      "sha256": "d00cb36506f594b1c17a339c38ab71e564faa702aea4809a9e45c3b307a08a75",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_80_40.bin",
+      "sha256": "d65afe0b95b9dca15d066df05671c9e19368592dc49786ec4560a8f4c75e971c",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_80_41.bin",
+      "sha256": "1890ac996f19b3a717d5d611f31e18425e05ace06224bb8ed44ff14eff44c79f",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_80_42.bin",
+      "sha256": "b9b36120c222122e9c4586e0c8435da9fbcfc8925f1d341e4b89e632c36a7699",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_80_43.bin",
+      "sha256": "33503c97dda227124590edec3b9c856cf93b4c2fd4737cb3ea14da4ada502bdd",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_80_44.bin",
+      "sha256": "6bd9823a919ba118873d99e9f25eab5fa48582cba40640042745b82a9c0370aa",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_81_40.bin",
+      "sha256": "12293c1b85f95c7df04491f28759125e8208c9cacd936a62359ad3a3b8644235",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_81_41.bin",
+      "sha256": "4e77c2eb9d66fb3e55a85b7f3c37160f9724899a17f77f0f7077301f1b1e4b97",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_81_42.bin",
+      "sha256": "64c4d0c9d03d6027246c19febccab60099a211c82eff6786e70ce9abaa0a5948",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_81_43.bin",
+      "sha256": "30a0c64659a0389f85b67022f307b7fa268cf1472c9155f13fe33e762414c053",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_81_44.bin",
+      "sha256": "44a7724779df25111179859079769848cbb4fea5793c4c1c79ee7f033a58abc8",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_82_40.bin",
+      "sha256": "8c615ac208fd4d65bf540ec3a91c727bf5c97227dcd382e8f5c8de0108ee2db2",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_82_41.bin",
+      "sha256": "f9420b7bd635b1c1ef30c51ab6762fcbfeec4166f50d292048ffb1401cf9f63d",
+      "bytes": 3402
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_82_42.bin",
+      "sha256": "79f51be423a9d5a0f6ac159686fd525b44c860f70919aa2c5616e40b809e935e",
+      "bytes": 902
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_82_43.bin",
+      "sha256": "79f51be423a9d5a0f6ac159686fd525b44c860f70919aa2c5616e40b809e935e",
+      "bytes": 902
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/chunkdata_82_44.bin",
+      "sha256": "79f51be423a9d5a0f6ac159686fd525b44c860f70919aa2c5616e40b809e935e",
+      "bytes": 902
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/map.info",
+      "sha256": "df073b2f4ed1ee09469cd132c0c201b8b0fb52aa4e937f25572a4bc52706d161",
+      "bytes": 32
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_75_40.lotpack",
+      "sha256": "5cf5446054b4dd7f912ecc307951bcaa753d473201a4aeb744748e49fd56a23c",
+      "bytes": 1460660
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_75_41.lotpack",
+      "sha256": "a56202876b0b93ae4e632a8099545033af0c1c9c7e3de606ea7c39771ffc2dd8",
+      "bytes": 1468396
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_75_42.lotpack",
+      "sha256": "73fb43da8fffebe8dcbdda964a2c4fc038006843fd1b3703f5d795468936d611",
+      "bytes": 1463524
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_75_43.lotpack",
+      "sha256": "e5f3c607a9da118e7bd44db4bfda0ac40b69a9178fe02a7360cbd2f515b0f09b",
+      "bytes": 1462720
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_75_44.lotpack",
+      "sha256": "59093f37a25e38254a18f435a618c50a5253b55e323767d8bd996b5a3d918c2c",
+      "bytes": 1474568
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_76_40.lotpack",
+      "sha256": "0fb1d00f7e959895d49ffde9d6b3d0625b0ef4f5e04dcb7cb9780e9ebd9c9704",
+      "bytes": 1466836
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_76_41.lotpack",
+      "sha256": "7d753433560331e19e1c18f352385f0690f67805db9913f0736e6889039c3092",
+      "bytes": 1465252
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_76_42.lotpack",
+      "sha256": "c1ae04695745871d04a3e4683e4adc8f1dcac21688f07fc8eb363fa6e5fdcf72",
+      "bytes": 1464144
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_76_43.lotpack",
+      "sha256": "2d0ffd31eabf49d8d3411cf608715dee93d5d083c6aa2c05f1fb30e87089658a",
+      "bytes": 1462508
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_76_44.lotpack",
+      "sha256": "1b6c9722cfe3d98705c8d50b59ee0a771760ea49545928c49d8cce3f027c715a",
+      "bytes": 1468700
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_77_40.lotpack",
+      "sha256": "a8e2ece7d85f7dfa960de3b7d40f5672682848a61c50d8ab47ad35eb25b383d6",
+      "bytes": 1463580
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_77_41.lotpack",
+      "sha256": "4437218eb5343b3f6ba2fe8a7c69bc65b643f47de3430d514af667cf5c9c386e",
+      "bytes": 1463488
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_77_42.lotpack",
+      "sha256": "738316aa5970264f38c48825883968897e99c49f84c33fce47abaa0f66940668",
+      "bytes": 1462916
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_77_43.lotpack",
+      "sha256": "d95d52dfc7c93acc1d63e7e7830816aba74c7dc0473d5c2ab785f191816e835d",
+      "bytes": 1471048
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_77_44.lotpack",
+      "sha256": "f5510ceb546a362065379795ae9903dce3580e394fc88df8087b066cc787c65a",
+      "bytes": 1471764
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_78_40.lotpack",
+      "sha256": "fe33cf7a6ac816d25b067aa6b2093aac941554490b3d79479c5e1ce6e4f58615",
+      "bytes": 1457584
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_78_41.lotpack",
+      "sha256": "1ea3aeaa45c0644c9c30fb840e5802165eff5c091ce2bf35f35be7af0393155a",
+      "bytes": 1467884
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_78_42.lotpack",
+      "sha256": "0b41902fdbe049fa4a60b2f70c34eececacd275a5754462ab7668b3c26ef37f3",
+      "bytes": 1466196
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_78_43.lotpack",
+      "sha256": "e2e718bb6a5407a889ac477b9fd46777a462ac7ea6aa5594ad14952d2a12be0f",
+      "bytes": 1462908
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_78_44.lotpack",
+      "sha256": "27414f3ce0e4ba2eab186b4fdfdc06b820afdc5c25aa362e22e0306812db42eb",
+      "bytes": 1462952
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_79_40.lotpack",
+      "sha256": "5495e091846080028d7cc20101e440fa9457c7c35500d8c582fd000e77d01b09",
+      "bytes": 1459984
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_79_41.lotpack",
+      "sha256": "ed73e2ec8752938457e4741f7ed168680db9096a721459793c0ad01a2d95d28a",
+      "bytes": 1460524
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_79_42.lotpack",
+      "sha256": "84ce5fff6b623a172bd5584270624331283eb4153c61c6afffc8ccb750453c58",
+      "bytes": 1463304
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_79_43.lotpack",
+      "sha256": "258e66c896895de4f119a99dd646a15a297ed259b7fe852115ccf54704d3e4be",
+      "bytes": 1461948
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_79_44.lotpack",
+      "sha256": "cdab3ce8c201c57a2518d1d736def2af006ef351b24ff1e912b48f6d5c65ed2e",
+      "bytes": 1459172
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_80_40.lotpack",
+      "sha256": "a7e7246da0c452ecef020bff58d4ab3f84c7a1f71d0cdf15507749468af3a123",
+      "bytes": 1462444
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_80_41.lotpack",
+      "sha256": "023b2e56e1e400715a4b8f5af177e406bc62282213378c92e3b39a99753f932c",
+      "bytes": 1461084
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_80_42.lotpack",
+      "sha256": "442b4d357a0603e675a035835b89f0cba066f5ad69beedb084cf06a5a698ac1c",
+      "bytes": 1460204
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_80_43.lotpack",
+      "sha256": "d66a37476577d60173bdc1d7cb7b8b12da7c75c2e31fd4907a303164f7128fc6",
+      "bytes": 1458484
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_80_44.lotpack",
+      "sha256": "d08ab3cac455741e231ca944921bbbcf17a2e0067e1dd4fb0b4732167a958a40",
+      "bytes": 1462120
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_81_40.lotpack",
+      "sha256": "f0aba536ed9aad1b8cd3b4f489f333f2f40e706a4c08fcec72637a5159795f8e",
+      "bytes": 1482456
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_81_41.lotpack",
+      "sha256": "b4498f7aacdef5fa446e950315bc08ca6b45f5c8ef96d45ec19159458e128f17",
+      "bytes": 1458468
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_81_42.lotpack",
+      "sha256": "5ce0450969d6d05560de414a1edca5eea12f662f8e91089b3de0ed30ebccfe51",
+      "bytes": 1458432
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_81_43.lotpack",
+      "sha256": "1f3a8652a70fdfa7629baa9c4bbc2846ae645845ba20cf98ffdb149b61b6bd1c",
+      "bytes": 1458452
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_81_44.lotpack",
+      "sha256": "f5502044313148616948699dca10b9c1688178f7d17e6b3bb3f11c09fb1637f4",
+      "bytes": 1458380
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_82_40.lotpack",
+      "sha256": "0d571977515c3d566c8d4949020dfdac66f2930601c0157478c968047cfb98ed",
+      "bytes": 1459208
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_82_41.lotpack",
+      "sha256": "da9a99387e6d5f006a6c7a80a818938480d98635a47c99f4b6299f4289a773d8",
+      "bytes": 1459212
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_82_42.lotpack",
+      "sha256": "202a033dd545f4967b0cb07761e09f00d52d96883218d0dbbde4fc1da63e3eda",
+      "bytes": 1094404
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_82_43.lotpack",
+      "sha256": "202a033dd545f4967b0cb07761e09f00d52d96883218d0dbbde4fc1da63e3eda",
+      "bytes": 1094404
+    },
+    {
+      "path": "RV_Interior/media/maps/vehicle_interior/world_82_44.lotpack",
+      "sha256": "202a033dd545f4967b0cb07761e09f00d52d96883218d0dbbde4fc1da63e3eda",
+      "bytes": 1094404
+    },
+    {
+      "path": "RV_Interior/media/rvinterior.tiles",
+      "sha256": "400acac8410730a7d86ff422a64e42541c8ffc64104f0c2ff4e267580587ca8b",
+      "bytes": 11863
+    },
+    {
+      "path": "RV_Interior/media/sandbox-options.txt",
+      "sha256": "e981dddfdfaee2efc2d4a56ca3c60d5f2caf495eb32190dd60212ee795d33c06",
+      "bytes": 342
+    },
+    {
+      "path": "RV_Interior/media/texturepacks/rvinterior.pack",
+      "sha256": "27014b76c26d960adfaf064a01a2a8649ddb3ad9f237e8dd87eb90740d0fe792",
+      "bytes": 363550
+    },
+    {
+      "path": "RV_Interior/media/texturepacks/rvinterior2x.pack",
+      "sha256": "a14ef02b63d6dd8a1077a3cb19a6009542c4c296e49147868d1160e7ea463da9",
+      "bytes": 1233137
+    },
+    {
+      "path": "RV_Interior/media/textures/rvInteriorEnter.png",
+      "sha256": "4cd58f12a03628fb7710fb16284c52cf176c241c25b371c494315aac33ba3065",
+      "bytes": 5438
+    },
+    {
+      "path": "RV_Interior/media/textures/rvInteriorEnterGrey.png",
+      "sha256": "ccff8abab64193ed117394780df0e46d81362b47f7868d9196126466516722ae",
+      "bytes": 12964
+    },
+    {
+      "path": "RV_Interior/mod.info",
+      "sha256": "55d52c5d8ad0043903e2dfdfb7e4b7ba098938bb7f3a58cf4d14c92ac52ff45b",
+      "bytes": 203
+    },
+    {
+      "path": "RV_Interior/poster.png",
+      "sha256": "ea7f4acb44897b6456376816a1ce7ad12ed2619126ca5418f9dd67779f3cec2e",
+      "bytes": 3603498
+    },
+    {
+      "path": "RV_Interior_Vanilla/icon.png",
+      "sha256": "a202fe377d1d2bd5db8a6ab2bbfa44d14109e9b746f8fae27c3c437a704d9f98",
+      "bytes": 2056
+    },
+    {
+      "path": "RV_Interior_Vanilla/media/lua/server/AmbulanceVanServerDeal.lua",
+      "sha256": "8391118919ffc94e75f9f6eb51753d67f6388ea0cede9097b2757ea826269d30",
+      "bytes": 374
+    },
+    {
+      "path": "RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+      "sha256": "9600974b9606e9e9506dfd87d020984329532fe66e63258cbcf733e0401396c8",
+      "bytes": 532
+    },
+    {
+      "path": "RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+      "sha256": "15f38e58dfabbfe1bcc46e6963c9e79bf8bc2b83ad113e397ceea233e622c60b",
+      "bytes": 612
+    },
+    {
+      "path": "RV_Interior_Vanilla/mod.info",
+      "sha256": "a5e4c1fccc4913450cc8f8f3eabd5ad7cf2a9dd98cf5e96c05f19c21ea7700b1",
+      "bytes": 190
+    },
+    {
+      "path": "RV_Interior_Vanilla/poster.png",
+      "sha256": "ea7f4acb44897b6456376816a1ce7ad12ed2619126ca5418f9dd67779f3cec2e",
+      "bytes": 3603498
+    }
+  ]
+}
