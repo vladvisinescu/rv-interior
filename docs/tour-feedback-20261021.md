@@ -78,3 +78,12 @@ for the main Mac sandbox. Its default preview remains disabled; no enabled-mod
 list was changed. The temporary tour probe was removed, and both backed-up tour
 preferences were restored byte-for-byte. Deck deployment remains deferred at the
 user's earlier request; no Deck session was started.
+
+### Deck update completed later on 2026-10-21
+
+The user made the Deck available and requested a full update. SSH confirmed no
+Project Zomboid process was running. `scripts/sync-previews.sh --deck` passed all
+host validation and checksum comparison for both complete `common/` and `42/`
+payloads from gameplay commit `f45606b`. The existing default list already had
+RVInteriorRepair enabled; no enabled list or save was changed. The game was not
+launched, so this is deployment verification, not a new Deck runtime result.
