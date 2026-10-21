@@ -67,3 +67,8 @@ network-uncontested-failure-admin.txt
 SHA256 0d5c3fe5ab5aaa1fb66457704a1d79767ac13843701215983bc9fa826f2b8c7b
 LOG  : Lua          f:180 st:796,053,849> RVNET2_CLIENT	RVTestAdmin	PASS	COLD_RECONNECT_INSIDE	19
 LOG  : Lua          f:23011 st:796,435,165> RVNET2_CLIENT	RVTestAdmin	PASS	SERVER_CONFIRMED_RETURN	1	5
+
+Native teleport control follow-up (2026-10-21)
+.local/native-teleport-control-peer-console.txt SHA256 f54843cdc012b73ef3b14554160d7a09f7936d832b25153eeb00a4d4b1ef245d
+.local/net-native-teleport-server2.txt SHA256 d2047974e38fa5cc8a1eab5bd116a5b6930389a6a555e845a6ce77da47950ecb
+Peer remained role user; native console return alive after 60s. This is a control, not an integrated mod fix.
