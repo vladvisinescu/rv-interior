@@ -230,6 +230,10 @@ serverCommandHandlers.serverNoFreeInteriors = function(player)
     player:Say(getText("UI_noFreeInteriors"))
 end
 
+serverCommandHandlers.serverLegacyRoomsPending = function(player)
+    player:Say(getText("UI_rvInteriorLegacyRoomsPending"))
+end
+
 serverCommandHandlers.serverInteriorMapMissing = function(player)
     player:Say(getText("UI_rvInteriorMapNotSelected"))
 end

@@ -136,6 +136,110 @@ request('RVInteriorAdmin', 'clientSetAssignedNumber', {vehicleId = 123, interior
 assert(vehicle.data.rvInterior.interiorInstance == 2 and #responses == 1)
 print('singleplayer admin and repeated allocation regressions passed')
 
+-- Ancient solo counts do not identify which slots still belong to unloaded
+-- vehicles. Hold new allocation until those old assignments are accounted for.
+player, vehicle, data, responses, request, setDedicated = fixture()
+setDedicated(false)
+RVInterior.migrateSinglePlayer('Base.TestRV', 3, {false, {99, 88, 0}, 0, 0})
+RVInterior.addVehicleInteriorInstanceAlias('Base.TestRV', 'carishousenum')
+local legacyPool = data.rvInteriorMod.interiors['Base.TestRV']
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(vehicle.data.rvInterior == nil and next(legacyPool.interiorData) == nil,
+    'new vehicle claimed an unresolved legacy room')
+assert(responses[#responses].command == 'serverLegacyRoomsPending')
+local claims = {}
+for _, instance in ipairs({7, 12, 25}) do
+    vehicle.data = {carishousenum = instance, cargoMarker = instance}
+    request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+    assert(vehicle.data.rvInterior.interiorInstance == instance and vehicle.data.cargoMarker == instance)
+    assert(legacyPool.interiorData[instance].vehicleX == 10)
+    assert(legacyPool.interiorCount == 3, 'discovering a legacy owner duplicated the allocation count')
+    claims[instance] = vehicle.data
+end
+legacyPool.interiorData[7].fuelUsage = 1.25
+local originalRecord = legacyPool.interiorData[7]
+RVInterior.migrateSinglePlayer('Base.TestRV', 3, {true, {900, 800, 0}, 1, 1})
+assert(legacyPool.interiorData[7] == originalRecord and originalRecord.fuelUsage == 1.25
+    and originalRecord.vehicleX == 10, 'repeat migration replaced current room state')
+vehicle.data = {}
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(vehicle.data.rvInterior.interiorInstance == 1 and legacyPool.interiorCount == 4,
+    'new allocation did not resume after old room ownership became known')
+for instance, claim in pairs(claims) do assert(claim.rvInterior.interiorInstance == instance) end
+
+-- A previously partial migration must acquire the same protection without
+-- replacing its current-format coordinates, energy or room identity.
+player, vehicle, data, responses, request = fixture()
+ModData.add('rvInteriorMod', {interiors = {['Base.TestRV'] = {interiorCount = 3, interiorData = {
+    [17] = {vehicleX = 40, vehicleY = 50, vehicleZ = 0, fuelUsage = 0.75}
+}}}})
+legacyPool = data.rvInteriorMod.interiors['Base.TestRV']
+originalRecord = legacyPool.interiorData[17]
+RVInterior.migrateSinglePlayer('Base.TestRV', 3, {false})
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(vehicle.data.rvInterior == nil and legacyPool.interiorCount == 3)
+assert(legacyPool.interiorData[17] == originalRecord and originalRecord.fuelUsage == 0.75)
+
+-- A partial migration may include a newer room allocated by an older buggy
+-- version. Resetting it cannot reduce the number of unresolved old owners.
+RVInterior.addVehicleInteriorInstanceAlias('Base.TestRV', 'carishousenum')
+vehicle.data = {rvInterior = {interiorInstance = 17}, carishousenum = 99}
+player.admin = true
+request('RVInteriorAdmin', 'clientResetVehicle', {vehicleId = 123})
+assert(legacyPool.legacyInteriorCount == 3 and not legacyPool.interiorData[17])
+vehicle.data = {}
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(not vehicle.data.rvInterior, 'reset of a newer claim released an unknown legacy owner')
+
+-- Migration while inside retains the only known return point. An explicit
+-- reset releases that claim once and cannot resurrect it from a legacy alias.
+player, vehicle, data, responses, request = fixture()
+RVInterior.migrateSinglePlayer('Base.TestRV', 2, {true, {32, 44, 1}, 1, 3})
+legacyPool = data.rvInteriorMod.interiors['Base.TestRV']
+assert(legacyPool.interiorData[17].vehicleX == 32 and legacyPool.interiorData[17].vehicleZ == 1)
+RVInterior.addVehicleInteriorInstanceAlias('Base.TestRV', 'carishousenum')
+vehicle.data = {carishousenum = 17, untouchedCargo = 'keep'}
+player.admin = true
+request('RVInteriorAdmin', 'clientResetVehicle', {vehicleId = 123})
+assert(not vehicle.data.rvInterior and not vehicle.data.carishousenum and vehicle.data.untouchedCargo == 'keep')
+assert(not RVInterior.getVehicleModData(vehicle) and not legacyPool.interiorData[17],
+    'explicit reset resurrected a legacy claim')
+assert(legacyPool.interiorCount == 1)
+request('RVInteriorAdmin', 'clientResetVehicle', {vehicleId = 123})
+assert(legacyPool.interiorCount == 1, 'repeat reset released a second claim')
+vehicle.data = {}
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(not vehicle.data.rvInterior, 'reset freed an unrelated unknown legacy room')
+vehicle.data = {carishousenum = 23}
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+vehicle.data = {}
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(vehicle.data.rvInterior.interiorInstance == 1 and legacyPool.interiorData[23])
+-- A save/reload after releasing the last old room must not rerun stale legacy
+-- player coordinates or re-inflate the lower bound from the old world counter.
+player, vehicle, data, responses, request = fixture()
+RVInterior.migrateSinglePlayer('Base.TestRV', 1, {true, {32, 44, 1}, 1, 3})
+legacyPool = data.rvInteriorMod.interiors['Base.TestRV']
+RVInterior.addVehicleInteriorInstanceAlias('Base.TestRV', 'carishousenum')
+vehicle.data = {carishousenum = 17};player.admin = true
+request('RVInteriorAdmin', 'clientResetVehicle', {vehicleId = 123})
+RVInterior.migrateSinglePlayer('Base.TestRV', 1, {true, {32, 44, 1}, 1, 3})
+assert(legacyPool.interiorCount == 0 and next(legacyPool.interiorData) == nil,
+    'repeat migration resurrected the final explicitly released room')
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(vehicle.data.rvInterior.interiorInstance == 1)
+-- A fully discovered old pool still obeys normal capacity limits.
+player, vehicle, data, responses, request = fixture()
+local fullPool = {interiorCount = 25, interiorData = {}}
+for instance = 1,25 do fullPool.interiorData[instance] = {vehicleX = 10, vehicleY = 20, vehicleZ = 0} end
+ModData.add('rvInteriorMod', {interiors = {['Base.TestRV'] = fullPool}})
+RVInterior.migrateSinglePlayer('Base.TestRV', 25, {false})
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(not vehicle.data.rvInterior and fullPool.interiorCount == 25)
+assert(responses[#responses].command == 'serverNoFreeInteriors', 'known full pool bypassed capacity limit')
+print('ancient solo ownership, partial migration and migration-aware reset regressions passed')
+
+
 -- B42 battery items expose getCurrentUsesFloat, not the removed getUsedDelta.
 player, vehicle, data, responses, request = fixture()
 local battery = {charge = 0.65}
@@ -225,6 +329,45 @@ local saved = records.rvInteriorMod.interiors['Base.TestRV'].interiorData[1]
 assert(saved.powerVersion == 2 and math.abs(saved.fuelLevel - 4) < 1e-9)
 assert(math.abs(bat.charge - 0.7) < 1e-9, 'legacy state converted more than once')
 print('Build 42 litre accounting and legacy power migration regressions passed')
+
+-- A native power failure must not strand a solo player. Exercise every native
+-- generator operation on exit, retaining the stored destination and later usage.
+for _, method in ipairs({'getFuel', 'setFuel', 'setActivated', 'setSurroundingElectricity'}) do
+    local p, v, d, replies, request, solo = fixture()
+    solo(false)
+    request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+    local savedRoom = d.rvInteriorMod.interiors['Base.TestRV'].interiorData[1]
+    savedRoom.powerVersion = 2
+    savedRoom.batteryCharge = 0.65
+    savedRoom.fuelLevel = 6.5
+    savedRoom.batteryUsage = 0
+    savedRoom.fuelUsage = 0
+    local g = {setConnected = function() end, setCondition = function() end,
+        getFuel = function() return 6 end, setFuel = function() end,
+        setActivated = function() end, setSurroundingElectricity = function() end}
+    g[method] = function() error('injected exit ' .. method .. ' failure') end
+    instanceof = function(obj, name) return obj == g and name == 'IsoGenerator' end
+    getSquare = function() return {getObjects = function() return {
+        size = function() return 1 end, get = function() return g end,
+    } end} end
+    RVInterior.calculatePlayerInteriorInstance = function()
+        return {vehicleName = 'Base.TestRV', interiorInstance = 1}
+    end
+    request('RVInterior', 'clientStartExitInterior', nil)
+    local reply = replies[#replies]
+    assert(reply.command == 'serverLeaveInterior', method .. ' prevented solo exit')
+    assert(reply.args.x == 10 and reply.args.y == 20 and reply.args.z == 0,
+        'power failure lost persisted return coordinates')
+    assert(reply.args.returnToken > 0 and v.data.rvInterior.interiorInstance == 1)
+    -- Recover the failing source and observe the same consumption once.
+    g[method] = ({getFuel = function() return 6 end, setFuel = function() end,
+        setActivated = function() end, setSurroundingElectricity = function() end})[method]
+    request('RVInterior', 'clientStartExitInterior', nil)
+    assert(savedRoom.fuelLevel == 6 and math.abs(savedRoom.fuelUsage - 0.5) < 1e-9,
+        'power retry lost or double-counted consumption')
+end
+print('solo exit survives generator read/write failures and preserves pending energy')
+
 
 -- An existing save without the map must fail before allocation, battery work or teleport.
 player, vehicle, data, responses, request = fixture()

@@ -24,5 +24,6 @@
   "UI_rvInteriorMapNotSelected": "A esta partida le falta el mapa de interiores. Sal del juego y prepara la partida antes de entrar.",
   "UI_rvInteriorEntryFailed": "El interior no se ha cargado correctamente. Regresando al vehículo.",
   "UI_rvInteriorNoSeatOutside": "No había asientos libres. Has vuelto junto al vehículo.",
-  "UI_rvInteriorReturnRecovered": "No había una salida segura. De vuelta dentro; detén el vehículo, despeja una salida o libera un asiento e inténtalo de nuevo."
+  "UI_rvInteriorReturnRecovered": "No había una salida segura. De vuelta dentro; detén el vehículo, despeja una salida o libera un asiento e inténtalo de nuevo.",
+  "UI_rvInteriorLegacyRoomsPending": "Faltan datos de los interiores antiguos. Visita los vehículos ya asignados antes de crear un interior nuevo."
 }

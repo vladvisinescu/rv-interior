@@ -34,6 +34,14 @@ local function getInteriorModData(vehicleName, interiorInstance, create)
     end
 end
 
+local function countInteriorRecords(vehicleName)
+    local count = 0
+    for instance = 1, RVInterior.interiorSquare * RVInterior.interiorSquare do
+        if getInteriorModData(vehicleName, instance) then count = count + 1 end
+    end
+    return count
+end
+
 local function setInteriorModData(vehicleName, interiorInstance, interiorData)
     checkModData(vehicleName)
     local data = ModData.get(modDataName)
@@ -262,11 +270,13 @@ clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
         local maxInteriors = RVInterior.interiorSquare * RVInterior.interiorSquare
         -- The interiorCount might have got out of sync in previous versions or through use of the debug menu, so
         -- recalculate it whenever we try to assign a new interior.
-        local interiorCount = 0
-        for instance = 1, maxInteriors do
-            if getInteriorModData(vehicleName, instance) then
-                interiorCount = interiorCount + 1
-            end
+        local interiorCount = countInteriorRecords(vehicleName)
+        local legacyCount = getInteriorModData(vehicleName).legacyInteriorCount
+        if legacyCount and interiorCount < legacyCount then
+            -- A legacy count does not identify the still-unloaded owners' slots.
+            -- Existing assignments can be visited to populate their actual records.
+            sendServerCommandTo(player, "RVInterior", "serverLegacyRoomsPending")
+            return
         end
         if interiorCount ~= getInteriorModData(vehicleName).interiorCount then
             print('RVInterior WARNING: interiorCount for ' .. vehicleName .. ' is ' ..
@@ -294,7 +304,8 @@ clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
     if not validInstance(interiorInstance) then return end
     -- Increment the interior count if there's no current modData for this interior
     if not getInteriorModData(vehicleName, interiorInstance) then
-        getInteriorModData(vehicleName).interiorCount = getInteriorModData(vehicleName).interiorCount + 1
+        local pool = getInteriorModData(vehicleName)
+        pool.interiorCount = math.max(countInteriorRecords(vehicleName) + 1, pool.legacyInteriorCount or 0)
     end
     -- Update the mod data for the interior
     local interiorData = updateVehicleBattery(vehicleName, interiorInstance, vehicle)
@@ -423,20 +434,23 @@ clientCommandHandlers.clientStartExitInterior = function (player)
         return
     end
     -- Synchronise generator fuel with battery charge
-    local interiorData
-    -- A broken power source must never prevent returning to the vehicle.
-    local ok, generator = pcall(getInteriorGenerator, interior.vehicleName, interior.interiorInstance)
+    -- Protect lookup and synchronization: native reads and writes can both fail.
+    -- Keep recorded coordinates available even when power cannot be synchronized.
+    local ok, interiorData = pcall(function()
+        local generator = getInteriorGenerator(interior.vehicleName, interior.interiorInstance)
+        if generator then
+            return updateInteriorGenerator(interior.vehicleName, interior.interiorInstance, generator)
+        end
+    end)
     if not ok then
-        print("RVInterior WARNING: leaving without generator synchronization: " .. tostring(generator))
-        generator = nil
+        print("RVInterior WARNING: leaving without generator synchronization: " .. tostring(interiorData))
+        interiorData = nil
     end
-    if generator then
-        interiorData = updateInteriorGenerator(interior.vehicleName, interior.interiorInstance, generator)
-    else
+    if not interiorData then
         interiorData = getInteriorModData(interior.vehicleName, interior.interiorInstance)
         if not interiorData then
             error("RVInterior ERROR: Unable to get generator when player leaving the interior, and no mod data for the interior found?")
-        else
+        elseif ok then
             -- This doesn't matter too much, as long as the values are synched eventually.
             print("RVInterior WARNING: Unable to get generator when player leaving the interior?")
         end
@@ -496,19 +510,29 @@ end
 
 RVInterior.migrateSinglePlayer = function(vehicleName, interiorCount, playerData)
     checkModData(vehicleName)
-    -- If the data has already been migrated, do nothing
-    if getInteriorModData(vehicleName).interiorCount > 0 then
-        return
+    local pool = getInteriorModData(vehicleName)
+    local alreadyMigrated = pool.legacyInteriorCount ~= nil or pool.interiorCount > 0
+    -- Preserve the original lower bound, including previously partial migrations.
+    -- Do not assume the unknown room numbers are consecutive. Never raise this
+    -- again after an explicit reset has deliberately released a known claim.
+    if pool.legacyInteriorCount == nil and finiteNumber(interiorCount) and
+            interiorCount >= 0 and interiorCount == math.floor(interiorCount) then
+        pool.legacyInteriorCount = math.min(interiorCount, RVInterior.interiorSquare * RVInterior.interiorSquare)
     end
-    getInteriorModData(vehicleName).interiorCount = interiorCount
+    -- Already migrated records include coordinates and energy; retain them.
+    if alreadyMigrated then return end
+    pool.interiorCount = pool.legacyInteriorCount or 0
     -- playerData is {true|false,{player:getX(),player:getY(),player:getZ()},housedelX,housedelY}
     if playerData and playerData[1] then
         local interiorInstance = 1 + playerData[3] + 5 * playerData[4]
-        setInteriorModData(vehicleName, interiorInstance, {
-            vehicleX = playerData[2][1],
-            vehicleY = playerData[2][2],
-            vehicleZ = playerData[2][3]
-        })
+        if not getInteriorModData(vehicleName, interiorInstance) then
+            setInteriorModData(vehicleName, interiorInstance, {
+                vehicleX = playerData[2][1],
+                vehicleY = playerData[2][2],
+                vehicleZ = playerData[2][3]
+            })
+        end
+        pool.interiorCount = math.max(pool.interiorCount, countInteriorRecords(vehicleName))
     end
 end
 
@@ -621,8 +645,23 @@ adminClientCommandHandlers.clientResetVehicle = function(player, arguments)
     if vehicleModData and vehicle:getModData().rvInterior then
         local vehicleName = RVInterior.getVehicleName(vehicle:getScript():getFullName());
         local interiorInstance = vehicle:getModData().rvInterior.interiorInstance
-        if getInteriorModData(vehicleName, interiorInstance) then
-            getInteriorModData(vehicleName).interiorCount = getInteriorModData(vehicleName).interiorCount - 1
+        local pool = getInteriorModData(vehicleName)
+        local aliases = RVInterior.getInteriorParameters(vehicleName).interiorInstanceAlias or {}
+        local legacyClaim = false
+        for _, alias in pairs(aliases) do
+            if vehicle:getModData()[alias] == interiorInstance then legacyClaim = true end
+            -- Reset is explicit; retained aliases would recreate the released claim.
+            vehicle:getModData()[alias] = nil
+        end
+        if getInteriorModData(vehicleName, interiorInstance) or (legacyClaim and pool.legacyInteriorCount) then
+            pool.interiorCount = math.max(0, pool.interiorCount - 1)
+            if pool.legacyInteriorCount and
+                    (legacyClaim or countInteriorRecords(vehicleName) >= pool.legacyInteriorCount) then
+                pool.legacyInteriorCount = math.max(0, pool.legacyInteriorCount - 1)
+            end
+            -- A partial old migration may already contain a newer claim. Its
+            -- reset must not release an unknown legacy owner's slot.
+            pool.interiorCount = math.max(pool.interiorCount, pool.legacyInteriorCount or 0)
         end
         setInteriorModData(vehicleName, interiorInstance, nil)
         vehicle:getModData().rvInterior = nil

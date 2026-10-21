@@ -24,5 +24,6 @@
   "UI_rvInteriorMapNotSelected": "This save is missing the RV interior map. Exit the game and prepare this save before entering.",
   "UI_rvInteriorEntryFailed": "The interior did not load safely. Returning to the vehicle.",
   "UI_rvInteriorNoSeatOutside": "No seat was free. Returned safely beside the vehicle.",
-  "UI_rvInteriorReturnRecovered": "No safe return was available. Back inside; stop the vehicle, clear an exit or free a seat, then try again."
+  "UI_rvInteriorReturnRecovered": "No safe return was available. Back inside; stop the vehicle, clear an exit or free a seat, then try again.",
+  "UI_rvInteriorLegacyRoomsPending": "Old interior ownership is incomplete. Visit the previously assigned vehicles before claiming a new interior."
 }

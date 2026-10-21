@@ -493,3 +493,11 @@ assert(players[0].inventoryDirty and loot.title == 'IGUI_ContainerTitle_floor')
 assert(otherLoot.inventoryPane.inventory == otherSelection, 'disturbed another local player UI')
 assert(staleSeat.items == cargo and cargo[1] == 'keepsake', 'changed vehicle cargo')
 print('transition loot selection regressions passed')
+
+-- An unresolved ancient ownership reply explains the hold to the correct local
+-- player and does not start a teleport or loading callback.
+players, leave = fixture()
+Events.OnServerCommand.fire('RVInterior', 'serverLegacyRoomsPending', {playerId = 11})
+assert(players[1].messages[1] == 'UI_rvInteriorLegacyRoomsPending' and #players[0].messages == 0)
+assert(players[0].moves == 0 and players[1].moves == 0 and Events.OnTick.count() == 0)
+print('legacy ownership hold explains the allocation refusal without moving players')

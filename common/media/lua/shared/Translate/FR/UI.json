@@ -24,5 +24,6 @@
   "UI_rvInteriorMapNotSelected": "La carte des intérieurs manque dans cette sauvegarde. Quittez le jeu et préparez la sauvegarde avant d'entrer.",
   "UI_rvInteriorEntryFailed": "L'intérieur ne s'est pas chargé correctement. Retour au véhicule.",
   "UI_rvInteriorNoSeatOutside": "Aucune place libre. Retour en sécurité à côté du véhicule.",
-  "UI_rvInteriorReturnRecovered": "Aucune sortie sûre. De retour à l’intérieur ; arrêtez le véhicule, dégagez une sortie ou libérez un siège, puis réessayez."
+  "UI_rvInteriorReturnRecovered": "Aucune sortie sûre. De retour à l’intérieur ; arrêtez le véhicule, dégagez une sortie ou libérez un siège, puis réessayez.",
+  "UI_rvInteriorLegacyRoomsPending": "Les données des anciens intérieurs sont incomplètes. Visitez les véhicules déjà attribués avant de créer un nouvel intérieur."
 }

@@ -24,5 +24,6 @@
   "UI_rvInteriorMapNotSelected": "此存档缺少房车内部地图。请退出游戏并准备好存档后再进入。",
   "UI_rvInteriorEntryFailed": "内部地图未能安全加载。正在返回车辆。",
   "UI_rvInteriorNoSeatOutside": "没有空座位。已安全返回车辆旁。",
-  "UI_rvInteriorReturnRecovered": "没有安全的返回位置，已回到车内空间。请停车、清理出口或腾出座位后重试。"
+  "UI_rvInteriorReturnRecovered": "没有安全的返回位置，已回到车内空间。请停车、清理出口或腾出座位后重试。",
+  "UI_rvInteriorLegacyRoomsPending": "旧内部空间的归属数据不完整。请先进入已分配空间的车辆，再为新车辆分配内部空间。"
 }
