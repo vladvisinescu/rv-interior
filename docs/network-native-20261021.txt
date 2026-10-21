@@ -1,0 +1,69 @@
+Selected native B42.21 network evidence; isolated loopback session 2026-10-21.
+Full raw logs stay in ignored .local/. No credentials are included below.
+
+network-smoke-pass-client-console.txt
+SHA256 757f313c725dfc30f198d981f6c2ad5a4008610e735c475c2416715afed1d289
+LOG  : Lua          f:660 st:795,343,392> RVNET_CLIENT	PASS	room_network_entry	Base.ATASchoolBus	19
+LOG  : Lua          f:2820 st:795,379,442> RVNET_CLIENT	ALL_PASS	dedicated_server_round_trip	0
+
+network-smoke-pass-server-console.txt
+SHA256 db1fc32aa7a075890bac3fa49f571043d6c31edef71f76f5bec9030d76097c74
+
+network-seat-fixture-peer-console.txt
+SHA256 b700209c50523ceaacd030b7b27e4cf77e19b705fa315172a607e4bf5e4442ae
+LOG  : Lua          f:121 st:796,275,788> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	19	nil	nil	22681.009765625	12786
+LOG  : Lua          f:121 st:796,275,788> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	nil	nil	nil	10777.1552734375	10009.421875
+LOG  : Lua          f:481 st:796,281,838> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	19	nil	nil	22681.009765625	12786
+LOG  : Lua          f:481 st:796,281,838> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	nil	0	NET:1	10776	10009
+LOG  : Lua          f:840 st:796,287,872> RVNET2_CLIENT	RVTestPeer	PASS	NETWORK_ENTRY	1	19
+LOG  : Lua          f:841 st:796,287,905> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	19	nil	nil	22681.009765625	12786
+LOG  : Lua          f:841 st:796,287,905> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	19	nil	nil	22681.009765625	12785.998046875
+
+network-seat-fixture-server-console.txt
+SHA256 91313e5e7b9f5519e3d562e043a7dde1b3172cfbf97bb4e3634815deb81c1993
+WARN : Multiplayer  f:4398 st:796.490.034 at AntiCheat.log                       > Anti-cheat="Speed" is triggered for connection="RVTestPeer" server-option="AntiCheatSpeed" reason="VehiclePhysicsUnreliablePacket: speed=9346,028320 > limit=70,000000" counter=4/4 action="Kick" ping=0
+
+network-uncontested-failure-peer.txt
+SHA256 ce8290ffb63bb9e95ab3485a49e4fc7556cffd51ae01012cd1655d376e749c06
+LOG  : Lua          f:121 st:797,215,688> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	nil	5	NET:1	10777.3603515625	10010.2392578125
+LOG  : Lua          f:121 st:797,215,688> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	nil	0	NET:1	10774.6533203125	10008.056640625
+LOG  : Lua          f:481 st:797,221,687> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	nil	5	NET:1	10777.3603515625	10010.2392578125
+LOG  : Lua          f:481 st:797,221,688> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	nil	0	NET:1	10775.46484375	10008.0595703125
+LOG  : Lua          f:840 st:797,227,705> RVNET2_CLIENT	RVTestPeer	PASS	NETWORK_ENTRY	1	19
+LOG  : Lua          f:841 st:797,227,737> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	nil	5	NET:1	10777.3603515625	10010.2392578125
+LOG  : Lua          f:841 st:797,227,738> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	19	nil	nil	22681.009765625	12785.9990234375
+
+network-uncontested-failure-server.txt
+SHA256 4d2c335de38e25503a4b998ea9abe625151e17c43d8e47b8309ab68891bcf574
+WARN : Multiplayer  f:4398 st:796.490.034 at AntiCheat.log                       > Anti-cheat="Speed" is triggered for connection="RVTestPeer" server-option="AntiCheatSpeed" reason="VehiclePhysicsUnreliablePacket: speed=9346,028320 > limit=70,000000" counter=4/4 action="Kick" ping=0
+WARN : Multiplayer  f:11960 st:797.246.217 at AntiCheat.log                       > Anti-cheat="Speed" is triggered for connection="RVTestPeer" server-option="AntiCheatSpeed" reason="VehiclePhysicsUnreliablePacket: speed=8682,248047 > limit=70,000000" counter=4/4 action="Kick" ping=0
+
+network-final-peer-console.txt
+SHA256 49b3a6ee526380afa6d029c10b912c7d3c566d2c88a748dd29861f8585967be4
+LOG  : Lua          f:121 st:798,004,418> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	19	nil	nil	22681.0078125	12785.998046875
+LOG  : Lua          f:121 st:798,004,418> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	nil	0	NET:1	10774.6533203125	10008.056640625
+LOG  : Lua          f:481 st:798,010,434> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	19	nil	nil	22681.0078125	12785.998046875
+LOG  : Lua          f:481 st:798,010,435> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	nil	0	NET:1	10775.46484375	10008.0595703125
+LOG  : Lua          f:840 st:798,016,437> RVNET2_CLIENT	RVTestPeer	PASS	NETWORK_ENTRY	1	19
+LOG  : Lua          f:841 st:798,016,468> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	0	19	nil	nil	22681.0078125	12785.998046875
+LOG  : Lua          f:841 st:798,016,468> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestPeer	4	19	nil	nil	22681.0078125	12786.0009765625
+
+network-final-admin-console.txt
+SHA256 4a75c6134c68853c52e69b65c630c55e53ccb95f1c327d218f8bf9f2a9e586f7
+LOG  : Lua          f:121 st:797,971,905> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestAdmin	0	nil	0	NET:1	10774.6533203125	10008.056640625
+LOG  : Lua          f:481 st:797,977,921> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestAdmin	0	nil	0	NET:1	10775.46484375	10008.0595703125
+LOG  : Lua          f:840 st:797,984,206> RVNET2_CLIENT	RVTestAdmin	PASS	NETWORK_ENTRY	1	19
+LOG  : Lua          f:841 st:797,984,238> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestAdmin	0	19	nil	nil	22681.0078125	12785.998046875
+LOG  : General      f:3861 st:798,034,571> [21-10-26 17:41:19.052][info] Got message from server: ChatMessage{chat=Admin chat, author='Server', text='Anti-cheat="Speed" is triggered for connection="RVTestPeer" server-option="AntiCheatSpeed" reason="PlayerPacketReliable: speed=9748,488281 > limit=20,000000" counter=4/4 action="Kick" ping=0'}.
+LOG  : Lua          f:52634 st:798,847,555> SEAT_REMOVED	true	FLOOR	true	ROOM	true
+LOG  : Lua          f:53980 st:798,869,989> SEAT_SALVAGE	Base.Plank
+
+net-settle-server.txt
+SHA256 852b0bb71c64e979038bc6f01cacbf9c66c4f713afcb2701dd60d8c7b2e29c9b
+WARN : Multiplayer  f:657 st:798.034.564 at AntiCheat.log                       > Anti-cheat="Speed" is triggered for connection="RVTestPeer" server-option="AntiCheatSpeed" reason="PlayerPacketReliable: speed=9748,488281 > limit=20,000000" counter=4/4 action="Kick" ping=0
+
+
+network-uncontested-failure-admin.txt
+SHA256 0d5c3fe5ab5aaa1fb66457704a1d79767ac13843701215983bc9fa826f2b8c7b
+LOG  : Lua          f:180 st:796,053,849> RVNET2_CLIENT	RVTestAdmin	PASS	COLD_RECONNECT_INSIDE	19
+LOG  : Lua          f:23011 st:796,435,165> RVNET2_CLIENT	RVTestAdmin	PASS	SERVER_CONFIRMED_RETURN	1	5

@@ -30,8 +30,10 @@ validated iterations under the normal project workflow.
 ## Multiplayer feasibility follow-up
 
 After the review, investigate a private local server and two independent client
-sessions using the installed isolated game build. The user requested a proposal;
-no multiplayer server or additional client has been launched for this follow-up.
+sessions using the installed isolated game build. The user subsequently authorized
+native multiplayer testing. Local co-op
+results are in `coop-20261021.md`; independent loopback network results and the
+ordinary-player return blocker are in `network-20261021.md`.
 
 - Verify actual server/client and native-library support in the installed build,
   including its no-Steam configuration and macOS architecture.
@@ -58,3 +60,11 @@ no multiplayer server or additional client has been launched for this follow-up.
 
 Deliver the simplest verified setup, expected memory cost and remaining limits
 before expanding to the multiplayer test run.
+
+## Follow-up requested during network testing
+
+Completed after the current network checks: one mapped bench seat inside the
+Autotsar school-bus room was disassembled through the normal native furniture
+action. The bench disappeared, one plank remained, and the floor/room stayed
+intact. A verified screenshot was embedded in chat. See `network-20261021.md`.
+No furniture redesign or gameplay-save modification was made.

@@ -238,3 +238,15 @@ and companion-death recovery. No gameplay patch was required. See
 `coop-20261021.md` for native evidence, fixture details and controller limits.
 This verifies the single-player local-command bridge; dedicated-server,
 independent connections and Steam/WAN coverage remain separate.
+
+## Independent native network checks — 2026-10-21
+
+A loopback-only dedicated server and two separate Mac clients run successfully.
+Administrator round-trip, native cold reconnect inside the assigned room and
+concurrent shared-room entry are verified. The ordinary user is kicked by native
+AntiCheatSpeed on return from the remote room; multiplayer readiness is blocked
+until a supported server teleport integration is verified. Neither a direct
+unexposed-native API attempt nor a three-second seating delay solved it, and
+both experiments were reverted. See `network-20261021.md` and selected native
+evidence. Native bench disassembly succeeded in the disposable administrator
+room, leaving a plank and intact room/floor; no furniture repair was required.
