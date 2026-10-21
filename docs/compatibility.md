@@ -228,3 +228,13 @@ costs. See autotsar-buses-20261021.md and its selected native evidence for fixtu
 corrections and precise limits. The temporary runner is removed, test settings
 restored and clean Mac snapshot verified. Deck and native MP coverage remain
 pending.
+
+## Native split-screen checks — 2026-10-21
+
+Two real local players with distinct online IDs passed shared and independent
+bus rooms, a shared native fixture-container transfer, occupied-seat fallback,
+single-charge battery accounting, crossed returns, full-process save/reload
+and companion-death recovery. No gameplay patch was required. See
+`coop-20261021.md` for native evidence, fixture details and controller limits.
+This verifies the single-player local-command bridge; dedicated-server,
+independent connections and Steam/WAN coverage remain separate.

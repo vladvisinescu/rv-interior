@@ -1,0 +1,91 @@
+Native split-screen evidence: Build 42.21.0, payload cb9839d
+Full consoles retained under ignored .local/.
+
+FILE coop-native-final-initial-console.txt
+SHA256 f8e132afa8c93cf7fd34244b62fd58b377f0fa32b68ad2c402b79de0762ef515
+LOG  : Lua          f:0> RVCOOP	PHASE	prepare
+LOG  : Lua          f:90> RVCOOP	CONTROLLERS	16	false
+LOG  : Lua          f:90> RVCOOP	JOIN_SAVED_PLAYER	false
+LOG  : Lua          f:90> RVCOOP	NATIVE_JOIN_CALL	true	nil
+LOG  : Lua          f:90> RVCOOP	PHASE	joining
+LOG  : Lua          f:210> RVCOOP	PLAYER	0	0	0	Araceli Harder	true
+LOG  : Lua          f:210> RVCOOP	PLAYER	1	1	1	Coop Tester	true
+LOG  : Lua          f:210> RVCOOP	VIEWPORTS	640	640	640
+LOG  : Lua          f:210> RVCOOP	PHASE	ready
+LOG  : Lua          f:210> RVCOOP	NATIVE_TWO_PLAYER_READY
+LOG  : Lua          f:211> RVCOOP	CASE	fixture_streaming
+LOG  : Lua          f:390> RVCOOP	PASS	fixture_streaming
+LOG  : Lua          f:391> RVCOOP	CASE	fixture_buses
+LOG  : Lua          f:391> RVCOOP	BUS_CREATED	1	10752	9973	245
+LOG  : Lua          f:391> RVCOOP	BUS_CREATED	2	10836	10009	244
+LOG  : Lua          f:570> RVCOOP	PASS	fixture_buses
+LOG  : Lua          f:571> RVCOOP	CASE	shared_concurrent_entry
+LOG  : Lua          f:780> RVCOOP	PASS	shared_concurrent_entry
+LOG  : Lua          f:781> RVCOOP	CASE	shared_photo
+LOG  : Lua          f:781> RVCOOP	SHARED_SCREENSHOT_READY
+LOG  : Lua          f:2580> RVCOOP	PASS	shared_photo
+LOG  : Lua          f:2581> RVCOOP	CASE	shared_container_put
+LOG  : Lua          f:2581> RVCOOP	FIXTURE_CRATE	22620	12842	60
+LOG  : Lua          f:2709> RVCOOP	PASS	shared_container_put
+LOG  : Lua          f:2710> RVCOOP	CASE	shared_container_take_other_player
+LOG  : Lua          f:2895> RVCOOP	PASS	shared_container_take_other_player
+LOG  : Lua          f:2896> RVCOOP	CASE	first_player_exit_other_stays
+LOG  : Lua          f:3015> RVCOOP	COMPANION_DRIFT	0.01953125	0.0068359375
+LOG  : Lua          f:3015> RVCOOP	PASS	first_player_exit_other_stays
+LOG  : Lua          f:3016> RVCOOP	CASE	prepare_fresh_seat_context
+LOG  : Lua          f:3135> RVCOOP	PASS	prepare_fresh_seat_context
+LOG  : Lua          f:3136> RVCOOP	CASE	repeat_shared_entry_same_session
+LOG  : Lua          f:3345> RVCOOP	PASS	repeat_shared_entry_same_session
+LOG  : Lua          f:3346> RVCOOP	CASE	repeat_first_exit_same_session
+LOG  : Lua          f:3465> RVCOOP	PASS	repeat_first_exit_same_session
+LOG  : Lua          f:3466> RVCOOP	CASE	occupied_return_seat
+LOG  : Lua          f:3585> RVCOOP	PASS	occupied_return_seat
+LOG  : Lua          f:3586> RVCOOP	CASE	separate_concurrent_rooms
+LOG  : Lua          f:3795> RVCOOP	PASS	separate_concurrent_rooms
+LOG  : Lua          f:3796> RVCOOP	CASE	separate_photo
+LOG  : Lua          f:3796> RVCOOP	SEPARATE_SCREENSHOT_READY
+LOG  : Lua          f:5595> RVCOOP	PASS	separate_photo
+LOG  : Lua          f:5596> RVCOOP	CASE	separate_exit_player1
+LOG  : Lua          f:5715> RVCOOP	PASS	separate_exit_player1
+LOG  : Lua          f:5716> RVCOOP	CASE	separate_exit_player0
+LOG  : Lua          f:5835> RVCOOP	PASS	separate_exit_player0
+LOG  : Lua          f:5836> RVCOOP	CASE	crossed_ownership_entry
+LOG  : Lua          f:6045> RVCOOP	PASS	crossed_ownership_entry
+LOG  : Lua          f:6046> RVCOOP	CASE	simultaneous_crossed_returns
+LOG  : Lua          f:6165> RVCOOP	PASS	simultaneous_crossed_returns
+LOG  : Lua          f:6166> RVCOOP	CASE	forged_finish_rejected
+LOG  : Lua          f:6285> RVCOOP	PASS	forged_finish_rejected
+LOG  : Lua          f:6286> RVCOOP	CASE	save_inside_distinct_rooms
+LOG  : Lua          f:6495> RVCOOP	PASS	save_inside_distinct_rooms
+LOG  : Lua          f:6496> RVCOOP	CASE	save_ready
+LOG  : Lua          f:6496> RVCOOP	READY_FOR_SAVE_RELOAD
+LOG  : Lua          f:6496> RVCOOP	PASS	save_ready
+LOG  : Lua          f:6497> RVCOOP	SUITE_FINISHED	reload
+
+FILE coop-native-final-reload-console.txt
+SHA256 005db449c8351edd3a2bdaa6de60ac6982de01d2b05d8abc3bbb45d125beb345
+LOG  : Lua          f:0> RVCOOP	PHASE	prepare
+LOG  : Lua          f:90> RVCOOP	CONTROLLERS	16	false
+LOG  : Lua          f:90> RVCOOP	JOIN_SAVED_PLAYER	true
+LOG  : Lua          f:90> RVCOOP	NATIVE_JOIN_CALL	true	nil
+LOG  : Lua          f:90> RVCOOP	PHASE	joining
+LOG  : Lua          f:210> RVCOOP	PLAYER	0	0	0	Araceli Harder	true
+LOG  : Lua          f:210> RVCOOP	PLAYER	1	1	1	Coop Tester	true
+LOG  : Lua          f:210> RVCOOP	VIEWPORTS	640	640	640
+LOG  : Lua          f:210> RVCOOP	PHASE	ready
+LOG  : Lua          f:210> RVCOOP	NATIVE_TWO_PLAYER_READY
+LOG  : Lua          f:211> RVCOOP	CASE	cold_reload_both_inside
+LOG  : Lua          f:390> RVCOOP	PASS	cold_reload_both_inside
+LOG  : Lua          f:391> RVCOOP	CASE	cold_reload_returns
+LOG  : Lua          f:510> RVCOOP	PASS	cold_reload_returns
+LOG  : Lua          f:511> RVCOOP	CASE	death_setup_separate_rooms
+LOG  : Lua          f:720> RVCOOP	PASS	death_setup_separate_rooms
+LOG  : Lua          f:721> RVCOOP	CASE	second_player_death
+LOG  : Lua          f:840> RVCOOP	PASS	second_player_death
+LOG  : Lua          f:841> RVCOOP	CASE	death_does_not_strand_survivor
+LOG  : Lua          f:960> RVCOOP	PASS	death_does_not_strand_survivor
+LOG  : Lua          f:961> RVCOOP	CASE	complete
+LOG  : Lua          f:961> RVCOOP	ALL_PASS
+LOG  : Lua          f:961> RVCOOP	PASS	complete
+LOG  : Lua          f:962> RVCOOP	SUITE_FINISHED	complete
+
