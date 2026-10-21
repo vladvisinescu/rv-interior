@@ -37,6 +37,12 @@ preserved the markers and original item types/counts. See
 docs/container-checks-20261021.md for exact compartments, fixture corrections
 and the separate appliance/controller/MP limits. No gameplay change was needed.
 
+Autotsar School, Prison and Army buses from the subscribed B42 pack also passed
+native Mac single-player armour and roof-storage persistence, full application
+restart, tuning removal/reinstallation and interior round trips. No payload
+change was necessary. See docs/autotsar-buses-20261021.md for exact pack versions,
+fixture controls, evidence, cleanup and separate crafting/controller/MP limits.
+
 Use a disposable world in PZ Testing, with only the required vehicle pack and
 this repair fork enabled. Keep the original RV Interior disabled. The optional
 vanilla addon is not active yet.

@@ -1,0 +1,111 @@
+Autotsar Bus B42 / Tsarslib B42 — Mac 42.21.0, 2026-10-21
+Gameplay payload b4006d8; repository d03fba3. Temporary native diagnostic only.
+
+autotsar-native-run1-console.txt SHA256 b52687bd9cddc22a5846862884158220b3e14bdb19439f19ccb9db235d4a8c02
+autotsar-native-run2-console.txt SHA256 cbe4c1b7c0d988368c65237d6c15e80f8e23968674e994740d4944b948475587
+autotsar-native-run3-console.txt SHA256 d834962474e5597a5cfdaf097d2b4a98858c860116014ff6790ed239c047c8ee
+autotsar-native-run4-console.txt SHA256 b5fbf75e744396b4de2430fd39b4090016d475e5ad29aa3217ed6c051d348cb5
+
+Selected evidence (setup, warm controls, initial trips, full-process reload):
+
+autotsar-native-run1-console.txt
+LOG  : Lua          f:290> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2Bullbar	Kengur_3
+LOG  : Lua          f:310> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2ProtectionDoorFrontRight	Door
+LOG  : Lua          f:330> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2ProtectionDoorsRear	Door_rear
+LOG  : Lua          f:350> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2ProtectionRearLeftWheel	Default
+LOG  : Lua          f:370> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2ProtectionRearRightWheel	Default
+LOG  : Lua          f:390> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2ProtectionWindshield	Protection_windows_front
+LOG  : Lua          f:410> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2ProtectionWindowsLeft	Protection_windows_left_full
+LOG  : Lua          f:430> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2ProtectionWindowsRight	Protection_windows_right
+LOG  : Lua          f:450> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2InteractiveTrunkRoofRack	Fench
+LOG  : Lua          f:470> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2RoofRackToolbox	Box
+LOG  : Lua          f:1334> RVATA	ROOF_TRANSFER_PASS	Base.ATASchoolBus	ATA2InteractiveTrunkRoofRack	200
+LOG  : Lua          f:1455> RVATA	ROOF_TRANSFER_PASS	Base.ATASchoolBus	ATA2RoofRackToolbox	40
+LOG  : Lua          f:3617> RVATA	NATIVE_RELOAD_BASELINE	Base.ATASchoolBus
+LOG  : Lua          f:3707> RVATA	RADIAL	Base.ATASchoolBus	11	true
+LOG  : Lua          f:3857> RVATA	INTERIOR_PASS	initial	Base.ATASchoolBus	8	6.5	1
+LOG  : Lua          f:3977> RVATA	CARGO_PASS	ROUNDTRIP_PASS	Base.ATASchoolBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:3977> RVATA	CARGO_PASS	ROUNDTRIP_PASS	Base.ATASchoolBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:3977> RVATA	ROUNDTRIP_PASS	Base.ATASchoolBus	8	10	0.6499999761581421
+LOG  : Lua          f:4267> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2Bullbar	Kengur_3
+LOG  : Lua          f:4287> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2ProtectionDoorFrontRight	Door
+LOG  : Lua          f:4307> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2ProtectionDoorsRear	Door_rear
+LOG  : Lua          f:4327> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2ProtectionRearLeftWheel	Default
+LOG  : Lua          f:4347> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2ProtectionRearRightWheel	Default
+LOG  : Lua          f:4367> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2ProtectionWindshield	Protection_windows_front
+LOG  : Lua          f:4387> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2ProtectionWindowsLeft	Protection_windows_left_light
+LOG  : Lua          f:4407> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2InteractiveTrunkRoofRack	Fench
+LOG  : Lua          f:4427> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2RoofRackToolbox	Box
+LOG  : Lua          f:5171> RVATA	ROOF_TRANSFER_PASS	Base.ATAPrisonBus	ATA2InteractiveTrunkRoofRack	200
+LOG  : Lua          f:5292> RVATA	ROOF_TRANSFER_PASS	Base.ATAPrisonBus	ATA2RoofRackToolbox	40
+
+autotsar-native-run3-console.txt
+LOG  : Lua          f:180> RVATA	NATIVE_CONE_SERIALIZATION	Base.ATAPrisonBus
+LOG  : Lua          f:541> RVATA	NATIVE_RELOAD_BASELINE	Base.ATAPrisonBus
+LOG  : Lua          f:631> RVATA	RADIAL	Base.ATAPrisonBus	12	true
+LOG  : Lua          f:781> RVATA	INTERIOR_PASS	initial	Base.ATAPrisonBus	17	6.5	1
+LOG  : Lua          f:901> RVATA	CARGO_PASS	ROUNDTRIP_PASS	Base.ATAPrisonBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:901> RVATA	CARGO_PASS	ROUNDTRIP_PASS	Base.ATAPrisonBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:901> RVATA	ROUNDTRIP_PASS	Base.ATAPrisonBus	17	9	0.6499999761581421
+LOG  : Lua          f:1191> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2Bullbar	Kengur_3
+LOG  : Lua          f:1211> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2ProtectionDoorFrontRight	Door
+LOG  : Lua          f:1231> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2ProtectionDoorsRear	Door_rear
+LOG  : Lua          f:1251> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2ProtectionRearLeftWheel	Default
+LOG  : Lua          f:1271> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2ProtectionRearRightWheel	Default
+LOG  : Lua          f:1291> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2ProtectionWindshield	Protection_windows_front
+LOG  : Lua          f:1311> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2ProtectionWindowsLeft	Protection_windows_left_full
+LOG  : Lua          f:1331> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2ProtectionWindowsRight	Protection_windows_right
+LOG  : Lua          f:1351> RVATA	UNINSTALL_PASS	Base.ATAArmyBus	ATA2InteractiveTrunkRoofRack
+LOG  : Lua          f:1371> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2InteractiveTrunkRoofRack	Fench
+LOG  : Lua          f:1391> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2RoofRackToolbox	Box
+LOG  : Lua          f:2759> RVATA	ROOF_TRANSFER_PASS	Base.ATAArmyBus	ATA2InteractiveTrunkRoofRack	200
+LOG  : Lua          f:2880> RVATA	ROOF_TRANSFER_PASS	Base.ATAArmyBus	ATA2RoofRackToolbox	40
+LOG  : Lua          f:3242> RVATA	NATIVE_RELOAD_BASELINE	Base.ATAArmyBus
+LOG  : Lua          f:3332> RVATA	RADIAL	Base.ATAArmyBus	12	true
+LOG  : Lua          f:3482> RVATA	INTERIOR_PASS	initial	Base.ATAArmyBus	9	6.5	1
+LOG  : Lua          f:3602> RVATA	CARGO_PASS	ROUNDTRIP_PASS	Base.ATAArmyBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:3602> RVATA	CARGO_PASS	ROUNDTRIP_PASS	Base.ATAArmyBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:3602> RVATA	ROUNDTRIP_PASS	Base.ATAArmyBus	9	10	0.6499999761581421
+LOG  : Lua          f:3602> RVATA	READY_FOR_SAVE_RELOAD	3
+
+autotsar-native-run4-console.txt
+LOG  : Lua          f:180> RVATA	CARGO_PASS	DISK_RELOAD_PASS	Base.ATASchoolBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:180> RVATA	CARGO_PASS	DISK_RELOAD_PASS	Base.ATASchoolBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:180> RVATA	DISK_RELOAD_PASS	Base.ATASchoolBus	8	10	0.6499999761581421
+LOG  : Lua          f:200> RVATA	UNINSTALL_PASS	Base.ATASchoolBus	ATA2Bullbar
+LOG  : Lua          f:220> RVATA	INSTALL_PASS	Base.ATASchoolBus	ATA2Bullbar	Kengur_3
+LOG  : Lua          f:310> RVATA	CARGO_PASS	UNINSTALL_REINSTALL_PASS	Base.ATASchoolBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:310> RVATA	CARGO_PASS	UNINSTALL_REINSTALL_PASS	Base.ATASchoolBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:310> RVATA	UNINSTALL_REINSTALL_PASS	Base.ATASchoolBus	8	10	0.6499999761581421
+LOG  : Lua          f:310> RVATA	RADIAL	Base.ATASchoolBus	11	true
+LOG  : Lua          f:460> RVATA	INTERIOR_PASS	reload	Base.ATASchoolBus	8	6.5	1
+LOG  : Lua          f:580> RVATA	CARGO_PASS	RELOADED_ROUNDTRIP_PASS	Base.ATASchoolBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:580> RVATA	CARGO_PASS	RELOADED_ROUNDTRIP_PASS	Base.ATASchoolBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:580> RVATA	RELOADED_ROUNDTRIP_PASS	Base.ATASchoolBus	8	10	0.6499999761581421
+LOG  : Lua          f:760> RVATA	CARGO_PASS	DISK_RELOAD_PASS	Base.ATAPrisonBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:760> RVATA	CARGO_PASS	DISK_RELOAD_PASS	Base.ATAPrisonBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:760> RVATA	DISK_RELOAD_PASS	Base.ATAPrisonBus	17	9	0.6499999761581421
+LOG  : Lua          f:780> RVATA	UNINSTALL_PASS	Base.ATAPrisonBus	ATA2Bullbar
+LOG  : Lua          f:800> RVATA	INSTALL_PASS	Base.ATAPrisonBus	ATA2Bullbar	Kengur_3
+LOG  : Lua          f:890> RVATA	CARGO_PASS	UNINSTALL_REINSTALL_PASS	Base.ATAPrisonBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:890> RVATA	CARGO_PASS	UNINSTALL_REINSTALL_PASS	Base.ATAPrisonBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:890> RVATA	UNINSTALL_REINSTALL_PASS	Base.ATAPrisonBus	17	9	0.6499999761581421
+LOG  : Lua          f:890> RVATA	RADIAL	Base.ATAPrisonBus	12	true
+LOG  : Lua          f:1040> RVATA	INTERIOR_PASS	reload	Base.ATAPrisonBus	17	6.5	1
+LOG  : Lua          f:1160> RVATA	CARGO_PASS	RELOADED_ROUNDTRIP_PASS	Base.ATAPrisonBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:1160> RVATA	CARGO_PASS	RELOADED_ROUNDTRIP_PASS	Base.ATAPrisonBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:1160> RVATA	RELOADED_ROUNDTRIP_PASS	Base.ATAPrisonBus	17	9	0.6499999761581421
+LOG  : Lua          f:1340> RVATA	CARGO_PASS	DISK_RELOAD_PASS	Base.ATAArmyBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:1340> RVATA	CARGO_PASS	DISK_RELOAD_PASS	Base.ATAArmyBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:1340> RVATA	DISK_RELOAD_PASS	Base.ATAArmyBus	9	10	0.6499999761581421
+LOG  : Lua          f:1360> RVATA	UNINSTALL_PASS	Base.ATAArmyBus	ATA2Bullbar
+LOG  : Lua          f:1380> RVATA	INSTALL_PASS	Base.ATAArmyBus	ATA2Bullbar	Kengur_3
+LOG  : Lua          f:1470> RVATA	CARGO_PASS	UNINSTALL_REINSTALL_PASS	Base.ATAArmyBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:1470> RVATA	CARGO_PASS	UNINSTALL_REINSTALL_PASS	Base.ATAArmyBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:1470> RVATA	UNINSTALL_REINSTALL_PASS	Base.ATAArmyBus	9	10	0.6499999761581421
+LOG  : Lua          f:1470> RVATA	RADIAL	Base.ATAArmyBus	12	true
+LOG  : Lua          f:1620> RVATA	INTERIOR_PASS	reload	Base.ATAArmyBus	9	6.5	1
+LOG  : Lua          f:1740> RVATA	CARGO_PASS	RELOADED_ROUNDTRIP_PASS	Base.ATAArmyBus	ATA2InteractiveTrunkRoofRack	200	Base.Hammer
+LOG  : Lua          f:1740> RVATA	CARGO_PASS	RELOADED_ROUNDTRIP_PASS	Base.ATAArmyBus	ATA2RoofRackToolbox	40	Base.Hammer
+LOG  : Lua          f:1740> RVATA	RELOADED_ROUNDTRIP_PASS	Base.ATAArmyBus	9	10	0.6499999761581421
+LOG  : Lua          f:1740> RVATA	ALL_PASS	3

@@ -213,3 +213,18 @@ No further gameplay payload changes were required. The temporary runner was
 removed and test preferences restored. The clean Mac preview matches source;
 Deck synchronization timed out and remains pending. See ki5-expansion-20261021.md
 for fixture controls, evidence and explicit native/controller/MP limits.
+
+
+## Native Autotsar Bus B42 checks — 2026-10-21
+
+The newly subscribed Autotsar Bus B42 1.4 and Tsar's Common Library B42 3.32
+retain the existing School/Prison/Army script IDs; no payload patch was needed.
+All three passed native Mac armour installation, roof-rack/toolbox transfers,
+pre-entry unload controls, radial entry, furnished room/power/light checks,
+correct bus/seat return, full-process save/reload, upgrade removal/reinstallation
+and a second round trip. Parts/models/cargo and 65-percent batteries remained
+stable. Mechanics-cheat setup does not certify normal crafting requirements or
+costs. See autotsar-buses-20261021.md and its selected native evidence for fixture
+corrections and precise limits. The temporary runner is removed, test settings
+restored and clean Mac snapshot verified. Deck and native MP coverage remain
+pending.
