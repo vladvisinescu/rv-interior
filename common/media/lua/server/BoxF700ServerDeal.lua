@@ -16,3 +16,7 @@ for i=1,#sharedVehicles do
     RVInterior.shareInterior(sharedVehicles[i], vehicleName)
     RVInterior.canEnterFromBack(sharedVehicles[i], true)
 end
+
+-- KI5 B42 identities share the existing room pool; native vehicle parts stay unchanged.
+RVInterior.shareInterior("Base.87fordF700box", vehicleName)
+RVInterior.canEnterFromBack("Base.87fordF700box", true)

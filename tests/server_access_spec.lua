@@ -268,3 +268,28 @@ assert(gen.fuel == 6.5 and gen.active, 'recreation lost the saved energy baselin
 send('RVInterior', 'clientFinishExitInterior', {vehicleId = 123})
 assert(bat.charge == 0.65, 'generator recreation emptied the vehicle battery')
 print('fresh generator creation and energy-preserving recreation regressions passed')
+
+-- Campers! has a real, visible battery: power must come from it while hitched,
+-- retaining the original tow-battery fallback only for hidden/absent batteries.
+bus, bat, gen, records, send, tick = poweredRoom()
+local towBattery = {charge = 0.9}
+function towBattery:getCurrentUsesFloat() return self.charge end
+function towBattery:setUsedDelta(value) self.charge = value end
+local towPart = {getInventoryItem = function() return towBattery end}
+function bus:getVehicleTowedBy() return {getPartById = function() return towPart end} end
+send('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+send('RVInterior', 'clientFinishEnterInterior', nil); tick()
+assert(gen.fuel == 6.5 and bat.charge == 0.65 and towBattery.charge == 0.9)
+gen.fuel = 6
+send('RVInterior', 'clientStartExitInterior', nil)
+send('RVInterior', 'clientFinishExitInterior', {vehicleId = 123})
+assert(math.abs(bat.charge - 0.6) < 1e-9 and towBattery.charge == 0.9,
+       'hitched camper drained the tow vehicle instead of its own battery')
+
+bus, bat, gen, records, send, tick = poweredRoom()
+function bus:getPartById() return {getCategory = function() return 'nodisplay' end} end
+function bus:getVehicleTowedBy() return {getPartById = function() return towPart end} end
+send('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+send('RVInterior', 'clientFinishEnterInterior', nil); tick()
+assert(gen.fuel == 9 and towBattery.charge == 0.9, 'hidden trailer battery lost its original tow-power fallback')
+print('camper own-battery priority and existing tow-battery fallback regressions passed')

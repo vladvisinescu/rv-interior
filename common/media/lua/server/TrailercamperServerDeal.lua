@@ -23,3 +23,7 @@ end
 
 Events.OnGameStart.Add(migrateTrailerCampersCamp)
 Events.OnServerStarted.Add(migrateTrailerCampersCamp)
+
+-- KI5 B42 identities share the existing room pool; native vehicle parts stay unchanged.
+RVInterior.shareInterior("Base.Trailer87Scamp13", vehicleName)
+RVInterior.shareInterior("Base.Trailer87Scamp16", vehicleName)

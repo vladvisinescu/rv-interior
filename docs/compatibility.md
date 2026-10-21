@@ -193,3 +193,14 @@ normal walk/toggle action. Larger muted hints use the game's controller glyph
 style. Host request, eligibility, room-change and controller-layout checks pass;
 native controller and switch reachability checks for this iteration remain
 pending user gameplay verification.
+
+## User Deck confirmation and further KI5 registrations — 2026-10-21
+
+The user reports successful standard Step-Van gameplay, corrected cargo-box
+rendering, Y entry/exit and X room lights. This is user-confirmed Deck coverage of
+that vehicle, not a test of the other profiles.
+
+Added exact registrations for two GMC vans, three enclosed F700 trucks and six
+Campers! trailers. Host checks preserve canonical ownership/access contracts and
+camper/tow battery priority. See ki5-expansion-20261021.md for room choices,
+entry instructions and the separate native/deployment status.
