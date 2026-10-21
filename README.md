@@ -66,3 +66,8 @@ map is absent. The offline setup tool changes only the saved map chain after a
 verified full backup. Fresh generator creation, energy-preserving recreation,
 entry, save/reload inside and return passed in the isolated Mac game; see
 docs/existing-save-20261021.md. Deck and multiplayer results remain separate.
+
+Both GMC vans, three enclosed F700 trucks and six Campers! trailers now have
+exact optional registrations and passed isolated Mac round trips. See
+docs/ki5-expansion-20261021.md for entry rules and coverage. The follow-up review
+and proposed local co-op/multiplayer checks are in docs/review-20261021.md.

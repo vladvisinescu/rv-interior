@@ -1,7 +1,11 @@
 # Review requested on 2026-10-21
 
-Run this review after the current KI5 native checks, removal of temporary
-diagnostics, preview synchronization and restoration of test preferences.
+The first review pass is complete; see `review-20261021.md` for four open
+findings and the local multiplayer feasibility proposal. It followed the KI5
+native checks, diagnostic removal, clean Mac synchronization and preference
+restoration. Deck synchronization remains pending reachability.
+
+Review checklist:
 
 1. Compare the repair against the immutable upstream baseline. Check changes to
    map selection, transitions, recovery, native power and vehicle registrations.

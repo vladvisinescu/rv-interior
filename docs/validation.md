@@ -4,7 +4,7 @@
 
 `./scripts/validate.sh` verifies immutable upstream and converted-map hashes,
 parses 38 working Lua files and 14 JSON translation dictionaries, checks deployment
-script syntax, and runs four Lua specs plus one Python save-setup spec. These
+script syntax, and runs five Lua specs plus one Python save-setup spec. These
 checks do not load maps, validate the
 Java bridge, reproduce Kahlua, or verify multiplayer.
 
@@ -22,6 +22,12 @@ existing-save repair passed map-chain preparation/reload, fresh room streaming,
 generator creation and energy-preserving recreation, save/reload inside and
 correct-van return with preserved battery charge. See
 docs/existing-save-20261021.md and its selected native log for exact scope.
+
+Both GMC vans, all three enclosed F700 trucks and all six Campers! trailers
+also passed native Mac room/power/light/cargo/ownership and vehicle/seat return.
+See docs/ki5-expansion-20261021.md for the exact native fixture controls and limits.
+The follow-up review findings and local multiplayer proposal are recorded in
+docs/review-20261021.md; the findings remain open.
 
 Use a disposable world in PZ Testing, with only the required vehicle pack and
 this repair fork enabled. Keep the original RV Interior disabled. The optional
