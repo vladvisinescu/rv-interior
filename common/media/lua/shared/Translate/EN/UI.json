@@ -1,5 +1,4 @@
 {
-  "UI_rvInteriorReturnFailed": "The vehicle area did not finish loading. Return stopped; check the area before moving.",
   "UI_enterrvinterior": "Enter",
   "UI_cantEnter": "I can't enter.",
   "UI_zombiesChasing": "There are zombies after me!",
@@ -23,5 +22,7 @@
   "UI_rvdebug_reset_confirm": "This will remove the existing interior assignment from this vehicle, so the next time someone enters its interior they will go to a random available interior instead.\n\nIt will also make the interior (in its current state) available to be discovered by players entering this vehicle type in future.\n\nProceed?",
   "UI_rvdebug_isreset": "Vehicle interior made available for discovery, and vehicle reset to have no interior assignment.",
   "UI_rvInteriorMapNotSelected": "This save is missing the RV interior map. Exit the game and prepare this save before entering.",
-  "UI_rvInteriorEntryFailed": "The interior did not load safely. Returning to the vehicle."
+  "UI_rvInteriorEntryFailed": "The interior did not load safely. Returning to the vehicle.",
+  "UI_rvInteriorNoSeatOutside": "No seat was free. Returned safely beside the vehicle.",
+  "UI_rvInteriorReturnRecovered": "No safe return was available. Back inside; stop the vehicle, clear an exit or free a seat, then try again."
 }

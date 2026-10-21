@@ -1,4 +1,5 @@
 local function fixture()
+    getTimestampMs = function() return 1000 end
     getWorld = function() return {getMap = function() return 'vehicle_interior;Muldraugh, KY' end} end
     local commandHandler
     Events = {
@@ -29,6 +30,10 @@ local function fixture()
     RVInterior.isPlayerTrespassingInInterior = function(_, player) return player.trespassing end
     local script = {getFullName = function() return 'Base.TestRV' end}
     local vehicle = {data = {}, speed = 0, id = 123}
+    function vehicle:getId() return self.id end
+    function vehicle:getSquare() return {} end
+    function vehicle:getDriver() return self.driver end
+    function vehicle:getVehicleTowing() return self.towing end
     function vehicle:getScript() return script end
     function vehicle:getModData() return self.data end
     function vehicle:isTrunkLocked() return self.locked end
@@ -42,13 +47,24 @@ local function fixture()
     function vehicle:getZ() return 0 end
     getVehicleById = function(id) if id == vehicle.id then return vehicle end end
     local player = {vehicle = vehicle}
+    function player:getX() return self.x or 10 end
+    function player:getY() return self.y or 20 end
+    function player:getZ() return 0 end
     function player:getVehicle() return self.vehicle end
     function player:isAccessLevel(level) return self.admin and level == 'admin' end
     function player:getOnlineID() return 42 end
     function player:getFullName() return 'Test Player' end
     dofile('common/media/lua/server/rvInteriorServer.lua')
-    local function request(module, command, args)
-        commandHandler(module, command, player, args)
+    local function request(module, command, args, actor)
+        -- Baseline scenarios speak the current wire protocol. Rejection cases below
+        -- call the public event directly to exercise missing/forged values.
+        if command == 'clientStartEnterInterior' and args and args.requestToken == nil then args.requestToken = 1 end
+        if command == 'clientFinishExitInterior' and args and args.returnToken == nil then
+            for i = #responses, 1, -1 do
+                if responses[i].command == 'serverLeaveInterior' then args.returnToken = responses[i].args.returnToken; break end
+            end
+        end
+        commandHandler(module, command, actor or player, args)
     end
     return player, vehicle, data, responses, request,
         function(value) dedicated = value end
@@ -293,3 +309,147 @@ send('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
 send('RVInterior', 'clientFinishEnterInterior', nil); tick()
 assert(gen.fuel == 9 and towBattery.charge == 0.9, 'hidden trailer battery lost its original tow-power fallback')
 print('camper own-battery priority and existing tow-battery fallback regressions passed')
+
+-- Follow-up acknowledgements require an authorized return, matching durable room,
+-- finite session ID, and actual proximity/occupancy. Rejections preserve pending energy.
+player, vehicle, data, responses, request = fixture()
+local energy = {charge = 0.8}
+function energy:getCurrentUsesFloat() return self.charge end
+function energy:setUsedDelta(value) self.charge = value end
+function vehicle:getPartById() return {getCategory = function() return 'Battery' end,
+    getInventoryItem = function() return energy end} end
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+local room = data.rvInteriorMod.interiors['Base.TestRV'].interiorData[1]
+room.fuelUsage = 1
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = 1})
+assert(energy.charge == 0.8 and room.fuelUsage == 1, 'unsolicited finish applied room usage')
+RVInterior.calculatePlayerInteriorInstance = function() return {vehicleName = 'Base.TestRV', interiorInstance = 1} end
+getSquare = function() return nil end
+request('RVInterior', 'clientStartExitInterior', nil)
+local capability = responses[#responses].args.returnToken
+for _, id in ipairs({999, 123.5, math.huge, -math.huge, 0/0, '123'}) do
+    request('RVInterior', 'clientFinishExitInterior', {vehicleId = id, returnToken = capability})
+end
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = capability + 1})
+vehicle.data.rvInterior = nil
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = capability})
+vehicle.data.rvInterior = {interiorInstance = 2}
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = capability})
+vehicle.data.rvInterior.interiorInstance = 1
+player.vehicle = nil; player.x = 1000
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = capability})
+player.x = 10; player.vehicle = {}
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = capability})
+assert(energy.charge == 0.8 and room.fuelUsage == 1, 'forged/mismatched return mutated power')
+player.vehicle = nil
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = capability})
+assert(math.abs(energy.charge - 0.7) < 1e-9 and room.fuelUsage == 0)
+room.fuelUsage = 1
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = capability})
+assert(math.abs(energy.charge - 0.7) < 1e-9 and room.fuelUsage == 1, 'duplicate return retained its capability')
+request('RVInterior', 'clientStartExitInterior', nil)
+getTimestampMs = function() return 122000 end
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123})
+assert(room.fuelUsage == 1, 'expired return remained authorized')
+
+-- Position messages use the requesting driver (including a tow source), with only
+-- a short verified lease for the same empty rolling vehicle after the driver leaves.
+player, vehicle, data, responses, request = fixture()
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+room = data.rvInteriorMod.interiors['Base.TestRV'].interiorData[1]
+room.vehicleX = -1
+request('RVInterior', 'updateVehiclePosition', {vehicleId = 123})
+assert(room.vehicleX == -1, 'non-driver changed the position record')
+vehicle.driver = player
+request('RVInterior', 'updateVehiclePosition', {vehicleId = 123})
+assert(room.vehicleX == 10)
+room.vehicleX = -1; player.vehicle = nil; vehicle.driver = nil
+request('RVInterior', 'updateVehiclePosition', {vehicleId = 123})
+assert(room.vehicleX == 10, 'verified empty rolling vehicle lost its final update')
+room.vehicleX = -1; vehicle.driver = {}
+request('RVInterior', 'updateVehiclePosition', {vehicleId = 123})
+assert(room.vehicleX == -1, 'former driver controlled a different driver\'s vehicle')
+vehicle.driver = nil; getTimestampMs = function() return 32000 end
+request('RVInterior', 'updateVehiclePosition', {vehicleId = 123})
+assert(room.vehicleX == -1, 'rolling lease never expired')
+local tow = {isDriver = function(_, p) return p == player end,
+    getVehicleTowing = function() return vehicle end}
+player.vehicle = tow
+request('RVInterior', 'updateVehiclePosition', {vehicleId = 123})
+assert(room.vehicleX == 10, 'towing driver could not update the assigned trailer')
+
+-- A separate vanilla event listener grants no permission to this mod's power work.
+player, vehicle, data, responses, request = fixture()
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+player.vehicle = nil
+local areaAllowed, locked, probes = true, false, 0
+local mechanicPart = {getArea = function() return 'Engine' end,
+    getDoor = function() return {isLocked = function() return locked end} end}
+function vehicle:getPartById() return mechanicPart end
+function vehicle:isInArea() return areaAllowed end
+getSquare = function() probes = probes + 1 end
+for _, cmd in ipairs({'setDoorOpen', 'uninstallPart', 'installPart'}) do
+    local args = {vehicle = 999, part = cmd == 'setDoorOpen' and 'EngineDoor' or 'Battery', open = true}
+    request('vehicle', cmd, args)
+    args.vehicle = 123; player.x = 1000; request('vehicle', cmd, args)
+    player.x = 10; areaAllowed = false; request('vehicle', cmd, args)
+    areaAllowed = true; locked = true; request('vehicle', cmd, args)
+    assert(probes == 0, 'untrusted battery/door hook reached power work')
+    locked = false; request('vehicle', cmd, args)
+    assert(probes > 0, 'legitimate mechanic hook was blocked')
+    probes = 0
+end
+for _, instance in ipairs({0, math.huge, '1', 0/0}) do
+    vehicle.data.rvInterior = {interiorInstance = instance}
+    request('vehicle', 'installPart', {vehicle = 123, part = 'Battery'})
+end
+vehicle.data.rvInterior = nil
+request('vehicle', 'installPart', {vehicle = 123, part = 'Battery'})
+assert(probes == 0, 'invalid/unassigned room reached generator work')
+request('vehicle', 'detachTrailer', {vehicle = 999})
+request('vehicle', 'detachTrailer', {vehicle = math.huge})
+request('vehicle', 'attachTrailer', {vehicleA = 123, vehicleB = 999})
+assert(probes == 0, 'missing trailer reached power work')
+print('return capability, driver/towing lease and independent vehicle-hook authority regressions passed')
+
+-- Two characters may return from one shared room concurrently. A capability from
+-- another local player is never sufficient, even when the vehicle/room is identical.
+player, vehicle, data, responses, request = fixture()
+local second = setmetatable({vehicle = vehicle}, {__index = player})
+function second:getOnlineID() return 43 end
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+getSquare = function() return nil end
+RVInterior.calculatePlayerInteriorInstance = function() return {vehicleName = 'Base.TestRV', interiorInstance = 1} end
+request('RVInterior', 'clientStartExitInterior', nil)
+local firstToken = responses[#responses].args.returnToken
+request('RVInterior', 'clientStartExitInterior', nil, second)
+local secondToken = responses[#responses].args.returnToken
+assert(firstToken ~= secondToken)
+local observed = 0
+function vehicle:getPartById() observed = observed + 1 end
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = secondToken})
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = firstToken}, second)
+assert(observed == 0, "another character's capability reached battery work")
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = firstToken})
+assert(observed > 0)
+observed = 0
+request('RVInterior', 'clientFinishExitInterior', {vehicleId = 123, returnToken = secondToken}, second)
+assert(observed > 0, "first character consumed the second character's return")
+print('concurrent local-player return ownership regressions passed')
+
+-- Repeated finish-entry requests must not accumulate generator-loading jobs.
+player, vehicle, data, responses, request = fixture()
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+RVInterior.calculatePlayerInteriorInstance = function() return {vehicleName = 'Base.TestRV', interiorInstance = 1} end
+local active = {}
+Events.OnTick = {Add = function(fn) active[fn] = true end, Remove = function(fn) active[fn] = nil end}
+getSquare = function() return nil end
+request('RVInterior', 'clientFinishEnterInterior', nil)
+request('RVInterior', 'clientFinishEnterInterior', nil)
+local count = 0
+for _ in pairs(active) do count = count + 1 end
+assert(count == 1, 'duplicate finish-entry accumulated generator jobs')
+local only = next(active)
+for _ = 1,20 do only() end
+assert(not next(active))
+print('per-player generator job replacement regressions passed')

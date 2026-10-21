@@ -48,4 +48,20 @@ hourly()
 tick(10)
 assert(snapshots == 2 and visited == 3 and next(callbacks) == nil,
        'empty loaded set retained background work')
+local failures = 0
+loaded = {
+    {getScript = function() failures = failures + 1; error('native failure') end},
+    {getScript = function() return {getFullName = function() return 'Base.Unsupported' end} end,
+     getVehicleTowing = function() visited = visited + 1 end},
+}
+hourly()
+hourly()
+assert(snapshots == 3, 'overlapping hour events created another snapshot/pass')
+tick(100)
+assert(failures == 1 and visited == 4 and next(callbacks) == nil,
+       'failed vehicle blocked healthy work or leaked/repeated its callback')
+hourly()
+tick(100)
+assert(failures == 2 and visited == 5 and next(callbacks) == nil,
+       'completed failed pass prevented the next hour from running')
 print('Build 42 loaded-vehicle Set and hourly cleanup regressions passed')

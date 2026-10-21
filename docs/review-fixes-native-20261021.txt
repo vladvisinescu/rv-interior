@@ -1,0 +1,40 @@
+Isolated Mac B42.21.0 — RVInteriorRepair_ReviewFix_20261021_Run6
+Full ignored console SHA-256: 4fddc1fc437208bfdb2603c6855b4f192b417f3170ecbc59984d447ce2b76987
+Five seated normal profiles, no-seat Scamp exterior return, blocked Scamp recovery, plus rear-entry Step-Van extension.
+The marker-column name FakeSeat is a cargo container, not the returned passenger slot.
+
+LOG  : Lua          f:0> RVKI5 SCRIPT	Base.85chevyStepVan	2
+LOG  : Lua          f:0> RVKI5 SCRIPT	Base.83gmcG1500lwb	4
+LOG  : Lua          f:0> RVKI5 SCRIPT	Base.87fordF700box	2
+LOG  : Lua          f:0> RVKI5 SCRIPT	Base.Trailer87Scamp13	5
+LOG  : Lua          f:0> RVKI5 SCRIPT	Base.Trailer54FlyingCloud22	7
+LOG  : Lua          f:0> RVKI5 SCRIPT	Base.Trailer87Scamp13	5
+LOG  : Lua          f:0> RVKI5 SCRIPT	Base.Trailer87Scamp13	5
+LOG  : Lua          f:60> RVREVIEW PAD	10824	10009
+LOG  : Lua          f:703> RVKI5 INTERIOR PASS	Base.85chevyStepVan	Base.chevystepvan	25	6.5	1
+LOG  : Lua          f:883> RVKI5 ROUNDTRIP PASS	Base.85chevyStepVan	0.6499999761581421	0	SeatFrontLeft
+LOG  : Lua          f:943> RVREVIEW PAD	10836	10009
+LOG  : Lua          f:1586> RVKI5 INTERIOR PASS	Base.83gmcG1500lwb	Base.93G10van	11	6.5	1
+LOG  : Lua          f:1766> RVKI5 ROUNDTRIP PASS	Base.83gmcG1500lwb	0.6499999761581421	0	GMC83Trunk
+LOG  : Lua          f:1826> RVREVIEW PAD	10836	9997
+LOG  : Lua          f:2469> RVKI5 INTERIOR PASS	Base.87fordF700box	Base.f700box	11	6.5	1
+LOG  : Lua          f:2649> RVKI5 ROUNDTRIP PASS	Base.87fordF700box	0.6499999761581421	0	GloveBox
+LOG  : Lua          f:2709> RVREVIEW PAD	10848	10009
+LOG  : Lua          f:3347> RVKI5 INTERIOR PASS	Base.Trailer87Scamp13	Base.Trailercamperscamp	24	6.5	1
+LOG  : Lua          f:3527> RVKI5 ROUNDTRIP PASS	Base.Trailer87Scamp13	0.6499999761581421	1	FakeSeat
+LOG  : Lua          f:3587> RVREVIEW PAD	10848	9973
+LOG  : Lua          f:4225> RVKI5 INTERIOR PASS	Base.Trailer54FlyingCloud22	Base.TrailerHomeExplorer	1	6.5	1
+LOG  : Lua          f:4405> RVKI5 ROUNDTRIP PASS	Base.Trailer54FlyingCloud22	0.6499999761581421	1	FakeSeat
+LOG  : Lua          f:4465> RVREVIEW PAD	10908	9973
+LOG  : Lua          f:5107> RVKI5 INTERIOR PASS	Base.Trailer87Scamp13	Base.Trailercamperscamp	16	6.5	1
+LOG  : Lua          f:5287> RVREVIEW EXTERIOR PASS	10909	9972	10908	9973.015625
+LOG  : Lua          f:5287> RVKI5 ROUNDTRIP PASS	Base.Trailer87Scamp13	0.6499999761581421	1	FakeSeat
+LOG  : Lua          f:5347> RVREVIEW PAD	10920	9973
+LOG  : Lua          f:5988> RVKI5 INTERIOR PASS	Base.Trailer87Scamp13	Base.Trailercamperscamp	18	6.5	1
+LOG  : Lua          f:6228> RVREVIEW RECOVERY PASS	Base.Trailer87Scamp13	22621	12184	18
+LOG  : Lua          f:6228> RVKI5 ALL PASS	7
+LOG  : Lua          f:12132> RVREVIEW PAD	10936	9997
+LOG  : Lua          f:12762> RVKI5 REAR LOCK PASS	Base.85chevyStepVan	TrunkDoor
+LOG  : Lua          f:12806> RVKI5 INTERIOR PASS	Base.85chevyStepVan	Base.chevystepvan	17	6.5	1
+LOG  : Lua          f:12986> RVKI5 ROUNDTRIP PASS	Base.85chevyStepVan	0.6499999761581421	outside	SeatFrontLeft
+LOG  : Lua          f:12986> RVKI5 ALL PASS	8

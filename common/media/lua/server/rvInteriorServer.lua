@@ -53,6 +53,46 @@ local function sendServerCommandTo(player, module, command, arguments)
     end
 end
 
+local function finiteNumber(value)
+    return type(value) == "number" and value == value and value > -math.huge and value < math.huge
+end
+
+local function vehicleIdNumber(value)
+    return finiteNumber(value) and value == math.floor(value)
+end
+
+local function validInstance(value)
+    return finiteNumber(value) and value == math.floor(value) and value >= 1 and
+        value <= RVInterior.interiorSquare * RVInterior.interiorSquare
+end
+
+local function assignedRoom(vehicle)
+    if not RVInterior.vehicleHasInteriorParameters(vehicle) then return end
+    local name = RVInterior.getVehicleName(vehicle:getScript():getFullName())
+    local data = RVInterior.getVehicleModData(vehicle, RVInterior.getInteriorParameters(name))
+    if type(data) == "table" and validInstance(data.interiorInstance) then return name, data.interiorInstance end
+end
+
+local function nearby(player, vehicle)
+    if not vehicle then return false end
+    local occupied = player:getVehicle()
+    if occupied == vehicle then return true end
+    if occupied then return false end
+    local dx, dy = player:getX() - vehicle:getX(), player:getY() - vehicle:getY()
+    return math.floor(player:getZ()) == math.floor(vehicle:getZ()) and dx * dx + dy * dy <= 144
+end
+
+-- These capabilities are transient; durable ownership remains canonical pool + room.
+local pendingReturns = setmetatable({}, {__mode = "k"})
+local drivingLeases = setmetatable({}, {__mode = "k"})
+local returnSequence = 0
+local function authorizeReturn(player, name, instance)
+    returnSequence = returnSequence + 1
+    pendingReturns[player] = {vehicleName = name, interiorInstance = instance,
+        token = returnSequence, expires = getTimestampMs() + 120000}
+    return returnSequence
+end
+
 -- Generic handler for client commands
 local clientCommandHandlers = {}
 local adminClientCommandHandlers = {}
@@ -76,7 +116,7 @@ local function onClientCommand(module, command, player, arguments)
     if module == "RVInteriorAdmin" then
         -- A hidden client menu is not an authority check. Server debug must never grant a remote client admin.
         if not player:isAccessLevel("admin") and (isServer() or not isDebugEnabled()) then return end
-        if type(arguments.vehicleId) ~= "number" then return end
+        if not vehicleIdNumber(arguments.vehicleId) then return end
         local vehicle = getVehicleById(arguments.vehicleId)
         if not RVInterior.vehicleHasInteriorParameters(vehicle) then return end
         if command == "clientSetAssignedNumber" or command == "clientAdminTeleport" then
@@ -184,7 +224,8 @@ end
 --- Handle players entering vehicles
 clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
     local vehicleId = arguments.vehicleId
-    if type(vehicleId) ~= "number" then return end
+    if not vehicleIdNumber(vehicleId) or not finiteNumber(arguments.requestToken) or
+            arguments.requestToken < 1 or arguments.requestToken ~= math.floor(arguments.requestToken) then return end
     local vehicle = getVehicleById(vehicleId)
     if vehicle == nil then
         print("RVInterior ERROR: player tried to enter interior for unknown vehicleId ", vehicleId)
@@ -248,7 +289,9 @@ clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
         }
         vehicle:getModData().rvInterior = vehicleModData
     end
+    if type(vehicleModData) ~= "table" then return end
     local interiorInstance = vehicleModData.interiorInstance
+    if not validInstance(interiorInstance) then return end
     -- Increment the interior count if there's no current modData for this interior
     if not getInteriorModData(vehicleName, interiorInstance) then
         getInteriorModData(vehicleName).interiorCount = getInteriorModData(vehicleName).interiorCount + 1
@@ -260,7 +303,8 @@ clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
     interiorData.vehicleZ = vehicle:getZ()
     -- Send command to the client to teleport the player to the vehicle interior
     sendServerCommandTo(player, "RVInterior", "serverEnterInterior",
-            { interiorInstance = interiorInstance, isBoat = interiorParams.isBoat })
+            { interiorInstance = interiorInstance, isBoat = interiorParams.isBoat,
+                vehicleId = vehicleId, vehicleName = vehicleName, requestToken = arguments.requestToken })
 end
 
 --- Delete surplus generators on the nominated tile location, possibly keeping one or even creating one.
@@ -329,6 +373,8 @@ local function getInteriorGenerator(vehicleName, interiorInstance)
     return generator
 end
 
+local generatorJobs = setmetatable({}, {__mode = "k"})
+
 --- Handle the updating of an interior's generator when a player enters
 clientCommandHandlers.clientFinishEnterInterior = function(player)
     local interior = RVInterior.calculatePlayerInteriorInstance(player)
@@ -337,6 +383,7 @@ clientCommandHandlers.clientFinishEnterInterior = function(player)
                 player:getX(), ",", player:getY(), ", not inside an interior.")
         return
     end
+    if generatorJobs[player] then Events.OnTick.Remove(generatorJobs[player]) end
     -- Because the generator tile isn't always immediately available, keep trying in onTick for a while.
     local retries = 20
     local updateGeneratorClosure
@@ -346,6 +393,7 @@ clientCommandHandlers.clientFinishEnterInterior = function(player)
         local ok, generator = pcall(getInteriorGenerator, interior.vehicleName, interior.interiorInstance)
         if not ok then
             Events.OnTick.Remove(updateGeneratorClosure)
+            generatorJobs[player] = nil
             print("RVInterior ERROR: generator initialization stopped: " .. tostring(generator))
             return
         end
@@ -354,12 +402,15 @@ clientCommandHandlers.clientFinishEnterInterior = function(player)
             if retries <= 0 then
                 print("RVInterior WARNING: clientFinishEnterInterior was unable to access the interior's generator, giving up.")
                 Events.OnTick.Remove(updateGeneratorClosure)
+                generatorJobs[player] = nil
             end
             return
         end
         Events.OnTick.Remove(updateGeneratorClosure)
+        generatorJobs[player] = nil
         updateInteriorGenerator(interior.vehicleName, interior.interiorInstance, generator)
     end
+    generatorJobs[player] = updateGeneratorClosure
     Events.OnTick.Add(updateGeneratorClosure)
 end
 
@@ -394,54 +445,49 @@ clientCommandHandlers.clientStartExitInterior = function (player)
     sendServerCommandTo(player, "RVInterior", "serverLeaveInterior", {
         x = interiorData.vehicleX, y = interiorData.vehicleY, z = interiorData.vehicleZ,
         vehicleName = interior.vehicleName, interiorInstance = interior.interiorInstance,
+        returnToken = authorizeReturn(player, interior.vehicleName, interior.interiorInstance),
         isBoat = RVInterior.getInteriorParameters(interior.vehicleName).isBoat
     })
 end
 
 clientCommandHandlers.clientFinishExitInterior = function(player, arguments)
-    checkModData()
+    local expected = pendingReturns[player]
+    if not expected then return end
+    if getTimestampMs() > expected.expires then pendingReturns[player] = nil; return end
+    if arguments.returnToken ~= expected.token or not vehicleIdNumber(arguments.vehicleId) then return end
     local vehicle = getVehicleById(arguments.vehicleId)
-    if vehicle == nil then
-        print("RVInterior WARNING: player ", player:getFullName(), " tried to update battery of ",
-                arguments.vehicleName, " with unknown vehicleId: ", arguments.vehicleId)
-        return
-    end
-    local vehicleName = RVInterior.getVehicleName(vehicle:getScript():getFullName())
-    local vehicleModData = RVInterior.getVehicleModData(vehicle, RVInterior.getInteriorParameters(vehicleName))
-    local interiorInstance = vehicleModData.interiorInstance
-    updateVehicleBattery(vehicleName, interiorInstance, vehicle)
+    local name, instance = assignedRoom(vehicle)
+    if name ~= expected.vehicleName or instance ~= expected.interiorInstance or not nearby(player, vehicle) then return end
+    if not getInteriorModData(name, instance) then return end
+    pendingReturns[player] = nil
+    updateVehicleBattery(name, instance, vehicle)
 end
 
-clientCommandHandlers.updateVehiclePosition = function(_player, arguments)
+clientCommandHandlers.updateVehiclePosition = function(player, arguments)
+    if not vehicleIdNumber(arguments.vehicleId) then return end
     local vehicle = getVehicleById(arguments.vehicleId)
-    if not vehicle then
-        -- This can happen if a player enters the interior very quickly after stopping the vehicle, so just print a
-        -- warning.
-        print("RVInterior WARNING: updateVehiclePosition client command for vehicle with unknown ID " ..
-                tostring(arguments.vehicleId))
-        return
-    elseif not RVInterior.vehicleHasInteriorParameters(vehicle) then
-        print("RVInterior WARNING: updateVehiclePosition client command for vehicle with unsupported type " ..
-                vehicle:getScript():getFullName())
-        return
-    end
-    local vehicleModData = RVInterior.getVehicleModData(vehicle)
-    if not vehicleModData then
-        -- It's not an error to drive around in a vehicle which is of a type which *can* have an interior, but which
-        -- no-one has actually entered yet.
-        return
-    end
-    local interiorInstance = vehicleModData.interiorInstance
-    local vehicleName = RVInterior.getVehicleName(vehicle:getScript():getFullName())
-    local interiorData = getInteriorModData(vehicleName, interiorInstance)
-    if not interiorData then
-        error("RVInterior ERROR: updateVehiclePosition client command for unknown " ..
-                vehicleName .. " instance " .. tostring(interiorInstance))
+    local name, instance = assignedRoom(vehicle)
+    if not name then return end
+    local occupied = player:getVehicle()
+    local driver = occupied and occupied:isDriver(player) and occupied
+    local authorized = driver and (driver == vehicle or driver:getVehicleTowing() == vehicle)
+    if authorized then
+        drivingLeases[player] = {vehicle = driver, expires = getTimestampMs() + 30000}
     else
-        interiorData.vehicleX = vehicle:getX()
-        interiorData.vehicleY = vehicle:getY()
-        interiorData.vehicleZ = vehicle:getZ()
+        -- A recently verified driver may report its still-rolling, now empty vehicle.
+        local lease = drivingLeases[player]
+        local source = lease and lease.vehicle
+        authorized = source and getTimestampMs() <= lease.expires and source:getSquare() and
+            getVehicleById(source:getId()) == source and not source:getDriver() and
+            (source == vehicle or source:getVehicleTowing() == vehicle)
+        if lease and getTimestampMs() > lease.expires then drivingLeases[player] = nil end
     end
+    if not authorized then return end
+    local interiorData = getInteriorModData(name, instance)
+    if not interiorData then return end
+    interiorData.vehicleX = vehicle:getX()
+    interiorData.vehicleY = vehicle:getY()
+    interiorData.vehicleZ = vehicle:getZ()
 end
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -526,6 +572,7 @@ adminClientCommandHandlers.clientAdminTeleport = function(player, arguments)
         sendServerCommandTo(player, "RVInterior", "serverLeaveInterior", {
             x = interiorData.vehicleX, y = interiorData.vehicleY, z = interiorData.vehicleZ,
             vehicleName = vehicleName, interiorInstance = interiorInstance,
+            returnToken = authorizeReturn(player, vehicleName, interiorInstance),
             isBoat = RVInterior.getInteriorParameters(vehicleName).isBoat
         })
     end
@@ -600,23 +647,14 @@ local function synchBatteryAndGeneratorIfBothLoaded(vehicle)
             return
         end
     end
-    local vehicleModData = RVInterior.getVehicleModData(vehicle)
-    if not vehicleModData then
-        return
-    end
-    local interiorInstance = vehicleModData.interiorInstance
-    local vehicleName = RVInterior.getVehicleName(vehicle:getScript():getFullName())
-    local generator = getInteriorGenerator(vehicleName, interiorInstance)
-    if not generator then
-        return
-    end
-    -- Ok, both the vehicle and the generator are in memory, so synch them.
+    local vehicleName, interiorInstance = assignedRoom(vehicle)
+    if not vehicleName then return end
     local interiorData = getInteriorModData(vehicleName, interiorInstance)
-    if not interiorData then
-        -- The vehicle has an interiorInstance assigned but there's no corresponding interior modData?  Perhaps an
-        -- admin assigned the vehicle using the debug menu and no-one has entered yet?
-        return
-    end
+    -- An admin can assign a number before a room record exists; entry initializes it.
+    if not interiorData then return end
+    local generator = getInteriorGenerator(vehicleName, interiorInstance)
+    if not generator then return end
+    -- Both the assigned vehicle and its recorded room's generator are in memory.
     synchBatteryAndGenerator(interiorData, getBatteryCharge(vehicle), generator:getFuel())
     local battery = getConnectedBattery(vehicle)
     -- It's legal for a vehicle to have no battery.
@@ -629,39 +667,61 @@ local function synchBatteryAndGeneratorIfBothLoaded(vehicle)
     setInteriorModData(vehicleName, interiorInstance, interiorData)
 end
 
+-- The separate vanilla listener is not an authorization boundary for our mutations.
+local function authorizedPartVehicle(player, id, partId)
+    if not vehicleIdNumber(id) then return end
+    local vehicle = getVehicleById(id)
+    if not nearby(player, vehicle) or player:getVehicle() then return end
+    local part = vehicle:getPartById(partId)
+    if not part then return end
+    local area = part:getArea()
+    if not area or not vehicle:isInArea(area, player) then return end
+    local hood = partId == "Battery" and vehicle:getPartById("EngineDoor") or part
+    local door = hood and hood:getDoor()
+    if door and door:isLocked() then return end
+    return vehicle
+end
+
 --- Synch when the hood is opened (because if there is pending generator fuelUsage to apply to the battery, applying it
 --- when we get the uninstallPart client command is too late to update the battery's charge.)
-clientVehicleCommandHandlers.setDoorOpen = function(_player, arguments)
+clientVehicleCommandHandlers.setDoorOpen = function(player, arguments)
     -- arguments = { vehicle = vehicleId, part = partId, open = boolean }
     if arguments.part == "EngineDoor" and arguments.open then
         -- Synch when the vehicle hood has been opened
-        synchBatteryAndGeneratorIfBothLoaded(getVehicleById(arguments.vehicle))
+        synchBatteryAndGeneratorIfBothLoaded(authorizedPartVehicle(player, arguments.vehicle, arguments.part))
     end
 end
 
 --- Synch when a battery is removed
-clientVehicleCommandHandlers.uninstallPart = function(_player, arguments)
+clientVehicleCommandHandlers.uninstallPart = function(player, arguments)
     -- arguments = { vehicle = vehicleId, part = partId, perks = perksTable, mechanicSkill = playerSkillLevel,
     --               contentAmount = part:getContainerContentAmount() }
     if arguments.part == "Battery" then
-        synchBatteryAndGeneratorIfBothLoaded(getVehicleById(arguments.vehicle))
+        synchBatteryAndGeneratorIfBothLoaded(authorizedPartVehicle(player, arguments.vehicle, arguments.part))
     end
 end
 
 --- Synch when a battery is installed
-clientVehicleCommandHandlers.installPart = function(_player, arguments)
+clientVehicleCommandHandlers.installPart = function(player, arguments)
     -- arguments = { vehicle = vehicleId, part = partId, perks = perksTable, mechanicSkill = playerSkillLevel,
     --               item = itemBeingInstalled }
     if arguments.part == "Battery" then
-        synchBatteryAndGeneratorIfBothLoaded(getVehicleById(arguments.vehicle))
+        synchBatteryAndGeneratorIfBothLoaded(authorizedPartVehicle(player, arguments.vehicle, arguments.part))
     end
 end
 
 --- Synch when a trailer is attached.
-clientVehicleCommandHandlers.attachTrailer = function(_player, arguments)
+clientVehicleCommandHandlers.attachTrailer = function(player, arguments)
     -- arguments = { vehicleA = vehicleId (towing), vehicleB = vehicleId (trailer/towed), attachmentA = string,
     --  attachmentB = string }
-    synchBatteryAndGeneratorIfBothLoaded(getVehicleById(arguments.vehicleB))
+    if not vehicleIdNumber(arguments.vehicleA) or not vehicleIdNumber(arguments.vehicleB) then return end
+    local towing, trailer = getVehicleById(arguments.vehicleA), getVehicleById(arguments.vehicleB)
+    if not nearby(player, towing) or not nearby(player, trailer) then return end
+    -- Listener order may be before or after vanilla attachment. Validate either native state.
+    if trailer:getVehicleTowedBy() ~= towing and
+            (type(arguments.attachmentA) ~= "string" or type(arguments.attachmentB) ~= "string" or
+             not towing:canAttachTrailer(trailer, arguments.attachmentA, arguments.attachmentB)) then return end
+    synchBatteryAndGeneratorIfBothLoaded(trailer)
 end
 
 -- list of attachment names to iterate through in pairs.
@@ -686,9 +746,11 @@ local function getTowableVehicleNear(square, ignoreVehicle, attachmentA, attachm
 end
 
 --- Synch when a trailer is detached.
-clientVehicleCommandHandlers.detachTrailer = function(_player, arguments)
+clientVehicleCommandHandlers.detachTrailer = function(player, arguments)
     -- arguments = { vehicle = vehicleId (towing) }
+    if not vehicleIdNumber(arguments.vehicle) then return end
     local vehicle = getVehicleById(arguments.vehicle)
+    if not nearby(player, vehicle) or not vehicle:getSquare() then return end
     local trailer = vehicle:getVehicleTowing()
     -- Depending on which OnClientCommand function runs first (this one or the vanilla game one), the trailer may
     -- already be detached by the time this function runs.  If vehicle:getVehicleTowing() returns nil, use the same
@@ -705,27 +767,32 @@ clientVehicleCommandHandlers.detachTrailer = function(_player, arguments)
     end
 end
 
--- Sync every game hour
+-- Only one bounded pass may be active, even if another game-hour event arrives.
+local hourlyClosure
 local function syncOnTheHour()
+    if hourlyClosure then return end
     checkModData()
-    -- We don't want to sync a potentially large number of vehicles in a single function call, so check one vehicle at
-    -- a time in an OnTick closure, with a delay.
     local loadedVehicles = RVInterior.getLoadedVehicles()
-    local vehicleIndex = 1
-    local delay = 0
-    local hourlyClosure
+    if #loadedVehicles == 0 then return end
+    local vehicleIndex, delay = 1, 0
+    local reportedFailure = false
     hourlyClosure = function()
         if delay > 0 then
             delay = delay - 1
             return
         end
         delay = 10
+        -- Advance before native work: one bad/unloaded vehicle must not retain this callback.
+        local vehicle = loadedVehicles[vehicleIndex]
+        vehicleIndex = vehicleIndex + 1
+        local ok, err = pcall(synchBatteryAndGeneratorIfBothLoaded, vehicle)
+        if not ok and not reportedFailure then
+            reportedFailure = true
+            print("RVInterior WARNING: hourly power sync skipped a failed vehicle: " .. tostring(err))
+        end
         if vehicleIndex > #loadedVehicles then
-            -- We've checked all currently in-memory vehicles, so we're done.
             Events.OnTick.Remove(hourlyClosure)
-        else
-            synchBatteryAndGeneratorIfBothLoaded(loadedVehicles[vehicleIndex])
-            vehicleIndex = vehicleIndex + 1
+            hourlyClosure = nil
         end
     end
     Events.OnTick.Add(hourlyClosure)

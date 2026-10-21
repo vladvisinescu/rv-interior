@@ -3,6 +3,9 @@ if isServer() then return end
 
 -- The speed returned for a parked vehicle can sometimes end up non-zero, so set a threshold for "stationary"
 local stationaryThreshold = 0.2
+-- Client-only references prevent streamed ID reuse from changing an in-flight request.
+local pendingEntries = {}
+local entrySequence = 0
 
 ------------------------------------------------------------------------------------------------------------------------
 -- Entering vehicles
@@ -71,7 +74,12 @@ local function onPlayerEnterInterior(player)
         player:Say(getText("UI_cantEnter"))
         player:Say(getText("UI_vehicleMoving"))
     else
-        sendClientCommand(player, "RVInterior","clientStartEnterInterior",{ vehicleId = vehicle:getId() })
+        entrySequence = entrySequence + 1
+        pendingEntries[player] = {vehicle = vehicle, token = entrySequence,
+            vehicleName = RVInterior.getVehicleName(vehicle:getScript():getFullName()),
+            expires = getTimestampMs() + 30000}
+        sendClientCommand(player, "RVInterior", "clientStartEnterInterior",
+            {vehicleId = vehicle:getId(), requestToken = entrySequence})
     end
 end
 
@@ -269,13 +277,28 @@ serverCommandHandlers.serverEnterInterior = function(player, arguments)
         player:Say(getText("UI_rvInteriorMapNotSelected"))
         return
     end
-    if entryCleanups[player] then entryCleanups[player]() end
-    local vehicle = ISVehicleMenu.getVehicleToInteractWith(player)
-    if not RVInterior.vehicleHasInteriorParameters(vehicle) then
+    local pending = pendingEntries[player]
+    if not pending or pending.token ~= arguments.requestToken then return end
+    pendingEntries[player] = nil
+    local vehicle = pending.vehicle
+    local current = ISVehicleMenu.getVehicleToInteractWith(player)
+    local instance = arguments.interiorInstance
+    if getTimestampMs() > pending.expires or current ~= vehicle or
+            not RVInterior.vehicleHasInteriorParameters(vehicle) or
+            vehicle:getId() ~= arguments.vehicleId or pending.vehicleName ~= arguments.vehicleName or
+            type(instance) ~= "number" or instance ~= math.floor(instance) or
+            instance < 1 or instance > RVInterior.interiorSquare * RVInterior.interiorSquare then
         player:Say(getText("UI_cantEnter"))
         return
     end
-    local vehicleName = vehicle:getScript():getFullName()
+    -- ModData for a newly assigned room may still be in flight on an MP client.
+    local assigned = RVInterior.getVehicleModData(vehicle)
+    if assigned and assigned.interiorInstance ~= instance then
+        player:Say(getText("UI_cantEnter"))
+        return
+    end
+    if entryCleanups[player] then entryCleanups[player]() end
+    local vehicleName = arguments.vehicleName
     playerSeats[player:getOnlineID()] = vehicle:getSeat(player)
     if arguments.isBoat and TickControl and TickControl.main then
         -- Disable Aquatsar's onTick which makes players in water get wet etc.
@@ -334,11 +357,58 @@ local function doesVehicleMatch(vehicle, vehicleName, interiorInstance)
     return modData and interiorInstance == modData.interiorInstance
 end
 
+-- Native passenger metadata identifies KI5's non-playable placeholder slot.
+local function realPassenger(vehicle, seat)
+    local passenger = vehicle:getScript():getPassenger(seat)
+    return passenger and passenger:getId() ~= "DAMNFakeSeat"
+end
+
+local function safeExteriorPoint(x, y, z)
+    local square = getSquare(math.floor(x), math.floor(y), math.floor(z))
+    return square and square:getFloor() and square:isFree(false)
+end
+
+local function returnBesideVehicle(player, vehicle)
+    -- Boats and moving vehicles need a seat; do not place a player into water/traffic.
+    if math.abs(vehicle:getCurrentSpeedKmHour()) >= stationaryThreshold then return false end
+    for seat = 0, vehicle:getScript():getPassengerCount() - 1 do
+        if realPassenger(vehicle, seat) and not vehicle:isExitBlocked(seat) then
+            local outside = vehicle:getPassengerPosition(seat, "outside")
+            if outside then
+                local x, y
+                local areaId = outside:getArea()
+                if areaId then
+                    local area = vehicle:getScript():getAreaById(areaId)
+                    if area then
+                        local pos = vehicle:areaPositionWorld4PlayerInteract(area, Vector2.new())
+                        if pos then x, y = pos:getX(), pos:getY() end
+                    end
+                else
+                    local pos = vehicle:getPassengerPositionWorldPos(outside, Vector3f.new())
+                    x, y = pos:x(), pos:y()
+                end
+                local z = math.floor(vehicle:getZ())
+                if x and safeExteriorPoint(x, y, z) then
+                    player:teleportTo(x, y, z)
+                    player:Say(getText("UI_rvInteriorNoSeatOutside"))
+                    return true
+                end
+            end
+        end
+    end
+    return false
+end
+
 -- One return-loading callback per local player, including repeated server responses.
 local exitCleanups = {}
+local lastReturnTokens = {}
 
 --- Handle the player leaving an interior
 serverCommandHandlers.serverLeaveInterior = function(player, arguments)
+    local token = arguments.returnToken
+    if type(token) ~= "number" or token ~= token or token == math.huge or
+            token <= (lastReturnTokens[player] or 0) then return end
+    lastReturnTokens[player] = token
     if entryCleanups[player] then entryCleanups[player]() end
     if exitCleanups[player] then exitCleanups[player]() end
     player:teleportTo(arguments.x, arguments.y, arguments.z)
@@ -354,18 +424,24 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
         if arguments.isBoat and TickControl and TickControl.main then
             Events.OnTick.Add(TickControl.main)
         end
-        Events.OnPlayerUpdate.Remove(playerLeftInteriorClosure)
+        Events.OnTick.Remove(playerLeftInteriorClosure)
         exitCleanups[player] = nil
     end
+    local function recoverInside()
+        cleanupExit()
+        sendPlayerToEntryCoordinates(player, arguments.vehicleName, arguments.interiorInstance)
+        player:Say(getText("UI_rvInteriorReturnRecovered"))
+    end
     exitCleanups[player] = cleanupExit
-    playerLeftInteriorClosure = function (updatedPlayer)
-        if updatedPlayer ~= player or exitCleanups[player] ~= cleanupExit then return end
+    -- Teleports inside OnPlayerUpdate can be overwritten by native movement later
+    -- in that same update. Poll and place from OnTick, after character movement.
+    playerLeftInteriorClosure = function ()
+        if exitCleanups[player] ~= cleanupExit then return end
         -- Loading an absent square consumes the same bounded budget as searching vehicles.
         retries = retries - 1
         if retries <= 0 then
             print("[RVInteriorRepair] Return loading timed out; stopped searching for the vehicle.")
-            cleanupExit()
-            player:Say(getText("UI_rvInteriorReturnFailed"))
+            recoverInside()
             return
         end
         local square = player:getCurrentSquare()
@@ -388,63 +464,70 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
             end
         end
         if not vehicle then return end
-        local seat = playerSeats[player:getOnlineID()] or vehicle:getScript():getPassengerCount() - 1
-        while seat >= 0 and (not vehicle:isSeatInstalled(seat) or vehicle:isSeatOccupied(seat)) do
-            if seat == playerSeats[player:getOnlineID()] then
-                seat = vehicle:getScript():getPassengerCount() - 1
-                playerSeats[player:getOnlineID()] = nil
-            else
-                seat = seat - 1
-            end
-        end
-        if seat >= 0 then
-            -- We need to get the passenger position manually, as the two-argument `vehicle:enter` function only works
-            -- if the seat they're trying to enter has a door leading to the outside.
-            local position = vehicle:getPassengerPosition(seat, "inside")
-            if position and position:getOffset() then
+        local function placeReturningPlayer()
+            local preferred = playerSeats[player:getOnlineID()]
+            local seated = false
+            local function trySeat(seat)
+                if seat < 0 or not realPassenger(vehicle, seat) or
+                        not vehicle:isSeatInstalled(seat) or vehicle:isSeatOccupied(seat) then return false end
+                local position = vehicle:getPassengerPosition(seat, "inside")
+                if not position or not position:getOffset() then return false end
                 vehicle:enter(seat, player, position:getOffset())
+                return player:getVehicle() == vehicle
+            end
+            if preferred ~= -1 then
+                if preferred then seated = trySeat(preferred) end
+                if not seated then
+                    for seat = vehicle:getScript():getPassengerCount() - 1, 0, -1 do
+                        if seat ~= preferred and trySeat(seat) then seated = true; break end
+                    end
+                end
+            end
+            if seated then
                 triggerEvent("OnEnterVehicle", player)
             else
-                print("RVInterior WARNING: exiting an interior of " .. vehicle:getScript():getFullName() ..
-                        ", couldn't get the inside offset for seat ", seat)
-            end
-        else
-            local vehicleName = vehicle:getScript():getFullName()
-            if RVInterior.canEnterFromBackList[vehicleName] then
-                local partArea = vehicle:getScript():getAreaById("TruckBed")
-                local trunkX, trunkY = nil
-                if not partArea then
-                    local tempVector = Vector3f.new()
-                    local shapeOffset = vehicle:getScript():getExtents():y()
-                    local vecPos = vehicle:getWorldPos(0,0,-shapeOffset*1.5,tempVector)
-                    trunkX = vecPos:x()
-                    trunkY = vecPos:y()
-                else
-                    local partPos = vehicle:areaPositionWorld(partArea)
-                    trunkX = partPos:getX()
-                    trunkY = partPos:getY()
+                local vehicleName = vehicle:getScript():getFullName()
+                local placed = false
+                if RVInterior.canEnterFromBackList[vehicleName] and
+                        math.abs(vehicle:getCurrentSpeedKmHour()) < stationaryThreshold then
+                    local partArea = vehicle:getScript():getAreaById("TruckBed")
+                    local trunkX, trunkY
+                    if partArea then
+                        local pos = vehicle:areaPositionWorld(partArea)
+                        trunkX, trunkY = pos:getX(), pos:getY()
+                    else
+                        local pos = vehicle:getWorldPos(0, 0, -vehicle:getScript():getExtents():y() * 1.5, Vector3f.new())
+                        trunkX, trunkY = pos:x(), pos:y()
+                    end
+                    local z = math.floor(vehicle:getZ())
+                    if safeExteriorPoint(trunkX, trunkY, z) then
+                        player:teleportTo(trunkX, trunkY, z)
+                        placed = true
+                    end
                 end
-                player:teleportTo(trunkX, trunkY, player:getZ())
-            else
-                -- They'll end up outside (clipped into) the vehicle.
-                print("RVInterior WARNING: player exiting an interior didn't find an installed unoccupied seat.")
+                if not placed and not arguments.isBoat then placed = returnBesideVehicle(player, vehicle) end
+                if not placed then return false end
             end
+            return true
         end
+        local ok, placed = pcall(placeReturningPlayer)
+        if not ok then print("RVInterior WARNING: return placement failed: " .. tostring(placed)) end
+        if not ok or not placed then recoverInside(); return end
         cleanupExit()
         sendClientCommand(player, "RVInterior", "clientFinishExitInterior",
-                { vehicleId = vehicle:getId() })
+                { vehicleId = vehicle:getId(), returnToken = arguments.returnToken })
         pushNearbyZombies(player)
     end
-    Events.OnPlayerUpdate.Add(playerLeftInteriorClosure)
+    Events.OnTick.Add(playerLeftInteriorClosure)
 end
 
 ------------------------------------------------------------------------------------------------------------------------
 -- Update modData as vehicle with interiors move.
 ------------------------------------------------------------------------------------------------------------------------
 
-local function sendUpdateVehiclePosition(vehicle)
+local function sendUpdateVehiclePosition(player, vehicle)
     if RVInterior.vehicleHasInteriorParameters(vehicle) then
-        sendClientCommand("RVInterior", "updateVehiclePosition", { vehicleId = vehicle:getId() })
+        sendClientCommand(player, "RVInterior", "updateVehiclePosition", { vehicleId = vehicle:getId() })
     end
 end
 
@@ -476,9 +559,9 @@ local function watchIfPlayerDriving(player)
             if (speed >= stationaryThreshold and (not lastSentTile or lastSentTile:DistTo(player) > 70)) or
                     (speed < stationaryThreshold and lastSentTile) then
                 -- If this vehicle has an interior, update its position.
-                sendUpdateVehiclePosition(vehicle)
+                sendUpdateVehiclePosition(player, vehicle)
                 -- If we're towing something with an interior, also update that vehicle's position.
-                sendUpdateVehiclePosition(vehicle:getVehicleTowing())
+                sendUpdateVehiclePosition(player, vehicle:getVehicleTowing())
                 if speed < stationaryThreshold then
                     lastSentTile = nil
                 else
@@ -499,6 +582,8 @@ end
 Events.OnEnterVehicle.Add(watchIfPlayerDriving)
 Events.OnSwitchVehicleSeat.Add(watchIfPlayerDriving)
 Events.OnPlayerDeath.Add(function(player)
+    pendingEntries[player] = nil
+    lastReturnTokens[player] = nil
     if entryCleanups[player] then entryCleanups[player]() end
     if exitCleanups[player] then exitCleanups[player]() end
     for vehicle, watcher in pairs(drivingUpdates) do

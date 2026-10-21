@@ -18,6 +18,7 @@ local function event()
 end
 
 local function fixture()
+    getTimestampMs = function() return 0 end
     getWorld = function() return {getMap = function() return 'vehicle_interior;Muldraugh, KY' end} end
     Events = setmetatable({}, { __index = function(t, key)
         local value = event(); rawset(t, key, value); return value
@@ -35,9 +36,12 @@ local function fixture()
     ModOptions = nil
     isServer = function() return false end
     getText = function(key) return key end
+    RVInterior.addInterior('Base.TestRV', {1000, 1000, 0})
     local players = {}
     for slot, id in ipairs({6, 11}) do
         local player = { slot = slot - 1, id = id, moves = 0, messages = {} }
+        player.getVehicle = function(self) return self.vehicle end
+        player.faceLocation = function() end
         player.getOnlineID = function(self) return self.id end
         player.getPlayerNum = function(self) return self.slot end
         player.Say = function(self, message) self.messages[#self.messages + 1] = message end
@@ -60,9 +64,11 @@ local function fixture()
     local acknowledgements = 0
     sendClientCommand = function() acknowledgements = acknowledgements + 1 end
     dofile('common/media/lua/client/rvInteriorClient.lua')
+    local returnToken = 0
     local function leave(id, boat)
+        returnToken = returnToken + 1
         Events.OnServerCommand.fire('RVInterior', 'serverLeaveInterior', {
-            playerId = id, x = 100, y = 200, z = 0, isBoat = boat,
+            returnToken = returnToken, playerId = id, x = 100, y = 200, z = 0, isBoat = boat,
             vehicleName = 'Base.TestRV', interiorInstance = 1,
         })
     end
@@ -74,7 +80,7 @@ local players, leave = fixture()
 leave(6)
 assert(players[0].moves == 1 and players[1].moves == 0, 'command targeted wrong split-screen player')
 leave(11)
-assert(players[1].moves == 1 and Events.OnPlayerUpdate.count() == 2)
+assert(players[1].moves == 1 and Events.OnTick.count() == 2)
 leave(999)
 assert(players[0].moves == 1 and players[1].moves == 1, 'unknown online ID moved a local player')
 Events.OnServerCommand.fire('RVInterior', 'serverLeaveInterior', nil)
@@ -84,10 +90,10 @@ local inspect
 players, leave, inspect = fixture()
 leave(6, true) -- Boat compatibility must work without the optional boat mod loaded.
 for _ = 1, 600 do Events.OnPlayerUpdate.fire(players[1]) end
-assert(Events.OnPlayerUpdate.count() == 1 and #players[0].messages == 0)
-for _ = 1, 500 do Events.OnPlayerUpdate.fire(players[0]) end
-assert(Events.OnPlayerUpdate.count() == 0, 'missing square leaked return callback')
-assert(players[0].messages[1] == 'UI_rvInteriorReturnFailed', 'timeout was silent')
+assert(Events.OnTick.count() == 1 and #players[0].messages == 0)
+for _ = 1, 500 do Events.OnTick.fire() end
+assert(Events.OnTick.count() == 0, 'missing square leaked return callback')
+assert(players[0].messages[1] == 'UI_rvInteriorReturnRecovered', 'timeout was silent')
 local lookups, acknowledgements = inspect()
 assert(lookups == 0 and acknowledgements == 0, 'timeout continued into vehicle work')
 
@@ -95,33 +101,32 @@ assert(lookups == 0 and acknowledgements == 0, 'timeout continued into vehicle w
 players, leave, inspect = fixture()
 players[0].square = {}
 leave(6)
-for _ = 1, 500 do Events.OnPlayerUpdate.fire(players[0]) end
+for _ = 1, 500 do Events.OnTick.fire() end
 lookups, acknowledgements = inspect()
 assert(lookups == 499 and acknowledgements == 0)
-assert(Events.OnPlayerUpdate.count() == 0)
+assert(Events.OnTick.count() == 0)
 
--- A duplicate response replaces the previous wait, restoring optional boat callbacks once.
+-- A newer response replaces the previous wait, restoring optional boat callbacks once.
 players, leave = fixture()
 TickControl = { main = function() end }
 Events.OnTick.Add(TickControl.main)
 leave(6, true)
 leave(6, true)
-assert(Events.OnPlayerUpdate.count() == 1, 'duplicate response accumulated callbacks')
-assert(Events.OnTick.count() == 0, 'boat updates resumed during an active transition')
-for _ = 1, 500 do Events.OnPlayerUpdate.fire(players[0]) end
-assert(Events.OnTick.count() == 1 and Events.OnPlayerUpdate.count() == 0)
+assert(Events.OnTick.count() == 1, 'duplicate response accumulated callbacks')
+assert(Events.OnTick.count() == 1, 'boat updates resumed during an active transition')
+for _ = 1, 500 do Events.OnTick.fire() end
+assert(Events.OnTick.count() == 1)
 
--- A vehicle removed between request and response must fail before changing seats/coordinates.
+-- An unsolicited reply is ignored before changing seats/coordinates.
 players = fixture()
 Events.OnServerCommand.fire('RVInterior', 'serverEnterInterior', {playerId = 6, interiorInstance = 1})
-assert(players[0].moves == 0 and players[0].messages[1] == 'UI_cantEnter')
+assert(players[0].moves == 0 and #players[0].messages == 0)
 print('client return regressions passed')
 
 -- Busy loaded areas must not add a frame of return delay for every unrelated vehicle.
 -- The vehicle arriving in a later snapshot must still be found, using canonical room identity.
 players, leave, inspect = fixture()
 players[0].square = {}
-RVInterior.addInterior('Base.TestRV', {1000, 1000, 0})
 RVInterior.shareInterior('Base.TestVariant', 'Base.TestRV')
 local loaded, checked, entered = {}, 0, 0
 for i = 1, 160 do
@@ -134,12 +139,13 @@ local target = {
     getScript = function() return {
         getFullName = function() return 'Base.TestVariant' end,
         getPassengerCount = function() return 1 end,
+        getPassenger = function() return {getId = function() return 'Driver' end} end,
     } end,
     getModData = function() return {rvInterior = {interiorInstance = 1}} end,
     isSeatInstalled = function() return true end,
     isSeatOccupied = function() return false end,
     getPassengerPosition = function() return {getOffset = function() return {} end} end,
-    enter = function() entered = entered + 1 end,
+    enter = function(self, _, p) entered = entered + 1; p.vehicle = self end,
     getId = function() return 42 end,
 }
 RVInterior.getLoadedVehicles = function()
@@ -152,17 +158,17 @@ getTimestampMs = function() return 0 end
 leave(6)
 Events.OnPlayerUpdate.fire(players[1])
 assert(checked == 0, 'another local player performed return-search work')
-Events.OnPlayerUpdate.fire(players[0])
+Events.OnTick.fire()
 assert(checked <= 8 and entered == 0, 'return scan exceeded its per-update budget')
 loaded[#loaded + 1] = target -- Already-taken snapshots must not hide newly streamed vehicles forever.
 local updates = 1
-while Events.OnPlayerUpdate.count() > 0 and updates < 60 do
+while select(2, inspect()) == 0 and updates < 60 do
     local checkedBefore = checked
-    Events.OnPlayerUpdate.fire(players[0])
+    Events.OnTick.fire()
     assert(checked - checkedBefore <= 8, 'return scan exceeded its per-update budget')
     updates = updates + 1
 end
-assert(entered == 1 and updates <= 45 and Events.OnPlayerUpdate.count() == 0,
+assert(entered == 1 and updates <= 45 and Events.OnTick.count() == 1,
        'busy-area return delayed completion or lost a vehicle streamed during the search')
 local _, finished = inspect()
 assert(finished == 1 and #players[0].messages == 0, 'successful return did not finish exactly once')
@@ -230,11 +236,11 @@ players[0].getVehicle = function() return vehicleForDeath end
 Events.OnEnterVehicle.fire(players[0])
 leave(6)
 leave(11)
-assert(Events.OnPlayerUpdate.count() == 3)
+assert(Events.OnPlayerUpdate.count() == 1 and Events.OnTick.count() == 2)
 Events.OnPlayerDeath.fire(players[0])
-assert(Events.OnPlayerUpdate.count() == 1, 'dead character retained its wait or driving callback')
-for _ = 1, 500 do Events.OnPlayerUpdate.fire(players[1]) end
-assert(Events.OnPlayerUpdate.count() == 0 and #players[1].messages == 1)
+assert(Events.OnPlayerUpdate.count() == 0 and Events.OnTick.count() == 1, 'dead character retained its wait or driving callback')
+for _ = 1, 500 do Events.OnTick.fire() end
+assert(Events.OnTick.count() == 0 and #players[1].messages == 1)
 print('character lifecycle cleanup regressions passed')
 
 -- Build 42 players no longer expose the old isNPC method.
@@ -250,20 +256,40 @@ assert(players[0].moves == 0 and players[0].messages[1] == 'UI_rvInteriorMapNotS
 assert(Events.OnPlayerUpdate.count() == 0)
 
 -- A procedural floor, stale square, nil square, or wrong local player's updates must not finish entry.
-local function entering()
+local function entering(deferReply)
     local ps, _, counts = fixture()
-    RVInterior.addInterior('Base.TestRV', {1000, 1000, 0})
     local vehicle = {getScript = function() return {getFullName = function() return 'Base.TestRV' end} end,
-                     getSeat = function() return -1 end, exit = function() end}
+                     getSeat = function() return -1 end, exit = function() end,
+                     getId = function() return 123 end, getModData = function() return {} end,
+                     isDriver = function() return false end,
+                     getCurrentSpeedKmHour = function() return 0 end}
     ISVehicleMenu.getVehicleToInteractWith = function() return vehicle end
     getPlayerVehicleDashboard = function() return {setVehicle = function() end} end
     ps[0].faceLocation = function() end
     ps[0].isSitOnGround = function() return false end
+    -- Capture the request actually issued by the guarded entry callback.
+    ps[0].vehicle = vehicle
+    SandboxVars = {RVInterior = {NotWhenChased = false, SafeZombieDistance = 0}}
+    getCell = function() return {getNearestVisibleZombie = function() end} end
+    RVInterior.isPlayerTrespassingInInterior = function() return false end
+    local token, sent = nil, 0
+    sendClientCommand = function(_, _, command, args)
+        if command == 'clientStartEnterInterior' then token = args.requestToken
+        else sent = sent + 1 end
+    end
+    counts = function() return 0, sent end
+    local function reply(overrides)
+        local args = {playerId = 6, interiorInstance = 1, vehicleId = 123,
+            vehicleName = 'Base.TestRV', requestToken = token}
+        for k, v in pairs(overrides or {}) do args[k] = v end
+        Events.OnServerCommand.fire('RVInterior', 'serverEnterInterior', args)
+    end
     local function enter()
-        Events.OnServerCommand.fire('RVInterior', 'serverEnterInterior', {playerId = 6, interiorInstance = 1})
+        RVInterior.enterInterior(ps[0])
+        if not deferReply then reply() end
     end
     enter()
-    return ps, counts, enter
+    return ps, counts, enter, vehicle, reply, function() return token end
 end
 players, inspect = entering()
 players[0].square = {getX = function() return 1000 end, getY = function() return 1000 end,
@@ -308,3 +334,124 @@ _, sent = inspect()
 assert(sent == 1 and not seatedOnGround and players[0].moves == 0,
        'optional exit must stand up and request the normal authoritative return')
 print('optional UI guarded entry/exit request regressions passed')
+
+-- Replies are capabilities for one concrete request/vehicle, not whichever van
+-- happens to be nearby when the network responds. Two local players stay isolated.
+local enterRequest, requested, reply
+players, inspect, enterRequest, requested, reply = entering(true)
+ISVehicleMenu.getVehicleToInteractWith = function() return {} end
+reply()
+assert(players[0].moves == 0 and #players[0].messages == 1)
+ISVehicleMenu.getVehicleToInteractWith = function() return requested end
+reply()
+assert(players[0].moves == 0, 'rejected reply could be replayed')
+players, inspect, enterRequest, requested, reply = entering(true)
+reply({requestToken = 999})
+reply({vehicleId = 999})
+assert(players[0].moves == 0, 'wrong request or vehicle changed coordinates')
+enterRequest()
+reply({vehicleName = 'Base.OtherPool'})
+assert(players[0].moves == 0, 'reply switched the canonical room pool')
+enterRequest()
+getTimestampMs = function() return 31000 end
+reply()
+assert(players[0].moves == 0, 'expired entry moved the player')
+players, inspect, enterRequest, requested, reply = entering(true)
+local reusedId = {getId = function() return 123 end}
+ISVehicleMenu.getVehicleToInteractWith = function() return reusedId end
+reply()
+assert(players[0].moves == 0, 'streamed numeric ID reuse replaced the requested vehicle')
+players, inspect, enterRequest, requested, reply = entering(true)
+reply({playerId = 11})
+assert(players[0].moves == 0 and players[1].moves == 0, 'entry reply crossed player ownership')
+reply()
+reply()
+assert(players[0].moves == 1 and Events.OnPlayerUpdate.count() == 1, 'duplicate entry moved or registered twice')
+print('delayed/replayed/replaced entry identity regressions passed')
+
+-- A missing offset must not hide a later usable seat. All-full/removed seats
+-- must either use a checked exterior route or explicitly recover inside.
+local function noSeatReturn(mode)
+    local ps, leaveRoom, counts = fixture()
+    local p = ps[0]
+    p.square = {}
+    local fakeUsed, exitChecks, seats = false, 0, {}
+    local position = {getOffset = function() return {} end, getArea = function() return nil end}
+    local script = {getFullName = function() return 'Base.TestRV' end,
+        getPassengerCount = function() return 3 end,
+        getPassenger = function(_, seat) return {getId = function() return seat == 0 and 'DAMNFakeSeat' or 'Seat' end} end}
+    local v = {getScript = function() return script end,
+        getModData = function() return {rvInterior = {interiorInstance = 1}} end,
+        getId = function() return 42 end, getZ = function() return 0 end,
+        getCurrentSpeedKmHour = function() return mode == 'moving' and 10 or 0 end,
+        isSeatInstalled = function(_, seat) return mode == 'alternate' or seat == 0 end,
+        isSeatOccupied = function() return false end,
+        getPassengerPosition = function(_, seat, id)
+            if id == 'inside' and seat == 2 then return nil end
+            return position
+        end,
+        enter = function(self, seat, player) seats[#seats + 1] = seat; fakeUsed = fakeUsed or seat == 0; player.vehicle = self end,
+        isExitBlocked = function(_, seat)
+            exitChecks = exitChecks + 1
+            if mode == 'exception' then error('native exit placement failed') end
+            return mode == 'blocked'
+        end,
+        getPassengerPositionWorldPos = function() return {x = function() return 102 end, y = function() return 201 end} end,
+    }
+    Vector3f = {new = function() return {} end}
+    getSquare = function() if mode ~= 'unloaded' then return {getFloor = function() return {} end,
+        isFree = function() return true end} end end
+    RVInterior.getLoadedVehicles = function() return {v} end
+    triggerEvent = function() end
+    leaveRoom(6, mode == 'boat')
+    -- Native movement may overwrite teleports issued inside this character event.
+    -- Placement must remain deferred until the frame-level tick.
+    Events.OnPlayerUpdate.fire(p)
+    assert(p.moves == 1 and p.X == 100, 'return placement ran inside native character movement')
+    Events.OnTick.fire()
+    local _, ack = counts()
+    assert(not fakeUsed and Events.OnTick.count() == (ack == 1 and 1 or 0), 'placeholder used or return callback retained')
+    if mode == 'alternate' then
+        assert(#seats == 1 and seats[1] == 1 and ack == 1 and p.vehicle == v, 'missing offset concealed a valid seat')
+    elseif mode == 'outside' then
+        assert(ack == 1 and p.X == 102 and p.Y == 201 and p.messages[1] == 'UI_rvInteriorNoSeatOutside')
+    else
+        assert(ack == 0 and p.X == 1000.5 and p.Y == 1000.5 and p.messages[1] == 'UI_rvInteriorReturnRecovered',
+            'unsafe return acknowledged success or left player at the vehicle origin: '..mode)
+    end
+    if mode == 'moving' or mode == 'boat' then assert(exitChecks == 0, 'unsafe exterior work ran for boat/traffic') end
+end
+for _, mode in ipairs({'alternate', 'outside', 'blocked', 'unloaded', 'moving', 'boat', 'exception'}) do noSeatReturn(mode) end
+print('real-seat fallback, native exterior eligibility and explicit interior recovery regressions passed')
+
+local tokenNow
+players, inspect, enterRequest, requested, reply, tokenNow = entering(true)
+local superseded = tokenNow()
+enterRequest()
+reply({requestToken = superseded})
+assert(players[0].moves == 0)
+reply()
+assert(players[0].moves == 1, 'superseded entry consumed the replacement request')
+
+-- Background updates must use the actual second local player, never the implicit
+-- player-zero overload of sendClientCommand.
+players = fixture()
+local driven = {isDriver = function() return true end,
+    getSquare = function() return {DistTo = function() return 0 end} end,
+    getCurrentSpeedKmHour = function() return 10 end,
+    getId = function() return 81 end, getVehicleTowing = function() end}
+players[1].vehicle = driven
+local sender
+sendClientCommand = function(p, module, command) sender = p; assert(module == 'RVInterior' and command == 'updateVehiclePosition') end
+Events.OnEnterVehicle.fire(players[1])
+Events.OnPlayerUpdate.fire(players[1])
+assert(sender == players[1], 'movement update used the wrong local player')
+print('replacement request and explicit split-screen movement routing regressions passed')
+
+players, leave = fixture()
+leave(6)
+Events.OnServerCommand.fire('RVInterior', 'serverLeaveInterior', {playerId = 6,
+    returnToken = 1, x = 999, y = 999, z = 0, vehicleName = 'Base.TestRV', interiorInstance = 1})
+assert(players[0].moves == 1 and players[0].X == 100 and Events.OnTick.count() == 1,
+    'duplicate return reply moved a player or accumulated callbacks')
+print('duplicate return reply regression passed')

@@ -1,7 +1,8 @@
 # Review requested on 2026-10-21
 
-The first review pass is complete; see `review-20261021.md` for four open
-findings and the local multiplayer feasibility proposal. It followed the KI5
+The first review pass is complete; see `review-20261021.md` for its findings
+and local multiplayer feasibility proposal. The four findings have follow-up
+repairs and verification in `review-fixes-20261021.md`. It followed the KI5
 native checks, diagnostic removal, clean Mac synchronization and preference
 restoration. Deck synchronization remains pending reachability.
 

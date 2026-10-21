@@ -27,7 +27,8 @@ Both GMC vans, all three enclosed F700 trucks and all six Campers! trailers
 also passed native Mac room/power/light/cargo/ownership and vehicle/seat return.
 See docs/ki5-expansion-20261021.md for the exact native fixture controls and limits.
 The follow-up review findings and local multiplayer proposal are recorded in
-docs/review-20261021.md; the findings remain open.
+docs/review-20261021.md. Follow-up repairs and their host/native limits are
+recorded in docs/review-fixes-20261021.md.
 
 Use a disposable world in PZ Testing, with only the required vehicle pack and
 this repair fork enabled. Keep the original RV Interior disabled. The optional
