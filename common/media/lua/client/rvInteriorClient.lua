@@ -234,10 +234,25 @@ serverCommandHandlers.serverInteriorMapMissing = function(player)
     player:Say(getText("UI_rvInteriorMapNotSelected"))
 end
 
+-- A seat container can outlive its streamed-out VehiclePart during teleportation.
+-- Retarget only this player's loot UI before unloading; never clear actual cargo.
+local function clearTransitionLoot(player)
+    local loot = getPlayerLoot and getPlayerLoot(player:getPlayerNum())
+    if not loot or not loot.inventoryPane or not ISInventoryPage then return end
+    local floor = ISInventoryPage.GetFloorContainer(player:getPlayerNum())
+    loot.forceSelectedContainer = nil
+    loot.inventoryPane.selected = {}
+    loot:setNewContainer(floor)
+    loot.inventoryPane.lastinventory = floor
+    loot.title = getText("IGUI_ContainerTitle_floor")
+    player:setInvPageDirty(true)
+end
+
 --- Jump to the vehicle entry point
 local function sendPlayerToEntryCoordinates(player, vehicleName, interiorInstance)
     local coordinates = RVInterior.getInteriorCoordinates(vehicleName, interiorInstance)
     -- The native B42 teleport updates current/previous coordinates and streaming.
+    clearTransitionLoot(player)
     player:teleportTo(coordinates.x + 0.5, coordinates.y + 0.5, coordinates.z)
     -- Change facing
     player:faceLocation(coordinates.x, coordinates.y - 1)
@@ -411,6 +426,7 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
     lastReturnTokens[player] = token
     if entryCleanups[player] then entryCleanups[player]() end
     if exitCleanups[player] then exitCleanups[player]() end
+    clearTransitionLoot(player)
     player:teleportTo(arguments.x, arguments.y, arguments.z)
     if arguments.isBoat and TickControl and TickControl.main then
         -- Disable Aquatsar's onTick which makes players in water get wet etc.

@@ -18,6 +18,8 @@ local function event()
 end
 
 local function fixture()
+    getPlayerLoot = nil
+    ISInventoryPage = nil
     getTimestampMs = function() return 0 end
     getWorld = function() return {getMap = function() return 'vehicle_interior;Muldraugh, KY' end} end
     Events = setmetatable({}, { __index = function(t, key)
@@ -455,3 +457,39 @@ Events.OnServerCommand.fire('RVInterior', 'serverLeaveInterior', {playerId = 6,
 assert(players[0].moves == 1 and players[0].X == 100 and Events.OnTick.count() == 1,
     'duplicate return reply moved a player or accumulated callbacks')
 print('duplicate return reply regression passed')
+
+-- A selected seat may lose its native vehicle as a transition unloads the exterior.
+-- The UI must drop it before teleporting, without changing either player's cargo.
+players, leave = fixture()
+local cargo = { 'keepsake' }
+local staleSeat = { items = cargo }
+local floor = {}
+local otherSelection = {}
+local loot = {
+    inventoryPane = {inventory = staleSeat, lastinventory = staleSeat, selected = {'item'}},
+    forceSelectedContainer = staleSeat,
+    setNewContainer = function(self, container)
+        self.inventoryPane.inventory = container
+        self.inventory = container
+    end,
+}
+local otherLoot = {inventoryPane = {inventory = otherSelection}}
+getPlayerLoot = function(slot) return slot == 0 and loot or otherLoot end
+ISInventoryPage = {GetFloorContainer = function(slot)
+    assert(slot == 0, 'looked up another local player floor')
+    return floor
+end}
+players[0].setInvPageDirty = function(self, dirty) self.inventoryDirty = dirty end
+local teleport = players[0].teleportTo
+players[0].teleportTo = function(self, ...)
+    assert(loot.inventoryPane.inventory == floor, 'teleport retained stale seat selection')
+    assert(loot.inventoryPane.lastinventory == floor, 'refresh could restore stale seat')
+    assert(loot.forceSelectedContainer == nil, 'transfer could restore stale seat')
+    return teleport(self, ...)
+end
+leave(6)
+assert(loot.inventory == floor and #loot.inventoryPane.selected == 0)
+assert(players[0].inventoryDirty and loot.title == 'IGUI_ContainerTitle_floor')
+assert(otherLoot.inventoryPane.inventory == otherSelection, 'disturbed another local player UI')
+assert(staleSeat.items == cargo and cargo[1] == 'keepsake', 'changed vehicle cargo')
+print('transition loot selection regressions passed')
