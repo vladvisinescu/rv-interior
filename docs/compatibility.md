@@ -204,3 +204,12 @@ Added exact registrations for two GMC vans, three enclosed F700 trucks and six
 Campers! trailers. Host checks preserve canonical ownership/access contracts and
 camper/tow battery priority. See ki5-expansion-20261021.md for room choices,
 entry instructions and the separate native/deployment status.
+
+## Native KI5 expansion — 2026-10-21
+
+All 11 newly registered GMC/F700/Campers! profiles passed isolated Mac room,
+power, light, ownership, parts/cargo and correct vehicle/seat return checks.
+No further gameplay payload changes were required. The temporary runner was
+removed and test preferences restored. The clean Mac preview matches source;
+Deck synchronization timed out and remains pending. See ki5-expansion-20261021.md
+for fixture controls, evidence and explicit native/controller/MP limits.

@@ -56,18 +56,19 @@ for Mac runtime testing. Original sandbox preferences restored after testing.
 | Installed pack / exact models | Current state or next step |
 | --- | --- |
 | '87 Ford B700/F700: school, prison, military buses | All three already registered to school-bus rooms. School bus passed the dated Mac slice; prison/military still need native checks. |
-| '87 F700 box, bank and SWAT trucks | Exact registrations added on 2026-10-21; rear-access profiles checked against installed scripts. Native checks pending. |
+| '87 F700 box, bank and SWAT trucks | Exact registrations added on 2026-10-21; rear-access profiles checked against installed scripts. All three passed Mac room/power/cargo/return checks; Deck pending. |
 | '97 Bushmaster and Bushmaster ambulance | Both names already registered, to SWAT and ambulance rooms. Native B42 testing pending. |
 | Oshkosh M128/M129 van trailers | Already registered. Towing battery source and rear-access behavior need native testing. |
 | Oshkosh M747 lowbed | Upstream already aliases it to a semi-trailer interior. This open-bed mapping is questionable; do not call it a verified living space. |
-| '83 GMC G1500 LWB and A-Team van | Both exact registrations added on 2026-10-21 to the compact G10 van room. Native checks pending. |
-| Campers!: Flying Cloud 22, Astrodome, Scamp 16, Airflyte, Scamp 13, Bambi 16 | All six exact registrations added on 2026-10-21 to existing furnished camper/caravan pools. Native seats/furniture/batteries retained; native checks pending. |
+| '83 GMC G1500 LWB and A-Team van | Both exact registrations added on 2026-10-21 to the compact G10 van room. Both passed Mac room/power/cargo/return checks; Deck pending. |
+| Campers!: Flying Cloud 22, Astrodome, Scamp 16, Airflyte, Scamp 13, Bambi 16 | All six exact registrations added on 2026-10-21 to existing furnished camper/caravan pools. Native seats/furniture/batteries retained; all six passed Mac room/power/cargo/seat-return checks; Deck pending. |
 | Trailers!: three cargo, three utility and livestock | None registered. Enclosed cargo trailers are candidates; open utility trailers need a separate design decision. |
 | '76 K-series and Expanded | None registered. Most pickups/open beds are unsuitable for an automatic walkable-room alias. Inspect individual enclosed bodies before proposing any. Camper Van UI's existing support does not imply RV Interior support. |
 | MAN KAT1, AM General M998/M101A3, Defender | Unregistered. Inspect enclosed shelter/body variants; do not attach rooms to open cargo beds or small cars by default. |
 | Shelby, Camaro, Mustang, Chevelle/El Camino, Firebird, Porsche | Unregistered. No walkable-interior recommendation for these sports cars/pickups. |
 
 The GMC vans, enclosed F700 trucks and Campers! trailers now have host-validated
-registrations; see ki5-expansion-20261021.md for profiles and pending native checks.
+registrations and Mac round trips; see ki5-expansion-20261021.md for exact
+coverage and remaining checks.
 The other candidates above remain unimplemented. No new third-party dependency
 was added.
