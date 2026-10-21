@@ -4,7 +4,7 @@
 
 `./scripts/validate.sh` verifies immutable upstream and converted-map hashes,
 parses 39 working Lua files and 14 JSON translation dictionaries, checks deployment
-script syntax, and runs six Lua specs plus one Python save-setup spec. These
+script syntax, and runs seven Lua specs plus one Python save-setup spec. These
 checks do not load maps, validate the
 Java bridge, reproduce Kahlua, or verify multiplayer.
 
@@ -54,6 +54,11 @@ box-rendering-20261021.md for the reproduction, isolated final change and scope.
 B700 west-window/curtain depth and optional camper placeholder storage now have
 focused native checks in `cosmetic-repairs-20261021.md`, including a Cloud
 round trip preserving real seats, cargo, ownership and charge.
+
+Ford Transcontinental enclosed-trailer rear radial, locked refusal, native
+round trip and repeated entry now pass the isolated Mac check in
+`transcontinental-20261022.md`. Deck payload synchronization is verified;
+Deck runtime/controller and independent-client MP checks remain separate.
 
 - Main-menu mod discovery and correct custom tile/map loading.
 - V radial preserves existing entries; keyboard/mouse and controller paths.

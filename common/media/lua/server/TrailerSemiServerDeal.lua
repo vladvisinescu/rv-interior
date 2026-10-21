@@ -5,7 +5,9 @@ RVInterior.canEnterFromBack(vehicleName,true)
 
 local sharedVehicles = {
     "Base.TrailerM747lowbed",
-    "Rotators.SemiTruckBox"
+    "Rotators.SemiTruckBox",
+    -- Ford Transcontinental 1.3: enclosed cargo trailer with native TrunkDoor access.
+    "Base.FordTranscontinentalTrailer"
 }
 
 for i=1,#sharedVehicles do
