@@ -30,6 +30,13 @@ The follow-up review findings and local multiplayer proposal are recorded in
 docs/review-20261021.md. Follow-up repairs and their host/native limits are
 recorded in docs/review-fixes-20261021.md.
 
+Built-in interior storage passed a further native Mac sample of 25 compartments
+in Scamp 16, Bambi 16, Astrodome, Flying Cloud 22 and F700 box-truck rooms.
+Vanilla item transfers, exit/re-entry and a complete application save/reload
+preserved the markers and original item types/counts. See
+docs/container-checks-20261021.md for exact compartments, fixture corrections
+and the separate appliance/controller/MP limits. No gameplay change was needed.
+
 Use a disposable world in PZ Testing, with only the required vehicle pack and
 this repair fork enabled. Keep the original RV Interior disabled. The optional
 vanilla addon is not active yet.

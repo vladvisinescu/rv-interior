@@ -1,0 +1,156 @@
+Native container checks: Project Zomboid Build 42.21.0; payload b4006d8.
+World: RVInteriorRepair_Containers_20261021_Run2
+Enabled: damnlib, 85chevyStepVan, 87fordB700, KI5campers, RVInteriorRepair.
+Temporary diagnostic omitted from shipping payload. See container-checks-20261021.md.
+
+.local/container-native-run2-before-reload-console.txt
+SHA256 1883e8ee29d3d8f8dcff4330020d5bc08ee237856f5243b5101f65deb28ce5e0
+NATIVE_ACTION_INSTANT	false
+START	initial	5
+SAMPLE	Base.Trailer87Scamp16	5
+PUT_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59	22560	12003	0	2	5
+TAKE_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59
+PUT_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34	22560	12004	0	2	4
+TAKE_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34
+PUT_PASS	Base.Trailer87Scamp16	microwave	appliances_cooking_01_24	22560	12004	0	2	2
+TAKE_PASS	Base.Trailer87Scamp16	microwave	appliances_cooking_01_24
+PUT_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59	22560	12004	0	2	5
+TAKE_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59
+PUT_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34	22560	12003	0	2	5
+TAKE_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59	22560	12003	0	2	5
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34	22560	12004	0	2	4
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer87Scamp16	microwave	appliances_cooking_01_24	22560	12004	0	2	2
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59	22560	12004	0	2	5
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34	22560	12003	0	2	5
+ROUNDTRIP_PASS	Base.Trailer87Scamp16	5
+SAMPLE	Base.Trailer61Bambi16	6
+PUT_PASS	Base.Trailer61Bambi16	freezer	appliances_refrigeration_01_29	23340	12723	1	2	3
+TAKE_PASS	Base.Trailer61Bambi16	freezer	appliances_refrigeration_01_29
+PUT_PASS	Base.Trailer61Bambi16	fridge	appliances_refrigeration_01_29	23340	12723	0	2	4
+TAKE_PASS	Base.Trailer61Bambi16	fridge	appliances_refrigeration_01_29
+PUT_PASS	Base.Trailer61Bambi16	microwave	appliances_cooking_01_26	23342	12722	0	2	2
+TAKE_PASS	Base.Trailer61Bambi16	microwave	appliances_cooking_01_26
+PUT_PASS	Base.Trailer61Bambi16	counter	fixtures_counters_01_15	23342	12723	0	2	4
+TAKE_PASS	Base.Trailer61Bambi16	counter	fixtures_counters_01_15
+PUT_PASS	Base.Trailer61Bambi16	stove	appliances_cooking_01_12	23340	12722	0	2	2
+TAKE_PASS	Base.Trailer61Bambi16	stove	appliances_cooking_01_12
+PUT_PASS	Base.Trailer61Bambi16	sidetable	furniture_tables_low_01_12	23340	12721	0	2	9
+TAKE_PASS	Base.Trailer61Bambi16	sidetable	furniture_tables_low_01_12
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Bambi16	freezer	appliances_refrigeration_01_29	23340	12723	1	2	3
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Bambi16	fridge	appliances_refrigeration_01_29	23340	12723	0	2	4
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Bambi16	microwave	appliances_cooking_01_26	23342	12722	0	2	2
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Bambi16	counter	fixtures_counters_01_15	23342	12723	0	2	4
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Bambi16	stove	appliances_cooking_01_12	23340	12722	0	2	2
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Bambi16	sidetable	furniture_tables_low_01_12	23340	12721	0	2	9
+ROUNDTRIP_PASS	Base.Trailer61Bambi16	6
+SAMPLE	Base.Trailer61Astrodome	6
+PUT_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_70	22802	12901	0	2	6
+TAKE_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_70
+PUT_PASS	Base.Trailer61Astrodome	fridge	appliances_refrigeration_01_13	22800	12903	0	2	5
+TAKE_PASS	Base.Trailer61Astrodome	fridge	appliances_refrigeration_01_13
+PUT_PASS	Base.Trailer61Astrodome	stove	appliances_cooking_01_2	22802	12903	0	2	2
+TAKE_PASS	Base.Trailer61Astrodome	stove	appliances_cooking_01_2
+PUT_PASS	Base.Trailer61Astrodome	microwave	appliances_cooking_01_26	22802	12902	0	2	2
+TAKE_PASS	Base.Trailer61Astrodome	microwave	appliances_cooking_01_26
+PUT_PASS	Base.Trailer61Astrodome	freezer	appliances_refrigeration_01_13	22800	12903	1	2	4
+TAKE_PASS	Base.Trailer61Astrodome	freezer	appliances_refrigeration_01_13
+PUT_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_71	22802	12904	0	2	4
+TAKE_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_71
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_70	22802	12901	0	2	6
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Astrodome	fridge	appliances_refrigeration_01_13	22800	12903	0	2	5
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Astrodome	stove	appliances_cooking_01_2	22802	12903	0	2	2
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Astrodome	microwave	appliances_cooking_01_26	22802	12902	0	2	2
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Astrodome	freezer	appliances_refrigeration_01_13	22800	12903	1	2	4
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_71	22802	12904	0	2	4
+ROUNDTRIP_PASS	Base.Trailer61Astrodome	6
+SAMPLE	Base.Trailer54FlyingCloud22	6
+PUT_PASS	Base.Trailer54FlyingCloud22	stove	appliances_cooking_01_20	22500	13022	0	2	2
+TAKE_PASS	Base.Trailer54FlyingCloud22	stove	appliances_cooking_01_20
+PUT_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_26	22501	13021	0	2	6
+TAKE_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_26
+PUT_PASS	Base.Trailer54FlyingCloud22	microwave	appliances_cooking_01_29	22500	13021	0	2	2
+TAKE_PASS	Base.Trailer54FlyingCloud22	microwave	appliances_cooking_01_29
+PUT_PASS	Base.Trailer54FlyingCloud22	freezer	appliances_refrigeration_01_9	22500	13023	1	2	5
+TAKE_PASS	Base.Trailer54FlyingCloud22	freezer	appliances_refrigeration_01_9
+PUT_PASS	Base.Trailer54FlyingCloud22	fridge	appliances_refrigeration_01_9	22500	13023	0	2	4
+TAKE_PASS	Base.Trailer54FlyingCloud22	fridge	appliances_refrigeration_01_9
+PUT_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_45	22501	13021	0	2	8
+TAKE_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_45
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer54FlyingCloud22	stove	appliances_cooking_01_20	22500	13022	0	2	2
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_26	22501	13021	0	2	6
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer54FlyingCloud22	microwave	appliances_cooking_01_29	22500	13021	0	2	2
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer54FlyingCloud22	freezer	appliances_refrigeration_01_9	22500	13023	1	2	5
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer54FlyingCloud22	fridge	appliances_refrigeration_01_9	22500	13023	0	2	4
+ROUNDTRIP_CONTENTS_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_45	22501	13021	0	2	8
+ROUNDTRIP_PASS	Base.Trailer54FlyingCloud22	6
+SAMPLE	Base.87fordF700box	2
+PUT_PASS	Base.87fordF700box	smallbox	trashcontainers_01_26	23580	12962	0	2	5
+TAKE_PASS	Base.87fordF700box	smallbox	trashcontainers_01_26
+PUT_PASS	Base.87fordF700box	smallbox	trashcontainers_01_27	23582	12965	0	2	5
+TAKE_PASS	Base.87fordF700box	smallbox	trashcontainers_01_27
+ROUNDTRIP_CONTENTS_PASS	Base.87fordF700box	smallbox	trashcontainers_01_26	23580	12962	0	2	5
+ROUNDTRIP_CONTENTS_PASS	Base.87fordF700box	smallbox	trashcontainers_01_27	23582	12965	0	2	5
+ROUNDTRIP_PASS	Base.87fordF700box	2
+READY_FOR_SAVE_RELOAD	5
+
+.local/container-native-run2-after-reload-console.txt
+SHA256 610a77f325382b36e1c37ac0203b14ace33163eca9050ba771836b0efe47eb11
+NATIVE_ACTION_INSTANT	false
+START	reload	5
+DISK_CONTENTS_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59	22560	12003	0	2	5
+DISK_TAKE_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59
+DISK_CONTENTS_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34	22560	12004	0	2	4
+DISK_TAKE_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34
+DISK_CONTENTS_PASS	Base.Trailer87Scamp16	microwave	appliances_cooking_01_24	22560	12004	0	2	2
+DISK_TAKE_PASS	Base.Trailer87Scamp16	microwave	appliances_cooking_01_24
+DISK_CONTENTS_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59	22560	12004	0	2	5
+DISK_TAKE_PASS	Base.Trailer87Scamp16	counter	fixtures_counters_01_59
+DISK_CONTENTS_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34	22560	12003	0	2	5
+DISK_TAKE_PASS	Base.Trailer87Scamp16	shelves	furniture_shelving_01_34
+SAVE_RELOAD_PASS	Base.Trailer87Scamp16	5
+DISK_CONTENTS_PASS	Base.Trailer61Bambi16	freezer	appliances_refrigeration_01_29	23340	12723	1	2	3
+DISK_TAKE_PASS	Base.Trailer61Bambi16	freezer	appliances_refrigeration_01_29
+DISK_CONTENTS_PASS	Base.Trailer61Bambi16	fridge	appliances_refrigeration_01_29	23340	12723	0	2	4
+DISK_TAKE_PASS	Base.Trailer61Bambi16	fridge	appliances_refrigeration_01_29
+DISK_CONTENTS_PASS	Base.Trailer61Bambi16	microwave	appliances_cooking_01_26	23342	12722	0	2	2
+DISK_TAKE_PASS	Base.Trailer61Bambi16	microwave	appliances_cooking_01_26
+DISK_CONTENTS_PASS	Base.Trailer61Bambi16	counter	fixtures_counters_01_15	23342	12723	0	2	4
+DISK_TAKE_PASS	Base.Trailer61Bambi16	counter	fixtures_counters_01_15
+DISK_CONTENTS_PASS	Base.Trailer61Bambi16	stove	appliances_cooking_01_12	23340	12722	0	2	2
+DISK_TAKE_PASS	Base.Trailer61Bambi16	stove	appliances_cooking_01_12
+DISK_CONTENTS_PASS	Base.Trailer61Bambi16	sidetable	furniture_tables_low_01_12	23340	12721	0	2	9
+DISK_TAKE_PASS	Base.Trailer61Bambi16	sidetable	furniture_tables_low_01_12
+SAVE_RELOAD_PASS	Base.Trailer61Bambi16	6
+DISK_CONTENTS_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_70	22802	12901	0	2	6
+DISK_TAKE_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_70
+DISK_CONTENTS_PASS	Base.Trailer61Astrodome	fridge	appliances_refrigeration_01_13	22800	12903	0	2	5
+DISK_TAKE_PASS	Base.Trailer61Astrodome	fridge	appliances_refrigeration_01_13
+DISK_CONTENTS_PASS	Base.Trailer61Astrodome	stove	appliances_cooking_01_2	22802	12903	0	2	2
+DISK_TAKE_PASS	Base.Trailer61Astrodome	stove	appliances_cooking_01_2
+DISK_CONTENTS_PASS	Base.Trailer61Astrodome	microwave	appliances_cooking_01_26	22802	12902	0	2	2
+DISK_TAKE_PASS	Base.Trailer61Astrodome	microwave	appliances_cooking_01_26
+DISK_CONTENTS_PASS	Base.Trailer61Astrodome	freezer	appliances_refrigeration_01_13	22800	12903	1	2	4
+DISK_TAKE_PASS	Base.Trailer61Astrodome	freezer	appliances_refrigeration_01_13
+DISK_CONTENTS_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_71	22802	12904	0	2	4
+DISK_TAKE_PASS	Base.Trailer61Astrodome	counter	fixtures_counters_01_71
+SAVE_RELOAD_PASS	Base.Trailer61Astrodome	6
+DISK_CONTENTS_PASS	Base.Trailer54FlyingCloud22	stove	appliances_cooking_01_20	22500	13022	0	2	2
+DISK_TAKE_PASS	Base.Trailer54FlyingCloud22	stove	appliances_cooking_01_20
+DISK_CONTENTS_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_26	22501	13021	0	2	6
+DISK_TAKE_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_26
+DISK_CONTENTS_PASS	Base.Trailer54FlyingCloud22	microwave	appliances_cooking_01_29	22500	13021	0	2	2
+DISK_TAKE_PASS	Base.Trailer54FlyingCloud22	microwave	appliances_cooking_01_29
+DISK_CONTENTS_PASS	Base.Trailer54FlyingCloud22	freezer	appliances_refrigeration_01_9	22500	13023	1	2	5
+DISK_TAKE_PASS	Base.Trailer54FlyingCloud22	freezer	appliances_refrigeration_01_9
+DISK_CONTENTS_PASS	Base.Trailer54FlyingCloud22	fridge	appliances_refrigeration_01_9	22500	13023	0	2	4
+DISK_TAKE_PASS	Base.Trailer54FlyingCloud22	fridge	appliances_refrigeration_01_9
+DISK_CONTENTS_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_45	22501	13021	0	2	8
+DISK_TAKE_PASS	Base.Trailer54FlyingCloud22	counter	fixtures_counters_01_45
+SAVE_RELOAD_PASS	Base.Trailer54FlyingCloud22	6
+DISK_CONTENTS_PASS	Base.87fordF700box	smallbox	trashcontainers_01_26	23580	12962	0	2	5
+DISK_TAKE_PASS	Base.87fordF700box	smallbox	trashcontainers_01_26
+DISK_CONTENTS_PASS	Base.87fordF700box	smallbox	trashcontainers_01_27	23582	12965	0	2	5
+DISK_TAKE_PASS	Base.87fordF700box	smallbox	trashcontainers_01_27
+SAVE_RELOAD_PASS	Base.87fordF700box	2
+ALL_PASS	5	25
