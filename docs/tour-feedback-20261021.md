@@ -70,6 +70,11 @@ Independent-client multiplayer return remains blocked by the speed-check issue
 recorded in `network-20261021.md`. The above single-player results do not certify
 multiplayer.
 
+Cosmetic follow-up implementation and native results are now recorded in
+`cosmetic-repairs-20261021.md`: west-window depth and exposed FakeSeat storage
+are corrected; Cloud return geometry and B700 rear-door presence were compared
+without changing their models.
+
 ## Deployment
 
 The canonical fix was copied into the isolated tour payload for the native run.

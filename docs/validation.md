@@ -3,8 +3,8 @@
 ## Host checks
 
 `./scripts/validate.sh` verifies immutable upstream and converted-map hashes,
-parses 38 working Lua files and 14 JSON translation dictionaries, checks deployment
-script syntax, and runs five Lua specs plus one Python save-setup spec. These
+parses 39 working Lua files and 14 JSON translation dictionaries, checks deployment
+script syntax, and runs six Lua specs plus one Python save-setup spec. These
 checks do not load maps, validate the
 Java bridge, reproduce Kahlua, or verify multiplayer.
 
@@ -50,6 +50,10 @@ vanilla addon is not active yet.
 Step-Van cargo-box wall clipping now passes a fresh native Mac launch after
 selecting the bundled 2x texture pack explicitly. See
 box-rendering-20261021.md for the reproduction, isolated final change and scope.
+
+B700 west-window/curtain depth and optional camper placeholder storage now have
+focused native checks in `cosmetic-repairs-20261021.md`, including a Cloud
+round trip preserving real seats, cargo, ownership and charge.
 
 - Main-menu mod discovery and correct custom tile/map loading.
 - V radial preserves existing entries; keyboard/mouse and controller paths.

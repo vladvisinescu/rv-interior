@@ -1,6 +1,7 @@
 tileDepthTextureAssignments
 {
     VERSION = 1,
+    f_rvinterior1_2 = preset_depthmaps_01_4,
     f_rvinterior2_46 = preset_depthmaps_01_5,
     f_rvinterior2_47 = preset_depthmaps_01_5,
 }
