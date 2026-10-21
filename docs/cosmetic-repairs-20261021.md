@@ -115,3 +115,18 @@ Controller curtain reach, independent-client multiplayer and Deck rendering
 remain separate checks. The existing multiplayer speed-check blocker is recorded
 in `network-20261021.md`. Fractional teleport placement is not changed by this
 cosmetic iteration. Other custom window sprites have no new depth assignment.
+
+## Steam Deck synchronization — 2026-10-22
+
+The user requested the deferred Deck update. SSH reached the existing steamdeck
+alias and found no Project Zomboid client/server process. From clean gameplay
+commit `d00194c`, `scripts/sync-previews.sh --deck` passed full host validation,
+verified the known Steam/Proton paths, copied both complete common/ and 42/
+payloads and passed checksum comparison. This includes the previous double-door
+and solo-exit/legacy-room fixes as well as this cosmetic iteration.
+
+The Deck default list already enables RVInteriorRepair; it was left unchanged.
+No saves were edited and no game was launched. Development Java prototypes are
+outside the two payload directories and were not deployed. This closes the
+pending deployment, while Deck in-game rendering/controller checks and separate
+multiplayer verification remain pending.
