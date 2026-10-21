@@ -24,6 +24,10 @@ checks for meaningful changes.
   User-approved exception (2026-10-20): a development-only Java launcher may
   invoke the converter bundled with the isolated game. Compiler downloads and
   generated classes stay under ignored .local/; only Lua/native assets ship.
+  User-approved exception (2026-10-21): prototype a server-only Java teleport
+  bridge in the isolated Mac network sandbox. This permits development sources
+  under tools/native-teleport-prototype; generated binaries stay ignored. It
+  does not authorize production installation or Deck Java deployment.
 - Verify uncertain APIs against the isolated installed game or primary sources.
   Keep Kahlua compatibility; host Lua is not the PZ runtime.
 - Validate server access, vehicle identity, proximity, occupancy, locks and

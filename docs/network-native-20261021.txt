@@ -72,3 +72,55 @@ Native teleport control follow-up (2026-10-21)
 .local/native-teleport-control-peer-console.txt SHA256 f54843cdc012b73ef3b14554160d7a09f7936d832b25153eeb00a4d4b1ef245d
 .local/net-native-teleport-server2.txt SHA256 d2047974e38fa5cc8a1eab5bd116a5b6930389a6a555e845a6ce77da47950ecb
 Peer remained role user; native console return alive after 60s. This is a control, not an integrated mod fix.
+
+Approved server-only Java prototype (2026-10-21, run 3)
+.local/bridge-prototype/peer-run3-final.txt SHA256 1d2778a056a3c94fff7cf1408b57180c2d5a007316ac931326c831774e5c5532
+LOG  : Lua          f:0 st:0> RVNET2_CLIENT	RVTestPeer	NATIVE_CLIENT	1	false
+LOG  : Lua          f:3060 st:813,193,425> RVNET2_CLIENT	RVTestPeer	PASS	SERVER_CONFIRMED_RETURN	1	0	cycle	1
+LOG  : Lua          f:7380 st:813,265,475> RVNET2_CLIENT	RVTestPeer	PASS	SERVER_CONFIRMED_RETURN	1	0	cycle	2
+LOG  : Lua          f:11700 st:813,337,491> RVNET2_CLIENT	RVTestPeer	PASS	SERVER_CONFIRMED_RETURN	1	0	cycle	3
+LOG  : Lua          f:13800 st:813,372,491> RVNET2_CLIENT	RVTestPeer	PASS	NONADMIN_REMOTE_REQUESTS_REJECTED
+LOG  : Lua          f:13800 st:813,372,491> RVNET2_CLIENT	RVTestPeer	PASS	BRIDGE_THREE_ROUNDTRIPS_AND_REJECTIONS
+LOG  : Lua          f:36332 st:813,748,358> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	4	19	nil	nil	22681.50390625	12785.541015625
+LOG  : Lua          f:36692 st:813,754,391> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	4	19	nil	nil	22681.50390625	12785.541015625
+LOG  : Lua          f:38792 st:813,789,591> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	4	19	nil	nil	22681.50390625	12785.541015625
+LOG  : Lua          f:38911 st:813,791,741> RVNET2_CLIENT	RVTestPeer	PASS	SERVER_CONFIRMED_RETURN	1	0	cycle	4
+LOG  : Lua          f:40892 st:813,824,774> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	4	19	nil	nil	22681.50390625	12785.541015625
+LOG  : Lua          f:41011 st:813,826,741> RVNET2_CLIENT	RVTestPeer	PASS	NONADMIN_REMOTE_REQUESTS_REJECTED
+LOG  : Lua          f:41011 st:813,826,742> RVNET2_CLIENT	RVTestPeer	PASS	BRIDGE_THREE_ROUNDTRIPS_AND_REJECTIONS
+LOG  : Lua          f:42969 st:813,859,474> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	4	nil	5	NET:1	10776	10009
+LOG  : Lua          f:43329 st:813,865,507> RVNET2_CLIENT	RVTestPeer	SERVER_PLAYER	RVTestAdmin	4	nil	5	NET:1	10776	10009
+LOG  : Lua          f:50528 st:813,985,899> RVNET2_CLIENT	RVTestPeer	FAIL	return	timeout return
+.local/bridge-prototype/admin-run3-final.txt SHA256 fb87314d17f49410ec60aaeefaf26180b052def1dec1dce14557f629ed9eea83
+LOG  : Lua          f:121 st:813,723,011> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestPeer	0	nil	0	NET:1	10774.6533203125	10008.056640625
+LOG  : Lua          f:121 st:813,723,012> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestAdmin	4	19	nil	nil	22681.50390625	12785.541015625
+LOG  : Lua          f:180 st:813,723,977> RVNET2_CLIENT	RVTestAdmin	PASS	COLD_RECONNECT_INSIDE	19
+LOG  : Lua          f:6672 st:813,832,993> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestPeer	0	nil	0	NET:1	10774.6533203125	10008.056640625
+LOG  : Lua          f:6672 st:813,832,993> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestAdmin	4	nil	5	NET:1	10776	10009
+LOG  : Lua          f:9515 st:813,880,493> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestPeer	0	19	nil	nil	22680.97265625	12786.0009765625
+LOG  : Lua          f:9515 st:813,880,493> RVNET2_CLIENT	RVTestAdmin	SERVER_PLAYER	RVTestAdmin	4	nil	0	NET:1	10776	10009
+.local/bridge-prototype/server-run3.txt SHA256 d19d67731e1d450c8d12d2a86179dd3f4e9a04088fb19414102f7e64c10ce950
+RV_BRIDGE_PROTOTYPE: verified in-memory Lua init hook
+LOG  : General      f:0 st:813.024.875> RV_BRIDGE_PROTOTYPE: server-only preparation function installed
+LOG  : Lua          f:0 st:813.034.023> RV_BRIDGE_FIXTURE_READY
+LOG  : Lua          f:98 st:813.151.337> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverEnterInterior
+LOG  : Lua          f:448 st:813.186.360> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverLeaveInterior
+LOG  : Lua          f:819 st:813.223.443> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverEnterInterior
+LOG  : Lua          f:1169 st:813.258.478> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverLeaveInterior
+LOG  : Lua          f:1539 st:813.295.485> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverEnterInterior
+LOG  : Lua          f:1889 st:813.330.500> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverLeaveInterior
+LOG  : Lua          f:6078 st:813.749.346> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverEnterInterior
+LOG  : Lua          f:6428 st:813.784.370> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverLeaveInterior
+LOG  : Lua          f:6858 st:813.827.387> RV_BRIDGE_VALIDATED_TRANSITION	RVTestAdmin	admin	serverLeaveInterior
+LOG  : Lua          f:7189 st:813.860.458> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverEnterInterior
+LOG  : Lua          f:7539 st:813.895.493> RV_BRIDGE_VALIDATED_TRANSITION	RVTestPeer	user	serverLeaveInterior
+WARN : Multiplayer  f:7544 st:813.895.946 at INetworkPacket.logInconsistentPacket> The packet VehicleEnter is not consistent: { "VehicleEnterPacket": { "vehicleId" : { "VehicleID": {  }  , "IDShort": { "id" : 254 }  }, "playerId" : { "PlayerID": { "playerIndex" : 0 }  , "IDShort": { "id" : 0 }  }, "seatTo" : 0 }  }
+LOG  : General      f:9644 st:814.132.784> Shutdown handling finished
+Server: Public=false; UPnP=false; DoLuaChecksum=true; AntiCheatSpeed=2; AntiCheatNoClip=4.
+11 validated preparation calls; no AntiCheatSpeed/AntiCheatNoClip warning or kick in this run.
+Ordinary peer: initial 3 uncontested round trips passed, plus one later shared-room round trip.
+Occupied driver-seat follow-up FAILED: VehicleEnter seatTo=0 rejected; diagnostic return timed out.
+Both clients and server closed normally. Baseline fixture restored; exact bridge hook removed from all 3 profiles.
+Game JAR SHA256 e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33 unchanged.
+Client launch plists contain no javaagent. common/42 unchanged, byte-verified in all 3 test profiles.
+Final builder additionally checks a one-byte-changed native class is refused; only offline main changed after runtime test.
