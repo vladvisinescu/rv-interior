@@ -48,10 +48,18 @@ local function fixture()
         player.getPlayerNum = function(self) return self.slot end
         player.Say = function(self, message) self.messages[#self.messages + 1] = message end
         player.getCurrentSquare = function(self) return self.square end
+        player.getX = function(self) return self.X end
+        player.getY = function(self) return self.Y end
         function player:teleportTo(x, y, z)
-            self.X, self.Y, self.Z = x, y, z
+            -- Native B42 float overload floors x/y before its integer teleport.
+            self.X, self.Y, self.Z = math.floor(x), math.floor(y), z
+            self.lastX, self.lastY = self.X, self.Y
             self.moves = self.moves + 1
         end
+        function player:setX(x) self.X = x end
+        function player:setY(y) self.Y = y end
+        function player:setLastX(x) self.lastX = x end
+        function player:setLastY(y) self.lastY = y end
         players[slot - 1] = player
     end
     getNumActivePlayers = function() return 2 end
@@ -294,6 +302,11 @@ local function entering(deferReply)
     return ps, counts, enter, vehicle, reply, function() return token end
 end
 players, inspect = entering()
+assert(players[0].X == 1000.5 and players[0].Y == 1000.5 and players[0].Z == 0,
+       'native teleport truncation left entry on a wall corner')
+assert(players[0].lastX == players[0].X and players[0].lastY == players[0].Y,
+       'entry left previous position on the wall corner')
+assert(players[1].moves == 0 and players[1].X == nil, 'centering moved another local player')
 players[0].square = {getX = function() return 1000 end, getY = function() return 1000 end,
                      getZ = function() return 0 end, getFloor = function() return {} end,
                      getRoom = function() return nil end}
@@ -320,6 +333,24 @@ assert(Events.OnPlayerUpdate.count() == 1, 'repeated entry leaked callbacks')
 Events.OnPlayerDeath.fire(players[0])
 assert(Events.OnPlayerUpdate.count() == 0, 'death leaked entry callback')
 print('existing-save and missing-room entry recovery regressions passed')
+
+-- Centre the allocated slot, preserving canonical/generator coordinates. The
+-- safehouse new-character path must use the same placement without a callback.
+local entryPlayers, _, _, _, slotReply = entering(true)
+RVInterior.shareInterior('Base.TestAlias', 'Base.TestRV')
+slotReply({interiorInstance = 25})
+local p = entryPlayers[0]
+assert(p.X == 1240.5 and p.Y == 1240.5 and p.lastX == p.X and p.lastY == p.Y)
+local anchor = RVInterior.getInteriorCoordinates('Base.TestAlias', 25)
+local generator = RVInterior.getGeneratorCoordinates('Base.TestAlias', 25)
+assert(anchor.x == 1240 and anchor.y == 1240 and generator.x == 1240 and generator.y == 1249,
+       'centering shifted durable room or generator coordinates')
+Events.OnPlayerDeath.fire(p) -- End the entry wait before exercising OnNewGame.
+p.X, p.Y = 1241.2, 1242.8
+Events.OnNewGame.fire(p)
+assert(p.X == 1240.5 and p.Y == 1240.5 and p.lastX == p.X and p.lastY == p.Y)
+assert(Events.OnPlayerUpdate.count() == 0, 'new-character placement leaked an entry wait')
+print('centred entry and interior respawn preserve allocation anchors and local-player routing')
 
 -- Optional UIs reuse the native guarded requests, including map checks and standing up on exit.
 players, _, inspect = fixture()

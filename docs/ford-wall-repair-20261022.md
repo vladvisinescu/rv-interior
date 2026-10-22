@@ -66,3 +66,9 @@ the game must be closed before replacing/deleting its mod files. The safe
 Mac-only sync completed instead; the Deck still has the previous payload.
 The user was asked to save/quit the Deck game and notify this chat. Recheck the
 process state before completing `./scripts/sync-previews.sh --deck`.
+
+Follow-up 2026-10-23: the user closed the Deck game and a fresh read-only process
+check confirmed no client/server process. The complete payload synchronization
+for `stepvan-entry-mask-20261023.md` checksum-verified both Deck directories and
+includes this wall repair. No enabled lists or saves changed. Native visual and
+movement acceptance of the extension walls is still pending.

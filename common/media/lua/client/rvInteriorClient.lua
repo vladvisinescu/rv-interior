@@ -255,9 +255,15 @@ end
 --- Jump to the vehicle entry point
 local function sendPlayerToEntryCoordinates(player, vehicleName, interiorInstance)
     local coordinates = RVInterior.getInteriorCoordinates(vehicleName, interiorInstance)
-    -- The native B42 teleport updates current/previous coordinates and streaming.
+    -- B42 teleportTo floors x/y. Let it update streaming/current square first,
+    -- then centre within that same tile, including the previous position so
+    -- movement/collision does not interpolate back through the wall corner.
     clearTransitionLoot(player)
-    player:teleportTo(coordinates.x + 0.5, coordinates.y + 0.5, coordinates.z)
+    player:teleportTo(coordinates.x, coordinates.y, coordinates.z)
+    player:setX(coordinates.x + 0.5)
+    player:setY(coordinates.y + 0.5)
+    player:setLastX(coordinates.x + 0.5)
+    player:setLastY(coordinates.y + 0.5)
     -- Change facing
     player:faceLocation(coordinates.x, coordinates.y - 1)
 end

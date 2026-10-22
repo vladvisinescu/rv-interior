@@ -273,3 +273,16 @@ boundaries. Host regression and installed native-code inspection pass; visual,
 collision and movement checks are prepared but pending the Mac unlock. See
 `ford-wall-repair-20261022.md`; the earlier floor/roof/cargo pass did not verify
 walls.
+
+## Centered entry and exterior ground mask — 2026-10-23
+
+The Step-Van corner-spawn report exposed B42 teleportTo truncating the intended
+half-tile coordinates. Entry and interior new-character respawn now center
+current/previous positions after the native teleport, retaining allocation and
+generator anchors. The original black exterior mask gains only RenderLayer=Floor
+and diamondFloor, using the installed engine's floor pass instead of standing
+object rendering. All other tile definitions, compiled maps and cargo remain
+unchanged. Eight Lua and two Python host specs pass; no new in-game check is
+claimed while the Mac is locked. Both previews are checksum-synced after Deck
+game closure was confirmed; enabled status is unchanged. This also delivers the
+pending semi-wall correction to the Deck. See `stepvan-entry-mask-20261023.md`.
