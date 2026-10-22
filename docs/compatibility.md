@@ -250,3 +250,14 @@ unexposed-native API attempt nor a three-second seating delay solved it, and
 both experiments were reverted. See `network-20261021.md` and selected native
 evidence. Native bench disassembly succeeded in the disposable administrator
 room, leaving a plank and intact room/floor; no furniture repair was required.
+
+## Semi-trailer size and north door overlays — 2026-10-22
+
+The shared semi pool, including the Ford Transcontinental trailer, expands in
+place from 3×6 to 3×13. Original room IDs, entry coordinates, allocation data,
+containers and generator position are retained. All verified north-facing plain
+decorative door overlays are removed from the original interior map region.
+Host preservation checks and native floor/roof/exact-room-ID/cargo save/reload
+checks pass; final movement and round-trip checks are pending because the Mac
+locked during acceptance. Both previews are checksum-synchronized, with enabled
+status unchanged. See `ford-room-layout-20261022.md` for scope and evidence.

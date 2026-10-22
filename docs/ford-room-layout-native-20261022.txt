@@ -1,0 +1,9 @@
+Source: logs_2026-10-22_01-51/2026-10-22_01-48_DebugLog.txt
+[22-10-26 01:49:53.011] LOG  : Lua          f:161> RVLAYOUT	GEOMETRY_PASS	39	14355614654267411	true.
+[22-10-26 01:49:53.014] LOG  : Lua          f:161> RVLAYOUT	CARGO_BASELINE	[fingerprint entries=93 sha256=4a0f754b28ddea9f46e150b941e1f2f8a10273e738b1c924bd84a3046d67613d]
+[22-10-26 01:51:29.233] LOG  : Lua          f:3581> RVLAYOUT	FAIL	bounded timeout walk.
+Source: logs_2026-10-22_01-53/2026-10-22_01-51_DebugLog.txt
+[22-10-26 01:53:56.312] LOG  : Lua          f:162> RVLAYOUT	GEOMETRY_PASS	39	14355614654267411	true.
+[22-10-26 01:53:56.314] LOG  : Lua          f:162> RVLAYOUT	SAVE_RELOAD_CARGO_PASS	[fingerprint entries=93 sha256=4a0f754b28ddea9f46e150b941e1f2f8a10273e738b1c924bd84a3046d67613d]
+[22-10-26 01:55:16.080] LOG  : Lua          f:3582> RVLAYOUT	FAIL	bounded timeout walk.
+Extension floor samples: 21; all floors_interior_tilesandwood_01_42
