@@ -134,6 +134,14 @@ RVInterior.getGeneratorCoordinates = function(vehicleName, interiorInstance)
     }
 end
 
+-- Local presentation only: retain the native generator, sprite and power state.
+-- Vanilla uses this same flag/cache invalidation when hiding world objects.
+RVInterior.hideInteriorGenerator = function(generator)
+    if isServer() or not generator:getDoRender() then return end
+    generator:setDoRender(false)
+    generator:invalidateRenderChunkLevel(FBORenderChunk.DIRTY_REDRAW)
+end
+
 RVInterior.getDeleteGeneratorCoordinates = function(vehicleName, interiorInstance)
     local interiorParams = RVInterior.getInteriorParameters(vehicleName)
     local result = {}

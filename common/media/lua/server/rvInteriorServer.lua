@@ -354,6 +354,7 @@ local function findAndCleanGeneratorsAtCoords(coordinates, wantGenerator)
             created = true
         end
         -- Ensure the generator is connected, and reset its condition so it's always functional.
+        RVInterior.hideInteriorGenerator(result)
         result:setConnected(true)
         result:setCondition(100)
     end

@@ -298,13 +298,20 @@ print('Build 42 empty command and return dispatch regressions passed')
 -- Native B42 generators clamp fuel to ten litres. A full battery must not become
 -- a phantom 90% loss when the next entry observes that clamp.
 local function poweredRoom()
-    local p, v, d, r, send = fixture()
+    local p, v, d, r, send, mode = fixture()
     local b = {charge = 0.65}
     function b:getCurrentUsesFloat() return self.charge end
     function b:setUsedDelta(value) self.charge = value end
     function v:getPartById() return {getCategory = function() return 'Battery' end,
                                    getInventoryItem = function() return b end} end
-    local g = {fuel = 0}
+    local g = {fuel = 0, rendered = true, redraws = 0}
+    FBORenderChunk = {DIRTY_REDRAW = 64}
+    function g:getDoRender() return self.rendered end
+    function g:setDoRender(value) self.rendered = value end
+    function g:invalidateRenderChunkLevel(flag)
+        assert(flag == FBORenderChunk.DIRTY_REDRAW)
+        self.redraws = self.redraws + 1
+    end
     function g:getFuel() return self.fuel end
     function g:setFuel(value) self.fuel = math.min(10, math.max(0, value)) end
     function g:setActivated(value) self.active = value end
@@ -320,7 +327,7 @@ local function poweredRoom()
     RVInterior.calculatePlayerInteriorInstance = function()
         return {vehicleName = 'Base.TestRV', interiorInstance = 1}
     end
-    return v, b, g, d, send, function() assert(pending); pending(); assert(not pending) end
+    return v, b, g, d, send, function() assert(pending); pending(); assert(not pending) end, mode
 end
 local bus, bat, gen, records, send, tick = poweredRoom()
 send('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
@@ -364,6 +371,7 @@ for _, method in ipairs({'getFuel', 'setFuel', 'setActivated', 'setSurroundingEl
     savedRoom.batteryUsage = 0
     savedRoom.fuelUsage = 0
     local g = {setConnected = function() end, setCondition = function() end,
+        getDoRender = function() return false end,
         getFuel = function() return 6 end, setFuel = function() end,
         setActivated = function() end, setSurroundingElectricity = function() end}
     g[method] = function() error('injected exit ' .. method .. ' failure') end
@@ -448,6 +456,18 @@ assert(gen.fuel == 6.5 and gen.active, 'recreation lost the saved energy baselin
 send('RVInterior', 'clientFinishExitInterior', {vehicleId = 123})
 assert(bat.charge == 0.65, 'generator recreation emptied the vehicle battery')
 print('fresh generator creation and energy-preserving recreation regressions passed')
+
+-- The solo creation/reuse path hides its native object once, retaining power.
+local soloMode
+bus, bat, gen, records, send, tick, soloMode = poweredRoom()
+soloMode(false)
+send('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+send('RVInterior', 'clientFinishEnterInterior', nil); tick()
+assert(not gen.rendered and gen.redraws == 1 and gen.fuel == 6.5 and gen.active)
+send('RVInterior', 'clientFinishEnterInterior', nil); tick()
+assert(gen.redraws == 1 and gen.fuel == 6.5 and bat.charge == 0.65,
+       'hiding repeated cache work or changed battery accounting')
+print('solo generator hiding retains native power and avoids repeated render invalidation')
 
 -- Campers! has a real, visible battery: power must come from it while hitched,
 -- retaining the original tow-battery fallback only for hidden/absent batteries.

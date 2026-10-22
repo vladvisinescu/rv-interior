@@ -286,3 +286,15 @@ unchanged. Eight Lua and two Python host specs pass; no new in-game check is
 claimed while the Mac is locked. Both previews are checksum-synced after Deck
 game closure was confirmed; enabled status is unchanged. This also delivers the
 pending semi-wall correction to the Deck. See `stepvan-entry-mask-20261023.md`.
+
+## Native service-generator visibility — 2026-10-23
+
+The user confirms the Transcontinental fix on Deck; the supplied photo shows
+the expanded room's walls/floor and a visible service generator outside them.
+The mod now uses native IsoObject.setDoRender(false) with render-cache
+invalidation, following vanilla's object-hiding implementation. It applies only
+to service generators at registered reserved coordinates, on SP creation/reuse,
+square load and MP object delivery. No sprite, fuel, ownership or power state is
+replaced and no recurring callback is added. Nine Lua and two Python host specs
+pass. New visual/power/reload checks remain pending while the Mac is locked.
+See `generator-visibility-20261023.md` for scope and deployment.
