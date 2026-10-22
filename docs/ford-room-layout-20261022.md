@@ -79,3 +79,11 @@ path. A read-only process check confirmed the Deck game was closed. Mac preview
 remains disabled and Deck enabled status is unchanged. Deployment did not launch
 the Deck game or modify enabled-mod lists. Deck appearance/controller checks
 remain user runtime coverage.
+
+## Follow-up: missing extension walls
+
+The user's next Deck screenshot exposed missing walls in the first expansion.
+The version-two correction and the distinction between host/primary-source
+verification and pending native wall checks are recorded in
+`ford-wall-repair-20261022.md`. The earlier geometry pass did not validate wall
+rendering or collision.

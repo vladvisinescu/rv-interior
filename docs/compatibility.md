@@ -261,3 +261,15 @@ Host preservation checks and native floor/roof/exact-room-ID/cargo save/reload
 checks pass; final movement and round-trip checks are pending because the Mac
 locked during acceptance. Both previews are checksum-synchronized, with enabled
 status unchanged. See `ford-room-layout-20261022.md` for scope and evidence.
+
+## Missing extension wall correction — 2026-10-22
+
+The first expansion used the texture-only IsoObject constructor, leaving its
+walls unnamed and without map-tile properties. The corrected helper uses the
+installed game's registered-tile constructor and rejects unnamed results.
+Layout version 2 repairs already-expanded perimeters once without replaying
+floor/roof work or changing cargo/ownership, and respects player replacement
+boundaries. Host regression and installed native-code inspection pass; visual,
+collision and movement checks are prepared but pending the Mac unlock. See
+`ford-wall-repair-20261022.md`; the earlier floor/roof/cargo pass did not verify
+walls.

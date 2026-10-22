@@ -42,11 +42,19 @@ for c=0,4 do for r=0,4 do
 end end
 local grid = {}
 local additions, transmissions, removals = 0,0,0
+IsoFlagType = {cutW='cutW', collideW='collideW', cutN='cutN', collideN='collideN'}
 local function object(sprite,kind,container)
+    local flags = {}
+    if sprite == 'f_rvinterior1_60' or sprite == 'f_rvinterior1_40' then
+        flags.cutW, flags.collideW = true, true
+    elseif sprite == 'f_rvinterior1_41' then
+        flags.cutN, flags.collideN = true, true
+    end
     return {
-        sprite=sprite, getSpriteName=function(self) return self.sprite end,
+        sprite=sprite, flags=flags, getSpriteName=function(self) return self.sprite end,
         getObjectName=function() return kind or 'IsoObject' end,
         getContainer=function() return container end,
+        hasProperty=function(_, flag) return flags[flag] or false end,
         transmitCompleteItemToClients=function() transmissions=transmissions+1 end,
     }
 end
@@ -58,6 +66,10 @@ local function square(x,y,z,objects,floor)
     function sq:getObjects() return list(self.objects) end
     function sq:getModData() return self.data end
     function sq:getFloor() return self.floor end
+    function sq:has(flag)
+        for _, o in ipairs(self.objects) do if o:hasProperty(flag) then return true end end
+        return false
+    end
     function sq:transmitRemoveItemFromSquare(o)
         for i=#self.objects,1,-1 do if self.objects[i]==o then table.remove(self.objects,i);removals=removals+1;return end end
         error('double removal')
@@ -74,7 +86,14 @@ end
 function getCell() return {getOrCreateGridSquare=function(_,x,y,z)
     return grid[x..','..y..','..z] or square(x,y,z)
 end} end
-IsoObject={new=function(_,sprite) return object(sprite) end}
+-- Native B42 overloads differ: two arguments build an unnamed texture-only
+-- sprite; four arguments ending in false resolve a registered map tile.
+IsoObject={new=function(...)
+    local _,sprite,_,share = ...
+    if select('#', ...) == 4 and share == false then return object(sprite) end
+    if select('#', ...) == 2 then return object(nil) end
+    error('unsupported native constructor shape')
+end}
 dofile('common/media/lua/shared/rvInteriorRoomRepairs.lua')
 init();assert(calculated==25)
 for _,def in pairs(defs) do assert(index[def] and def.area==39 and def.ownership.owner=='retained' and def.id=='14355614654267411') end
@@ -98,7 +117,8 @@ local grass=object('blends_street_01_102')
 local extension=square(23400,13206,0,{grass,object('f_rvinterior1_0'),object('f_rvinterior1_41'),object('overlay_grime_wall_01_1'),crate},grass)
 load(extension)
 assert(extension:getFloor():getSpriteName()=='floors_interior_tilesandwood_01_42')
-assert(extension.data.rvInteriorSemiLayout==1 and extension.recalculated)
+assert(extension.data.rvInteriorSemiLayout==2 and extension.recalculated)
+assert(extension:has(IsoFlagType.collideW),'new wall has no native collision properties')
 assert(grid['23400,13206,1']:getFloor():getSpriteName()=='floors_exterior_street_01_14')
 assert(extension.objects[1]==crate,'cargo moved or removed')
 local a,r=additions,removals;load(extension);assert(a==additions and r==removals,'duplicate upgrade')
@@ -111,6 +131,41 @@ local untouched=square(23400,13207,0,{});client=true;load(untouched);assert(#unt
 client=false
 local neighbor=square(23404,13207,0,{});load(neighbor);assert(#neighbor.objects==0)
 local roof=square(23400,13207,1,{});load(roof);assert(#roof.objects==0)
+
+-- Repair a saved version-one room without replaying floor/roof construction or
+-- deleting unnamed objects that cannot safely be identified as ours.
+local unnamed=object(nil)
+local savedFloor=object('floors_interior_carpet_01_1')
+local saved=square(23400,13208,0,{unnamed,savedFloor,crate},savedFloor)
+saved.data.rvInteriorSemiLayout=1
+load(saved)
+assert(saved.data.rvInteriorSemiLayout==2 and saved:has(IsoFlagType.collideW))
+assert(saved.floor==savedFloor and saved.objects[1]==unnamed and saved.objects[3]==crate)
+assert(not grid['23400,13208,1'],'wall-only recovery replayed roof work')
+a,r=additions,removals;load(saved);assert(a==additions and r==removals)
+-- A player-built replacement boundary takes precedence over the missing wall.
+local replacement=object('walls_exterior_house_01_0','IsoThumpable')
+replacement.flags.cutW=true
+local modified=square(23400,13209,0,{replacement,crate})
+modified.data.rvInteriorSemiLayout=1
+load(modified);assert(#modified.objects==2 and modified.objects[1]==replacement)
+-- All added perimeter edges must use named tiles with the correct wall flags.
+for dy=6,12 do
+    local west=square(23400,13200+dy,0,{})
+    local east=square(23403,13200+dy,0,{})
+    west.data.rvInteriorSemiLayout=1;east.data.rvInteriorSemiLayout=1
+    load(west);load(east)
+    assert(west:has(IsoFlagType.collideW) and east:has(IsoFlagType.collideW))
+    assert(west.objects[1]:getSpriteName()=='f_rvinterior1_60')
+    assert(east.objects[1]:getSpriteName()=='f_rvinterior1_40')
+end
+for dx=0,2 do
+    local south=square(23400+dx,13213,0,{})
+    south.data.rvInteriorSemiLayout=1;load(south)
+    assert(south:has(IsoFlagType.collideN),'south wall has no collision')
+end
+local future=square(23400,13210,0,{})
+future.data.rvInteriorSemiLayout=3;load(future);assert(#future.objects==0)
 defs={};init() -- Missing map selection must not mutate unrelated metadata.
 local absent=square(23400,13208,0,{});load(absent);assert(#absent.objects==0)
 print('Room repairs preserve ownership, cargo, interactive doors, player edits and exact native IDs; server alone mutates geometry')

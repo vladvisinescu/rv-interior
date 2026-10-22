@@ -1,6 +1,6 @@
 -- Private B42 repairs to the original walkable maps; retain room/vehicle ownership.
 local ORIGIN_X, ORIGIN_Y, STRIDE = 23400, 13200, 60
-local LENGTH, VERSION = 13, 1
+local LENGTH, VERSION = 13, 2
 local rooms = {}
 
 -- Run before chunks load: the engine assigns its exact 64-bit room IDs itself.
@@ -60,7 +60,10 @@ local function addMissing(square, sprite)
     for i = 0, objects:size() - 1 do
         if objects:get(i):getSpriteName() == sprite then return end
     end
-    local object = IsoObject.new(square, sprite)
+    -- The two-argument overload creates an unnamed texture-only sprite. Use
+    -- the registered map tile, including its wall/collision/render properties.
+    local object = IsoObject.new(square, sprite, nil, false)
+    assert(object:getSpriteName() == sprite, 'RV Interior: missing registered tile ' .. sprite)
     square:AddTileObject(object)
     if isServer() then object:transmitCompleteItemToClients() end
 end
@@ -70,6 +73,30 @@ local oldSouth = {
     overlay_grime_wall_01_1 = true, overlay_grime_wall_01_3 = true,
 }
 local blackFloor = {f_rvinterior1_0 = true}
+
+local function addWall(square, sprite, direction)
+    -- Respect a replacement wall, window or door built by the player.
+    if direction == 'W' then
+        if square:has(IsoFlagType.cutW) or square:has(IsoFlagType.collideW) then return end
+    elseif direction == 'N' then
+        if square:has(IsoFlagType.cutN) or square:has(IsoFlagType.collideN) then return end
+    end
+    addMissing(square, sprite)
+end
+
+local function repairBoundary(square, dx, dy)
+    if dx == 0 and dy < LENGTH then
+        addWall(square, 'f_rvinterior1_60', 'W')
+    elseif dx == 3 and dy < LENGTH then
+        addWall(square, 'f_rvinterior1_40', 'W')
+        addMissing(square, 'overlay_grime_wall_01_0')
+    elseif dy == LENGTH then
+        -- The outside corner is a cap; the south wall is on x=0..2.
+        if dx == 3 then addMissing(square, 'f_rvinterior1_43')
+        else addWall(square, 'f_rvinterior1_41', 'N') end
+        addMissing(square, dx == 3 and 'overlay_grime_wall_01_3' or 'overlay_grime_wall_01_1')
+    end
+end
 
 local function repairSquare(square)
     if isClient() or square:getZ() ~= 0 then return end
@@ -85,7 +112,17 @@ local function repairSquare(square)
     local dx, dy = rx % STRIDE, ry % STRIDE
     if not rooms[column * 5 + row] or dx > 3 or dy < 6 or dy > LENGTH then return end
     local data = square:getModData()
-    if data.rvInteriorSemiLayout == VERSION then return end
+    if type(data.rvInteriorSemiLayout) == 'number' and data.rvInteriorSemiLayout >= VERSION then return end
+
+    if data.rvInteriorSemiLayout == 1 then
+        -- Repair already-expanded saves once, without touching their floors,
+        -- roofs, cargo or player edits. Unidentifiable old unnamed objects are
+        -- left alone; their empty properties do not supply a wall boundary.
+        repairBoundary(square, dx, dy)
+        square:RecalcAllWithNeighbours(true)
+        data.rvInteriorSemiLayout = VERSION
+        return
+    end
 
     if dy == 6 then removeMatching(square, oldSouth) end
     if dx < 3 and dy < LENGTH then
@@ -97,19 +134,13 @@ local function repairSquare(square)
             local object = square:addFloor('floors_interior_tilesandwood_01_42')
             if isServer() then object:transmitCompleteItemToClients() end
         end
-        if dx == 0 then addMissing(square, 'f_rvinterior1_60') end
         local roof = getCell():getOrCreateGridSquare(x, y, 1)
         if not roof:getFloor() then
             local object = roof:addFloor('floors_exterior_street_01_14')
             if isServer() then object:transmitCompleteItemToClients() end
         end
-    elseif dx == 3 and dy < LENGTH then
-        addMissing(square, 'f_rvinterior1_40')
-        addMissing(square, 'overlay_grime_wall_01_0')
-    elseif dy == LENGTH then
-        addMissing(square, dx == 3 and 'f_rvinterior1_43' or 'f_rvinterior1_41')
-        addMissing(square, dx == 3 and 'overlay_grime_wall_01_3' or 'overlay_grime_wall_01_1')
     end
+    repairBoundary(square, dx, dy)
     square:RecalcAllWithNeighbours(true)
     -- Per-square marker prevents rebuilding walls/floors after player edits.
     data.rvInteriorSemiLayout = VERSION
