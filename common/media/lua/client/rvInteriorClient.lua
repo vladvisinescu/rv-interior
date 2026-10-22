@@ -1,5 +1,6 @@
 -- Do nothing in multiplayer on the server (isServer always returns false in single player)
 if isServer() then return end
+require "RVInterior_API"
 
 -- The speed returned for a parked vehicle can sometimes end up non-zero, so set a threshold for "stationary"
 local stationaryThreshold = 0.2
@@ -81,6 +82,43 @@ local function onPlayerEnterInterior(player)
         sendClientCommand(player, "RVInterior", "clientStartEnterInterior",
             {vehicleId = vehicle:getId(), requestToken = entrySequence})
     end
+end
+
+-- Advisory and read-only: the request repeats all native checks and the server
+-- remains authoritative. An unloaded safehouse square is not created by a read.
+function RVInterior.apiEntryEligibility(player)
+    if not player or player:isDead() or (player.isBlockMovement and player:isBlockMovement()) then
+        return nil, "player_blocked"
+    end
+    if not RVInteriorAPI.isAvailable() then return nil, "map_unavailable" end
+    if RVInteriorAPI.getPlayerContext(player) then return nil, "already_inside" end
+    local vehicle = ISVehicleMenu.getVehicleToInteractWith(player)
+    local target, reason = RVInteriorAPI.getVehicleSnapshot(vehicle)
+    if not target then return nil, reason end
+    if not vehicle:getSquare() then return nil, "vehicle_unloaded" end
+    local back = RVInterior.canEnterFromBackList[target.scriptName]
+    if player:getVehicle() then
+        if player:getVehicle() ~= vehicle or back then return nil, "rear_access_required" end
+    else
+        local part = back and vehicle:getUseablePart(player)
+        local id = part and part:getId()
+        if not part or (id ~= "TrunkDoor" and id ~= "DoorRear" and id ~= "DoorRearLeft"
+            and id ~= "DoorRearRight") then return nil, "rear_access_required" end
+        if vehicle:isTrunkLocked() then return nil, "locked" end
+    end
+    local danger = getPlayerHassledByZombiesReason(vehicle, player)
+    if danger then return nil, danger end
+    if vehicle:isDriver(player) and math.abs(vehicle:getCurrentSpeedKmHour()) >= stationaryThreshold then
+        return nil, "vehicle_moving"
+    end
+    if getWorld():getGameMode() == "Multiplayer" and not player:isAccessLevel("admin")
+        and target.interiorInstance then
+        local coords = RVInterior.getInteriorCoordinates(target.vehicleName, target.interiorInstance)
+        local square = getCell():getGridSquare(coords.x, coords.y, coords.z)
+        target.access = square and "loaded" or "unavailable"
+        if square and SafeHouse.isSafeHouse(square, player:getUsername(), true) then return nil, "safehouse" end
+    end
+    return target
 end
 
 -- Optional UI integrations can reuse the same guarded request as the native radial.
@@ -329,6 +367,7 @@ serverCommandHandlers.serverEnterInterior = function(player, arguments)
         -- Disable Aquatsar's onTick which makes players in water get wet etc.
         Events.OnTick.Remove(TickControl.main)
     end
+    RVInteriorAPI._transition("entering", player, arguments, vehicle:getId())
     vehicle:exit(player)
     if ChimeTick then
         -- Remove the Vehicle Light Chime mod's onTick callback, if present.
@@ -361,12 +400,14 @@ serverCommandHandlers.serverEnterInterior = function(player, arguments)
             if retries <= 0 then
                 cleanupEntry()
                 player:Say(getText("UI_rvInteriorEntryFailed"))
+                RVInteriorAPI._transition("entry_failed", player, arguments, arguments.vehicleId)
                 onPlayerSelectExit(player)
             end
             return
         end
         cleanupEntry()
         sendClientCommand(player, "RVInterior", "clientFinishEnterInterior", {})
+        RVInteriorAPI._transition("entered", player, arguments, arguments.vehicleId)
         pushNearbyZombies(player)
     end
     Events.OnPlayerUpdate.Add(playerEnteredInteriorClosure)
@@ -437,6 +478,7 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
     if entryCleanups[player] then entryCleanups[player]() end
     if exitCleanups[player] then exitCleanups[player]() end
     clearTransitionLoot(player)
+    RVInteriorAPI._transition("exiting", player, arguments)
     player:teleportTo(arguments.x, arguments.y, arguments.z)
     if arguments.isBoat and TickControl and TickControl.main then
         -- Disable Aquatsar's onTick which makes players in water get wet etc.
@@ -457,6 +499,7 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
         cleanupExit()
         sendPlayerToEntryCoordinates(player, arguments.vehicleName, arguments.interiorInstance)
         player:Say(getText("UI_rvInteriorReturnRecovered"))
+        RVInteriorAPI._transition("exit_recovered", player, arguments)
     end
     exitCleanups[player] = cleanupExit
     -- Teleports inside OnPlayerUpdate can be overwritten by native movement later
@@ -542,6 +585,7 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
         cleanupExit()
         sendClientCommand(player, "RVInterior", "clientFinishExitInterior",
                 { vehicleId = vehicle:getId(), returnToken = arguments.returnToken })
+        RVInteriorAPI._transition("exited", player, arguments, vehicle:getId())
         pushNearbyZombies(player)
     end
     Events.OnTick.Add(playerLeftInteriorClosure)

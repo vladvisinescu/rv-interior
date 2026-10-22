@@ -1,3 +1,4 @@
+package.path = "common/media/lua/shared/?.lua;" .. package.path
 -- Exercise registered command/event behavior, rather than private source helpers.
 local function event()
     local callbacks = {}

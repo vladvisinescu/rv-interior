@@ -1,3 +1,4 @@
+package.path = "common/media/lua/shared/?.lua;" .. package.path
 -- Exercise the real exterior radial and guarded request for the enclosed trailer.
 Events = setmetatable({}, {__index = function() return {Add = function() end} end})
 RVInterior = nil
