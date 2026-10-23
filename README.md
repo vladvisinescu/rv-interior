@@ -31,8 +31,11 @@ redesigns and integrations require a separate decision.
 - `tests/`: focused host regression checks as repairs are implemented.
 - `docs/`: compatibility investigation, validation scope and handoff notes.
 
-The vanilla addon is preserved under `upstream/` but is not yet packaged as an
-active addon. The initial import preserved Lua, maps and assets unchanged; subsequent
+The full vanilla addon is preserved under `upstream/` and is not packaged as an
+active addon. The repair includes the vanilla Chevalier Step Van family with its
+original room pool and unlocked rear-door entry; see
+docs/chevalier-stepvan-20261023.md for verification limits.
+The initial import preserved Lua, maps and assets unchanged; subsequent
 repair commits are documented in docs/compatibility.md. A B42 folder structure alone does not convert old map data or verify
 engine APIs.
 

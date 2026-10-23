@@ -298,3 +298,15 @@ square load and MP object delivery. No sprite, fuel, ownership or power state is
 replaced and no recurring callback is added. Nine Lua and two Python host specs
 pass. New visual/power/reload checks remain pending while the Mac is locked.
 See `generator-visibility-20261023.md` for scope and deployment.
+
+## Missing vanilla Chevalier registration — 2026-10-23
+
+The reported Deck vehicle is the vanilla `Base.StepVan`; the previously
+supported KI5 Chevrolet uses `Base.85chevyStepVan`. The repair now registers the
+29 exact intact vanilla Step Van scripts using the original vanilla addon's
+separate Chevalier room pool and existing unlocked rear-door access rules.
+All 25 converted room floor/roof footprints match upstream. Eleven Lua and two
+Python host specs pass, including the actual radial/API request path, locks and
+independent room coordinates. Native Chevalier checks remain pending because
+the Mac UI is locked; Deck deployment awaits game closure. See
+`chevalier-stepvan-20261023.md` for diagnosis, scope and limits.
