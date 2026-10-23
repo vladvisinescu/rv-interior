@@ -39,11 +39,13 @@ and confirms menu browsing does not allocate ownership.
 These are host checks and installed-definition/map inspection. An attempted
 isolated Mac UI check was blocked because computer use reports the Mac locked;
 no native Chevalier round trip, power/reload or controller result is claimed.
-The Deck game was running during diagnosis. Deployment must wait for its
-closure; no gameplay save, enabled list or Workshop payload was changed.
+The Deck game was running during diagnosis, so deployment initially waited for
+its closure. No gameplay save, enabled list or Workshop payload was changed.
 
 `scripts/sync-previews.sh --mac` passed validation and checksum comparison for
-both payloads. The Mac preview remains disabled. A second read-only Deck process
-check still found `ProjectZomboid64.exe`, so the Deck payload has not yet been
-updated. After deployment and a fresh launch, check the unlocked rear-door
-radial action, entry/exit, room lighting, battery charge and save/reload.
+both payloads. The Mac preview remains disabled. After the user requested sync,
+a read-only process check confirmed no Project Zomboid process on Deck.
+`scripts/sync-previews.sh --deck` then passed validation and checksum comparison
+for both payloads, deploying fix `932fa57`. The Deck's already-enabled status
+remains unchanged; no game was launched. After a fresh launch, check the unlocked
+rear-door radial action, entry/exit, room lighting, battery charge and save/reload.

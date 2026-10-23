@@ -308,5 +308,6 @@ separate Chevalier room pool and existing unlocked rear-door access rules.
 All 25 converted room floor/roof footprints match upstream. Eleven Lua and two
 Python host specs pass, including the actual radial/API request path, locks and
 independent room coordinates. Native Chevalier checks remain pending because
-the Mac UI is locked; Deck deployment awaits game closure. See
+the Mac UI is locked. After user-requested sync and confirmed Deck game closure,
+both Deck payloads were checksum-verified; enabled status is unchanged. See
 `chevalier-stepvan-20261023.md` for diagnosis, scope and limits.
