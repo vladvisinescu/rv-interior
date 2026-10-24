@@ -51,8 +51,8 @@ for x, y, w, h in rooms:
     assert grid[x + 2, y, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_61', 'lighting_indoor_01_0')
     for dy in range(1, 11):
         assert grid[x + 2, y + dy, 0] == ('floors_interior_tilesandwood_01_42',)
-    assert grid[x, y + 11, 0][-1] == 'furniture_bedding_01_69'
-    assert grid[x, y + 12, 0][-1] == 'furniture_bedding_01_68'
+    assert grid[x, y + 11, 0][-1] == 'furniture_bedding_01_77'
+    assert grid[x, y + 12, 0][-1] == 'furniture_bedding_01_76'
     assert grid[x, y + 10, 0][-2:] == ('furniture_tables_low_01_13', 'appliances_television_01_1')
     assert 'location_business_machinery_01_33' not in grid[x, y + 10, 0]
     assert 'fixtures_counters_01_203' not in grid[x, y + 10, 0]

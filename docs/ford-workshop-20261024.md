@@ -243,3 +243,31 @@ Requested on 2026-10-24; these are not part of the current furniture moves:
 
 The dispenser is now included and the pottery bench is retired, following the
 subsequent user request. Further additions remain suggestions only until selected.
+
+
+## Blue bed replacement — 2026-10-24
+
+Replace the fancy north-facing bed with the native blue bed at the same A12–A13
+coordinates: `furniture_bedding_01_77` at A12 (`SpriteGridPos=0,0`) and `_76`
+at A13 (`0,1`). Both native definitions retain `Facing=N`, `BedType=goodBed`
+and the bed flag. The footprint stays one cell wide and two cells long.
+The existing binary decoder spec checks these halves in all 25 authored rooms.
+No shipping Lua furniture replacement or save migration is added.
+
+The isolated Mac Build 42.21.0 disposable world
+`RVInteriorRepair_FordBlueBed_20261024_Run14` clones the stocked Run13 fixture.
+A temporary development helper replaces only its two existing bed objects to
+preview the map's chosen sprites. After correcting the helper's object
+constructor, both halves pass native bed-property and sprite-grid checks,
+and the normal Rest action walks to the bed and sits successfully. Getting up
+also succeeds. The helper removes its callbacks and is removed from the clean
+tour payload afterward. This is a visual/Rest check of the replacement sprites;
+the complete inventory/save/reload acceptance above remains the previous revision.
+
+Host validation passes (45 Lua files, 14 translations, 13 Lua specs and three
+Python specs), with upstream hashes intact. Mac and Deck payloads are checksum
+synchronized without changing enabled-mod lists or launching a Deck game.
+Temporary Mac test preferences are restored. The Mac game stays open paused.
+Multiplayer was not rerun for this asset-only change.
+
+![Blue bed at A12–A13](images/ford-blue-bed-20261024.png)

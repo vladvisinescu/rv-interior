@@ -1,0 +1,10 @@
+Build 42.21.0 Mac SP; disposable Run14 visual/Rest acceptance.
+Temporary helper corrected during development; selected final results below.
+LOG  : Lua          f:1> RVBLUEBED NATIVE_PROPERTIES	N	goodBed
+LOG  : Lua          f:1> RVBLUEBED HALF_PASS	25604	13836	furniture_bedding_01_77	0,0
+LOG  : Lua          f:1> RVBLUEBED NATIVE_PROPERTIES	N	goodBed
+LOG  : Lua          f:1> RVBLUEBED HALF_PASS	25604	13836	furniture_bedding_01_77	0,0
+LOG  : Lua          f:1> RVBLUEBED NATIVE_PROPERTIES	N	goodBed
+LOG  : Lua          f:1> RVBLUEBED HALF_PASS	25604	13837	furniture_bedding_01_76	0,1
+LOG  : Lua          f:84> RVBLUEBED REST_PASS	25605.169921875	13836.5986328125
+LOG  : Lua          f:84> RVBLUEBED ALL_PASS
