@@ -121,17 +121,23 @@ vehicle.part = {getId = function() return 'DoorRear' end}
 request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
 assert(vehicle.data.rvInterior and responses[1].command == 'serverEnterInterior')
 
--- The new Ford enclosed trailer reaches the existing authoritative semi pool.
+-- Every Ford uses the dedicated furnished pool, without sharing an allocation.
 player, vehicle, data, responses, request = fixture()
 dofile('common/media/lua/server/TrailerSemiServerDeal.lua')
 vehicle:getScript().getFullName = function() return 'Base.FordTranscontinentalTrailer' end
 player.vehicle = nil
 vehicle.part = {getId = function() return 'TrunkDoor' end}
 request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
-assert(vehicle.data.rvInterior and responses[1].args.vehicleName == 'Base.Trailersemi')
+assert(vehicle.data.rvInterior and responses[1].args.vehicleName == 'Base.FordTranscontinentalTrailer')
 request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
-assert(data.rvInteriorMod.interiors['Base.Trailersemi'].interiorCount == 1)
-assert(not data.rvInteriorMod.interiors['Base.FordTranscontinentalTrailer'], 'alias split durable ownership')
+assert(data.rvInteriorMod.interiors['Base.FordTranscontinentalTrailer'].interiorCount == 1)
+assert(not data.rvInteriorMod.interiors['Base.Trailersemi'], 'Ford allocated a random cargo room')
+local first = vehicle.data.rvInterior.interiorInstance
+vehicle.data = {}
+ZombRand = function() return 1 end
+request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
+assert(vehicle.data.rvInterior.interiorInstance ~= first, 'two trailers share the same furnished room')
+assert(data.rvInteriorMod.interiors['Base.FordTranscontinentalTrailer'].interiorCount == 2)
 player, vehicle, data, responses, request = fixture()
 dofile('common/media/lua/server/TrailerSemiServerDeal.lua')
 vehicle:getScript().getFullName = function() return 'Base.FordTranscontinentalTrailer_biggastank' end

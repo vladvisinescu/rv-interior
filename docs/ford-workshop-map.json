@@ -1,0 +1,30 @@
+{
+  "game_build": "42.21.0",
+  "layout": "tools/ford-interior/layout.json",
+  "origin": [
+    25604,
+    13825
+  ],
+  "size": [
+    3,
+    13
+  ],
+  "instances": 25,
+  "files": [
+    {
+      "path": "100_54.lotheader",
+      "bytes": 2963,
+      "sha256": "520f89d1935a8e3e763a9db3beac8782a81d91756f2d1f669ce67eb5d583b4a6"
+    },
+    {
+      "path": "chunkdata_100_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_100_54.lotpack",
+      "bytes": 823396,
+      "sha256": "a65dfbdff6c462fa9d7e946e21edbf0c189a22a442d39728ebcca282cbb68269"
+    }
+  ]
+}

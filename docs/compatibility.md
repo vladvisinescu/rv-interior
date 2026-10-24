@@ -311,3 +311,13 @@ independent room coordinates. Native Chevalier checks remain pending because
 the Mac UI is locked. After user-requested sync and confirmed Deck game closure,
 both Deck payloads were checksum-verified; enabled status is unchanged. See
 `chevalier-stepvan-20261023.md` for diagnosis, scope and limits.
+
+## Fixed Ford workshop home prototype — 2026-10-24
+
+The enclosed Ford Transcontinental trailer now uses a dedicated 25-room pool
+with identical living quarters, kitchen, pottery workbench, popsicle freezer and
+stacked storage. Each room is 3×13 with a right-side aisle and no seating. Native
+B42 map assets are authored from a checked-in layout; original converted cells
+and upstream are unchanged. This is a fresh-world development prototype without
+migration of previously allocated Ford rooms. See `ford-workshop-20261024.md`
+for the layout, native acceptance evidence and deployment limits.

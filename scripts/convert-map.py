@@ -97,4 +97,8 @@ if args.install:
         previous.rename(active)
         raise
     (ROOT / 'docs/map-conversion.json').write_text(json.dumps(manifest, indent=2) + '\n')
+    # Authored native cells have a separate source/manifest and must survive a
+    # rebuild of the immutable upstream conversion.
+    if (ROOT / 'docs/ford-workshop-map.json').is_file():
+        subprocess.run(['python3', str(ROOT / 'scripts/build-ford-interior.py')], check=True)
 print(f'[RVInteriorRepair] Verified {len(cells)} B42 map cells. Installed={args.install}. Log: {log}')

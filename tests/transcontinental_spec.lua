@@ -6,9 +6,10 @@ dofile('common/media/lua/shared/rvInteriorShared.lua')
 dofile('common/media/lua/server/TrailerSemiServerDeal.lua')
 local name = 'Base.FordTranscontinentalTrailer'
 assert(RVInterior.hasInteriorParameters(name), 'Ford enclosed trailer has no interior registration')
-assert(RVInterior.getVehicleName(name) == 'Base.Trailersemi')
+assert(RVInterior.getVehicleName(name) == name)
 local params = RVInterior.getInteriorParameters(name)
-assert(params == RVInterior.getInteriorParameters('Base.Trailersemi'), 'created another room pool')
+assert(params ~= RVInterior.getInteriorParameters('Base.Trailersemi'), 'Ford still uses random cargo layouts')
+assert(params.entryPoint[1] == 25606 and params.entryPoint[2] == 13825)
 local data = {rvInterior = {interiorInstance = 7}, transcontinental = {kept = true}}
 assert(RVInterior.getVehicleModData({getModData = function() return data end}, params) == data.rvInterior)
 assert(data.rvInterior.interiorInstance == 7 and data.transcontinental.kept)

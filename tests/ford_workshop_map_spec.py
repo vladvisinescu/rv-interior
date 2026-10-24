@@ -1,0 +1,78 @@
+"""Inspect shipped native assets: room isolation, access and real furniture coverage."""
+from io import BytesIO
+from pathlib import Path
+import struct
+
+ROOT = Path(__file__).resolve().parent.parent
+MAP = ROOT / 'common/media/maps/vehicle_interior'
+f = BytesIO((MAP / '100_54.lotheader').read_bytes())
+assert f.read(4) == b'LOTH'
+def integer():
+    return struct.unpack('<i', f.read(4))[0]
+assert integer() == 1
+tiles = [f.readline().decode().rstrip('\n') for _ in range(integer())]
+assert [integer() for _ in range(4)] == [8, 8, 0, 1]
+rooms = []
+for _ in range(integer()):
+    assert f.readline() == b'livingroom\n'
+    assert integer() == 0 and integer() == 1
+    rooms.append(tuple(integer() for _ in range(4)))
+    assert integer() == 0
+assert len(rooms) == 25 and len(set(rooms)) == 25
+assert integer() == 25
+for i in range(25):
+    assert integer() == 1 and integer() == i, 'rooms share a building'
+assert f.read() == bytes(1024)
+data = (MAP / 'world_100_54.lotpack').read_bytes()
+assert data[:12] == b'LOTP\x01\x00\x00\x00\x08\x00\x00\x00'
+offsets = struct.unpack_from('<1024Q', data, 12)
+grid = {}
+for ci, offset in enumerate(offsets):
+    p, i = offset, 0
+    end = offsets[ci + 1] if ci + 1 < 1024 else len(data)
+    while p < end:
+        count = struct.unpack_from('<i', data, p)[0]; p += 4
+        if count == -1:
+            i += struct.unpack_from('<i', data, p)[0]; p += 4
+            continue
+        room = struct.unpack_from('<i', data, p)[0]; p += 4
+        assert room == -1
+        ids = struct.unpack_from('<' + 'i' * (count - 1), data, p); p += 4 * (count - 1)
+        grid[ci // 32 * 8 + i // 8 % 8, ci % 32 * 8 + i % 8, i // 64] = tuple(tiles[j] for j in ids)
+        i += 1
+    assert p == end and i == 128, 'truncated chunk or wrong level ordering'
+for x, y, w, h in rooms:
+    assert (w, h) == (3, 13)
+    for dx in range(3):
+        for dy in range(13):
+            assert grid[x + dx, y + dy, 0][0] == 'floors_interior_tilesandwood_01_42'
+            assert grid[x + dx, y + dy, 1] == ('floors_exterior_street_01_14',)
+    # Native collision still needs a game test; no furniture may occupy the side aisle.
+    assert grid[x + 2, y, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_61')
+    for dy in range(1, 13):
+        assert grid[x + 2, y + dy, 0] == ('floors_interior_tilesandwood_01_42',)
+    assert grid[x, y + 1, 0][-1] == 'furniture_bedding_01_2'
+    assert grid[x + 1, y + 1, 0][-1] == 'furniture_bedding_01_3'
+    # Every single-tile fixture has a clear service square directly in front.
+    # Bed, bench and freezer span the other two columns and meet the side aisle.
+    for dy in (0, 2, 3, 4, 5, 6, 7, 8, 10, 11):
+        expected = ('floors_interior_tilesandwood_01_42',)
+        if dy == 0:
+            expected += ('f_rvinterior1_61',)
+        assert grid[x + 1, y + dy, 0] == expected, 'blocked fixture front'
+    assert grid[x, y + 2, 0][-1] == 'location_military_generic_01_23'
+    assert grid[x, y + 3, 0][-1] == 'location_military_generic_01_23'
+    assert grid[x, y + 9, 0][-1] == 'crafted_01_70'
+    assert grid[x + 1, y + 9, 0][-1] == 'crafted_01_71'
+    assert all('seating' not in t for dx in range(3) for dy in range(13) for t in grid[x + dx, y + dy, 0])
+    for dx, dy in [(0, 8), (0, 11)]:
+        assert grid[x + dx, y + dy, 0][-3:] == tuple(f'carpentry_01_{n}' for n in (16, 17, 18))
+    for dy in (5, 6, 7, 10):
+        assert 'fixtures_counters_01_203' in grid[x, y + dy, 0], 'missing overhead storage'
+    assert grid[x, y + 12, 0][-1] == 'appliances_refrigeration_01_38'
+    assert grid[x + 1, y + 12, 0][-1] == 'appliances_refrigeration_01_39'
+    assert 'f_rvinterior1_40' in grid[x + 3, y + 12, 0]
+    assert 'f_rvinterior1_41' in grid[x + 2, y + 13, 0]
+    assert grid[x + 2, y + 14, 0] == ('f_rvinterior1_0',), 'service generator is inside furniture'
+assert (MAP / 'chunkdata_100_54.bin').read_bytes() == b'\x00\x01' + bytes(1024)
+print('Ford map: 25 independent roofed homes, matching bed/bench halves, clear aisles and no seating')

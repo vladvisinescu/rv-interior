@@ -3,8 +3,8 @@
 ## Host checks
 
 `./scripts/validate.sh` verifies immutable upstream and converted-map hashes,
-parses 40 working Lua files and 14 JSON translation dictionaries, checks deployment
-script syntax, and runs eight Lua specs plus one Python save-setup spec. These
+parses 43 working Lua files and 14 JSON translation dictionaries, checks deployment
+script syntax, and runs 11 Lua specs plus three Python specs. These
 checks do not load maps, validate the
 Java bridge, reproduce Kahlua, or verify multiplayer.
 
