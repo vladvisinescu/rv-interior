@@ -7,11 +7,13 @@ and no chairs. No seating is included.
 
 ## Layout
 
-The 39 floor tiles retain a continuous right-side aisle (column C). The latest
-requested revision puts the north-facing bed at A12–A13, the TV/table at A11,
-and the east-facing lengthwise popsicle freezer at A1–A2. The old A11 tool
-cabinet and overhead cupboard are removed. Both military cabinets retain their
-south-facing positions across A3–B3. The kitchen is unchanged.
+The 39 floor tiles use the right-side aisle at C1–C11, then the clear passage
+at B11–B13 between the bed and wardrobe. The north-facing bed remains at
+A12–A13, TV/table at A11, and east-facing popsicle freezer at A1–A2.
+The pottery bench is retired: a native water dispenser occupies A10 and B10
+is clear. The two-tile oak wardrobe occupies C12–C13, facing west toward the
+bedside passage. Both military cabinets retain their south-facing positions
+across A3–B3; the kitchen is unchanged. No seating or workbench is included.
 
 Cell labels use columns A–C and rows 1–13, matching the user's planning image.
 
@@ -27,23 +29,24 @@ Cell labels use columns A–C and rows 1–13, matching the user's planning imag
 | A8 | Microwave/preparation/storage counter and overhead cupboard |
 | A9 | Existing three-high wall crate stack |
 | B9 | Three-high crate stack moved from A12 |
-| A10–B10 | Transverse pottery workbench |
+| A10 | Native water dispenser, facing east |
+| B10–B13 | Clear service/bedside passage |
 | A11 | TV on storage table, facing south |
 | A12–A13 | Good bed, rotated 180° to face north |
+| C12–C13 | Two-tile oak wardrobe, facing west |
 
-The pottery workbench uses vanilla `crafted_01_70/71`, registered by
-`Base.Pottery_Bench`. The six crates retain their native capacities of 60 each.
-Three floating cupboards remain above the kitchen. Native total capacity is
-860 across 20 compartments after removing the 20-capacity tool cabinet and
-50-capacity overhead cupboard from A11. The military cabinets contribute 50
-each; both popsicle freezer halves retain capacity 30. No native capacities
-are modified. The sink uses native water behavior; unlimited water and roof
-collection are not part of this change.
+The six crates retain their native capacities of 60 each. Three floating
+cupboards remain above the kitchen. All wardrobe-container sprites in the
+installed vanilla tile definitions have capacity 25 per tile; the matching
+west-facing oak pair `furniture_storage_02_21/20` provides 50 total. Native
+storage capacity is now 910 across 22 compartments. The dispenser's native
+15-litre fluid capacity is separate from inventory capacity; starting fill is
+the engine's normal random amount. No capacities or water rules are overridden.
+The sink retains native water behavior; unlimited water and roof collection
+are not included.
 
-The adjacent A9/B9 stacks have no tile overlap, but leave A9 without a free
-cardinal neighbor. Native checks confirm all three A9 crates remain reachable
-diagonally from B8, appear in the normal loot panel, and support item transfers.
-B8 must remain clear for this arrangement.
+The adjacent A9/B9 stacks have no tile overlap. Retiring the bench opens B10
+and improves access from that side. B8 and B10 remain clear for crate access.
 
 ## Native map and fixed selection
 
@@ -70,8 +73,8 @@ The standard validator passes: 43 Lua files, 14 translation dictionaries,
 checksums, reproducible Ford assets, Lua syntax/translations and the focused
 host suite. The binary map
 spec independently decodes all 25 rooms, checks their separate buildings,
-floor/roof coverage, boundaries, paired bed/bench/freezer tiles, crate stacks,
-overhead storage, clear fixture fronts, the side aisle and absence of seating.
+floor/roof coverage, boundaries, paired bed/wardrobe/freezer tiles, crate stacks,
+overhead storage, clear fixture fronts, the side and bedside passages, and absence of seating/workbench.
 Server specs check guarded Ford allocation, repeated entry and distinct
 allocation for another trailer. These checks do not certify native
 multiplayer.
@@ -194,10 +197,46 @@ not tested by this furniture revision.
 ![Reversed bed native access](images/ford-reversed-bed-access-20261024.png)
 
 
+## Wardrobe and water dispenser revision
+
+Fresh disposable world `RVInteriorRepair_FordWorkshop_20261024_Run7`, isolated
+Build 42.21.0 Mac single player. Native tile definitions confirm the west-facing
+oak wardrobe pair and east-facing dispenser. Every installed vanilla wardrobe
+container has capacity 25 per tile; this pair provides 50 in the requested two
+cells. The dispenser is the native `WaterDispenser` entity with a 15-litre bottle
+and normal finite, randomized starting water. No pottery bench remains.
+
+Native results are retained in `ford-wardrobe-water-native-20261024.txt`:
+
+- All 25 rooms remain separate, roofed 39-tile interiors. The loaded room has
+  22 inventory compartments with total capacity 910, plus the water bottle.
+- Timed walking reaches C11 and B13 through the clear bedside passage. Both
+  wardrobe halves, all six crates and the TV table pass native walking, loot
+  panel discovery, reachability and deposit/withdraw/replace checks.
+- Native bottle removal/reinstallation preserves its water. After a full
+  process restart, a normal drink with god mode off and thirst enabled consumes
+  about one litre and relieves thirst. Initial god-mode drinking only consumed
+  a trace, so that alone was not treated as sufficient evidence.
+- All nine marked test items and the dispenser water survive process restart.
+  Normal exit/re-entry preserves room ownership and exterior cargo. The bed
+  passes native Rest with the wardrobe opposite it, and getting up returns to
+  the clear bedside floor. Cold storage remains powered and the light works.
+
+The standard validator and `sync-previews.sh --mac` pass. The temporary runner
+is removed, clean tour payload checksums match source, and backed-up test
+preferences were restored before reopening Run7. The clean testing game is left
+open and paused inside the trailer for inspection. No Deck deployment or
+default enabled-mod changes were made. These SP furniture checks do not certify
+multiplayer, sleep duration, TV viewing or moving tow physics.
+
+![Water dispenser and oak wardrobe](images/ford-wardrobe-water-20261024.png)
+
+
 ## Ideas parked for later
 
 Requested on 2026-10-24; these are not part of the current furniture moves:
 
 - Stock the military cabinets with weapons, ammunition and protective vests.
-- Add one water dispenser.
-- Reconsider keeping the pottery bench; explore more useful replacements before changing it.
+
+The dispenser is now included and the pottery bench is retired, following the
+subsequent user request. Further additions remain suggestions only until selected.

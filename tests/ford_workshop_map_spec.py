@@ -47,9 +47,9 @@ for x, y, w, h in rooms:
         for dy in range(13):
             assert grid[x + dx, y + dy, 0][0] == 'floors_interior_tilesandwood_01_42'
             assert grid[x + dx, y + dy, 1] == ('floors_exterior_street_01_14',)
-    # Native collision still needs a game test; no furniture may occupy the side aisle.
+    # C1-C11 is the main aisle; B11-B13 is the passage beside the bed/wardrobe.
     assert grid[x + 2, y, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_61', 'lighting_indoor_01_0')
-    for dy in range(1, 13):
+    for dy in range(1, 11):
         assert grid[x + 2, y + dy, 0] == ('floors_interior_tilesandwood_01_42',)
     assert grid[x, y + 11, 0][-1] == 'furniture_bedding_01_69'
     assert grid[x, y + 12, 0][-1] == 'furniture_bedding_01_68'
@@ -66,8 +66,11 @@ for x, y, w, h in rooms:
     assert grid[x, y + 2, 0][-1] == 'location_military_generic_01_22'
     assert grid[x + 1, y + 2, 0][-1] == 'location_military_generic_01_22'
     assert grid[x, y + 3, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_60')
-    assert grid[x, y + 9, 0][-1] == 'crafted_01_70'
-    assert grid[x + 1, y + 9, 0][-1] == 'crafted_01_71'
+    assert grid[x, y + 9, 0][-1] == 'location_business_office_generic_01_48'
+    assert grid[x + 1, y + 9, 0] == ('floors_interior_tilesandwood_01_42',)
+    assert grid[x + 2, y + 11, 0][-1] == 'furniture_storage_02_21'
+    assert grid[x + 2, y + 12, 0][-1] == 'furniture_storage_02_20'
+    assert not any(t in ('crafted_01_70', 'crafted_01_71') for dx in range(3) for dy in range(13) for t in grid[x + dx, y + dy, 0])
     assert all('seating' not in t for dx in range(3) for dy in range(13) for t in grid[x + dx, y + dy, 0])
     for dx, dy in [(0, 8), (1, 8)]:
         assert grid[x + dx, y + dy, 0][-3:] == tuple(f'carpentry_01_{n}' for n in (16, 17, 18))
@@ -79,4 +82,4 @@ for x, y, w, h in rooms:
     assert 'f_rvinterior1_41' in grid[x + 2, y + 13, 0]
     assert grid[x + 2, y + 14, 0] == ('f_rvinterior1_0',), 'service generator is inside furniture'
 assert (MAP / 'chunkdata_100_54.bin').read_bytes() == b'\x00\x01' + bytes(1024)
-print('Ford map: 25 independent roofed homes, matching bed/bench halves, clear aisles and no seating')
+print('Ford map: 25 independent roofed homes, matching bed/wardrobe halves, water dispenser, clear passages and no seating')

@@ -13,8 +13,8 @@
   "files": [
     {
       "path": "100_54.lotheader",
-      "bytes": 2931,
-      "sha256": "cb79111b42adb28e1e10ff62f120a9d00da9f618a0f93f4c43070cca0ce5c306"
+      "bytes": 2990,
+      "sha256": "5c94f921a309cde077211c332d6d9e57f02af3267ace4aa98875e63a1e3bbb3c"
     },
     {
       "path": "chunkdata_100_54.bin",
@@ -23,8 +23,8 @@
     },
     {
       "path": "world_100_54.lotpack",
-      "bytes": 823196,
-      "sha256": "0e8a4a003e084322ac17b649629340e6d95af8aefc271b3cbe64eef65062f710"
+      "bytes": 823296,
+      "sha256": "40f61e368d65a263603ab45313d161d4aef80e562f03dfdedd69df9f0583e89f"
     }
   ]
 }

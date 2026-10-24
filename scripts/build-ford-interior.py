@@ -20,6 +20,8 @@ MANIFEST = ROOT / 'docs/ford-workshop-map.json'
 def build(layout):
     width, length = layout['size']
     ox, oy = layout['origin']
+    aisle_length = layout['aisle_length']
+    assert 1 <= aisle_length <= length
     assert (width, length) == (3, 13)
     assert ox + 4 * layout['stride'] + width < 256
     assert oy + 4 * layout['stride'] + length + 1 < 256
@@ -53,7 +55,8 @@ def build(layout):
                     'overlay_grime_wall_01_3' if dx == width else 'overlay_grime_wall_01_1',
                 ]
             for item in layout['furniture']:
-                assert 0 <= item['x'] < width and item['x'] != layout['aisle_x'] and 0 <= item['y'] < length, 'Blocked side aisle'
+                assert 0 <= item['x'] < width and 0 <= item['y'] < length, 'Furniture outside room'
+                assert item['x'] != layout['aisle_x'] or item['y'] >= aisle_length, 'Blocked side aisle'
                 squares[x + item['x'], y + item['y'], 0].append(item['sprite'])
     palette = sorted({sprite for tiles in squares.values() for sprite in tiles})
     tile_ids = {sprite: i for i, sprite in enumerate(palette)}

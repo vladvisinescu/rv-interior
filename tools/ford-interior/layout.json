@@ -1,5 +1,5 @@
 {
-  "description": "Ford home with side aisle, north-facing bed at A12-A13, TV at A11, lengthwise popsicle freezer, kitchen, armory and pottery bench; no seating",
+  "description": "Ford home with side aisle into central bedside passage, north-facing bed, kitchen, armory, popsicle freezer, water dispenser and oak wardrobe; no seating or workbench",
   "cell": [
     100,
     54
@@ -89,18 +89,6 @@
     },
     {
       "x": 0,
-      "y": 9,
-      "label": "Pottery workbench",
-      "sprite": "crafted_01_70"
-    },
-    {
-      "x": 1,
-      "y": 9,
-      "label": "Pottery workbench",
-      "sprite": "crafted_01_71"
-    },
-    {
-      "x": 0,
       "y": 0,
       "label": "Popsicle freezer",
       "sprite": "appliances_refrigeration_01_21"
@@ -164,11 +152,30 @@
       "y": 7,
       "label": "Overhead storage cupboard",
       "sprite": "fixtures_counters_01_203"
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "label": "Water dispenser",
+      "sprite": "location_business_office_generic_01_48"
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "label": "Oak wardrobe",
+      "sprite": "furniture_storage_02_21"
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "label": "Oak wardrobe",
+      "sprite": "furniture_storage_02_20"
     }
   ],
   "aisle_x": 2,
   "entry": [
     2,
     0
-  ]
+  ],
+  "aisle_length": 11
 }
