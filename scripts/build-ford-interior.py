@@ -20,8 +20,12 @@ MANIFEST = ROOT / 'docs/ford-workshop-map.json'
 def build(layout):
     width, length = layout['size']
     ox, oy = layout['origin']
-    aisle_length = layout['aisle_length']
-    assert 1 <= aisle_length <= length
+    passages = set()
+    for run in layout['clear_floor_runs']:
+        assert 0 <= run['x'] < width and 0 <= run['y'] < length
+        assert 1 <= run['length'] <= length - run['y']
+        passages.update((run['x'], run['y'] + dy) for dy in range(run['length']))
+    assert tuple(layout['entry']) in passages
     assert (width, length) == (3, 13)
     assert ox + 4 * layout['stride'] + width < 256
     assert oy + 4 * layout['stride'] + length + 1 < 256
@@ -43,7 +47,7 @@ def build(layout):
                         tile.append('f_rvinterior1_61')
                     # Keep the room switch reachable beside the entry; use the
                     # north-wall native switch orientation.
-                    if dx == layout['aisle_x'] and dy == 0:
+                    if [dx, dy] == layout['entry']:
                         tile.append('lighting_indoor_01_0')
                     squares[x + dx, y + dy, 0] = tile
                     squares[x + dx, y + dy, 1] = ['floors_exterior_street_01_14']
@@ -56,7 +60,7 @@ def build(layout):
                 ]
             for item in layout['furniture']:
                 assert 0 <= item['x'] < width and 0 <= item['y'] < length, 'Furniture outside room'
-                assert item['x'] != layout['aisle_x'] or item['y'] >= aisle_length, 'Blocked side aisle'
+                assert (item['x'], item['y']) not in passages, 'Blocked passage'
                 squares[x + item['x'], y + item['y'], 0].append(item['sprite'])
     assets = encode_cell(layout['cell'], squares, rooms, layout['room_name'])
     # These rooms reach the cell edges. A static native halo keeps generated

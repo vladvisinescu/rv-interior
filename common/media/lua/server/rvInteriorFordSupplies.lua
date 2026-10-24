@@ -88,9 +88,9 @@ local function target(container)
     local dx, dy = coordinates(square)
     if dx == nil then return end
     local sprite, kind = object:getSpriteName(), container:getType()
-    if (dx == 0 or dx == 1) and dy == 2 and kind == 'militarylocker' and sprite == 'location_military_generic_01_22' then
+    if (dx == 0 or dx == 1) and dy == 0 and kind == 'militarylocker' and sprite == 'location_military_generic_01_22' then
         return dx == 0 and 'armoryA' or 'armoryB', object, square
-    elseif dx == 0 and dy == 7 and kind == 'counter' and sprite == 'fixtures_counters_01_3' then
+    elseif dx == 0 and dy == 7 and kind == 'counter' and sprite == 'fixtures_counters_01_35' then
         return 'kitchen', object, square
     elseif dx == 0 and dy == 9 and kind == 'medicine' and sprite == 'fixtures_bathroom_01_29' then
         return 'medicine', object, square
@@ -175,13 +175,14 @@ Events.OnFillContainer.Add(fill)
 local function groundSupplies(square)
     if isClient() then return end
     local dx, dy = coordinates(square)
-    if (dx ~= 0 and dx ~= 1) or dy ~= 3 then return end
+    if dx ~= 1 or dy ~= 3 then return end
     local ledger = ModData.getOrCreate('rvInteriorFordSupplies')
     local key = square:getX() .. ':' .. square:getY() .. ':propane'
     if ledger[key] then return end
     ledger[key] = true
-    -- Loose native inventory objects do not obstruct the side aisle at C4.
-    local offsets = dx == 0 and {{0.2,0.25},{0.7,0.25},{0.35,0.75}} or {{0.25,0.3},{0.7,0.7}}
+    -- Keep all five on B4: the moved freezer now occupies A4. Loose native
+    -- inventory objects remain reachable and do not obstruct the B passage.
+    local offsets = {{0.2,0.2},{0.7,0.2},{0.45,0.5},{0.2,0.8},{0.75,0.8}}
     for _, offset in ipairs(offsets) do square:AddWorldInventoryItem('Base.PropaneTank', offset[1], offset[2], 0) end
 end
 Events.LoadGridsquare.Add(groundSupplies)

@@ -7,39 +7,41 @@ and no chairs. No seating is included.
 
 ## Layout
 
-The 39 floor tiles use the right-side aisle at C1–C11, then the clear passage
-at B11–B13 between the bed and wardrobe. The north-facing bed remains at
-A12–A13, TV/table at A11, and east-facing popsicle freezer at A1–A2.
-The pottery bench is retired: a native water dispenser occupies A10 and B10
-is clear. The two-tile oak wardrobe occupies C12–C13, facing west toward the
-bedside passage. Both military cabinets retain their south-facing positions
-across A3–B3; the kitchen is unchanged. No seating or workbench is included.
+The 39 floor tiles use C1–C3 at the entry, then the clear B2–B13 passage.
+The north-facing blue bed stays at A12–A13, with the TV/table at A11 and the
+east-facing lengthwise popsicle freezer now beside the fridge at A3–A4.
+The two military cabinets face south across A1–B1. The kitchen uses matching
+steel lower cabinets and floating cupboards. A10 has the native water dispenser
+and medicine cabinet; the west-facing oak wardrobe occupies C12–C13.
+B9 is clear and four single wooden crates occupy C4–C7. No seating or workbench
+is included.
 
 Cell labels use columns A–C and rows 1–13, matching the user's planning image.
 
 | Cells | Furniture |
 | --- | --- |
-| A1–A2 | Lengthwise popsicle freezer, facing east |
+| A1–B1 | Two military armory cabinets, both facing south |
 | C1 | Entry and reachable north-wall light switch |
-| A3–B3 | Two military armory cabinets, both facing south |
-| A4–B4 | Five loose propane tanks; C4 side aisle remains clear |
+| A3–A4 | Lengthwise popsicle freezer, facing east |
+| B4 | Five loose propane tanks, clear of the freezer and passable on foot |
+| C4–C7 | Four single wooden crates, 60 capacity each |
 | A5 | Fridge/freezer; clear front at B5 |
-| A6 | Electric oven and overhead cupboard |
-| A7 | Sink/storage counter and overhead cupboard |
-| A8 | Microwave/preparation counter with cookware, 20 bowls and six filled water bottles |
+| A6 | Electric oven and steel overhead cupboard |
+| A7 | Sink/steel storage counter and steel overhead cupboard |
+| A8 | Chrome microwave/steel preparation counter with cookware, 20 bowls and six filled water bottles; steel overhead cupboard |
 | A9 | Tools below, nails in the middle, books and magazines together on top |
-| B9 | Three-high crate stack moved from A12 |
+| B9 | Empty floor; all three old crates removed |
 | A10 | Native water dispenser and wall medicine cabinet, facing east |
-| B10–B13 | Clear service/bedside passage |
+| B2–B13 | Clear service/bedside passage |
 | A11 | TV on storage table, facing south |
 | A12–A13 | Good bed, rotated 180° to face north |
 | C12–C13 | Two-tile oak wardrobe, facing west |
 
-The six crates retain their native capacities of 60 each. Three floating
-cupboards remain above the kitchen. All wardrobe-container sprites in the
+The seven wooden crates retain their native capacities of 60 each. Three steel
+floating cupboards remain above the kitchen. All wardrobe-container sprites in the
 installed vanilla tile definitions have capacity 25 per tile; the matching
 west-facing oak pair `furniture_storage_02_21/20` provides 50 total. Native
-storage capacity is now 920 across 23 compartments, including the medicine cabinet. The dispenser's native
+storage capacity is now 980 across 24 compartments, including the medicine cabinet. The dispenser's native
 15-litre fluid capacity is separate from inventory capacity; starting fill is
 the engine's normal random amount. No capacities or water rules are overridden.
 See [the supplies record](ford-supplies-20261024.md) for the combined reading
@@ -47,8 +49,10 @@ crate, medicine, wardrobe, kitchen, optional Marz armory and loose propane.
 The sink retains native water behavior; unlimited water and roof collection
 are not included.
 
-The adjacent A9/B9 stacks have no tile overlap. Retiring the bench opens B10
-and improves access from that side. B8 and B10 remain clear for crate access.
+The A9 stack is accessible from the cleared B9 floor. The C4–C7 crates face
+the clear B passage; no furniture occupies that passage. Native military crates
+hold only 50 in this build, so the user chose wooden crates with their native 60
+capacity instead. No custom capacity override is introduced.
 
 ## Native map and fixed selection
 
@@ -77,7 +81,7 @@ checksums, reproducible Ford assets, Lua syntax/translations and the focused
 host suite. The binary map
 spec independently decodes all 25 rooms, checks their separate buildings,
 floor/roof coverage, boundaries, paired bed/wardrobe/freezer tiles, crate stacks,
-overhead storage, clear fixture fronts, the side and bedside passages, and absence of seating/workbench.
+overhead storage, clear fixture fronts, the entry and B-column passages, and absence of seating/workbench.
 Server specs check guarded Ford allocation, repeated entry and distinct
 allocation for another trailer. These checks do not certify native
 multiplayer.
@@ -237,12 +241,9 @@ multiplayer, sleep duration, TV viewing or moving tow physics.
 
 ## Ideas parked for later
 
-Requested on 2026-10-24; these are not part of the current furniture moves:
-
-- Stock the military cabinets with weapons, ammunition and protective vests.
-
-The dispenser is now included and the pottery bench is retired, following the
-subsequent user request. Further additions remain suggestions only until selected.
+The requested armory stock was subsequently implemented; see the supplies
+record. The dispenser is included and the pottery bench is retired. Further
+additions remain suggestions only until selected.
 
 
 ## Blue bed replacement — 2026-10-24
@@ -271,3 +272,49 @@ Temporary Mac test preferences are restored. The Mac game stays open paused.
 Multiplayer was not rerun for this asset-only change.
 
 ![Blue bed at A12–A13](images/ford-blue-bed-20261024.png)
+
+
+## Front armory, steel kitchen and C4–C7 storage revision
+
+The current authored layout moves the two south-facing military lockers to
+A1–B1 and the east-facing popsicle pair to A3–A4, directly adjoining the fridge
+at A5. All three empty B9 crates are removed. C4–C7 receives four single native
+wooden crates; the user chose their 60 capacity over the military crate's native
+50. B2–B13 stays clear, connected to the C1 entry through C2–C3. Five loose
+propane tanks now occupy B4 so none sit beneath the A4 freezer half.
+
+The lower kitchen counters use east-facing steel `fixtures_counters_01_35`,
+with three matching floating steel cupboards `_31`. The microwave uses the
+native chrome east-facing `appliances_cooking_01_29` asset; its native surface
+offset is 1, matching the counters' height of 35 and its own offset surface 34.
+No capacities, transfer rules, or appliance behaviors are overridden. Storage
+is 980 across 24 native compartments. Starter-stock targets follow the moved
+armories and steel preparation counter; contents and once-only rules are unchanged.
+
+The binary decoder verifies these placements and clear passages across all 25
+rooms. Host validation passes (45 Lua files, 14 translation tables, 13 Lua and
+three Python specs), with reproducible native map assets and intact upstream
+hashes. Native acceptance uses disposable Mac Build 42.21.0 world
+`RVInteriorRepair_FordSteelLayout_20261024_Run16`, with this new clone's Ford
+chunks reset so the native loader reads the authored map directly. The previous
+test worlds and gameplay saves are untouched. No shipping furniture-replacement
+callback or migration is added.
+
+Native acceptance passed for all 14 changed compartments using the normal loot
+interface and timed withdrawal/deposit actions. After a full process restart,
+all 14 retain their exact item types/counts and remain accessible. Both entry
+and the B-column passage are walkable; B9 is empty. The native microwave is
+powered, faces east and has render offset 1. All six loaded armory presets and
+the kitchen supplies remain intact, and the bed's normal Rest action succeeds
+after reload. Storage totals 980 across 24 compartments, including seven wooden
+crates and five steel cabinets. Selected native evidence is in
+[the Run16 log](ford-steel-layout-native-20261024.txt).
+
+Final host validation and checksum deployment to the Mac preview and known Deck
+Proton destination pass. Enabled-mod lists are unchanged; no Deck game was
+launched. The temporary helper is removed, the clean tour payload matches source,
+and both backed-up test preference files are restored byte-for-byte. The Mac
+game is left open and paused inside Run16. These are SP checks; multiplayer and
+Deck runtime were not rerun for this layout revision.
+
+![Final steel kitchen and freezer beside fridge](images/ford-steel-layout-final-20261024.png)

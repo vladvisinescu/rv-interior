@@ -19,7 +19,7 @@
     {
       "path": "100_54.lotheader",
       "bytes": 3014,
-      "sha256": "8e6bfd61f3c1346dd2188fac307674ffbd8997d1705fad10ab802aa9e3010f96"
+      "sha256": "1cae117918a55cf885b30f0336529cef2fed7c338ab47a11307559443ddcc9a7"
     },
     {
       "path": "100_55.lotheader",
@@ -108,8 +108,8 @@
     },
     {
       "path": "world_100_54.lotpack",
-      "bytes": 823396,
-      "sha256": "f6bb20133ba81070e43a981f013a91c12a72b8d414e9514406191ab9847321e9"
+      "bytes": 823496,
+      "sha256": "22e7828f7ddb30d7ed21d395810768f84063cdec3481eaa2173415462ee2f294"
     },
     {
       "path": "world_100_55.lotpack",

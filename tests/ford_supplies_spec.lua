@@ -36,9 +36,9 @@ local function fixture(role, opts)
         nails={0,8,'crate','carpentry_01_16',32},
         magazines={0,8,'crate','carpentry_01_16',64},
         books={1,8,'crate','carpentry_01_16',0},
-        armoryA={0,2,'militarylocker','location_military_generic_01_22',0},
-        armoryB={1,2,'militarylocker','location_military_generic_01_22',0},
-        kitchen={0,7,'counter','fixtures_counters_01_3',0},
+        armoryA={0,0,'militarylocker','location_military_generic_01_22',0},
+        armoryB={1,0,'militarylocker','location_military_generic_01_22',0},
+        kitchen={0,7,'counter','fixtures_counters_01_35',0},
         medicine={0,9,'medicine','fixtures_bathroom_01_29',0},
         clothes={2,11,'wardrobe','furniture_storage_02_21',0},
         protection={2,12,'wardrobe','furniture_storage_02_20',0}}
@@ -111,7 +111,7 @@ for _,it in ipairs(pi) do
  assert(math.floor(remaining*100+0.5)/100+it:getUnequippedWeight()<=50,'return blocked by native rounding')
 end
 roundTripStock=nil
--- Freed B9 bottom is empty; ground supplies are limited to the two intended tiles.
+-- Freed B9 bottom is empty; ground supplies are limited to B4, clear of the moved freezer.
 local freed, fi=fixture('books');fill(freed);assert(#fi==0)
 local placed=0
 local function ground(x,y,z)
@@ -122,7 +122,7 @@ local function ground(x,y,z)
         end}
 end
 local a,b=ground(25604,13828),ground(25605,13828)
-groundHandler(a);groundHandler(b);assert(placed==5)
+groundHandler(a);assert(placed==0,'tanks intersect moved freezer');groundHandler(b);assert(placed==5)
 groundHandler(a);load();groundHandler(b);assert(placed==5,'ground supplies duplicated')
 groundHandler(ground(25606,13828));groundHandler(ground(25604,13828,1));assert(placed==5)
 client=true;load();assert(handler==nil,'client registered a stock mutation');client=false

@@ -47,9 +47,9 @@ for x, y, w, h in rooms:
         for dy in range(13):
             assert grid[x + dx, y + dy, 0][0] == 'floors_interior_tilesandwood_01_42'
             assert grid[x + dx, y + dy, 1] == ('floors_exterior_street_01_14',)
-    # C1-C11 is the main aisle; B11-B13 is the passage beside the bed/wardrobe.
+    # Enter via C1-C3, then use the clear B2-B13 passage beside storage/kitchen.
     assert grid[x + 2, y, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_61', 'lighting_indoor_01_0')
-    for dy in range(1, 11):
+    for dy in (1, 2, 7, 8, 9, 10):
         assert grid[x + 2, y + dy, 0] == ('floors_interior_tilesandwood_01_42',)
     assert grid[x, y + 11, 0][-1] == 'furniture_bedding_01_77'
     assert grid[x, y + 12, 0][-1] == 'furniture_bedding_01_76'
@@ -57,27 +57,30 @@ for x, y, w, h in rooms:
     assert 'location_business_machinery_01_33' not in grid[x, y + 10, 0]
     assert 'fixtures_counters_01_203' not in grid[x, y + 10, 0]
     # Armory fronts, kitchen fronts and bedside floor remain clear. A9 is
-    # boxed in by B9 crates; native Run6 verifies diagonal access from B8.
-    for dy in (0, 1, 3, 4, 5, 6, 7, 10, 11, 12):
+    # now accessible directly from the cleared B9 floor.
+    for dy in range(1, 13):
         expected = ('floors_interior_tilesandwood_01_42',)
-        if dy == 0:
-            expected += ('f_rvinterior1_61',)
         assert grid[x + 1, y + dy, 0] == expected, 'blocked fixture front'
-    assert grid[x, y + 2, 0][-1] == 'location_military_generic_01_22'
-    assert grid[x + 1, y + 2, 0][-1] == 'location_military_generic_01_22'
-    assert grid[x, y + 3, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_60')
+    assert grid[x, y, 0][-1] == 'location_military_generic_01_22'
+    assert grid[x + 1, y, 0][-1] == 'location_military_generic_01_22'
+    assert grid[x, y + 1, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_60')
+    for dy in range(3, 7):
+        assert grid[x + 2, y + dy, 0] == ('floors_interior_tilesandwood_01_42', 'carpentry_01_16')
     assert grid[x, y + 9, 0][-2:] == ('location_business_office_generic_01_48', 'fixtures_bathroom_01_29')
     assert grid[x + 1, y + 9, 0] == ('floors_interior_tilesandwood_01_42',)
     assert grid[x + 2, y + 11, 0][-1] == 'furniture_storage_02_21'
     assert grid[x + 2, y + 12, 0][-1] == 'furniture_storage_02_20'
     assert not any(t in ('crafted_01_70', 'crafted_01_71') for dx in range(3) for dy in range(13) for t in grid[x + dx, y + dy, 0])
     assert all('seating' not in t for dx in range(3) for dy in range(13) for t in grid[x + dx, y + dy, 0])
-    for dx, dy in [(0, 8), (1, 8)]:
+    for dx, dy in [(0, 8)]:
         assert grid[x + dx, y + dy, 0][-3:] == tuple(f'carpentry_01_{n}' for n in (16, 17, 18))
     for dy in (5, 6, 7):
-        assert 'fixtures_counters_01_203' in grid[x, y + dy, 0], 'missing overhead storage'
-    assert grid[x, y, 0][-1] == 'appliances_refrigeration_01_21'
-    assert grid[x, y + 1, 0][-1] == 'appliances_refrigeration_01_20'
+        assert 'fixtures_counters_01_31' in grid[x, y + dy, 0], 'missing overhead storage'
+    for dy in (6, 7):
+        assert 'fixtures_counters_01_35' in grid[x, y + dy, 0]
+    assert 'appliances_cooking_01_29' in grid[x, y + 7, 0], 'microwave must face east on steel counter'
+    assert grid[x, y + 2, 0][-1] == 'appliances_refrigeration_01_21'
+    assert grid[x, y + 3, 0][-1] == 'appliances_refrigeration_01_20'
     assert 'f_rvinterior1_40' in grid[x + 3, y + 12, 0]
     assert 'f_rvinterior1_41' in grid[x + 2, y + 13, 0]
     assert grid[x + 2, y + 14, 0] == ('f_rvinterior1_0',), 'service generator is inside furniture'
