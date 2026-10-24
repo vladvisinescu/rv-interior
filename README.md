@@ -1,7 +1,9 @@
-# RV Interior Repair
+# Nomad Wheels
 
-Private repair project for RV Interior 1.4.14, targeting the isolated Project
-Zomboid 42.21.0 Mac installation and the Steam Deck's Proton installation.
+Nomad Wheels is a private development fork of RV Interior 1.4.14 by Maxwelt and
+RobRendell, targeting the isolated Project Zomboid 42.21.0 Mac installation and
+the Steam Deck's Proton installation. The displayed name is Nomad Wheels;
+the technical mod ID and directory remain `RVInteriorRepair`.
 Repository: https://github.com/vladvisinescu/rv-interior (private).
 
 This is a private development preview. Native Mac checks cover school-bus and
