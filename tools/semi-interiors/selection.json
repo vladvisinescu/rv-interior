@@ -1,0 +1,50 @@
+{
+  "description": "Curated original shared semi pool; Ford remains fixed in its independent custom pool. Native allocation IDs and coordinates are unchanged.",
+  "origin": [
+    23400,
+    13200
+  ],
+  "stride": 60,
+  "grid": 5,
+  "size": [
+    3,
+    6
+  ],
+  "templates": {
+    "living_quarters": [
+      23460,
+      13320
+    ],
+    "mixed_furniture": [
+      23400,
+      13260
+    ]
+  },
+  "slots": [
+    "living_quarters",
+    "mixed_furniture",
+    "living_quarters",
+    "mixed_furniture",
+    "mixed_furniture",
+    "mixed_furniture",
+    "living_quarters",
+    "mixed_furniture",
+    "living_quarters",
+    "living_quarters",
+    "mixed_furniture",
+    "living_quarters",
+    "living_quarters",
+    "mixed_furniture",
+    "living_quarters",
+    "mixed_furniture",
+    "living_quarters",
+    "mixed_furniture",
+    "living_quarters",
+    "living_quarters",
+    "mixed_furniture",
+    "mixed_furniture",
+    "living_quarters",
+    "living_quarters",
+    "mixed_furniture"
+  ]
+}

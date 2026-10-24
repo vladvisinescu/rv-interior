@@ -101,4 +101,8 @@ if args.install:
     # rebuild of the immutable upstream conversion.
     if (ROOT / 'docs/ford-workshop-map.json').is_file():
         subprocess.run(['python3', str(ROOT / 'scripts/build-ford-interior.py')], check=True)
+    if (ROOT / 'docs/stepvan-survival-map.json').is_file():
+        subprocess.run(['python3', str(ROOT / 'scripts/build-stepvan-interior.py')], check=True)
+    if (ROOT / 'tools/semi-interiors/selection.json').is_file():
+        subprocess.run(['python3', str(ROOT / 'scripts/curate-semi-interiors.py')], check=True)
 print(f'[RVInteriorRepair] Verified {len(cells)} B42 map cells. Installed={args.install}. Log: {log}')

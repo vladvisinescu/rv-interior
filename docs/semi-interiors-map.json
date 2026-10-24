@@ -1,0 +1,53 @@
+{
+  "game_build": "42.21.0",
+  "selection": "tools/semi-interiors/selection.json",
+  "source": "upstream/RV_Interior/media/maps/vehicle_interior/78_44",
+  "metadata_sha256": {
+    "91_51": "bf663cc1b70ba15eaae7984cec9100d8c69d8a8a0671a819cd7747125998978c",
+    "91_52": "7b555c0883903592d1c7af7bbf0318e32eb006ecad668a78432b457f87cc8246",
+    "92_51": "cbd7dbe20adc3cbcc0b9114fd8355e90b680b2a8a87ab406576e753cb34b72a4",
+    "92_52": "0d3e5b888294283199610768209fcc29ee83a094556098b64d51b9663469dfeb"
+  },
+  "files": [
+    {
+      "path": "91_51.lotheader",
+      "bytes": 5765,
+      "sha256": "1eea51119cbf030cf219c3caea86865592f371ea42620e8cd0d8200343b1af0a"
+    },
+    {
+      "path": "91_52.lotheader",
+      "bytes": 3823,
+      "sha256": "e2207ef5496617b9b154592ebef1083decb92629eb6d1fbf56dd2d680ed98162"
+    },
+    {
+      "path": "92_51.lotheader",
+      "bytes": 4589,
+      "sha256": "459b5d0f39fd4fc6cca677fb62f1f5343c1418caca34b35b420baa4e67d47477"
+    },
+    {
+      "path": "92_52.lotheader",
+      "bytes": 4140,
+      "sha256": "e90057145d1e3b9077f4644e3ad4877fad9b597b51c1cc0d2f0db580d5b82568"
+    },
+    {
+      "path": "world_91_51.lotpack",
+      "bytes": 1072168,
+      "sha256": "b277f3e2eadde02579f004307a82b8d81a31441b6810ead6df77b3690ce05817"
+    },
+    {
+      "path": "world_91_52.lotpack",
+      "bytes": 793528,
+      "sha256": "0af6b9ed3a8493c2b055c13ef04c39cc2a4eb5acf571ff93cfbf93b9609279ac"
+    },
+    {
+      "path": "world_92_51.lotpack",
+      "bytes": 1069896,
+      "sha256": "c4e72b7a369bc292c221d77153cb5bf655d36420c59b6eb3c8c00a6aafa51986"
+    },
+    {
+      "path": "world_92_52.lotpack",
+      "bytes": 791588,
+      "sha256": "b07534074835eb4fb6d21efbae3b146973e3adc510c107278060ec19b880297c"
+    }
+  ]
+}

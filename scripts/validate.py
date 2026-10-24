@@ -28,16 +28,27 @@ map_manifest_path = ROOT / 'docs/map-conversion.json'
 if map_manifest_path.is_file():
     converted = json.loads(map_manifest_path.read_text())
     map_root = ROOT / 'common/media/maps/vehicle_interior'
-    extra_manifest = ROOT / 'docs/ford-workshop-map.json'
-    extra = json.loads(extra_manifest.read_text())['files'] if extra_manifest.is_file() else []
+    authored = [('docs/ford-workshop-map.json', 'scripts/build-ford-interior.py'),
+                ('docs/stepvan-survival-map.json', 'scripts/build-stepvan-interior.py')]
+    extra = [row for manifest_name, _ in authored
+             if (ROOT / manifest_name).is_file()
+             for row in json.loads((ROOT / manifest_name).read_text())['files']]
+    curated_manifest = ROOT / 'docs/semi-interiors-map.json'
+    curated = json.loads(curated_manifest.read_text())['files'] if curated_manifest.is_file() else []
+    overlays = {row['path']: row for row in curated}
+    if not overlays.keys() <= {row['path'] for row in converted['files']}:
+        raise SystemExit('Semi curation includes a non-converted map file')
     if {p.name for p in map_root.iterdir() if p.is_file()} != {r['path'] for r in converted['files'] + extra}:
         raise SystemExit('Converted map inventory changed')
-    for row in converted['files'] + extra:
+    for row in [overlays.get(row['path'], row) for row in converted['files']] + extra:
         data = (map_root / row['path']).read_bytes()
         if len(data) != row['bytes'] or hashlib.sha256(data).hexdigest() != row['sha256']:
             raise SystemExit(f"Converted map checksum mismatch: {row['path']}")
-    if extra:
-        subprocess.run(['python3', str(ROOT / 'scripts/build-ford-interior.py'), '--check'], check=True)
+    for manifest_name, builder in authored:
+        if (ROOT / manifest_name).is_file():
+            subprocess.run(['python3', str(ROOT / builder), '--check'], check=True)
+    if curated:
+        subprocess.run(['python3', str(ROOT / 'scripts/curate-semi-interiors.py'), '--check'], check=True)
 for payload in ('common', '42'):
     for path in (ROOT / payload).rglob('*'):
         if path.is_file() and path.suffix in ('.java', '.class', '.jar'):
