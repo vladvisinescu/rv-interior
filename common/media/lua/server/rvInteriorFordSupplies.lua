@@ -34,6 +34,15 @@ local lists = {
     magazines = {},
     books = {},
     kitchen = {{'Bowl', 20}, {'Pot', 2}, {'Pan', 2}, {'Saucepan', 2}, {'WaterBottle', 6}},
+    pantry = {
+        {'Pasta', 4}, {'Macaroni', 4}, {'DriedKidneyBeans', 3},
+        {'DriedBlackBeans', 3}, {'DriedLentils', 3}, {'CannedBolognese', 4},
+        {'TinnedBeans', 4}, {'TunaTin', 4}, {'CannedCornedBeef', 4},
+        {'OilOlive', 1}, {'OilVegetable', 1}, {'Salt', 1}, {'Pepper', 1},
+        {'BouillonCube', 6}, {'TinOpener', 1},
+    },
+    emergency = {{'Bag_ALICEpack_Army', 1}, {'Extinguisher', 1},
+        {'HandTorch', 2}, {'Battery', 12}},
     medicine = {
         {'Bandage', 12}, {'AlcoholBandage', 12}, {'Disinfectant', 2},
         {'AlcoholWipes', 2}, {'CottonBalls', 10}, {'Tweezers', 1},
@@ -53,6 +62,12 @@ local lists = {
         {'LeatherStrips', 10}, {'DenimStrips', 10}, {'RippedSheets', 10},
     },
 }
+local escapeKit = {
+    {'WaterBottle', 2}, {'CannedCornedBeef', 2}, {'TunaTin', 2}, {'TinOpener', 1},
+    {'Bandage', 6}, {'Disinfectant', 1}, {'Pills', 1}, {'HandTorch', 1},
+    {'Battery', 4}, {'Lighter', 1}, {'Matches', 1}, {'Crowbar', 1},
+}
+
 for _, skill in ipairs({'Carpentry', 'Carving', 'Cooking', 'Electrician',
         'Farming', 'FirstAid', 'Fishing', 'FlintKnapping', 'Foraging',
         'Glassmaking', 'Masonry', 'Mechanic', 'MetalWelding', 'Blacksmith',
@@ -92,6 +107,10 @@ local function target(container)
         return dx == 0 and 'armoryA' or 'armoryB', object, square
     elseif dx == 0 and dy == 4 and kind == 'counter' and sprite == 'fixtures_counters_01_31' then
         return 'kitchen', object, square
+    elseif dx == 0 and dy == 4 and kind == 'counter' and sprite == 'fixtures_counters_01_35' then
+        return 'pantry', object, square
+    elseif dx == 2 and dy == 3 and kind == 'crate' and sprite == 'carpentry_01_16' then
+        return 'emergency', object, square
     elseif dx == 0 and dy == 2 and kind == 'medicine' and sprite == 'fixtures_bathroom_01_29' then
         return 'medicine', object, square
     elseif dx == 2 and kind == 'wardrobe' then
@@ -135,13 +154,31 @@ local function fill(_, _, container)
         added = added + 1
         return true
     end
-    local function add(name)
+    local function make(name)
         local item = instanceItem('Base.' .. name)
-        if not item then missing[#missing + 1] = name; return false end
+        if not item then missing[#missing + 1] = name; return end
         if name == 'WaterBottle' then
             local fluid = item:getFluidContainer()
             fluid:removeFluid()
             fluid:addFluid(FluidType.Water, fluid:getCapacity())
+        end
+        return item
+    end
+    local function add(name)
+        local item = make(name)
+        if not item then return false end
+        if name == 'Bag_ALICEpack_Army' then
+            local inside = item:getInventory()
+            for _, row in ipairs(escapeKit) do
+                for i = 1, row[2] do
+                    local supply = make(row[1])
+                    if supply then
+                        if inside:getContentsWeight() + supply:getUnequippedWeight() <= inside:getCapacity() - 0.01 then
+                            if not inside:AddItem(supply) then overflow[#overflow + 1] = 'backpack:' .. row[1] end
+                        else overflow[#overflow + 1] = 'backpack:' .. row[1] end
+                    end
+                end
+            end
         end
         if not addItem(item) then
             overflow[#overflow + 1] = name

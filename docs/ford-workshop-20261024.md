@@ -363,3 +363,10 @@ runtime were not rerun.
 ![Final fridge and medicine layout](images/ford-fridge-cabinets-final-20261024.png)
 
 ![Steel cabinet pair and clear fridge artwork](images/ford-fridge-cabinets-detail-20261024.png)
+
+## Survival additions follow-up
+
+C11 now holds a military HAM radio on a small table beside the wardrobe. A5 floor
+steel storage is stocked as a dry pantry; C4 holds the emergency backpack, fire
+extinguisher, flashlights and batteries. See `ford-survival-20261024.md` for native
+transfer and full-process save/reload evidence, supply counts and limitations.

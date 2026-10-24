@@ -17,10 +17,20 @@ ModData = {getOrCreate = function(name)
     assert(name == 'rvInteriorFordSupplies'); return durable
 end}
 local weights = {NailsBox = 2, Hammer = 1.5, Saw = 1,
-    DuctTape = 0.5, Vest_BulletSWAT = 5}
+    DuctTape = 0.5, Vest_BulletSWAT = 5, WaterBottle = 1,
+    Bag_ALICEpack_Army = 2, Extinguisher = 2, HandTorch = 0.5, Battery = 0.1,
+    Pasta=2, Macaroni=2, DriedKidneyBeans=2, DriedBlackBeans=2, DriedLentils=2,
+    CannedBolognese=0.8, TinnedBeans=0.8, TunaTin=0.3, CannedCornedBeef=0.8,
+    OilOlive=0.2, OilVegetable=0.2, Salt=0.2, Pepper=0.2, BouillonCube=0.1, TinOpener=0.6}
+local bagCapacity = 28
 function instanceItem(name)
     local fluid={removeFluid=function() end, addFluid=function(_,kind,amount) assert(kind=='water' and amount==1) end, getCapacity=function() return 1 end}
-    return {name = name, getUnequippedWeight = function() return weights[name:sub(6)] or 0.1 end, getFluidContainer=function() return fluid end}
+    local nested={}
+    local function nestedWeight() local w=0;for _,it in ipairs(nested) do w=w+it:getUnequippedWeight() end;return w end
+    local inside={getContentsWeight=nestedWeight,getCapacity=function() return bagCapacity end,
+        AddItem=function(_,it) nested[#nested+1]=it;return it end}
+    return {name=name,nested=nested,getUnequippedWeight=function() return (weights[name:sub(6)] or 0.1)+nestedWeight() end,
+        getFluidContainer=function() return fluid end,getInventory=function() return inside end}
 end
 local function load()
     handler = nil
@@ -39,6 +49,8 @@ local function fixture(role, opts)
         armoryA={0,0,'militarylocker','location_military_generic_01_22',0},
         armoryB={1,0,'militarylocker','location_military_generic_01_22',0},
         kitchen={0,4,'counter','fixtures_counters_01_31',0},
+        pantry={0,4,'counter','fixtures_counters_01_35',0},
+        emergency={2,3,'crate','carpentry_01_16',0},
         medicine={0,2,'medicine','fixtures_bathroom_01_29',0},
         clothes={2,11,'wardrobe','furniture_storage_02_21',0},
         protection={2,12,'wardrobe','furniture_storage_02_20',0}}
@@ -56,7 +68,7 @@ local function fixture(role, opts)
     local c = {getParent=function() return o end, getType=function() return v[3] end,
         getItems=function() return {size=function() return #items end} end,
         isHasBeenLooted=function() return opts.looted or false end,
-        getCapacity=function() return opts.capacity or (v[3]=='crate' and 60 or v[3]=='medicine' and 10 or 25) end,
+        getCapacity=function() return opts.capacity or (v[3]=='crate' and 60 or v[3]=='counter' and 50 or v[3]=='medicine' and 10 or 25) end,
         getContentsWeight=function() local sum=0;for _,it in ipairs(items) do sum=sum+it:getUnequippedWeight() end;return sum end,
         AddItem=function(_,it) items[#items+1]=it;return it end}
     return c, items, data
@@ -65,7 +77,7 @@ local function counts(items)
     local out={};for _,it in ipairs(items) do out[it.name]=(out[it.name] or 0)+1 end;return out
 end
 local function fill(c) handler('rvfordhome', c:getType(), c) end
-for _,role in ipairs({'tools','nails','magazines','kitchen','medicine','clothes','protection'}) do
+for _,role in ipairs({'tools','nails','magazines','kitchen','pantry','emergency','medicine','clothes','protection'}) do
     local c, items, data = fixture(role)
     fill(c)
     assert(#items>0 and data.rvInteriorFordSupplies==role)
@@ -75,6 +87,13 @@ for _,role in ipairs({'tools','nails','magazines','kitchen','medicine','clothes'
     if role=='tools' then assert(cs['Base.Crowbar']==1 and cs['Base.BlowTorch']==2 and cs['Base.WeldingMask']==1);assert(c:getCapacity()-c:getContentsWeight()<0.5001) end
     if role=='nails' then assert(cs['Base.NailsBox']==25 and cs['Base.Hammer']==1 and cs['Base.Saw']==1) end
     if role=='kitchen' then assert(cs['Base.Bowl']==20 and cs['Base.WaterBottle']==6 and cs['Base.Pot']==2 and cs['Base.Pan']==2) end
+    if role=='pantry' then assert(#items==44 and cs['Base.Pasta']==4 and cs['Base.Pepper']==1 and cs['Base.OilOlive']==1 and cs['Base.BouillonCube']==6);assert(math.abs(c:getContentsWeight()-46.8)<0.001) end
+    if role=='emergency' then
+        assert(#items==16 and cs['Base.Extinguisher']==1 and cs['Base.HandTorch']==2 and cs['Base.Battery']==12)
+        local bag;for _,it in ipairs(items) do if it.name=='Base.Bag_ALICEpack_Army' then bag=it end end
+        local kit=counts(assert(bag).nested);assert(#bag.nested==23 and kit['Base.WaterBottle']==2 and kit['Base.Crowbar']==1 and kit['Base.Battery']==4)
+        assert(bag:getInventory():getContentsWeight()<28)
+    end
     if role=='magazines' then assert(#items==65 and cs['Base.BookCarpentry1']==1 and not cs['Base.BookCarpentry2'] and cs['Base.ElectronicsMag4']==1 and cs['Base.HerbalistMag']==1) end
     if role=='clothes' then assert(cs['Base.Shoes_ArmyBoots']==2 and cs['Base.Shoes_TrainerTINT']==2 and cs['Base.Tshirt_DefaultTEXTURE_TINT']==5 and cs['Base.HoodieDOWN_WhiteTINT']==5 and cs['Base.PonchoGreen']==1) end
     if role=='protection' then assert(cs['Base.Trousers_Denim']==5 and cs['Base.Vest_BulletSWAT']==2 and cs['Base.Needle']==2 and cs['Base.Scissors']==1) end
@@ -111,6 +130,10 @@ for _,it in ipairs(pi) do
  assert(math.floor(remaining*100+0.5)/100+it:getUnequippedWeight()<=50,'return blocked by native rounding')
 end
 roundTripStock=nil
+bagCapacity=0.25
+local smallBag, smallBagItems=fixture('emergency',{shiftY=120});fill(smallBag)
+for _,it in ipairs(smallBagItems) do if it.name=='Base.Bag_ALICEpack_Army' then assert(it:getInventory():getContentsWeight()<=bagCapacity) end end
+bagCapacity=28
 -- Freed B9 bottom is empty; ground supplies are limited to B4, clear of the moved freezer.
 local freed, fi=fixture('books');fill(freed);assert(#fi==0)
 local oldKitchen, oldKitchenItems=fixture('kitchen',{sprite='fixtures_counters_01_35',shiftY=3})

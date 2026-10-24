@@ -49,8 +49,9 @@ for x, y, w, h in rooms:
             assert grid[x + dx, y + dy, 1] == ('floors_exterior_street_01_14',)
     # Enter via C1-C3, then use the clear B2-B13 passage beside storage/kitchen.
     assert grid[x + 2, y, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_61', 'lighting_indoor_01_0')
-    for dy in (1, 2, 7, 8, 9, 10):
+    for dy in (1, 2, 7, 8, 9):
         assert grid[x + 2, y + dy, 0] == ('floors_interior_tilesandwood_01_42',)
+    assert grid[x+2,y+10,0][-2:]==('furniture_tables_high_01_16','appliances_com_01_11')
     assert grid[x, y + 11, 0][-1] == 'furniture_bedding_01_77'
     assert grid[x, y + 12, 0][-1] == 'furniture_bedding_01_76'
     assert grid[x, y + 10, 0][-2:] == ('furniture_tables_low_01_13', 'appliances_television_01_1')

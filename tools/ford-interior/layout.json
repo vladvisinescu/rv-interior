@@ -1,5 +1,5 @@
 {
-  "description": "Ford home with B-column passage, north-facing blue bed, steel kitchen cabinets, front armory, lengthwise popsicle freezer with medicine cupboard, fridge with clear wall at A8 and steel floor/wall storage at A5, A9 storage stack, C4-C7 single wooden crates, water dispenser, medicine cabinet and oak wardrobe; no seating or workbench",
+  "description": "Ford home with B-column passage, north-facing blue bed, steel kitchen cabinets, front armory, lengthwise popsicle freezer with medicine cupboard, fridge with clear wall at A8 and steel floor/wall storage at A5, A9 storage stack, C4-C7 single wooden crates, water dispenser, medicine cabinet and oak wardrobe; military radio on C11 table; no seating or workbench",
   "cell": [
     100,
     54
@@ -176,6 +176,18 @@
       "y": 6,
       "label": "Wooden storage crate",
       "sprite": "carpentry_01_16"
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "label": "Military radio table",
+      "sprite": "furniture_tables_high_01_16"
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "label": "US Army communications HAM radio, facing west",
+      "sprite": "appliances_com_01_11"
     }
   ],
   "entry": [
@@ -198,7 +210,7 @@
     {
       "x": 2,
       "y": 7,
-      "length": 4
+      "length": 3
     }
   ]
 }
