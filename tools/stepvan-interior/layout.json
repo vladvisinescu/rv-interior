@@ -1,0 +1,175 @@
+{
+  "description": "Approved Complete Repair Step-Van survival home: no TV or chairs; kitchen, freezer, water, bed, wardrobe, armory, tools, pantry, emergency kit and military radio around a clear B aisle",
+  "cell": [
+    103,
+    54
+  ],
+  "origin": [
+    4,
+    1
+  ],
+  "size": [
+    3,
+    8
+  ],
+  "stride": 60,
+  "grid": 5,
+  "entry": [
+    2,
+    0
+  ],
+  "room_name": "rvstepvanhome",
+  "background_halo": 1,
+  "clear_floor_runs": [
+    {
+      "x": 1,
+      "y": 0,
+      "length": 8
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "length": 1
+    }
+  ],
+  "furniture": [
+    {
+      "x": 0,
+      "y": 0,
+      "label": "Popsicle freezer",
+      "sprite": "appliances_refrigeration_01_21"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "label": "Popsicle freezer",
+      "sprite": "appliances_refrigeration_01_20"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "label": "Medicine cabinet",
+      "sprite": "fixtures_bathroom_01_29"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "label": "Electric oven",
+      "sprite": "appliances_cooking_01_12"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "label": "Steel wall cupboard",
+      "sprite": "fixtures_counters_01_31"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "label": "Steel sink counter",
+      "sprite": "fixtures_counters_01_35"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "label": "Sink",
+      "sprite": "fixtures_sinks_01_8"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "label": "Steel wall cupboard",
+      "sprite": "fixtures_counters_01_31"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "label": "Fridge freezer",
+      "sprite": "appliances_refrigeration_01_13"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "label": "Water dispenser",
+      "sprite": "location_business_office_generic_01_48"
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "label": "Blue bed",
+      "sprite": "furniture_bedding_01_77"
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "label": "Blue bed",
+      "sprite": "furniture_bedding_01_76"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "label": "Military armory locker",
+      "sprite": "location_military_generic_01_31"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "label": "Tool storage stack 1",
+      "sprite": "carpentry_01_16"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "label": "Tool storage stack 2",
+      "sprite": "carpentry_01_17"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "label": "Tool storage stack 3",
+      "sprite": "carpentry_01_18"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "label": "Steel pantry cabinet",
+      "sprite": "fixtures_counters_01_39"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "label": "Steel kitchen cupboard",
+      "sprite": "fixtures_counters_01_28"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "label": "Radio utility table",
+      "sprite": "furniture_tables_high_01_16"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "label": "Military ham radio",
+      "sprite": "appliances_com_01_11"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "label": "Emergency kit crate",
+      "sprite": "carpentry_01_16"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "label": "Oak wardrobe",
+      "sprite": "furniture_storage_02_21"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "label": "Oak wardrobe",
+      "sprite": "furniture_storage_02_20"
+    }
+  ]
+}

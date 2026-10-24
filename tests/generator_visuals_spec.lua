@@ -49,7 +49,7 @@ end
 
 local fire, hooks = fixture(false)
 fire('OnLoadMapZones')
-for _, pool in ipairs({'Base.Trailersemi', 'Base.chevystepvan'}) do
+for _, pool in ipairs({'Base.Trailersemi', 'Base.chevystepvan', 'Base.85chevyStepVanTheCompleteRepair'}) do
     for instance = 1, 25 do
         local c = RVInterior.getGeneratorCoordinates(pool, instance)
         local generator, cargo = object(), object('IsoObject')

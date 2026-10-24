@@ -1,0 +1,104 @@
+LOG  : Lua          f:68> RVSTEPDRIVER	PHASE	leaveFord
+LOG  : Lua          f:107> RVSTEPDRIVER	PHASE	load
+LOG  : Lua          f:181> RVSTEPDRIVER	PHASE	spawnSettle
+LOG  : Lua          f:482> RVSTEPDRIVER	PHASE	warmAway
+LOG  : Lua          f:720> RVSTEPDRIVER	PHASE	warmReturn
+LOG  : Lua          f:806> RVSTEPDRIVER	NATIVE_BASELINE	252	SeatFrontLeft
+LOG  : Lua          f:806> RVSTEPDRIVER	PHASE	rear
+LOG  : Lua          f:896> RVSTEPDRIVER	LOCKED_REAR_REJECTED
+LOG  : Lua          f:896> RVSTEPDRIVER	PHASE	inside
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies medicine: 52 items, weight 7.699997901916504/10, missing=, overflow=
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies armory: 110 items, weight 49.88353729248047/50, missing=, overflow=
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies tools: 20 items, weight 21.599998474121094/60, missing=, overflow=
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies nails: 24 items, weight 43.5/60, missing=, overflow=
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies reading: 65 items, weight 44.5/60, missing=, overflow=
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies pantry: 35 items, weight 32.59999465942383/50, missing=, overflow=
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies kitchen: 19 items, weight 14.300002098083496/50, missing=, overflow=
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies emergency: 16 items, weight 14.900003433227539/60, missing=, overflow=
+LOG  : Lua          f:902> [RVInteriorRepair] Step-Van supplies clothes: 13 items, weight 13/25, missing=, overflow=
+LOG  : Lua          f:903> [RVInteriorRepair] Step-Van supplies repair: 44 items, weight 16.020002365112305/25, missing=, overflow=
+LOG  : Lua          f:917> [RVInteriorRepair] Step-Van supplies pantry: 35 items, weight 32.59999465942383/50, missing=, overflow=
+LOG  : Lua          f:917> [RVInteriorRepair] Step-Van supplies kitchen: 19 items, weight 14.300002098083496/50, missing=, overflow=
+LOG  : Lua          f:917> [RVInteriorRepair] Step-Van supplies emergency: 16 items, weight 14.900003433227539/60, missing=, overflow=
+LOG  : Lua          f:917> [RVInteriorRepair] Step-Van supplies clothes: 13 items, weight 13/25, missing=, overflow=
+LOG  : Lua          f:917> [RVInteriorRepair] Step-Van supplies repair: 44 items, weight 16.020002365112305/25, missing=, overflow=
+LOG  : Lua          f:919> [RVInteriorRepair] Step-Van supplies medicine: 52 items, weight 7.699997901916504/10, missing=, overflow=
+LOG  : Lua          f:919> [RVInteriorRepair] Step-Van supplies armory: 110 items, weight 49.88353729248047/50, missing=, overflow=
+LOG  : Lua          f:919> [RVInteriorRepair] Step-Van supplies tools: 20 items, weight 21.599998474121094/60, missing=, overflow=
+LOG  : Lua          f:919> [RVInteriorRepair] Step-Van supplies nails: 24 items, weight 43.5/60, missing=, overflow=
+LOG  : Lua          f:919> [RVInteriorRepair] Step-Van supplies reading: 65 items, weight 44.5/60, missing=, overflow=
+LOG  : Lua          f:987> RVSTEPDRIVER	NORMAL_ENTRY_POWER_LIGHT_PASS	11	6.5
+LOG  : Lua          f:987> RVSTEPDRIVER	PHASE	probe
+LOG  : Lua          f:1059> RVSTEPHOME	NATIVE_GEOMETRY_STOCK_PASS	18	735	4	3
+LOG  : Lua          f:1352> [RVInteriorRepair] Step-Van supplies pantry: 35 items, weight 32.59999465942383/50, missing=, overflow=
+LOG  : Lua          f:1352> [RVInteriorRepair] Step-Van supplies kitchen: 19 items, weight 14.300002098083496/50, missing=, overflow=
+LOG  : Lua          f:1352> [RVInteriorRepair] Step-Van supplies emergency: 16 items, weight 14.900003433227539/60, missing=, overflow=
+LOG  : Lua          f:1352> [RVInteriorRepair] Step-Van supplies clothes: 13 items, weight 13/25, missing=, overflow=
+LOG  : Lua          f:1352> [RVInteriorRepair] Step-Van supplies repair: 44 items, weight 16.020002365112305/25, missing=, overflow=
+LOG  : Lua          f:1383> RVSTEPHOME	ENTRY_AND_FULL_AISLE_PASS
+LOG  : Lua          f:1765> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:0:appliances_refrigeration_01_21:0:0
+LOG  : Lua          f:1983> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:0:fixtures_bathroom_01_29:0:0
+LOG  : Lua          f:2201> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:1:appliances_refrigeration_01_20:0:0
+LOG  : Lua          f:2433> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:2:appliances_cooking_01_12:0:0
+LOG  : Lua          f:2651> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:2:fixtures_counters_01_31:0:0
+LOG  : Lua          f:2869> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:3:fixtures_counters_01_35:0:0
+LOG  : Lua          f:3086> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:3:fixtures_counters_01_31:0:0
+LOG  : Lua          f:3317> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:4:appliances_refrigeration_01_13:0:0
+LOG  : Lua          f:3534> RVSTEPHOME	NATIVE_TRANSFER_PASS	0:4:appliances_refrigeration_01_13:0:1
+LOG  : Lua          f:4023> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:1:location_military_generic_01_31:0:0
+LOG  : Lua          f:4348> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:2:carpentry_01_16:0:0
+LOG  : Lua          f:4671> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:2:carpentry_01_16:32:0
+LOG  : Lua          f:4889> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:2:carpentry_01_16:64:0
+LOG  : Lua          f:5226> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:3:fixtures_counters_01_39:0:0
+LOG  : Lua          f:5444> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:3:fixtures_counters_01_28:0:0
+LOG  : Lua          f:5780> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:5:carpentry_01_16:0:0
+LOG  : Lua          f:5998> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:6:furniture_storage_02_21:0:0
+LOG  : Lua          f:6230> RVSTEPHOME	NATIVE_TRANSFER_PASS	2:7:furniture_storage_02_20:0:0
+LOG  : Lua          f:6544> RVSTEPHOME	RADIO_NORMAL_INSTALL_AND_POWER_PASS	0.9940000176429749	93200
+LOG  : Lua          f:6617> RVSTEPHOME	READY_FOR_SAVE_RELOAD	18
+LOG  : Lua          f:6617> RVSTEPDRIVER	READY_FOR_SAVE_RELOAD
+LOG  : Lua          f:67> RVSTEPDRIVER	RELOADED_ASSIGNED_ROOM_PASS	11
+LOG  : Lua          f:67> RVSTEPDRIVER	PHASE	probe
+LOG  : Lua          f:140> RVSTEPHOME	RADIO_BATTERY_RELOAD_PASS	0.9940000176429749	93200
+LOG  : Lua          f:140> RVSTEPHOME	NATIVE_GEOMETRY_STOCK_PASS	18	735	4	3
+LOG  : Lua          f:570> RVSTEPHOME	ENTRY_AND_FULL_AISLE_PASS
+LOG  : Lua          f:804> RVSTEPHOME	RELOADED_ACCESS_PASS	0:0:appliances_refrigeration_01_21:0:0
+LOG  : Lua          f:877> RVSTEPHOME	RELOADED_ACCESS_PASS	0:0:fixtures_bathroom_01_29:0:0
+LOG  : Lua          f:950> RVSTEPHOME	RELOADED_ACCESS_PASS	0:1:appliances_refrigeration_01_20:0:0
+LOG  : Lua          f:1047> RVSTEPHOME	RELOADED_ACCESS_PASS	0:2:appliances_cooking_01_12:0:0
+LOG  : Lua          f:1120> RVSTEPHOME	RELOADED_ACCESS_PASS	0:2:fixtures_counters_01_31:0:0
+LOG  : Lua          f:1193> RVSTEPHOME	RELOADED_ACCESS_PASS	0:3:fixtures_counters_01_35:0:0
+LOG  : Lua          f:1266> RVSTEPHOME	RELOADED_ACCESS_PASS	0:3:fixtures_counters_01_31:0:0
+LOG  : Lua          f:1351> RVSTEPHOME	RELOADED_ACCESS_PASS	0:4:appliances_refrigeration_01_13:0:0
+LOG  : Lua          f:1424> RVSTEPHOME	RELOADED_ACCESS_PASS	0:4:appliances_refrigeration_01_13:0:1
+LOG  : Lua          f:1549> RVSTEPHOME	RELOADED_ACCESS_PASS	2:1:location_military_generic_01_31:0:0
+LOG  : Lua          f:1622> RVSTEPHOME	RELOADED_ACCESS_PASS	2:2:carpentry_01_16:0:0
+LOG  : Lua          f:1695> RVSTEPHOME	RELOADED_ACCESS_PASS	2:2:carpentry_01_16:32:0
+LOG  : Lua          f:1768> RVSTEPHOME	RELOADED_ACCESS_PASS	2:2:carpentry_01_16:64:0
+LOG  : Lua          f:1865> RVSTEPHOME	RELOADED_ACCESS_PASS	2:3:fixtures_counters_01_39:0:0
+LOG  : Lua          f:1938> RVSTEPHOME	RELOADED_ACCESS_PASS	2:3:fixtures_counters_01_28:0:0
+LOG  : Lua          f:2023> RVSTEPHOME	RELOADED_ACCESS_PASS	2:5:carpentry_01_16:0:0
+LOG  : Lua          f:2096> RVSTEPHOME	RELOADED_ACCESS_PASS	2:6:furniture_storage_02_21:0:0
+LOG  : Lua          f:2181> RVSTEPHOME	RELOADED_ACCESS_PASS	2:7:furniture_storage_02_20:0:0
+LOG  : Lua          f:2181> RVSTEPHOME	SAVE_RELOAD_PASS	18
+LOG  : Lua          f:2269> RVSTEPHOME	BED_REST_PASS
+LOG  : Lua          f:2269> RVSTEPHOME	ALL_PASS
+LOG  : Lua          f:2269> RVSTEPDRIVER	PHASE	exitWalk
+LOG  : Lua          f:2614> RVSTEPDRIVER	PHASE	return
+LOG  : Lua          f:2648> RVSTEPDRIVER	FAIL	wrong return
+LOG  : Lua          f:9204> RVSTEPRETURN	RESTART_SAFE_SEAT_PARTS_CARGO_BATTERY_PASS	1	11
+LOG  : Lua          f:9322> RVSTEPRETURN	PHASE	inside
+LOG  : Lua          f:9439> RVSTEPRETURN	FRESH_REAR_ENTRY_PASS	11
+LOG  : Lua          f:9439> RVSTEPRETURN	PHASE	outside
+LOG  : Lua          f:9548> RVSTEPRETURN	FAIL	assertion failed
+LOG  : Lua          f:10528> RVSTEPRETURN	INSPECT_POSITION	10780	10012	nil	10780.2646484375	10012.408203125	11
+LOG  : Lua          f:10528> RVSTEPRETURN	ACTUAL_BATTERY	0.6499999761581421
+LOG  : Lua          f:20392> RVSTEPRETURN	NATIVE_GLOVEBOX_KEY_ONLY_BASELINE	true
+LOG  : Lua          f:20513> RVSTEPRETURN	PHASE	inside
+LOG  : Lua          f:20632> RVSTEPRETURN	FRESH_REAR_ENTRY_PASS	11
+LOG  : Lua          f:20632> RVSTEPRETURN	PHASE	outside
+LOG  : Lua          f:20748> RVSTEPRETURN	FRESH_REAR_RETURN_PARTS_CARGO_BATTERY_PASS	0.6498000025749207
+LOG  : Lua          f:20748> RVSTEPRETURN	PHASE	lastRear
+LOG  : Lua          f:20869> RVSTEPRETURN	PHASE	final
+LOG  : Lua          f:20990> RVSTEPRETURN	REPEAT_ENTRY_AND_ALL_PASS	11
+LOG  : Lua          f:5487> RVSTEP_CLEAN_PASS

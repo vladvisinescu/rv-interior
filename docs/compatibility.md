@@ -337,3 +337,22 @@ server/SP path. Persistent coordinate claims prevent repeated grants. Eight
 empty black neighbor cells hide exterior terrain at the Ford map boundaries.
 See ford-supplies-20261024.md for contents, the native transfer-rounding finding,
 acceptance evidence and test/deployment scope.
+
+
+## Approved survival homes and shared semi curation — 2026-10-24
+
+The Ford adds a native military radio/table, dry pantry and stocked emergency
+backpack, extinguisher, lights and batteries. Native transfers and full-process
+save/reload preserve all 23 inventories and radio settings. The shared semi
+pool retains all 25 identities while using only original living/mixed templates;
+fresh native examples pass without changing the fixed Ford pool.
+
+The approved Complete Repair Step-Van has an independent native 3×8 pool,
+clear aisle, 18 storage compartments totaling 735, compact armory and survival
+kits, with no TV or chairs. Exact vehicle rear entry/locks, power/light, all
+normal transfers, loaded optional presets, full restart, bed Rest and repeat
+round trip pass in disposable Mac Run20. Existing profile assignments are not
+migrated under the user's unpublished-prototype exception. Other Step-Vans retain
+their pools. See `stepvan-home-20261024.md`, `ford-survival-20261024.md` and
+`semi-interiors-20261024.md` for evidence and fixture corrections. Mac/Deck
+payload checksums pass; Deck/controller and independent-client MP remain separate.

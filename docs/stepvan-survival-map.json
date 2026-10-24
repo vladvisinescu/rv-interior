@@ -1,0 +1,151 @@
+{
+  "game_build": "42.21.0",
+  "layout": "tools/stepvan-interior/layout.json",
+  "vehicle": "Base.85chevyStepVanTheCompleteRepair",
+  "origin": [
+    26372,
+    13825
+  ],
+  "size": [
+    3,
+    8
+  ],
+  "instances": 25,
+  "files": [
+    {
+      "path": "102_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "102_54.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "102_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "103_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "103_54.lotheader",
+      "bytes": 3107,
+      "sha256": "1d2d1aea939f4a2a496c79f011955697809d5ed1189f54978522c5170ff0c754"
+    },
+    {
+      "path": "103_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "104_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "104_54.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "104_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "chunkdata_102_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_102_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_102_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_103_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_103_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_103_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_104_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_104_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_104_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_102_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_102_54.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_102_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_103_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_103_54.lotpack",
+      "bytes": 816948,
+      "sha256": "55ae6052bff58d4bab553cf8dcf0f42e62fd828ee1c673cff3135bd9f1ff425e"
+    },
+    {
+      "path": "world_103_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_104_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_104_54.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_104_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    }
+  ]
+}

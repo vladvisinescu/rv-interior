@@ -66,3 +66,12 @@ These were fixture issues, not shipping changes. Dedicated-server, Deck runtime
 and exterior-relative radio transmission are not certified by these SP checks.
 
 ![Finished Ford](images/ford-survival-final-20261024.png)
+
+## Preview deployment
+
+`./scripts/sync-previews.sh` passed with 46 Lua files, 14 translation tables,
+14 Lua specs and five Python specs. Both common/42 payloads match checksums in
+the isolated Mac preview and exact Deck Proton destination. Mac default remains
+disabled and Deck default remains enabled; neither list changed, and deployment
+launched no game. Deck/controller runtime and independent-client MP are separate
+from the isolated Mac SP results.

@@ -65,3 +65,12 @@ and original player allocation were preserved on return. The test's initial
 sofa-as-bed classification was corrected before the passing retry; selected
 native evidence is recorded with the Ford survival checks. Saved-world content
 preservation follows from not modifying saves; no migration is installed.
+
+## Preview deployment
+
+`./scripts/sync-previews.sh` passed with 46 Lua files, 14 translation tables,
+14 Lua specs and five Python specs. Both common/42 payloads match checksums in
+the isolated Mac preview and exact Deck Proton destination. Mac default remains
+disabled and Deck default remains enabled; neither list changed, and deployment
+launched no game. Deck/controller runtime and independent-client MP are separate
+from the isolated Mac SP results.

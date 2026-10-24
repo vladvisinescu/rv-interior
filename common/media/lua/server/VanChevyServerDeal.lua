@@ -42,7 +42,6 @@ local ki5StepVans = {
     "Base.85chevyStepVanSePaintingServices",
     "Base.85chevyStepVanSmartCut",
     "Base.85chevyStepVanSunBallz",
-    "Base.85chevyStepVanTheCompleteRepair",
     "Base.85chevyStepVanTimelessGlass",
     "Base.85chevyStepVanUsLogistics",
     "Base.85chevyStepVanZippeeMarket",
@@ -51,3 +50,8 @@ for _, name in ipairs(ki5StepVans) do
     RVInterior.shareInterior(name, vehicleName)
     RVInterior.canEnterFromBack(name, true)
 end
+
+-- Approved compact survival home for this exact livery only. Other Step-Vans
+-- retain their existing Chevy/SWAT rooms and rear-entry contracts.
+RVInterior.addInterior("Base.85chevyStepVanTheCompleteRepair", {26374, 13825, 0}, {0, 9, 0})
+RVInterior.canEnterFromBack("Base.85chevyStepVanTheCompleteRepair", true)
