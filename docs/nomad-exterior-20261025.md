@@ -55,5 +55,27 @@ read correctly in native rendering. The first solar export obscured the scene;
 hiding only that fitting restored it, identifying the asset fault. That export
 was replaced with explicit unit/position baking. The corrected fitting now renders at roof size on both native vehicles, with
 no scene obstruction; see `images/nomad-native-both-sides-20261025.jpg`.
-Entry/exit, full restart persistence and preview deployment are still pending.
-Do not treat the initial spawn screenshots or host checks as final acceptance.
+Native rear entry, furnished-room checks, return, cargo/battery preservation and
+full process restart now pass. Room 22 retained its identity after both saves;
+all 24 floor/room cells and roof tiles were present, with six fully stocked
+flat crates, 16 container compartments and total nominal capacity 695. Vehicle
+session IDs changed across restarts, while durable room ownership persisted.
+Battery charge after the round trip was 0.6495999693870544 from a 0.65 fixture.
+The final restart also verified cargo count, solar fitting and the single skin.
+See `nomad-exterior-acceptance-20261025.json` and the reloaded exterior screenshot.
+
+The committed exterior snapshot `4ce55a6` passed 47 Lua / 15 translation /
+15 Lua spec / six Python spec validation, then checksum deployment to both the
+standard Mac preview and exact Deck Proton destination. No enabled lists or
+Deck saves were changed and no Deck game was launched by the agent. The user
+subsequently reported that the Deck copy looks great. This is user-reported
+visual acceptance, not an automated Deck gameplay or multiplayer test.
+
+The combined repository including the separately approved pruning passes
+48 Lua / 15 translation / 16 Lua spec / seven Python spec checks. Its standard
+Mac preview is synced; the Deck keeps exterior snapshot `4ce55a6` during the
+user's play session. The broader pruning still needs its own native checks.
+Native multiplayer and absent-optional-pack behavior remain unverified; the
+latter has host regression coverage. Temporary test-only drivers are removed
+from the Tour payload, and its original options/latest-save preferences restored.
+The Mac game is left open, paused on the Nomad exterior.

@@ -1,0 +1,43 @@
+{
+  "build": "42.21.0",
+  "payload_commit": "4ce55a6",
+  "world": "RVInteriorRepair_ANomadExterior_20261025_Run25",
+  "scope": "isolated Mac single player; no MP claim",
+  "native": {
+    "registration_parts": 51,
+    "original_parts": 50,
+    "skin_count": 1,
+    "name": "A Nomad Step-Van",
+    "both_side_text_and_roof_render": "pass",
+    "furnished_room_instance": 22,
+    "floor_room_and_roof_tiles": 24,
+    "flat_stocked_crates": 6,
+    "container_compartments": 16,
+    "nominal_capacity": 695,
+    "return_cargo_count": "unchanged",
+    "round_trip_battery_charge": 0.6495999693870544,
+    "initial_battery_charge": 0.65,
+    "full_process_restart": "pass; room 22, cargo count, solar part, one skin",
+    "session_vehicle_ids": [
+      242,
+      255,
+      249
+    ],
+    "durable_room_assignment": "preserved"
+  },
+  "deck": {
+    "deployment": "common and 42 checksum verified",
+    "snapshot": "4ce55a6",
+    "agent_launched_game": false,
+    "user_feedback": "The deck copy is super awesome looks great"
+  },
+  "limits": [
+    "No native multiplayer test",
+    "Absent optional KI5 pack covered by host test only",
+    "Broader pruning not installed on active Deck session"
+  ],
+  "screenshots": [
+    "images/nomad-native-both-sides-20261025.jpg",
+    "images/nomad-reloaded-exterior-20261025.jpg"
+  ]
+}
