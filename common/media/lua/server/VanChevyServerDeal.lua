@@ -55,3 +55,7 @@ end
 -- retain their existing Chevy/SWAT rooms and rear-entry contracts.
 RVInterior.addInterior("Base.85chevyStepVanTheCompleteRepair", {26373, 13825, 0}, {1, 9, 0})
 RVInterior.canEnterFromBack("Base.85chevyStepVanTheCompleteRepair", true)
+
+-- Same furnished home, independently owned instances from the same pool.
+RVInterior.shareInterior("Base.ANomadStepVan", "Base.85chevyStepVanTheCompleteRepair")
+RVInterior.canEnterFromBack("Base.ANomadStepVan", true)

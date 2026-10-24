@@ -1,0 +1,23 @@
+{
+  "source_name": "Vehicles_85chevyStepVan_Shell_white.png",
+  "source_sha256": "18db92ef4e522ff8596649dea5257c373e9606730bf99d12347551b5833b800e",
+  "output_sha256": "285db58578f80575a8383995deffac0f8d5ec8f9603e5f112e2089cc0a166e07",
+  "size": [
+    1024,
+    1024
+  ],
+  "label": "nomad",
+  "count_per_side": 1,
+  "native_side_width_m": 1.1,
+  "native_label_height_m": 0.76,
+  "ink_rgb": [
+    53,
+    59,
+    48
+  ],
+  "paint_tint": [
+    0.72,
+    0.77,
+    0.65
+  ]
+}

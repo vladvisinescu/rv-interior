@@ -1,0 +1,19 @@
+module Base
+{
+    model NWNomadSolar
+    {
+        mesh = vehicles/NW_NomadSolar|NW_NomadSolar,
+        texture = Vehicles/NW_NomadSolar,
+        shader = vehiclewheel,
+        static = TRUE,
+        scale = 0.1,
+    }
+
+    /* Populated after optional KI5 templates exist. B42 drops definitions
+       disabled during parsing, so the boot callback disables this placeholder
+       when the optional pack is absent. */
+    vehicle ANomadStepVan
+    {
+        enabled = true,
+    }
+}
