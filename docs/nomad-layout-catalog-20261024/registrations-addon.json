@@ -1,0 +1,161 @@
+[
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.VanAmbulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/AmbulanceVanServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24000,
+      12900,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_M1010Ambulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/AmbulanceVanServerDeal.lua",
+    "line": 11,
+    "pool": "Base.VanAmbulance"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.Van",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24300,
+      12900,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.VanRadio",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 18,
+    "pool": "Base.Van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.Radio_3N",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 18,
+    "pool": "Base.Van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.VanSpecial",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 18,
+    "pool": "Base.Van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.VanSpiffo",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 18,
+    "pool": "Base.Van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.Van_KnoxDisti",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 18,
+    "pool": "Base.Van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.Van_LectroMax",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 18,
+    "pool": "Base.Van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.Van_MassGenFac",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 18,
+    "pool": "Base.Van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.Van_Transit",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanServerDeal.lua",
+    "line": 18,
+    "pool": "Base.Van"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.StepVan",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24300,
+      13200,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.StepVanMail",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.StepVan_Heralds",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.StepVan_Scarlet",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.Trailermovingmedium",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.moveurself",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.TwinkiesVan",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_StepVanP30BunnyBread",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_StepVanP30ParkRanger",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_StepVanP30Police",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior_Vanilla/media/lua/server/VanStepServerDeal.lua",
+    "line": 19,
+    "pool": "Base.StepVan"
+  }
+]

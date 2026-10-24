@@ -1,0 +1,1574 @@
+{
+  "status": "proposal only; no gameplay edits",
+  "basis": "140 currently represented catalogue designs; original-only L010\u2013L012 are outside the active pruning count",
+  "prune": 43,
+  "retain_existing": 97,
+  "existing_retained_empty_designs": 8,
+  "new_empty_designs_needed": 7,
+  "target_furnished_designs": 89,
+  "target_empty_designs": 15,
+  "target_total_designs": 104,
+  "groups": {
+    "Litter-heavy / battered starts": [
+      "L002",
+      "L008",
+      "L023",
+      "L028",
+      "L033",
+      "L040",
+      "L053",
+      "L064",
+      "L078",
+      "L083",
+      "L084",
+      "L085",
+      "L097",
+      "L105",
+      "L110",
+      "L115",
+      "L117",
+      "L128",
+      "L132",
+      "L134",
+      "L141"
+    ],
+    "Weak cardboard storage": [
+      "L014",
+      "L032",
+      "L080",
+      "L087"
+    ],
+    "Weak or redundant furnished designs": [
+      "L005",
+      "L016",
+      "L018",
+      "L025",
+      "L062",
+      "L065",
+      "L070",
+      "L072",
+      "L074",
+      "L090",
+      "L104",
+      "L114",
+      "L131",
+      "L142",
+      "L143"
+    ],
+    "Duplicate empty designs for one footprint": [
+      "L013",
+      "L086"
+    ],
+    "Displaced allocation / entry defect": [
+      "L030"
+    ]
+  },
+  "empty_footprints": [
+    {
+      "floor_tiles": 4,
+      "size": [
+        2,
+        2
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": null,
+      "action": "add one fully empty design",
+      "affected_pools": [
+        "P30"
+      ]
+    },
+    {
+      "floor_tiles": 6,
+      "size": [
+        2,
+        3
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": "L004",
+      "action": "retain",
+      "affected_pools": [
+        "P32",
+        "P34",
+        "P37"
+      ]
+    },
+    {
+      "floor_tiles": 8,
+      "size": [
+        2,
+        4
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": "L031",
+      "action": "retain",
+      "affected_pools": [
+        "P05",
+        "P19",
+        "P29",
+        "P31",
+        "P33"
+      ]
+    },
+    {
+      "floor_tiles": 9,
+      "size": [
+        3,
+        3
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": null,
+      "action": "add one fully empty design",
+      "affected_pools": [
+        "P06"
+      ]
+    },
+    {
+      "floor_tiles": 10,
+      "size": [
+        2,
+        5
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": "L041",
+      "action": "retain",
+      "affected_pools": [
+        "P26"
+      ]
+    },
+    {
+      "floor_tiles": 12,
+      "size": [
+        3,
+        4
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": "L051",
+      "action": "retain",
+      "affected_pools": [
+        "P04",
+        "P11",
+        "P21",
+        "P22",
+        "P23"
+      ]
+    },
+    {
+      "floor_tiles": 15,
+      "size": [
+        3,
+        5
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": null,
+      "action": "add one fully empty design",
+      "affected_pools": [
+        "P18"
+      ]
+    },
+    {
+      "floor_tiles": 18,
+      "size": [
+        3,
+        6
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": "L077",
+      "action": "retain",
+      "affected_pools": [
+        "P01",
+        "P02",
+        "P03",
+        "P10",
+        "P15",
+        "P16",
+        "P17",
+        "P20"
+      ]
+    },
+    {
+      "floor_tiles": 21,
+      "size": [
+        3,
+        7
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": null,
+      "action": "add one fully empty design",
+      "affected_pools": [
+        "P09"
+      ]
+    },
+    {
+      "floor_tiles": 24,
+      "size": [
+        3,
+        8
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": null,
+      "action": "add one fully empty design",
+      "affected_pools": [
+        "P39"
+      ]
+    },
+    {
+      "floor_tiles": 27,
+      "size": [
+        3,
+        9
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": "L111",
+      "action": "retain",
+      "affected_pools": [
+        "P07",
+        "P12",
+        "P14",
+        "P24"
+      ]
+    },
+    {
+      "floor_tiles": 32,
+      "size": [
+        4,
+        9
+      ],
+      "decks": 1,
+      "shape_note": "irregular 32-tile yacht footprint in 4\u00d79 bounding box",
+      "empty_design": null,
+      "action": "add one fully empty design",
+      "affected_pools": [
+        "P08"
+      ]
+    },
+    {
+      "floor_tiles": 33,
+      "size": [
+        3,
+        11
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": "L126",
+      "action": "retain",
+      "affected_pools": [
+        "P28"
+      ]
+    },
+    {
+      "floor_tiles": 39,
+      "size": [
+        3,
+        13
+      ],
+      "decks": 1,
+      "shape_note": "rectangular footprint",
+      "empty_design": "L133",
+      "action": "retain",
+      "affected_pools": [
+        "P25",
+        "P27",
+        "P38"
+      ]
+    },
+    {
+      "floor_tiles": 48,
+      "size": [
+        3,
+        8
+      ],
+      "decks": 2,
+      "shape_note": "two separate 3\u00d78 decks",
+      "empty_design": null,
+      "action": "add one fully empty design",
+      "affected_pools": [
+        "P13"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "L001",
+      "title": "Simple sleeper + mini fridge",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P30"
+      ]
+    },
+    {
+      "id": "L002",
+      "title": "Crafted sleeper + litter",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P30"
+      ]
+    },
+    {
+      "id": "L003",
+      "title": "Hospital sleeper + mini fridge",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P30"
+      ]
+    },
+    {
+      "id": "L004",
+      "title": "Empty",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P32",
+        "P34"
+      ]
+    },
+    {
+      "id": "L005",
+      "title": "Two makeshift mattresses",
+      "decision": "prune",
+      "reason": "Two makeshift mattresses dominate a six-tile van; retain the bed/fridge home and the empty shell instead.",
+      "current_pools": [
+        "P32",
+        "P34"
+      ]
+    },
+    {
+      "id": "L006",
+      "title": "Bed + trailer fridge / cupboards",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P32",
+        "P34"
+      ]
+    },
+    {
+      "id": "L007",
+      "title": "Bench seats only",
+      "decision": "retain only for a matching role",
+      "reason": "Retain for personnel/armoured identities in P32/P34; ordinary vans get the empty or home options.",
+      "current_pools": [
+        "P32",
+        "P34"
+      ]
+    },
+    {
+      "id": "L008",
+      "title": "Litter + battered box",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P32",
+        "P34"
+      ]
+    },
+    {
+      "id": "L009",
+      "title": "Security desk / monitors",
+      "decision": "retain only for a matching role",
+      "reason": "Retain security desk/monitors for police or security identities; not every Ford or delivery van.",
+      "current_pools": [
+        "P32",
+        "P34"
+      ]
+    },
+    {
+      "id": "L013",
+      "title": "Empty",
+      "decision": "prune",
+      "reason": "Use L004 as the one 2\u00d73 empty design. This is design deduplication, not merging P37 ownership into P32/P34.",
+      "current_pools": [
+        "P37"
+      ]
+    },
+    {
+      "id": "L014",
+      "title": "Cardboard storage",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P37"
+      ]
+    },
+    {
+      "id": "L015",
+      "title": "Blue-bed bedroom",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P37"
+      ]
+    },
+    {
+      "id": "L016",
+      "title": "Dining / TV cargo",
+      "decision": "prune",
+      "reason": "Dining/TV furniture cargo is weak as a six-tile StepVan interior; no matching profession-specific use identified.",
+      "current_pools": [
+        "P37"
+      ]
+    },
+    {
+      "id": "L017",
+      "title": "Clothes-rack storage",
+      "decision": "retain only for a matching role",
+      "reason": "P37 includes Base.StepVan_HuangsLaundry. Clothing racks are appropriate there; not every branded StepVan.",
+      "current_pools": [
+        "P37"
+      ]
+    },
+    {
+      "id": "L018",
+      "title": "Art / valuables cargo",
+      "decision": "prune",
+      "reason": "Art, gold, statues and cash-register cargo is decorative clutter; no matching art/valuables profile identified.",
+      "current_pools": [
+        "P37"
+      ]
+    },
+    {
+      "id": "L019",
+      "title": "Patient chairs + scale",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P05"
+      ]
+    },
+    {
+      "id": "L020",
+      "title": "Medical bed + sink",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P05"
+      ]
+    },
+    {
+      "id": "L021",
+      "title": "Patient chairs + medical desk",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P05"
+      ]
+    },
+    {
+      "id": "L022",
+      "title": "Benches + mixed lockers",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P19"
+      ]
+    },
+    {
+      "id": "L023",
+      "title": "Littered benches + chest",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P19"
+      ]
+    },
+    {
+      "id": "L024",
+      "title": "Security monitors + HAM desk",
+      "decision": "retain only for a matching role",
+      "reason": "P19 SWAT identities suit the security/HAM-radio desk; no new radio capability is inferred.",
+      "current_pools": [
+        "P19"
+      ]
+    },
+    {
+      "id": "L025",
+      "title": "Benches + military locker",
+      "decision": "prune",
+      "reason": "Near-duplicate SWAT bench/locker choice; L022 retains benches and more varied lockers.",
+      "current_pools": [
+        "P19"
+      ]
+    },
+    {
+      "id": "L026",
+      "title": "Bed + trailer kitchenette",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P29"
+      ]
+    },
+    {
+      "id": "L027",
+      "title": "Hospital bed + microwave / water",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P29"
+      ]
+    },
+    {
+      "id": "L028",
+      "title": "Mattress + litter / antique TV",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P29"
+      ]
+    },
+    {
+      "id": "L029",
+      "title": "Simple bed + sink / antique TV",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P29"
+      ]
+    },
+    {
+      "id": "L030",
+      "title": "Hospital bed + water: displaced slot 20",
+      "decision": "prune",
+      "reason": "Exclude/correct the displaced slot-20 allocation; normal L027 furnishing remains available. Do not erase a saved room.",
+      "current_pools": [
+        "P29"
+      ]
+    },
+    {
+      "id": "L031",
+      "title": "Empty",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P31",
+        "P33"
+      ]
+    },
+    {
+      "id": "L032",
+      "title": "Cardboard storage",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P33"
+      ]
+    },
+    {
+      "id": "L033",
+      "title": "Litter + battered box",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P33"
+      ]
+    },
+    {
+      "id": "L034",
+      "title": "Oak double-bed room",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P31",
+        "P33"
+      ]
+    },
+    {
+      "id": "L035",
+      "title": "Cold storage",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P31",
+        "P33"
+      ]
+    },
+    {
+      "id": "L036",
+      "title": "Bed + toaster counters",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P31",
+        "P33"
+      ]
+    },
+    {
+      "id": "L037",
+      "title": "Large medical bed + sink",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P06"
+      ]
+    },
+    {
+      "id": "L038",
+      "title": "Hospital bed + drawers",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P06"
+      ]
+    },
+    {
+      "id": "L039",
+      "title": "Medical bed + counters",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P06"
+      ]
+    },
+    {
+      "id": "L040",
+      "title": "Litter + rain barrel",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P26"
+      ]
+    },
+    {
+      "id": "L041",
+      "title": "Empty",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P26"
+      ]
+    },
+    {
+      "id": "L042",
+      "title": "Bed + oven / fridge / washer",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P26"
+      ]
+    },
+    {
+      "id": "L043",
+      "title": "Bedroom furniture cargo",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P26"
+      ]
+    },
+    {
+      "id": "L044",
+      "title": "Wardrobe / washer cargo",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P26"
+      ]
+    },
+    {
+      "id": "L045",
+      "title": "Lounge / oven cargo",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P26"
+      ]
+    },
+    {
+      "id": "L046",
+      "title": "Large medical bed + sink",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P04"
+      ]
+    },
+    {
+      "id": "L047",
+      "title": "Hospital bed + theatre seats",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P04"
+      ]
+    },
+    {
+      "id": "L048",
+      "title": "Patient chairs + bloodbag",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P04"
+      ]
+    },
+    {
+      "id": "L049",
+      "title": "Medical desk + bed + radio",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P04"
+      ]
+    },
+    {
+      "id": "L050",
+      "title": "Mixed crates / baskets",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P11"
+      ]
+    },
+    {
+      "id": "L051",
+      "title": "Empty",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P11"
+      ]
+    },
+    {
+      "id": "L052",
+      "title": "Unlabelled industrial machinery",
+      "decision": "retain only for a matching role",
+      "reason": "P11 includes Base.isuzuboxelec; keep as equipment cargo only if its static machinery appearance is wanted. No crafting function is claimed.",
+      "current_pools": [
+        "P11"
+      ]
+    },
+    {
+      "id": "L053",
+      "title": "Litter + torn posters",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P11"
+      ]
+    },
+    {
+      "id": "L054",
+      "title": "Industrial cold storage",
+      "decision": "retain only for a matching role",
+      "reason": "P11 includes Base.isuzuboxfood; industrial cold storage belongs with food/cold-chain work.",
+      "current_pools": [
+        "P11"
+      ]
+    },
+    {
+      "id": "L055",
+      "title": "Bed + oven / microwave / toilet",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P21"
+      ]
+    },
+    {
+      "id": "L056",
+      "title": "Bed + toaster / toilet",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P21"
+      ]
+    },
+    {
+      "id": "L057",
+      "title": "Bed + microwave / toilet",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P21"
+      ]
+    },
+    {
+      "id": "L058",
+      "title": "Hospital bed + full kitchen / TV",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P22"
+      ]
+    },
+    {
+      "id": "L059",
+      "title": "Hospital bed + military storage",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P22"
+      ]
+    },
+    {
+      "id": "L060",
+      "title": "Crafted bed + full kitchen / TV",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P23"
+      ]
+    },
+    {
+      "id": "L061",
+      "title": "Blue bed + full kitchen / TV",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P23"
+      ]
+    },
+    {
+      "id": "L062",
+      "title": "Simple bed + sink / cardboard",
+      "decision": "prune",
+      "reason": "Cardboard-heavy camper with bed/sink but no cold storage; L060/L061 are stronger homes.",
+      "current_pools": [
+        "P23"
+      ]
+    },
+    {
+      "id": "L063",
+      "title": "Bench seats + crate / chest",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P18"
+      ]
+    },
+    {
+      "id": "L064",
+      "title": "Littered benches + lockers",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P18"
+      ]
+    },
+    {
+      "id": "L065",
+      "title": "Bench seats only",
+      "decision": "prune",
+      "reason": "Bare SWAT bench furniture; L063/L066 retain role-appropriate seating plus real storage.",
+      "current_pools": [
+        "P18"
+      ]
+    },
+    {
+      "id": "L066",
+      "title": "Lockers + benches + crate",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P18"
+      ]
+    },
+    {
+      "id": "L067",
+      "title": "Military locker + bar seating",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P01"
+      ]
+    },
+    {
+      "id": "L068",
+      "title": "Plain bar seating",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P01",
+        "P03",
+        "P15"
+      ]
+    },
+    {
+      "id": "L069",
+      "title": "Military storage + reduced seating",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P01"
+      ]
+    },
+    {
+      "id": "L070",
+      "title": "Custody seats + crate / locker",
+      "decision": "prune",
+      "reason": "Custody seating with barrel, crate and unlabelled truck props; retain cleaner L071 custody seats/locker.",
+      "current_pools": [
+        "P02"
+      ]
+    },
+    {
+      "id": "L071",
+      "title": "Custody seats + locker",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P02"
+      ]
+    },
+    {
+      "id": "L072",
+      "title": "Custody seats",
+      "decision": "prune",
+      "reason": "Custody-seat-only variation; L071 adds useful locker storage.",
+      "current_pools": [
+        "P02"
+      ]
+    },
+    {
+      "id": "L073",
+      "title": "Dining bus",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P03"
+      ]
+    },
+    {
+      "id": "L074",
+      "title": "Bar seating + plush",
+      "decision": "prune",
+      "reason": "Plain bar seating with an unlabelled overlay; retain clean L068 seating.",
+      "current_pools": [
+        "P03"
+      ]
+    },
+    {
+      "id": "L075",
+      "title": "Curtained utility bus",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P03"
+      ]
+    },
+    {
+      "id": "L076",
+      "title": "Mixed furniture + appliances",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P10"
+      ]
+    },
+    {
+      "id": "L077",
+      "title": "Empty",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P10"
+      ]
+    },
+    {
+      "id": "L078",
+      "title": "Litter + pallets",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P10"
+      ]
+    },
+    {
+      "id": "L079",
+      "title": "Crates + small bins",
+      "decision": "retain only for a matching role",
+      "reason": "Real crates and bins are useful cargo, unlike the cardboard-only alternative.",
+      "current_pools": [
+        "P10"
+      ]
+    },
+    {
+      "id": "L080",
+      "title": "Cardboard storage",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P10"
+      ]
+    },
+    {
+      "id": "L081",
+      "title": "Living quarters",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P10"
+      ]
+    },
+    {
+      "id": "L082",
+      "title": "Building materials",
+      "decision": "retain only for a matching role",
+      "reason": "Keep building-material cargo for an explicitly chosen builder/utility truck role. Current pool brands alone do not establish a construction profession.",
+      "current_pools": [
+        "P10"
+      ]
+    },
+    {
+      "id": "L083",
+      "title": "Seating + unlabelled prop / litter",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P15"
+      ]
+    },
+    {
+      "id": "L084",
+      "title": "Seating + battered box",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P15"
+      ]
+    },
+    {
+      "id": "L085",
+      "title": "Littered bar seating",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P15"
+      ]
+    },
+    {
+      "id": "L086",
+      "title": "Empty",
+      "decision": "prune",
+      "reason": "Use L077 as the one 3\u00d76 empty design. Keep P16 ownership/entry/perimeter independent.",
+      "current_pools": [
+        "P16"
+      ]
+    },
+    {
+      "id": "L087",
+      "title": "Cardboard storage",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P16"
+      ]
+    },
+    {
+      "id": "L088",
+      "title": "Metal shelving",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P16"
+      ]
+    },
+    {
+      "id": "L089",
+      "title": "Military storage",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P16"
+      ]
+    },
+    {
+      "id": "L090",
+      "title": "Gold-themed props",
+      "decision": "prune",
+      "reason": "Six gold-themed props; no native inventory function or matching current professional identity established.",
+      "current_pools": [
+        "P16"
+      ]
+    },
+    {
+      "id": "L091",
+      "title": "Double bed + full kitchen",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P17"
+      ]
+    },
+    {
+      "id": "L092",
+      "title": "Dinette + microwave kitchen",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P17"
+      ]
+    },
+    {
+      "id": "L093",
+      "title": "Trailer dinette + oven",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P17"
+      ]
+    },
+    {
+      "id": "L094",
+      "title": "Lounge + oven kitchen",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P17"
+      ]
+    },
+    {
+      "id": "L095",
+      "title": "Fancy bed + microwave kitchen",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P17"
+      ]
+    },
+    {
+      "id": "L096",
+      "title": "Benches + military lockers",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P20"
+      ]
+    },
+    {
+      "id": "L097",
+      "title": "Littered benches + locker",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P20"
+      ]
+    },
+    {
+      "id": "L098",
+      "title": "Benches + crate / chest / lockers",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P20"
+      ]
+    },
+    {
+      "id": "L099",
+      "title": "Benches + metal lockers / counters",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P20"
+      ]
+    },
+    {
+      "id": "L100",
+      "title": "Blue bed + kitchenette",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P09"
+      ]
+    },
+    {
+      "id": "L101",
+      "title": "Twin simple beds + trailer kitchen",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P09"
+      ]
+    },
+    {
+      "id": "L102",
+      "title": "Bunks + kitchenette",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P09"
+      ]
+    },
+    {
+      "id": "L103",
+      "title": "Fancy bed + full washroom",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P09"
+      ]
+    },
+    {
+      "id": "L104",
+      "title": "Twin beds + kitchen + plush",
+      "decision": "prune",
+      "reason": "Twin-bed kitchen nearly duplicates L101, with an extra plush prop.",
+      "current_pools": [
+        "P09"
+      ]
+    },
+    {
+      "id": "L105",
+      "title": "Makeshift barrel / crate kitchen",
+      "decision": "prune",
+      "reason": "Barrel/crate/litter aesthetic in an RV; retain the four cleaner equipped Bounder themes.",
+      "current_pools": [
+        "P09"
+      ]
+    },
+    {
+      "id": "L106",
+      "title": "Custom Complete Repair home",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P39"
+      ]
+    },
+    {
+      "id": "L107",
+      "title": "Beds + bathroom + TV",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P07"
+      ]
+    },
+    {
+      "id": "L108",
+      "title": "Lounge + kitchenette + shower",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P07"
+      ]
+    },
+    {
+      "id": "L109",
+      "title": "Bed + office / radio",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P07"
+      ]
+    },
+    {
+      "id": "L110",
+      "title": "Cardboard + litter",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P12"
+      ]
+    },
+    {
+      "id": "L111",
+      "title": "Empty",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P12"
+      ]
+    },
+    {
+      "id": "L112",
+      "title": "Unlabelled distillery equipment",
+      "decision": "retain only for a matching role",
+      "reason": "P12 includes Base.88navistarboxknoxdistillery. Keep its distillery equipment as cargo for that profile, without claiming production functions.",
+      "current_pools": [
+        "P12"
+      ]
+    },
+    {
+      "id": "L113",
+      "title": "Crate storage",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P12"
+      ]
+    },
+    {
+      "id": "L114",
+      "title": "Terminals + blood-bank props",
+      "decision": "prune",
+      "reason": "Blood-bank props mixed with security terminals and cardboard; no coherent matching profession identified.",
+      "current_pools": [
+        "P12"
+      ]
+    },
+    {
+      "id": "L115",
+      "title": "Litter + rain barrel",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P12"
+      ]
+    },
+    {
+      "id": "L116",
+      "title": "Spiffo dining cargo",
+      "decision": "retain only for a matching role",
+      "reason": "P12 includes Base.88navistarboxspiffo. Its dining set belongs there, rather than LectroMax, mail or generic vehicles.",
+      "current_pools": [
+        "P12"
+      ]
+    },
+    {
+      "id": "L117",
+      "title": "Littered bar seating + plush",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P14"
+      ]
+    },
+    {
+      "id": "L118",
+      "title": "Plain bar seating",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P14"
+      ]
+    },
+    {
+      "id": "L119",
+      "title": "Curtained utility + microwave",
+      "decision": "retain only for a matching role",
+      "reason": "Retain for a chosen utility conversion; minor litter can be reviewed separately. No automatic furniture cleanup is proposed.",
+      "current_pools": [
+        "P14"
+      ]
+    },
+    {
+      "id": "L120",
+      "title": "Locker / military cargo",
+      "decision": "retain only for a matching role",
+      "reason": "P24 military trailer role matches lockers/crates/sink; two litter tiles alone do not invalidate the whole useful layout.",
+      "current_pools": [
+        "P24"
+      ]
+    },
+    {
+      "id": "L121",
+      "title": "Bunks + sink / mini fridge",
+      "decision": "retain only for a matching role",
+      "reason": "P24 bunks, lockers, sink and mini fridge fit a field barracks.",
+      "current_pools": [
+        "P24"
+      ]
+    },
+    {
+      "id": "L122",
+      "title": "Mess hall + oven",
+      "decision": "retain only for a matching role",
+      "reason": "P24 tables, oven and sink fit a mess/field-kitchen role.",
+      "current_pools": [
+        "P24"
+      ]
+    },
+    {
+      "id": "L123",
+      "title": "Utility / clothes / crates",
+      "decision": "retain only for a matching role",
+      "reason": "P24 utility/clothes/crates fit logistics.",
+      "current_pools": [
+        "P24"
+      ]
+    },
+    {
+      "id": "L124",
+      "title": "Yacht home + lounge",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P08"
+      ]
+    },
+    {
+      "id": "L125",
+      "title": "Yacht home + office",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P08"
+      ]
+    },
+    {
+      "id": "L126",
+      "title": "Empty",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P28"
+      ]
+    },
+    {
+      "id": "L127",
+      "title": "Roadwork cargo",
+      "decision": "retain only for a matching role",
+      "reason": "Reserve for an explicitly selected roadwork/utility truck. No exact roadwork-livery identity has been verified in P28.",
+      "current_pools": [
+        "P28"
+      ]
+    },
+    {
+      "id": "L128",
+      "title": "Litter + rain barrels",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P28"
+      ]
+    },
+    {
+      "id": "L129",
+      "title": "Produce crates / baskets",
+      "decision": "retain only for a matching role",
+      "reason": "Keep real produce crates/baskets for a chosen freight/produce hauler; no exact grocery-branded P28 identity is established.",
+      "current_pools": [
+        "P28"
+      ]
+    },
+    {
+      "id": "L130",
+      "title": "Unlabelled distillery equipment",
+      "decision": "retain only for a matching role",
+      "reason": "P28 includes Base.88w900scarletdist; keep distillery cargo with that exact identity.",
+      "current_pools": [
+        "P28"
+      ]
+    },
+    {
+      "id": "L131",
+      "title": "Office cubicles / desks",
+      "decision": "prune",
+      "reason": "Dense office cubicles/desks in a cargo pool, with no matching office-specific current profile identified.",
+      "current_pools": [
+        "P28"
+      ]
+    },
+    {
+      "id": "L132",
+      "title": "Makeshift mattress + anvil / barrels",
+      "decision": "prune",
+      "reason": "Litter-heavy makeshift mattress/anvil/barrel camp, without a matching blacksmith profile identified.",
+      "current_pools": [
+        "P25"
+      ]
+    },
+    {
+      "id": "L133",
+      "title": "Empty",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P25"
+      ]
+    },
+    {
+      "id": "L134",
+      "title": "Litter + pallets",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P25"
+      ]
+    },
+    {
+      "id": "L135",
+      "title": "Dense crate storage",
+      "decision": "retain only for a matching role",
+      "reason": "Dense real crates suit freight; keep pending a walking/loot-access check rather than treating every stack as junk.",
+      "current_pools": [
+        "P25"
+      ]
+    },
+    {
+      "id": "L136",
+      "title": "Barrel cargo",
+      "decision": "retain only for a matching role",
+      "reason": "Heavy trailer cargo is a plausible role; retain as cargo only. No fluid/storage capability is inferred from barrel artwork.",
+      "current_pools": [
+        "P25"
+      ]
+    },
+    {
+      "id": "L137",
+      "title": "Living quarters + empty extension",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P27"
+      ]
+    },
+    {
+      "id": "L138",
+      "title": "Mixed furniture + empty extension",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P27"
+      ]
+    },
+    {
+      "id": "L139",
+      "title": "Custom Ford home",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P38"
+      ]
+    },
+    {
+      "id": "L140",
+      "title": "Passenger seating, two decks",
+      "decision": "retain",
+      "reason": "",
+      "current_pools": [
+        "P13"
+      ]
+    },
+    {
+      "id": "L141",
+      "title": "Littered passenger seating",
+      "decision": "prune",
+      "reason": "",
+      "current_pools": [
+        "P13"
+      ]
+    },
+    {
+      "id": "L142",
+      "title": "Seating + unlabelled overlays",
+      "decision": "prune",
+      "reason": "Same passenger seating with unlabelled overlays; keep clean L140.",
+      "current_pools": [
+        "P13"
+      ]
+    },
+    {
+      "id": "L143",
+      "title": "Extra passenger seating",
+      "decision": "prune",
+      "reason": "Second clean seating density choice; keep L140 as the one passenger baseline.",
+      "current_pools": [
+        "P13"
+      ]
+    }
+  ]
+}

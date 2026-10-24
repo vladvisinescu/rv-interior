@@ -1,0 +1,72 @@
+{
+  "unique_layouts": 143,
+  "current_layouts": 140,
+  "current_pools": 37,
+  "current_exact_vehicle_scripts": 172,
+  "original_enclosed_floor_squares": 15275,
+  "upstream_floor_coverage": "exact; no missing or extra squares",
+  "all_25_slots_per_pool": "pass",
+  "custom_map_json_vs_all_25_compiled_rooms": "pass",
+  "chevy_distribution": [
+    7,
+    6,
+    6,
+    6
+  ],
+  "semi_distribution": [
+    13,
+    12
+  ],
+  "source_links_checked": 663,
+  "stable_ids": "pass",
+  "upstream_manifest": "all entries verified",
+  "input_hashes_unchanged_during_verification": true,
+  "floor_size_counts": {
+    "4": 3,
+    "6": 15,
+    "8": 18,
+    "9": 3,
+    "10": 6,
+    "12": 17,
+    "15": 4,
+    "18": 33,
+    "21": 6,
+    "24": 1,
+    "27": 17,
+    "32": 2,
+    "33": 6,
+    "39": 8,
+    "48": 4
+  },
+  "runtime_game_checks": "not performed; no game launched or controlled",
+  "compared_to_commit": "61280d45b1f104612c1eb8dccd3324c6cb35cb8a",
+  "browser": {
+    "layoutsChecked": 143,
+    "viewportWidths": [
+      320,
+      390,
+      736
+    ],
+    "nativeDropdowns": 0,
+    "horizontalOverflow": false,
+    "correctCellCounts": true,
+    "buttonsAndNavigation": "pass",
+    "visibleButtonLabels": true,
+    "consoleErrors": [],
+    "interiorButtonsAlwaysVisible": true,
+    "interiorButtonTap": "pass"
+  },
+  "final_inputs_match_snapshot": true,
+  "contrast": {
+    "layoutsChecked": 143,
+    "themes": [
+      "dark",
+      "light"
+    ],
+    "incorrectHostTextTokens": "handled",
+    "minimumTextContrast": 14.37007447400189,
+    "opaqueCellBackgrounds": true,
+    "hostThemeOverride": "pass",
+    "consoleErrors": []
+  }
+}

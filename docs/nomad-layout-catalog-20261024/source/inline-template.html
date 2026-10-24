@@ -1,0 +1,145 @@
+<div id="nomad-room-catalog">
+  <p>Floor tiles</p>
+  <div class="viz-row" id="nomad-area" role="group" aria-label="Floor size"></div>
+  <details id="nomad-pool-picker"><summary id="nomad-pool-caption">Vehicle pool: All pools</summary><div class="room-choices" id="nomad-pool" role="group" aria-label="Vehicle pool"></div></details>
+  <p id="nomad-layout-caption">Interiors</p>
+  <div class="viz-row" id="nomad-layout" role="group" aria-label="Interior"></div>
+  <div class="viz-row">
+    <button class="btn" type="button" id="nomad-previous">Previous interior</button>
+    <span class="tabular-nums" id="nomad-position"></span>
+    <button class="btn" type="button" id="nomad-next">Next interior</button>
+  </div>
+  <div id="nomad-selected" aria-live="polite"></div>
+  <div id="nomad-plan" aria-label="Interior floor-cell diagram"></div>
+  <p class="text-small">E = registered entry · dot = unfurnished floor · dark edges = interior partitions. Floor count includes furniture footprints.</p>
+  <div id="nomad-uses"></div>
+  <details><summary>Exact cell furniture and native sprite names</summary><div id="nomad-exact"></div></details>
+  <p class="text-small">Original RV Interior: Maxwelt and RobRendell · private Nomad Wheels research · diagrams do not certify walking, power or starting contents.</p>
+</div>
+<style>
+#nomad-room-catalog {
+  color-scheme:light dark;
+  --foreground:CanvasText;
+  --background:Canvas;
+  --primary:CanvasText;
+  --primary-foreground:Canvas;
+  --secondary:Canvas;
+  --secondary-foreground:CanvasText;
+  --border:color-mix(in srgb,CanvasText 30%,Canvas);
+  --muted:color-mix(in srgb,CanvasText 8%,Canvas);
+  color:CanvasText;
+}
+#nomad-room-catalog .room-choices { display:grid; grid-template-columns:minmax(0,1fr); gap:6px; margin:12px 0; }
+#nomad-room-catalog summary { overflow-wrap:anywhere; }
+#nomad-room-catalog .room-deck { display:grid; gap:2px; margin:12px 0; }
+#nomad-room-catalog .room-cell { min-width:0; min-height:5em; padding:6px; border:1px solid var(--border); overflow-wrap:anywhere; color:CanvasText; background:Canvas; background:var(--muted); }
+#nomad-room-catalog .room-coordinate { display:block; }
+#nomad-room-catalog .room-object { display:block; }
+#nomad-room-catalog .room-gap { visibility:hidden; }
+#nomad-room-catalog .room-cell[data-kind="bed"] { background:color-mix(in srgb,var(--viz-series-1) 14%,Canvas); }
+#nomad-room-catalog .room-cell[data-kind="cold"] { background:color-mix(in srgb,var(--viz-series-2) 14%,Canvas); }
+#nomad-room-catalog .room-cell[data-kind="storage"] { background:color-mix(in srgb,var(--viz-series-3) 14%,Canvas); }
+#nomad-room-catalog .room-cell[data-kind="cooking"] { background:color-mix(in srgb,var(--viz-series-4) 14%,Canvas); }
+#nomad-room-catalog .room-cell[data-kind="water"] { background:color-mix(in srgb,var(--viz-series-5) 14%,Canvas); }
+#nomad-room-catalog .room-cell[data-kind="litter"] { background:color-mix(in srgb,var(--viz-series-6) 14%,Canvas); }
+#nomad-room-catalog code { overflow-wrap:anywhere; }
+#nomad-room-catalog li { overflow-wrap:anywhere; }
+</style>
+<script type="application/json" id="nomad-data">CATALOG_DATA</script>
+<script>
+(() => {
+  const root=document.getElementById('nomad-room-catalog');
+  const appearance=window.matchMedia('(prefers-color-scheme: dark)');
+  function syncAppearance(){
+    const hint=document.documentElement.dataset.theme||document.body?.dataset.theme;
+    let dark=appearance.matches;
+    if(hint==='dark'||hint==='light')dark=hint==='dark';
+    else{
+      for(const el of [document.documentElement,document.body]){
+        if(!el)continue;
+        const parts=getComputedStyle(el).backgroundColor.match(/[\d.]+/g)?.map(Number);
+        if(parts?.length>=3&&(parts.length===3||parts[3]>0.95)){
+          dark=(parts[0]*0.2126+parts[1]*0.7152+parts[2]*0.0722)<128;break;
+        }
+      }
+    }
+    root.style.colorScheme=dark?'dark':'light';
+  }
+  syncAppearance();
+  appearance.addEventListener('change',syncAppearance);
+  const themeObserver=new MutationObserver(syncAppearance);
+  for(const el of [document.documentElement,document.body])if(el)themeObserver.observe(el,{attributes:true,attributeFilter:['data-theme','class','style']});
+  const data=JSON.parse(document.getElementById('nomad-data').textContent);
+  const area=root.querySelector('#nomad-area'), pool=root.querySelector('#nomad-pool'), layout=root.querySelector('#nomad-layout');
+  const selected=root.querySelector('#nomad-selected'), plan=root.querySelector('#nomad-plan'), uses=root.querySelector('#nomad-uses'), exact=root.querySelector('#nomad-exact');
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  let state={area:'',pool:'',layout:'L030'},matches=[];
+  const previous=root.querySelector('#nomad-previous'),next=root.querySelector('#nomad-next');
+  const choice=(v,t,active,tile=false)=>`<button class="btn${tile?' viz-tile':''}" type="button" data-choice="${esc(v)}" aria-pressed="${active===v}"><span>${esc(t).replace(/([a-z0-9])([A-Z])/g,'$1<wbr>$2').replace(/([._])/g,'$1<wbr>')}</span></button>`;
+  function controls(){
+    area.innerHTML=choice('','All sizes',state.area)+[...new Set(data.layouts.map(x=>x.area))].map(x=>choice(String(x),x+' tiles',state.area)).join('');
+    pool.innerHTML=choice('','All pools',state.pool)+data.pools.map(x=>choice(x.id,x.id+' · '+x.vehicle,state.pool,true)).join('');
+    layout.innerHTML=matches.map(x=>`<button class="btn" type="button" data-choice="${x.id}" aria-pressed="${state.layout===x.id}" aria-label="${esc(x.id+' · '+x.title)}" data-tooltip="${esc(x.id+' · '+x.title)}">${x.id}</button>`).join('');
+    const p=data.pools.find(x=>x.id===state.pool),u=matches.find(x=>x.id===state.layout),i=matches.findIndex(x=>x.id===state.layout);
+    root.querySelector('#nomad-pool-caption').textContent='Vehicle pool: '+(p?p.id+' · '+p.vehicle:'All pools');
+    root.querySelector('#nomad-layout-caption').textContent='Interiors · '+matches.length+' choices';
+    root.querySelector('#nomad-position').textContent=matches.length?(i+1)+' / '+matches.length:'0 / 0';
+    previous.disabled=i<=0;next.disabled=i<0||i>=matches.length-1;
+  }
+  function save() {
+    if(window.openai?.setWidgetState)window.openai.setWidgetState({modelContent:{selectedInterior:state.layout,pool:state.pool,floorTiles:state.area},privateContent:{...state}}).catch(()=>{});
+  }
+  function draw(){
+    const u=data.layouts.find(x=>x.id===state.layout);
+    if(!u){selected.textContent='No layouts match this floor size and pool.';plan.innerHTML=uses.innerHTML=exact.innerHTML='';return;}
+    selected.innerHTML=`<h3>${u.id} · ${esc(u.title)}</h3><p>${u.area} floor tiles · ${u.custom?'Custom authored home':u.current?'Occurs in current pools':'Original reference only'}${u.flags.length?' · '+esc(u.flags.join(', ')):''}</p>`;
+    if(u.entry[0]<0||u.entry[1]<0)selected.innerHTML+=`<p>Registered entry is outside the drawn floor: x=${u.entry[0]}, y=${u.entry[1]} relative to A1. P29 slot 20 needs investigation.</p>`;
+    const levels=[...new Set(u.cells.map(c=>c.z))];
+    plan.innerHTML=levels.map(z=>{
+      const by=new Map(u.cells.filter(c=>c.z===z).map(c=>[c.x+','+c.y,c]));let cells='';
+      for(let y=0;y<u.size[1];y++)for(let x=0;x<u.size[0];x++){
+        const c=by.get(x+','+y);if(!c){cells+='<div class="room-gap"></div>';continue;}
+        const entry=x===u.entry[0]&&y===u.entry[1]&&z===u.entry[2];
+        const style=c.edges.map(e=>'border-'+(e[0]==='N'?'top':'left')+':2px '+(e.includes('opening')?'dashed':'solid')+' var(--foreground)').join(';');
+        const full=c.objects.map(o=>o.name+' ('+o.sprite+')').join('; ');
+        cells+=`<div class="room-cell" data-kind="${c.kind}" style="${style}" data-tooltip="${esc(full||'Unfurnished floor')}"><strong class="room-coordinate">${String.fromCharCode(65+x)}${y+1}${entry?' E':''}</strong>${c.short.length?c.short.map(s=>'<span class="room-object">'+esc(s)+'</span>').join(''):'<span class="room-object">·</span>'}</div>`;
+      }
+      return (levels.length>1?'<p>Deck '+z+'</p>':'')+`<div class="room-deck" style="grid-template-columns:repeat(${u.size[0]},minmax(0,1fr))">${cells}</div>`;
+    }).join('');
+    uses.innerHTML='<ul>'+u.uses.map(r=>`<li>${esc(r.state)} · ${r.pool} · ${esc(r.vehicle)} · ${r.theme} · slots ${r.slots.join(', ')}</li>`).join('')+'</ul>';
+    const rows=u.cells.filter(c=>c.objects.length).map(c=>`<tr><td>${String.fromCharCode(65+c.x)}${c.y+1} / z${c.z}</td><td>${c.objects.map(o=>esc(o.name)+'<br><code>'+esc(o.sprite)+'</code>').join('<br>')}</td></tr>`).join('');
+    exact.innerHTML=rows?'<table class="table table-sm"><thead><tr><th>Cell</th><th>Native asset</th></tr></thead><tbody>'+rows+'</tbody></table>':'<p>No catalogued furniture or litter.</p>';
+  }
+  function populate(preferred){
+    matches=data.layouts.filter(x=>(!state.area||x.area===Number(state.area))&&(!state.pool||x.uses.some(r=>r.pool===state.pool)));
+    state.layout=matches.some(x=>x.id===preferred)?preferred:(matches[0]?.id||'');
+    controls();draw();
+  }
+  function restore(value){
+    const s=value?.privateContent||{};
+    state={area:data.layouts.some(x=>String(x.area)===String(s.area))?String(s.area):'',pool:data.pools.some(x=>x.id===s.pool)?s.pool:'',layout:s.layout||'L030'};
+    if(!data.layouts.some(x=>(!state.area||x.area===Number(state.area))&&(!state.pool||x.uses.some(r=>r.pool===state.pool))))state.area='';
+    populate(state.layout);
+  }
+  area.addEventListener('click',e=>{
+    const button=e.target.closest('button[data-choice]');if(!button)return;
+    state.area=button.dataset.choice;
+    if(state.pool&&!data.layouts.some(x=>(!state.area||x.area===Number(state.area))&&x.uses.some(r=>r.pool===state.pool)))state.pool='';
+    populate(state.layout);save();
+  });
+  pool.addEventListener('click',e=>{
+    const button=e.target.closest('button[data-choice]');if(!button)return;
+    state.pool=button.dataset.choice;
+    if(state.area&&!data.layouts.some(x=>x.area===Number(state.area)&&(!state.pool||x.uses.some(r=>r.pool===state.pool))))state.area='';
+    populate(state.layout);root.querySelector('#nomad-pool-picker').open=false;save();
+  });
+  layout.addEventListener('click',e=>{
+    const button=e.target.closest('button[data-choice]');if(!button)return;
+    state.layout=button.dataset.choice;controls();draw();save();
+  });
+  function step(delta){const i=matches.findIndex(x=>x.id===state.layout),u=matches[i+delta];if(u){state.layout=u.id;controls();draw();save();}}
+  previous.addEventListener('click',()=>step(-1));next.addEventListener('click',()=>step(1));
+  restore(window.openai?.widgetState);
+  window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState);});
+})();
+</script>

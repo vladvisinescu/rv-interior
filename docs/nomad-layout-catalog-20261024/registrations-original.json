@@ -1,0 +1,859 @@
+[
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.ATAArmyBus",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/ATAArmyBusServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23101,
+      12006,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.ATAPrisonBus",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/ATAPrisonBusServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22801,
+      12606,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.ATASchoolBus",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/ATASchoolBusServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22501,
+      12606,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.93c10boxambulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/AmbulanceBoxServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24001,
+      12000,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.87gmcc7000ambulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/AmbulanceBoxServerDeal.lua",
+    "line": 13,
+    "pool": "Base.93c10boxambulance"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93frieghtlignerambulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/AmbulanceBoxServerDeal.lua",
+    "line": 13,
+    "pool": "Base.93c10boxambulance"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93frieghtlignerambulancefire",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/AmbulanceBoxServerDeal.lua",
+    "line": 13,
+    "pool": "Base.93c10boxambulance"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.93c10vanambulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/AmbulanceC10ServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24000,
+      12600,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.97bushAmbulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/AmbulanceC10ServerDeal.lua",
+    "line": 11,
+    "pool": "Base.93c10vanambulance"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.86econolineambulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/AmbulanceEconolineServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24001,
+      12300,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.80f350ambulance",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/AmbulanceEconolineServerDeal.lua",
+    "line": 11,
+    "pool": "Base.86econolineambulance"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.BoatMotor",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoatMotorServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23101,
+      12907,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.BoatMotor_Ground",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoatMotorServerDeal.lua",
+    "line": 11,
+    "pool": "Base.BoatMotor"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.BoatSailingYacht",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoatSailingYachtServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22502,
+      13208,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.BoatSailingYacht_Ground",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoatSailingYachtServerDeal.lua",
+    "line": 13,
+    "pool": "Base.BoatSailingYacht"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.86bounder",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BounderServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22501,
+      12306,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.f700box",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxF700ServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23401,
+      12900,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.87macktruckbox",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxF700ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.f700box"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93fl70box",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxF700ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.f700box"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_FordF700BoxTruck",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxF700ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.f700box"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_FordF700GigaMart",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxF700ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.f700box"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_FordF700Greenes",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxF700ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.f700box"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_FordF700MacTools",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxF700ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.f700box"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.isuzubox",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxIsuzuServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23701,
+      12300,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.isuzuboxelec",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxIsuzuServerDeal.lua",
+    "line": 13,
+    "pool": "Base.isuzubox"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.isuzuboxfood",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxIsuzuServerDeal.lua",
+    "line": 13,
+    "pool": "Base.isuzubox"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.ATA_Luton",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxIsuzuServerDeal.lua",
+    "line": 13,
+    "pool": "Base.isuzubox"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.88navistarbox",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxNavistarServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23401,
+      12600,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.88navistarboxknoxdistillery",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxNavistarServerDeal.lua",
+    "line": 14,
+    "pool": "Base.88navistarbox"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.88navistarboxlectromax",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxNavistarServerDeal.lua",
+    "line": 14,
+    "pool": "Base.88navistarbox"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.88navistarboxmail",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxNavistarServerDeal.lua",
+    "line": 14,
+    "pool": "Base.88navistarbox"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.88navistarboxspiffo",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BoxNavistarServerDeal.lua",
+    "line": 14,
+    "pool": "Base.88navistarbox"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.DoubleDeckerBus",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusDoubleDeckerServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24302,
+      12007,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.schoolbus",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22801,
+      12010,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.prisonbus_jefferson",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolServerDeal.lua",
+    "line": 16,
+    "pool": "Base.schoolbus"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.prisonbus_meade",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolServerDeal.lua",
+    "line": 16,
+    "pool": "Base.schoolbus"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.87rtsbus",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolServerDeal.lua",
+    "line": 16,
+    "pool": "Base.schoolbus"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.87fordB700military",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolServerDeal.lua",
+    "line": 16,
+    "pool": "Base.schoolbus"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.87fordB700prison",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolServerDeal.lua",
+    "line": 16,
+    "pool": "Base.schoolbus"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.87fordB700school",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolServerDeal.lua",
+    "line": 16,
+    "pool": "Base.schoolbus"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.schoolbusshort",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolshortServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23101,
+      12306,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.87rtsbusshort",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/BusSchoolshortServerDeal.lua",
+    "line": 10,
+    "pool": "Base.schoolbusshort"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.isoContainer2",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/ContainerServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24001,
+      13200,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.isoContainer4",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/ContainerServerDeal.lua",
+    "line": 11,
+    "pool": "Base.isoContainer2"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.86econolinerv",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/EconolineServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22801,
+      12306,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.87macktruckswat",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/SwatTruckServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23701,
+      12900,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93FL70swat",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/SwatTruckServerDeal.lua",
+    "line": 10,
+    "pool": "Base.87macktruckswat"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.chevystepvanswat",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/SwatVanServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23700,
+      13200,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.97bushmaster",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/SwatVanServerDeal.lua",
+    "line": 11,
+    "pool": "Base.chevystepvanswat"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.88W900swat",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/SwatW900ServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23701,
+      12600,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.88w900firedept",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/SwatW900ServerDeal.lua",
+    "line": 10,
+    "pool": "Base.88W900swat"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.TrailerHomeExplorer",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerHomeExplorerServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22501,
+      12904,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.TrailerHomeHartman",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerHomeHartmanServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22801,
+      12904,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.TrailerHome",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerHomeServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23101,
+      12604,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.TrailerM128van",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerM128ServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22801,
+      13201,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.TrailerM129van",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerM128ServerDeal.lua",
+    "line": 11,
+    "pool": "Base.TrailerM128van"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.TrailerTSMega",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerMegaServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23101,
+      13200,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.Trailermovingbig",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerMovingServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23700,
+      12000,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.Trailersemi",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerSemiServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23401,
+      13200,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.TrailerM747lowbed",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerSemiServerDeal.lua",
+    "line": 12,
+    "pool": "Base.Trailersemi"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Rotators.SemiTruckBox",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerSemiServerDeal.lua",
+    "line": 12,
+    "pool": "Base.Trailersemi"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.88w900",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerW900ServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23401,
+      12300,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.88w900fossoil",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerW900ServerDeal.lua",
+    "line": 14,
+    "pool": "Base.88w900"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.88w900massgenfacvo",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerW900ServerDeal.lua",
+    "line": 14,
+    "pool": "Base.88w900"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.88w900scarletdist",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerW900ServerDeal.lua",
+    "line": 14,
+    "pool": "Base.88w900"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Rotators.SemiTrailerVan",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailerW900ServerDeal.lua",
+    "line": 14,
+    "pool": "Base.88w900"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.Trailercamperscamp",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TrailercamperServerDeal.lua",
+    "line": 3,
+    "entry": [
+      22501,
+      12004,
+      0
+    ]
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Rotators.SemiTruck",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TruckSemiServerDeal.lua",
+    "line": 3,
+    "entry": [
+      23401,
+      12001,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.ATAPetyarbuiltSleeper",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TruckSemiServerDeal.lua",
+    "line": 11,
+    "pool": "Rotators.SemiTruck"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.ATAPetyarbuiltSleeperLong",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/TruckSemiServerDeal.lua",
+    "line": 11,
+    "pool": "Rotators.SemiTruck"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.chevystepvan",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanChevyServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24600,
+      12300,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93vandura",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanChevyServerDeal.lua",
+    "line": 16,
+    "pool": "Base.chevystepvan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93vanduraKnoxDisti",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanChevyServerDeal.lua",
+    "line": 16,
+    "pool": "Base.chevystepvan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93vanduraScarlet",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanChevyServerDeal.lua",
+    "line": 16,
+    "pool": "Base.chevystepvan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93vandurafossoil",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanChevyServerDeal.lua",
+    "line": 16,
+    "pool": "Base.chevystepvan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93vanduramassgenfacvo",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanChevyServerDeal.lua",
+    "line": 16,
+    "pool": "Base.chevystepvan"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93vanduraspiffo",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanChevyServerDeal.lua",
+    "line": 16,
+    "pool": "Base.chevystepvan"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.86fordE150",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24300,
+      12300,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.86fordE150dnd",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 18,
+    "pool": "Base.86fordE150"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.86fordE150mm",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 18,
+    "pool": "Base.86fordE150"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.86fordE150pd",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 18,
+    "pool": "Base.86fordE150"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.86fordE150slide",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 18,
+    "pool": "Base.86fordE150"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.86econoline",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 18,
+    "pool": "Base.86fordE150"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.86econolineflorist",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 18,
+    "pool": "Base.86fordE150"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_FordF700ArmoredBank",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 18,
+    "pool": "Base.86fordE150"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_FordF700ArmoredPolice",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanFordServerDeal.lua",
+    "line": 18,
+    "pool": "Base.86fordE150"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.93G10van",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanG10ServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24600,
+      12000,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93G10KnoxDisti",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanG10ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.93G10van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93G10Scarlet",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanG10ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.93G10van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93G10fossoil",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanG10ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.93G10van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93G10massgenfacvo",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanG10ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.93G10van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93G10vanlectromax",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanG10ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.93G10van"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.86fordE150long",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanG10ServerDeal.lua",
+    "line": 16,
+    "pool": "Base.93G10van"
+  },
+  {
+    "kind": "addInterior",
+    "vehicle": "Base.93vandurashort",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 3,
+    "entry": [
+      24300,
+      12600,
+      0
+    ]
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93c10vanshortlectromax",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.93vandurashortspiffo",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.87gmcarmouredcar",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.ATA_VanDeRumba",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_G30BoxVan",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_G30Mail",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_G30McCoy",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_G30VanNormal",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  },
+  {
+    "kind": "shareInterior",
+    "vehicle": "Base.SC_G30VanWindowless",
+    "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/upstream/RV_Interior/media/lua/server/VanShortServerDeal.lua",
+    "line": 19,
+    "pool": "Base.93vandurashort"
+  }
+]
