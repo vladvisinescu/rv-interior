@@ -87,8 +87,11 @@ cargo, battery charge and interior assignment. The final native suite passed. [N
 
 The standard isolated Mac preview passed checksum parity and remains disabled
 in its default mod list. The separate Tour snapshot is used for native checks.
-The Steam Deck SSH connection timed out; no Deck update was made in this
-attempt. Enabled-mod lists and the normal game are untouched. Native checks
+The initial Steam Deck SSH connection timed out. After the user confirmed
+the Deck was online on 2026-10-25, `sync-previews.sh --deck` succeeded:
+both exact Proton common/ and 42/ destinations passed checksum parity. The
+Deck preview was already enabled; no configuration changed or game launched. Enabled-mod lists and the normal
+game are untouched. Native checks
 here cover Mac single-player; multiplayer, controller and Deck runtime checks
 remain separate.
 
