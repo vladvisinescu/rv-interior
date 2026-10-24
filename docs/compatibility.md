@@ -321,3 +321,19 @@ B42 map assets are authored from a checked-in layout; original converted cells
 and upstream are unchanged. This is a fresh-world development prototype without
 migration of previously allocated Ford rooms. See `ford-workshop-20261024.md`
 for the layout, native acceptance evidence and deployment limits.
+
+## Nomad Wheels naming and Ford supplies — 2026-10-24
+
+The displayed mod name is now Nomad Wheels. Its technical selection ID, payload
+path and original runtime namespaces remain unchanged; Maxwelt and RobRendell's
+upstream attribution is retained.
+
+The authored Ford home adds a wall medicine cabinet and one-time starter
+inventories for tools, nails, combined magazines/beginner books, first aid,
+clothes/repair supplies, cookware/water and optional Guns of Marz presets.
+It reads no ZomBoy runtime data and adds no hard dependency on that project.
+Native loot/load events mutate only the exact authored Ford targets on the
+server/SP path. Persistent coordinate claims prevent repeated grants. Eight
+empty black neighbor cells hide exterior terrain at the Ford map boundaries.
+See ford-supplies-20261024.md for contents, the native transfer-rounding finding,
+acceptance evidence and test/deployment scope.

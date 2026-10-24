@@ -58,6 +58,20 @@ def build(layout):
                 assert 0 <= item['x'] < width and 0 <= item['y'] < length, 'Furniture outside room'
                 assert item['x'] != layout['aisle_x'] or item['y'] >= aisle_length, 'Blocked side aisle'
                 squares[x + item['x'], y + item['y'], 0].append(item['sprite'])
+    assets = encode_cell(layout['cell'], squares, rooms, layout['room_name'])
+    # These rooms reach the cell edges. A static native halo keeps generated
+    # terrain out of view without shifting persistent interior coordinates.
+    assert layout['background_halo'] == 1
+    black = {(x, y, 0): ['f_rvinterior1_0'] for x in range(256) for y in range(256)}
+    for dx in range(-1, 2):
+        for dy in range(-1, 2):
+            if dx or dy:
+                cell = [layout['cell'][0] + dx, layout['cell'][1] + dy]
+                assets.update(encode_cell(cell, black, [], layout['room_name']))
+    return assets
+
+
+def encode_cell(cell, squares, rooms, room_name):
     palette = sorted({sprite for tiles in squares.values() for sprite in tiles})
     tile_ids = {sprite: i for i, sprite in enumerate(palette)}
     integer = lambda *values: struct.pack('<' + 'i' * len(values), *values)
@@ -67,7 +81,7 @@ def build(layout):
     header += integer(8, 8, 0, 1, len(rooms))
     for x, y, w, h in rooms:
         # One real room/building per vehicle: native IDs never pass through Lua.
-        header += b'livingroom\n' + integer(0, 1, x, y, w, h, 0)
+        header += room_name.encode('ascii') + b'\n' + integer(0, 1, x, y, w, h, 0)
     header += integer(len(rooms))
     for i in range(len(rooms)):
         header += integer(1, i)
@@ -91,7 +105,7 @@ def build(layout):
                         pack += integer(len(tiles) + 1, -1, *(tile_ids[t] for t in tiles))
             if empty:
                 pack += integer(-1, empty)
-    name = '_'.join(map(str, layout['cell']))
+    name = '_'.join(map(str, cell))
     return {f'{name}.lotheader': bytes(header), f'world_{name}.lotpack': bytes(pack),
             f'chunkdata_{name}.bin': struct.pack('>h', 1) + bytes(1024)}
 

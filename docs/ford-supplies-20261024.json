@@ -1,0 +1,232 @@
+{
+  "build": "42.21.0",
+  "world": "RVInteriorRepair_FordWorkshop_20261024_Run13",
+  "containers": {
+    "armoryA": {
+      "count": 78,
+      "weight": 49.88999938964844,
+      "capacity": 50.0,
+      "items": {
+        "MarzGuns.AK74": 1,
+        "MarzGuns.545x39Magazine100_Drum": 4,
+        "MarzGuns.545x39_Box": 12,
+        "MarzGuns.GLOCK17": 1,
+        "MarzGuns.9x19Magazine17_GLOCK17": 4,
+        "MarzGuns.9x19_Box": 10,
+        "MarzGuns.BENELLI_M4": 1,
+        "MarzGuns.12Gauge_Shell_Buckshot": 24,
+        "MarzGuns.12Gauge_Box_Buckshot": 10,
+        "MarzGuns.556x45_Box": 2,
+        "MarzGuns.40mm_Box_HE": 1,
+        "MarzGuns.762x51_Box": 1,
+        "MarzGuns.3006_Box": 1,
+        "MarzGuns.556x45Magazine150_STANAG": 6
+      }
+    },
+    "kitchen": {
+      "count": 32,
+      "weight": 23.000001907348633,
+      "capacity": 50.0,
+      "items": {
+        "Base.Bowl": 20,
+        "Base.Pot": 2,
+        "Base.Pan": 2,
+        "Base.Saucepan": 2,
+        "Base.WaterBottle": 6
+      }
+    },
+    "tools": {
+      "count": 52,
+      "weight": 59.89999771118164,
+      "capacity": 60.0,
+      "items": {
+        "Base.Crowbar": 1,
+        "Base.Hammer": 1,
+        "Base.BallPeenHammer": 1,
+        "Base.ClubHammer": 1,
+        "Base.Screwdriver": 2,
+        "Base.BlowTorch": 2,
+        "Base.WeldingMask": 1,
+        "Base.Sledgehammer": 1,
+        "Base.Wrench": 1,
+        "Base.PipeWrench": 1,
+        "Base.GardenSaw": 1,
+        "Base.Saw": 1,
+        "Base.Pliers": 1,
+        "Base.MetalworkingPliers": 1,
+        "Base.File": 1,
+        "Base.MetalworkingChisel": 1,
+        "Base.MetalworkingPunch": 1,
+        "Base.Jack": 1,
+        "Base.LugWrench": 1,
+        "Base.TirePump": 1,
+        "Base.CarBatteryCharger": 1,
+        "Base.HandAxe": 1,
+        "Base.Shovel": 1,
+        "Base.PropaneTank": 1,
+        "Base.DuctTape": 20,
+        "Base.Woodglue": 2,
+        "Base.Rope": 2,
+        "Base.HacksawBlade": 2
+      }
+    },
+    "nails": {
+      "count": 27,
+      "weight": 52.5,
+      "capacity": 60.0,
+      "items": {
+        "Base.Hammer": 1,
+        "Base.Saw": 1,
+        "Base.NailsBox": 25
+      }
+    },
+    "magazines": {
+      "count": 65,
+      "weight": 44.5,
+      "capacity": 60.0,
+      "items": {
+        "Base.ElectronicsMag1": 1,
+        "Base.ElectronicsMag2": 1,
+        "Base.ElectronicsMag3": 1,
+        "Base.ElectronicsMag4": 1,
+        "Base.ElectronicsMag5": 1,
+        "Base.MechanicMag1": 1,
+        "Base.MechanicMag2": 1,
+        "Base.MechanicMag3": 1,
+        "Base.MetalworkMag1": 1,
+        "Base.MetalworkMag2": 1,
+        "Base.MetalworkMag3": 1,
+        "Base.MetalworkMag4": 1,
+        "Base.CookingMag1": 1,
+        "Base.CookingMag2": 1,
+        "Base.CookingMag3": 1,
+        "Base.FarmingMag1": 1,
+        "Base.FarmingMag2": 1,
+        "Base.FarmingMag3": 1,
+        "Base.FarmingMag4": 1,
+        "Base.FishingMag1": 1,
+        "Base.FishingMag2": 1,
+        "Base.TailoringMag1": 1,
+        "Base.TailoringMag2": 1,
+        "Base.TailoringMag3": 1,
+        "Base.TailoringMag4": 1,
+        "Base.SmithingMag1": 1,
+        "Base.SmithingMag2": 1,
+        "Base.SmithingMag3": 1,
+        "Base.SmithingMag4": 1,
+        "Base.SmithingMag5": 1,
+        "Base.SmithingMag6": 1,
+        "Base.ArmorMag1": 1,
+        "Base.ArmorMag2": 1,
+        "Base.GlassmakingMag1": 1,
+        "Base.PrimitiveToolMag1": 1,
+        "Base.PrimitiveToolMag2": 1,
+        "Base.PrimitiveToolMag3": 1,
+        "Base.RadioMag1": 1,
+        "Base.RadioMag2": 1,
+        "Base.RadioMag3": 1,
+        "Base.HerbalistMag": 1,
+        "Base.BookCarpentry1": 1,
+        "Base.BookCarving1": 1,
+        "Base.BookCooking1": 1,
+        "Base.BookElectrician1": 1,
+        "Base.BookFarming1": 1,
+        "Base.BookFirstAid1": 1,
+        "Base.BookFishing1": 1,
+        "Base.BookFlintKnapping1": 1,
+        "Base.BookForaging1": 1,
+        "Base.BookGlassmaking1": 1,
+        "Base.BookMasonry1": 1,
+        "Base.BookMechanic1": 1,
+        "Base.BookMetalWelding1": 1,
+        "Base.BookBlacksmith1": 1,
+        "Base.BookPottery1": 1,
+        "Base.BookTailoring1": 1,
+        "Base.BookTrapping1": 1,
+        "Base.BookAiming1": 1,
+        "Base.BookReloading1": 1,
+        "Base.BookHusbandry1": 1,
+        "Base.BookButchering1": 1,
+        "Base.BookTracking1": 1,
+        "Base.BookLongBlade1": 1,
+        "Base.BookMaintenance1": 1
+      }
+    },
+    "medicine": {
+      "count": 52,
+      "weight": 7.699997901916504,
+      "capacity": 10.0,
+      "items": {
+        "Base.Bandage": 12,
+        "Base.AlcoholBandage": 12,
+        "Base.Disinfectant": 2,
+        "Base.AlcoholWipes": 2,
+        "Base.CottonBalls": 10,
+        "Base.Tweezers": 1,
+        "Base.SutureNeedle": 4,
+        "Base.SutureNeedleHolder": 1,
+        "Base.Scissors": 1,
+        "Base.Antibiotics": 2,
+        "Base.Pills": 2,
+        "Base.PillsVitamins": 1,
+        "Base.Gloves_Surgical": 2
+      }
+    },
+    "armoryB": {
+      "count": 110,
+      "weight": 49.88353729248047,
+      "capacity": 50.0,
+      "items": {
+        "MarzGuns.CAR15": 1,
+        "MarzGuns.556x45Magazine150_STANAG": 7,
+        "MarzGuns.556x45_Box": 12,
+        "MarzGuns.40mm_Box_HE": 3,
+        "MarzGuns.M24": 1,
+        "MarzGuns.762x51_Bullet": 30,
+        "MarzGuns.762x51_Box": 10,
+        "MarzGuns.M1903": 1,
+        "MarzGuns.3006_Bullet": 30,
+        "MarzGuns.3006_Box": 9,
+        "MarzGuns.545x39_Box": 2,
+        "MarzGuns.9x19_Box": 2,
+        "MarzGuns.12Gauge_Box_Buckshot": 1,
+        "MarzGuns.9x19Magazine17_GLOCK17": 1
+      }
+    },
+    "clothes": {
+      "count": 15,
+      "weight": 15.0,
+      "capacity": 25.0,
+      "items": {
+        "Base.Shoes_ArmyBoots": 2,
+        "Base.Shoes_TrainerTINT": 2,
+        "Base.Tshirt_DefaultTEXTURE_TINT": 5,
+        "Base.HoodieDOWN_WhiteTINT": 5,
+        "Base.PonchoGreen": 1
+      }
+    },
+    "protection": {
+      "count": 45,
+      "weight": 21.020021438598633,
+      "capacity": 25.0,
+      "items": {
+        "Base.Trousers_Denim": 5,
+        "Base.Vest_BulletSWAT": 2,
+        "Base.Needle": 2,
+        "Base.Thread": 5,
+        "Base.Scissors": 1,
+        "Base.LeatherStrips": 10,
+        "Base.DenimStrips": 10,
+        "Base.RippedSheets": 10
+      }
+    }
+  },
+  "ground": {
+    "A4": {
+      "Base.PropaneTank": 3
+    },
+    "B4": {
+      "Base.PropaneTank": 2
+    }
+  }
+}

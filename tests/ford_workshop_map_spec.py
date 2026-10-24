@@ -14,7 +14,7 @@ tiles = [f.readline().decode().rstrip('\n') for _ in range(integer())]
 assert [integer() for _ in range(4)] == [8, 8, 0, 1]
 rooms = []
 for _ in range(integer()):
-    assert f.readline() == b'livingroom\n'
+    assert f.readline() == b'rvfordhome\n'
     assert integer() == 0 and integer() == 1
     rooms.append(tuple(integer() for _ in range(4)))
     assert integer() == 0
@@ -66,7 +66,7 @@ for x, y, w, h in rooms:
     assert grid[x, y + 2, 0][-1] == 'location_military_generic_01_22'
     assert grid[x + 1, y + 2, 0][-1] == 'location_military_generic_01_22'
     assert grid[x, y + 3, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_60')
-    assert grid[x, y + 9, 0][-1] == 'location_business_office_generic_01_48'
+    assert grid[x, y + 9, 0][-2:] == ('location_business_office_generic_01_48', 'fixtures_bathroom_01_29')
     assert grid[x + 1, y + 9, 0] == ('floors_interior_tilesandwood_01_42',)
     assert grid[x + 2, y + 11, 0][-1] == 'furniture_storage_02_21'
     assert grid[x + 2, y + 12, 0][-1] == 'furniture_storage_02_20'
@@ -83,3 +83,25 @@ for x, y, w, h in rooms:
     assert grid[x + 2, y + 14, 0] == ('f_rvinterior1_0',), 'service generator is inside furniture'
 assert (MAP / 'chunkdata_100_54.bin').read_bytes() == b'\x00\x01' + bytes(1024)
 print('Ford map: 25 independent roofed homes, matching bed/wardrobe halves, water dispenser, clear passages and no seating')
+# The eight native neighbor cells contain only black ground, no rooms/buildings
+# or spawn density. This covers the screenshot's grass beyond the north edge
+# and all other room-grid edges without changing any interior coordinates.
+for cx in range(99, 102):
+    for cy in range(53, 56):
+        if (cx, cy) == (100, 54):
+            continue
+        stem = f'{cx}_{cy}'
+        h = BytesIO((MAP / f'{stem}.lotheader').read_bytes())
+        assert h.read(12) == b'LOTH' + struct.pack('<ii', 1, 1)
+        assert h.readline() == b'f_rvinterior1_0\n'
+        assert h.read() == struct.pack('<iiiiii', 8, 8, 0, 1, 0, 0) + bytes(1024)
+        p = (MAP / f'world_{stem}.lotpack').read_bytes()
+        assert p[:12] == b'LOTP' + struct.pack('<ii', 1, 8)
+        offsets = struct.unpack_from('<1024Q', p, 12)
+        # 64 black floor records then 64 empty upper-level squares per chunk.
+        expected_chunk = struct.pack('<iii', 2, -1, 0) * 64 + struct.pack('<ii', -1, 64)
+        for ci, offset in enumerate(offsets):
+            end = offsets[ci + 1] if ci < 1023 else len(p)
+            assert p[offset:end] == expected_chunk, 'terrain leaked into black halo'
+        assert (MAP / f'chunkdata_{stem}.bin').read_bytes() == b'\x00\x01' + bytes(1024)
+print('Ford background: eight empty native black cells cover every boundary')

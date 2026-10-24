@@ -1,0 +1,607 @@
+Isolated Mac Build 42.21.0 — RVInteriorRepair_FordWorkshop_20261024_Run13
+Native first allocation, item/equipment initialization, timed walking and inventory transfer; no capacity overrides.
+
+LOG  : Lua          f:77> RVFORD	PHASE	load
+LOG  : Lua          f:138> RVFORD	PHASE	hitch
+LOG  : Lua          f:236> RVFORD	PARKED_TOW_POWER_FIXTURE
+LOG  : Lua          f:236> RVFORD	PHASE	rear
+LOG  : Lua          f:333> RVFORD	PHASE	enter
+LOG  : Lua          f:430> RVFORD	ENTRY_STATE	Base.FordTranscontinentalTrailer	TrunkDoor	false	true	nil
+LOG  : Lua          f:430> RVFORD	PHASE	inside
+LOG  : Lua          f:446> [RVInteriorRepair] Ford supplies armoryA: 78 items, weight 49.88999938964844/50, missing=, overflow=
+LOG  : Lua          f:446> [RVInteriorRepair] Ford supplies armoryB: 110 items, weight 49.88353729248047/50, missing=, overflow=
+LOG  : Lua          f:449> [RVInteriorRepair] Ford supplies kitchen: 32 items, weight 23.000001907348633/50, missing=, overflow=
+LOG  : Lua          f:449> [RVInteriorRepair] Ford supplies tools: 52 items, weight 59.89999771118164/60, missing=, overflow=
+LOG  : Lua          f:449> [RVInteriorRepair] Ford supplies nails: 27 items, weight 52.5/60, missing=, overflow=
+LOG  : Lua          f:449> [RVInteriorRepair] Ford supplies magazines: 65 items, weight 44.5/60, missing=, overflow=
+LOG  : Lua          f:449> [RVInteriorRepair] Ford supplies medicine: 52 items, weight 7.699997901916504/10, missing=, overflow=
+LOG  : Lua          f:449> [RVInteriorRepair] Ford supplies clothes: 15 items, weight 15/25, missing=, overflow=
+LOG  : Lua          f:449> [RVInteriorRepair] Ford supplies protection: 45 items, weight 21.020021438598633/25, missing=, overflow=
+LOG  : Lua          f:463> [RVInteriorRepair] Ford supplies armoryA: 78 items, weight 49.88999938964844/50, missing=, overflow=
+LOG  : Lua          f:463> [RVInteriorRepair] Ford supplies armoryB: 110 items, weight 49.88353729248047/50, missing=, overflow=
+LOG  : Lua          f:727> RVFORD	STOCK	armoryA	78	49.88999938964844	50
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.AK74	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.545x39Magazine100_Drum	4
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.545x39_Box	12
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.GLOCK17	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.9x19Magazine17_GLOCK17	4
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.9x19_Box	10
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.BENELLI_M4	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.12Gauge_Shell_Buckshot	24
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.12Gauge_Box_Buckshot	10
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.556x45_Box	2
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.40mm_Box_HE	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.762x51_Box	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.3006_Box	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryA	MarzGuns.556x45Magazine150_STANAG	6
+LOG  : Lua          f:727> RVFORD	STOCK	kitchen	32	23.000001907348633	50
+LOG  : Lua          f:727> RVFORD	ITEM	kitchen	Base.Bowl	20
+LOG  : Lua          f:727> RVFORD	ITEM	kitchen	Base.Pot	2
+LOG  : Lua          f:727> RVFORD	ITEM	kitchen	Base.Pan	2
+LOG  : Lua          f:727> RVFORD	ITEM	kitchen	Base.Saucepan	2
+LOG  : Lua          f:727> RVFORD	ITEM	kitchen	Base.WaterBottle	6
+LOG  : Lua          f:727> RVFORD	CRATE_NATIVE_IDENTITY	0	8	2	carpentry_01_16	0
+LOG  : Lua          f:727> RVFORD	STOCK	tools	52	59.89999771118164	60
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Crowbar	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Hammer	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.BallPeenHammer	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.ClubHammer	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Screwdriver	2
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.BlowTorch	2
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.WeldingMask	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Sledgehammer	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Wrench	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.PipeWrench	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.GardenSaw	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Saw	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Pliers	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.MetalworkingPliers	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.File	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.MetalworkingChisel	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.MetalworkingPunch	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Jack	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.LugWrench	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.TirePump	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.CarBatteryCharger	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.HandAxe	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Shovel	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.PropaneTank	1
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.DuctTape	20
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Woodglue	2
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.Rope	2
+LOG  : Lua          f:727> RVFORD	ITEM	tools	Base.HacksawBlade	2
+LOG  : Lua          f:727> RVFORD	CRATE_NATIVE_IDENTITY	0	8	3	carpentry_01_16	32
+LOG  : Lua          f:727> RVFORD	STOCK	nails	27	52.5	60
+LOG  : Lua          f:727> RVFORD	ITEM	nails	Base.Hammer	1
+LOG  : Lua          f:727> RVFORD	ITEM	nails	Base.Saw	1
+LOG  : Lua          f:727> RVFORD	ITEM	nails	Base.NailsBox	25
+LOG  : Lua          f:727> RVFORD	CRATE_NATIVE_IDENTITY	0	8	4	carpentry_01_16	64
+LOG  : Lua          f:727> RVFORD	STOCK	magazines	65	44.5	60
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.ElectronicsMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.ElectronicsMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.ElectronicsMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.ElectronicsMag4	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.ElectronicsMag5	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.MechanicMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.MechanicMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.MechanicMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.MetalworkMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.MetalworkMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.MetalworkMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.MetalworkMag4	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.CookingMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.CookingMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.CookingMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.FarmingMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.FarmingMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.FarmingMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.FarmingMag4	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.FishingMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.FishingMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.TailoringMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.TailoringMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.TailoringMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.TailoringMag4	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.SmithingMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.SmithingMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.SmithingMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.SmithingMag4	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.SmithingMag5	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.SmithingMag6	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.ArmorMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.ArmorMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.GlassmakingMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.PrimitiveToolMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.PrimitiveToolMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.PrimitiveToolMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.RadioMag1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.RadioMag2	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.RadioMag3	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.HerbalistMag	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookCarpentry1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookCarving1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookCooking1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookElectrician1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookFarming1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookFirstAid1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookFishing1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookFlintKnapping1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookForaging1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookGlassmaking1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookMasonry1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookMechanic1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookMetalWelding1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookBlacksmith1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookPottery1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookTailoring1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookTrapping1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookAiming1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookReloading1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookHusbandry1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookButchering1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookTracking1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookLongBlade1	1
+LOG  : Lua          f:727> RVFORD	ITEM	magazines	Base.BookMaintenance1	1
+LOG  : Lua          f:727> RVFORD	ALL_BEGINNER_BOOKS_PASS	24
+LOG  : Lua          f:727> RVFORD	STOCK	medicine	52	7.699997901916504	10
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.Bandage	12
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.AlcoholBandage	12
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.Disinfectant	2
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.AlcoholWipes	2
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.CottonBalls	10
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.Tweezers	1
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.SutureNeedle	4
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.SutureNeedleHolder	1
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.Scissors	1
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.Antibiotics	2
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.Pills	2
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.PillsVitamins	1
+LOG  : Lua          f:727> RVFORD	ITEM	medicine	Base.Gloves_Surgical	2
+LOG  : Lua          f:727> RVFORD	STOCK	armoryB	110	49.88353729248047	50
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.CAR15	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.556x45Magazine150_STANAG	7
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.556x45_Box	12
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.40mm_Box_HE	3
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.M24	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.762x51_Bullet	30
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.762x51_Box	10
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.M1903	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.3006_Bullet	30
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.3006_Box	9
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.545x39_Box	2
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.9x19_Box	2
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.12Gauge_Box_Buckshot	1
+LOG  : Lua          f:727> RVFORD	ITEM	armoryB	MarzGuns.9x19Magazine17_GLOCK17	1
+LOG  : Lua          f:727> RVFORD	CRATE_NATIVE_IDENTITY	1	8	1	carpentry_01_16	0
+LOG  : Lua          f:727> RVFORD	CRATE_NATIVE_IDENTITY	1	8	2	carpentry_01_16	32
+LOG  : Lua          f:727> RVFORD	CRATE_NATIVE_IDENTITY	1	8	3	carpentry_01_16	64
+LOG  : Lua          f:727> RVFORD	STOCK	clothes	15	15	25
+LOG  : Lua          f:727> RVFORD	ITEM	clothes	Base.Shoes_ArmyBoots	2
+LOG  : Lua          f:727> RVFORD	ITEM	clothes	Base.Shoes_TrainerTINT	2
+LOG  : Lua          f:727> RVFORD	ITEM	clothes	Base.Tshirt_DefaultTEXTURE_TINT	5
+LOG  : Lua          f:727> RVFORD	ITEM	clothes	Base.HoodieDOWN_WhiteTINT	5
+LOG  : Lua          f:727> RVFORD	ITEM	clothes	Base.PonchoGreen	1
+LOG  : Lua          f:727> RVFORD	STOCK	protection	45	21.020021438598633	25
+LOG  : Lua          f:727> RVFORD	ITEM	protection	Base.Trousers_Denim	5
+LOG  : Lua          f:727> RVFORD	ITEM	protection	Base.Vest_BulletSWAT	2
+LOG  : Lua          f:727> RVFORD	ITEM	protection	Base.Needle	2
+LOG  : Lua          f:727> RVFORD	ITEM	protection	Base.Thread	5
+LOG  : Lua          f:727> RVFORD	ITEM	protection	Base.Scissors	1
+LOG  : Lua          f:727> RVFORD	ITEM	protection	Base.LeatherStrips	10
+LOG  : Lua          f:727> RVFORD	ITEM	protection	Base.DenimStrips	10
+LOG  : Lua          f:727> RVFORD	ITEM	protection	Base.RippedSheets	10
+LOG  : Lua          f:727> RVFORD	FIVE_GROUND_PROPANE_PASS	5
+LOG  : Lua          f:727> RVFORD	PERSISTED_AMMO	MarzGuns.AK74	100	100	100	true
+LOG  : Lua          f:727> RVFORD	LOADED_PRESET	MarzGuns.AK74	100	6
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.AK74	MarzGuns.Bolt_Lock
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.AK74	MarzGuns.AK_Mount
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.AK74	MarzGuns.LRX12X_Scope
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.AK74	MarzGuns.AK_Muzzle_Mount_Device
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.AK74	MarzGuns.PBS-1_Suppressor
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.AK74	MarzGuns.545x39Magazine100_Drum
+LOG  : Lua          f:727> RVFORD	PERSISTED_AMMO	MarzGuns.GLOCK17	17	17	17	true
+LOG  : Lua          f:727> RVFORD	LOADED_PRESET	MarzGuns.GLOCK17	17	7
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.Slide_Lock
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.Beretta_Mount
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.PS1_Sight
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.TR-1_Laser
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.Pistol_Muzzle_Mount_Device
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.Shh9_Suppressor
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.9x19Magazine17_GLOCK17
+LOG  : Lua          f:727> RVFORD	PERSISTED_AMMO	MarzGuns.BENELLI_M4	7	7	7	true
+LOG  : Lua          f:727> RVFORD	LOADED_PRESET	MarzGuns.BENELLI_M4	7	4
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.BENELLI_M4	MarzGuns.Bolt_Lock
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.BENELLI_M4	MarzGuns.Picatinny_Rail_Up
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.BENELLI_M4	MarzGuns.ReflexS2_Sight
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.BENELLI_M4	MarzGuns.M9_Bayonet_Attachment
+LOG  : Lua          f:727> RVFORD	KITCHEN_FULL_WATER_PASS
+LOG  : Lua          f:727> RVFORD	PERSISTED_AMMO	MarzGuns.CAR15	150	150	150	true
+LOG  : Lua          f:727> RVFORD	LOADED_PRESET	MarzGuns.CAR15	150	14
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Bolt_Lock
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Underbarrel_Close
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.CAR15_Integrated_Stock_Folded
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.CAR15_M203_Integrated
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Picatinny_Rail_Up
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Picatinny_Rail_Right
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Picatinny_Rail_Left
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.ReflexS2_Sight
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.LRX-7_Laser
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.SR7_Light
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.MK2_Foregrip
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.AR_Muzzle_Mount_Device
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.NDR_Suppressor
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.CAR15	MarzGuns.556x45Magazine150_STANAG
+LOG  : Lua          f:727> RVFORD	PERSISTED_AMMO	MarzGuns.M24	5	5	5	true
+LOG  : Lua          f:727> RVFORD	LOADED_PRESET	MarzGuns.M24	5	4
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.M24	MarzGuns.Bolt_Lock
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.M24	MarzGuns.M24_Integrated_Bipod_Folded
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.M24	MarzGuns.Picatinny_Rail_Up
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.M24	MarzGuns.LRX12X_Scope
+LOG  : Lua          f:727> RVFORD	PERSISTED_AMMO	MarzGuns.M1903	5	5	5	true
+LOG  : Lua          f:727> RVFORD	LOADED_PRESET	MarzGuns.M1903	5	4
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.M1903	MarzGuns.Bolt_Lock
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.M1903	MarzGuns.Sniper_Mount
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.M1903	MarzGuns.LRX12X_Scope
+LOG  : Lua          f:727> RVFORD	PART	MarzGuns.M1903	MarzGuns.M9_Bayonet_Attachment
+LOG  : Lua          f:727> RVFORD	ALL_SIX_LOADED_PRESETS_PASS
+LOG  : Lua          f:727> RVFORD	NORTH_TILE	f_rvinterior1_0
+LOG  : Lua          f:727> RVFORD	NORTH_BACKGROUND_BLACK_PASS	25606	13823
+LOG  : Lua          f:727> RVFORD	GEOMETRY_STOCK_PASS	1	9
+LOG  : Lua          f:727> RVFORD	TOW_POWER_PASS	6.5	false
+LOG  : Lua          f:727> RVFORD	PHASE	walkAisle
+LOG  : Lua          f:963> [RVInteriorRepair] Ford supplies kitchen: 32 items, weight 23.000001907348633/50, missing=, overflow=
+LOG  : Lua          f:963> [RVInteriorRepair] Ford supplies tools: 52 items, weight 59.89999771118164/60, missing=, overflow=
+LOG  : Lua          f:963> [RVInteriorRepair] Ford supplies nails: 27 items, weight 52.5/60, missing=, overflow=
+LOG  : Lua          f:963> [RVInteriorRepair] Ford supplies magazines: 65 items, weight 44.5/60, missing=, overflow=
+LOG  : Lua          f:963> [RVInteriorRepair] Ford supplies medicine: 52 items, weight 7.699997901916504/10, missing=, overflow=
+LOG  : Lua          f:1076> RVFORD	AISLE_WALK_PASS	25606.5	13835.5
+LOG  : Lua          f:1076> RVFORD	PHASE	walkBedside
+LOG  : Lua          f:1188> RVFORD	BEDSIDE_WALK_PASS
+LOG  : Lua          f:1188> RVFORD	CONTAINER_APPROACH	militarylocker	armoryA	25604	13827	25605.5	13837.5
+LOG  : Lua          f:1188> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1523> RVFORD	LOOT_PANE_ACCESS	armoryA	true	true	25604.5	13828.5
+LOG  : Lua          f:1523> RVFORD	PHASE	take
+LOG  : Lua          f:1711> RVFORD	PHASE	equipPreset
+LOG  : Lua          f:1808> RVFORD	NATIVE_EQUIPPED_PRESET_PASS	MarzGuns.AK74	100	100
+LOG  : Lua          f:1808> RVFORD	PHASE	unequipPreset
+LOG  : Lua          f:1905> RVFORD	PHASE	replace
+LOG  : Lua          f:2093> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	armoryA
+LOG  : Lua          f:2093> RVFORD	CONTAINER_APPROACH	counter	kitchen	25604	13832	25604.494140625	13828.529296875
+LOG  : Lua          f:2093> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:2264> RVFORD	LOOT_PANE_ACCESS	kitchen	true	true	25605.5	13832.5
+LOG  : Lua          f:2264> RVFORD	PHASE	take
+LOG  : Lua          f:2361> RVFORD	PHASE	replace
+LOG  : Lua          f:2458> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	kitchen
+LOG  : Lua          f:2458> RVFORD	CONTAINER_APPROACH	crate	tools	25604	13833	25605.53125	13832.5
+LOG  : Lua          f:2458> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:2554> RVFORD	LOOT_PANE_ACCESS	tools	true	true	25605.53125	13832.5
+LOG  : Lua          f:2554> RVFORD	PHASE	take
+LOG  : Lua          f:2680> RVFORD	PHASE	equipPreset
+LOG  : Lua          f:2777> RVFORD	NATIVE_EQUIPPED_PRESET_PASS	Base.Crowbar	0	0
+LOG  : Lua          f:2777> RVFORD	PHASE	unequipPreset
+LOG  : Lua          f:2874> RVFORD	PHASE	replace
+LOG  : Lua          f:3000> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	tools
+LOG  : Lua          f:3000> RVFORD	CONTAINER_APPROACH	crate	nails	25604	13833	25605.556640625	13832.4775390625
+LOG  : Lua          f:3000> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:3097> RVFORD	LOOT_PANE_ACCESS	nails	true	true	25605.556640625	13832.4775390625
+LOG  : Lua          f:3097> RVFORD	PHASE	take
+LOG  : Lua          f:3194> RVFORD	PHASE	equipPreset
+LOG  : Lua          f:3290> RVFORD	NATIVE_EQUIPPED_PRESET_PASS	Base.Hammer	0	0
+LOG  : Lua          f:3290> RVFORD	PHASE	unequipPreset
+LOG  : Lua          f:3386> RVFORD	PHASE	replace
+LOG  : Lua          f:3482> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	nails
+LOG  : Lua          f:3482> RVFORD	CONTAINER_APPROACH	crate	magazines	25604	13833	25605.556640625	13832.4775390625
+LOG  : Lua          f:3482> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:3578> RVFORD	LOOT_PANE_ACCESS	magazines	true	true	25605.556640625	13832.4775390625
+LOG  : Lua          f:3578> RVFORD	PHASE	take
+LOG  : Lua          f:3675> RVFORD	PHASE	replace
+LOG  : Lua          f:3772> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	magazines
+LOG  : Lua          f:3772> RVFORD	CONTAINER_APPROACH	medicine	medicine	25604	13834	25605.556640625	13832.4775390625
+LOG  : Lua          f:3772> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:3920> RVFORD	LOOT_PANE_ACCESS	medicine	true	true	25605.5	13834.5
+LOG  : Lua          f:3920> RVFORD	PHASE	take
+LOG  : Lua          f:4017> RVFORD	PHASE	replace
+LOG  : Lua          f:4114> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	medicine
+LOG  : Lua          f:4114> RVFORD	CONTAINER_APPROACH	militarylocker	armoryB	25605	13827	25605.5	13834.5
+LOG  : Lua          f:4114> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:4357> RVFORD	LOOT_PANE_ACCESS	armoryB	true	true	25605.5	13828.5
+LOG  : Lua          f:4357> RVFORD	PHASE	take
+LOG  : Lua          f:4545> RVFORD	PHASE	equipPreset
+LOG  : Lua          f:4642> RVFORD	NATIVE_EQUIPPED_PRESET_PASS	MarzGuns.CAR15	150	150
+LOG  : Lua          f:4642> RVFORD	PHASE	unequipPreset
+LOG  : Lua          f:4739> RVFORD	PHASE	replace
+LOG  : Lua          f:4927> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	armoryB
+LOG  : Lua          f:4927> RVFORD	CONTAINER_APPROACH	wardrobe	clothes	25606	13836	25605.494140625	13828.505859375
+LOG  : Lua          f:4927> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:5165> RVFORD	LOOT_PANE_ACCESS	clothes	true	true	25606.5	13835.5
+LOG  : Lua          f:5165> RVFORD	PHASE	take
+LOG  : Lua          f:5262> RVFORD	PHASE	replace
+LOG  : Lua          f:5359> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	clothes
+LOG  : Lua          f:5359> RVFORD	CONTAINER_APPROACH	wardrobe	protection	25606	13837	25606.5	13835.5
+LOG  : Lua          f:5359> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:5471> RVFORD	LOOT_PANE_ACCESS	protection	true	true	25605.5	13837.5
+LOG  : Lua          f:5471> RVFORD	PHASE	take
+LOG  : Lua          f:5568> RVFORD	PHASE	replace
+LOG  : Lua          f:5665> RVFORD	STOCK_NATIVE_TRANSFER_NO_REFILL_PASS	protection
+LOG  : Lua          f:5665> RVFORD	TRANSFERS_PASS	9
+LOG  : Lua          f:5665> RVFORD	PHASE	exit
+LOG  : Lua          f:5753> RVFORD	CORRECT_RETURN_PASS	1	10677	10013
+LOG  : Lua          f:5753> RVFORD	PHASE	returnRear
+LOG  : Lua          f:5850> RVFORD	PHASE	reentry
+LOG  : Lua          f:5946> RVFORD	READY_FOR_SAVE_RELOAD
+
+FULL PROCESS RESTART: persistence, normal loot access, correct return/reentry and rotated-bed rest
+
+LOG  : Lua          f:73> RVFORD	STOCK	armoryA	78	49.489994049072266	50
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.545x39Magazine100_Drum	4
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.545x39_Box	12
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.GLOCK17	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.9x19Magazine17_GLOCK17	4
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.9x19_Box	10
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.BENELLI_M4	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.12Gauge_Shell_Buckshot	24
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.12Gauge_Box_Buckshot	10
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.556x45_Box	2
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.40mm_Box_HE	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.762x51_Box	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.3006_Box	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.556x45Magazine150_STANAG	6
+LOG  : Lua          f:73> RVFORD	ITEM	armoryA	MarzGuns.AK74	1
+LOG  : Lua          f:73> RVFORD	STOCK	kitchen	32	23.000001907348633	50
+LOG  : Lua          f:73> RVFORD	ITEM	kitchen	Base.Bowl	20
+LOG  : Lua          f:73> RVFORD	ITEM	kitchen	Base.Pot	2
+LOG  : Lua          f:73> RVFORD	ITEM	kitchen	Base.Pan	2
+LOG  : Lua          f:73> RVFORD	ITEM	kitchen	Base.Saucepan	2
+LOG  : Lua          f:73> RVFORD	ITEM	kitchen	Base.WaterBottle	6
+LOG  : Lua          f:73> RVFORD	CRATE_NATIVE_IDENTITY	0	8	2	carpentry_01_16	0
+LOG  : Lua          f:73> RVFORD	STOCK	tools	52	59.89999771118164	60
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Hammer	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.BallPeenHammer	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.ClubHammer	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Screwdriver	2
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.BlowTorch	2
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.WeldingMask	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Sledgehammer	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Wrench	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.PipeWrench	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.GardenSaw	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Saw	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Pliers	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.MetalworkingPliers	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.File	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.MetalworkingChisel	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.MetalworkingPunch	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Jack	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.LugWrench	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.TirePump	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.CarBatteryCharger	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.HandAxe	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Shovel	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.PropaneTank	1
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.DuctTape	20
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Woodglue	2
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Rope	2
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.HacksawBlade	2
+LOG  : Lua          f:73> RVFORD	ITEM	tools	Base.Crowbar	1
+LOG  : Lua          f:73> RVFORD	CRATE_NATIVE_IDENTITY	0	8	3	carpentry_01_16	32
+LOG  : Lua          f:73> RVFORD	STOCK	nails	27	52.5	60
+LOG  : Lua          f:73> RVFORD	ITEM	nails	Base.Saw	1
+LOG  : Lua          f:73> RVFORD	ITEM	nails	Base.NailsBox	25
+LOG  : Lua          f:73> RVFORD	ITEM	nails	Base.Hammer	1
+LOG  : Lua          f:73> RVFORD	CRATE_NATIVE_IDENTITY	0	8	4	carpentry_01_16	64
+LOG  : Lua          f:73> RVFORD	STOCK	magazines	65	44.5	60
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.ElectronicsMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.ElectronicsMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.ElectronicsMag4	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.ElectronicsMag5	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.MechanicMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.MechanicMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.MechanicMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.MetalworkMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.MetalworkMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.MetalworkMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.MetalworkMag4	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.CookingMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.CookingMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.CookingMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.FarmingMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.FarmingMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.FarmingMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.FarmingMag4	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.FishingMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.FishingMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.TailoringMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.TailoringMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.TailoringMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.TailoringMag4	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.SmithingMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.SmithingMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.SmithingMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.SmithingMag4	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.SmithingMag5	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.SmithingMag6	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.ArmorMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.ArmorMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.GlassmakingMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.PrimitiveToolMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.PrimitiveToolMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.PrimitiveToolMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.RadioMag1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.RadioMag2	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.RadioMag3	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.HerbalistMag	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookCarpentry1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookCarving1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookCooking1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookElectrician1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookFarming1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookFirstAid1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookFishing1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookFlintKnapping1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookForaging1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookGlassmaking1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookMasonry1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookMechanic1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookMetalWelding1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookBlacksmith1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookPottery1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookTailoring1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookTrapping1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookAiming1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookReloading1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookHusbandry1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookButchering1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookTracking1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookLongBlade1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.BookMaintenance1	1
+LOG  : Lua          f:73> RVFORD	ITEM	magazines	Base.ElectronicsMag1	1
+LOG  : Lua          f:73> RVFORD	ALL_BEGINNER_BOOKS_PASS	24
+LOG  : Lua          f:73> RVFORD	STOCK	medicine	52	7.699997901916504	10
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.Bandage	12
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.AlcoholBandage	12
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.Disinfectant	2
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.AlcoholWipes	2
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.CottonBalls	10
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.Tweezers	1
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.SutureNeedle	4
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.SutureNeedleHolder	1
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.Scissors	1
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.Antibiotics	2
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.Pills	2
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.PillsVitamins	1
+LOG  : Lua          f:73> RVFORD	ITEM	medicine	Base.Gloves_Surgical	2
+LOG  : Lua          f:73> RVFORD	STOCK	armoryB	110	49.383541107177734	50
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.556x45Magazine150_STANAG	7
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.556x45_Box	12
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.40mm_Box_HE	3
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.M24	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.762x51_Bullet	30
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.762x51_Box	10
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.M1903	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.3006_Bullet	30
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.3006_Box	9
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.545x39_Box	2
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.9x19_Box	2
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.12Gauge_Box_Buckshot	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.9x19Magazine17_GLOCK17	1
+LOG  : Lua          f:73> RVFORD	ITEM	armoryB	MarzGuns.CAR15	1
+LOG  : Lua          f:73> RVFORD	CRATE_NATIVE_IDENTITY	1	8	1	carpentry_01_16	0
+LOG  : Lua          f:73> RVFORD	CRATE_NATIVE_IDENTITY	1	8	2	carpentry_01_16	32
+LOG  : Lua          f:73> RVFORD	CRATE_NATIVE_IDENTITY	1	8	3	carpentry_01_16	64
+LOG  : Lua          f:73> RVFORD	STOCK	clothes	15	15	25
+LOG  : Lua          f:73> RVFORD	ITEM	clothes	Base.Shoes_ArmyBoots	2
+LOG  : Lua          f:73> RVFORD	ITEM	clothes	Base.Shoes_TrainerTINT	2
+LOG  : Lua          f:73> RVFORD	ITEM	clothes	Base.Tshirt_DefaultTEXTURE_TINT	5
+LOG  : Lua          f:73> RVFORD	ITEM	clothes	Base.HoodieDOWN_WhiteTINT	5
+LOG  : Lua          f:73> RVFORD	ITEM	clothes	Base.PonchoGreen	1
+LOG  : Lua          f:73> RVFORD	STOCK	protection	45	21.020021438598633	25
+LOG  : Lua          f:73> RVFORD	ITEM	protection	Base.Trousers_Denim	5
+LOG  : Lua          f:73> RVFORD	ITEM	protection	Base.Vest_BulletSWAT	2
+LOG  : Lua          f:73> RVFORD	ITEM	protection	Base.Needle	2
+LOG  : Lua          f:73> RVFORD	ITEM	protection	Base.Thread	5
+LOG  : Lua          f:73> RVFORD	ITEM	protection	Base.Scissors	1
+LOG  : Lua          f:73> RVFORD	ITEM	protection	Base.LeatherStrips	10
+LOG  : Lua          f:73> RVFORD	ITEM	protection	Base.DenimStrips	10
+LOG  : Lua          f:73> RVFORD	ITEM	protection	Base.RippedSheets	10
+LOG  : Lua          f:73> RVFORD	FIVE_GROUND_PROPANE_PASS	5
+LOG  : Lua          f:73> RVFORD	PERSISTED_AMMO	MarzGuns.GLOCK17	17	17	17	true
+LOG  : Lua          f:73> RVFORD	LOADED_PRESET	MarzGuns.GLOCK17	17	7
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.Slide_Lock
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.Beretta_Mount
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.PS1_Sight
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.TR-1_Laser
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.Pistol_Muzzle_Mount_Device
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.Shh9_Suppressor
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.GLOCK17	MarzGuns.9x19Magazine17_GLOCK17
+LOG  : Lua          f:73> RVFORD	PERSISTED_AMMO	MarzGuns.BENELLI_M4	7	7	7	true
+LOG  : Lua          f:73> RVFORD	LOADED_PRESET	MarzGuns.BENELLI_M4	7	4
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.BENELLI_M4	MarzGuns.Bolt_Lock
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.BENELLI_M4	MarzGuns.Picatinny_Rail_Up
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.BENELLI_M4	MarzGuns.ReflexS2_Sight
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.BENELLI_M4	MarzGuns.M9_Bayonet_Attachment
+LOG  : Lua          f:73> RVFORD	PERSISTED_AMMO	MarzGuns.AK74	100	30	100	true
+LOG  : Lua          f:73> RVFORD	LOADED_PRESET	MarzGuns.AK74	30	6
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.AK74	MarzGuns.Bolt_Lock
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.AK74	MarzGuns.AK_Mount
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.AK74	MarzGuns.LRX12X_Scope
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.AK74	MarzGuns.AK_Muzzle_Mount_Device
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.AK74	MarzGuns.PBS-1_Suppressor
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.AK74	MarzGuns.545x39Magazine100_Drum
+LOG  : Lua          f:73> RVFORD	KITCHEN_FULL_WATER_PASS
+LOG  : Lua          f:73> RVFORD	PERSISTED_AMMO	MarzGuns.M24	5	5	5	true
+LOG  : Lua          f:73> RVFORD	LOADED_PRESET	MarzGuns.M24	5	4
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.M24	MarzGuns.Bolt_Lock
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.M24	MarzGuns.M24_Integrated_Bipod_Folded
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.M24	MarzGuns.Picatinny_Rail_Up
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.M24	MarzGuns.LRX12X_Scope
+LOG  : Lua          f:73> RVFORD	PERSISTED_AMMO	MarzGuns.M1903	5	5	5	true
+LOG  : Lua          f:73> RVFORD	LOADED_PRESET	MarzGuns.M1903	5	4
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.M1903	MarzGuns.Bolt_Lock
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.M1903	MarzGuns.Sniper_Mount
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.M1903	MarzGuns.LRX12X_Scope
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.M1903	MarzGuns.M9_Bayonet_Attachment
+LOG  : Lua          f:73> RVFORD	PERSISTED_AMMO	MarzGuns.CAR15	150	30	150	true
+LOG  : Lua          f:73> RVFORD	LOADED_PRESET	MarzGuns.CAR15	30	14
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Bolt_Lock
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Underbarrel_Close
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.CAR15_M203_Integrated
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Picatinny_Rail_Up
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Picatinny_Rail_Right
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.Picatinny_Rail_Left
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.ReflexS2_Sight
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.LRX-7_Laser
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.SR7_Light
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.MK2_Foregrip
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.AR_Muzzle_Mount_Device
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.NDR_Suppressor
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.556x45Magazine150_STANAG
+LOG  : Lua          f:73> RVFORD	PART	MarzGuns.CAR15	MarzGuns.CAR15_Integrated_Stock_Folded
+LOG  : Lua          f:73> RVFORD	ALL_SIX_LOADED_PRESETS_PASS
+LOG  : Lua          f:73> RVFORD	NORTH_TILE	f_rvinterior1_0
+LOG  : Lua          f:73> RVFORD	NORTH_BACKGROUND_BLACK_PASS	25606	13823
+LOG  : Lua          f:73> RVFORD	GEOMETRY_STOCK_PASS	1	9
+LOG  : Lua          f:73> RVFORD	CONTAINER_APPROACH	militarylocker	armoryA	25604	13827	25606.5	13825.5
+LOG  : Lua          f:73> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:252> RVFORD	LOOT_PANE_ACCESS	armoryA	true	true	25604.5	13828.5
+LOG  : Lua          f:252> RVFORD	DISK_CONTAINER_PASS	armoryA
+LOG  : Lua          f:252> RVFORD	CONTAINER_APPROACH	counter	kitchen	25604	13832	25604.5	13828.5
+LOG  : Lua          f:252> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:431> RVFORD	LOOT_PANE_ACCESS	kitchen	true	true	25605.5	13832.5
+LOG  : Lua          f:431> RVFORD	DISK_CONTAINER_PASS	kitchen
+LOG  : Lua          f:431> RVFORD	CONTAINER_APPROACH	crate	tools	25604	13833	25605.5	13832.5
+LOG  : Lua          f:431> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:528> RVFORD	LOOT_PANE_ACCESS	tools	true	true	25605.5	13832.5
+LOG  : Lua          f:528> RVFORD	DISK_CONTAINER_PASS	tools
+LOG  : Lua          f:528> RVFORD	CONTAINER_APPROACH	crate	nails	25604	13833	25605.5	13832.5
+LOG  : Lua          f:528> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:625> RVFORD	LOOT_PANE_ACCESS	nails	true	true	25605.5	13832.5
+LOG  : Lua          f:625> RVFORD	DISK_CONTAINER_PASS	nails
+LOG  : Lua          f:625> RVFORD	CONTAINER_APPROACH	crate	magazines	25604	13833	25605.5	13832.5
+LOG  : Lua          f:625> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:722> RVFORD	LOOT_PANE_ACCESS	magazines	true	true	25605.5	13832.5
+LOG  : Lua          f:722> RVFORD	DISK_CONTAINER_PASS	magazines
+LOG  : Lua          f:722> RVFORD	CONTAINER_APPROACH	medicine	medicine	25604	13834	25605.5	13832.5
+LOG  : Lua          f:722> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:862> RVFORD	LOOT_PANE_ACCESS	medicine	true	true	25605.5	13834.5
+LOG  : Lua          f:862> RVFORD	DISK_CONTAINER_PASS	medicine
+LOG  : Lua          f:862> RVFORD	CONTAINER_APPROACH	militarylocker	armoryB	25605	13827	25605.5	13834.5
+LOG  : Lua          f:862> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1105> RVFORD	LOOT_PANE_ACCESS	armoryB	true	true	25605.5	13828.5
+LOG  : Lua          f:1105> RVFORD	DISK_CONTAINER_PASS	armoryB
+LOG  : Lua          f:1105> RVFORD	CONTAINER_APPROACH	wardrobe	clothes	25606	13836	25605.5	13828.5
+LOG  : Lua          f:1105> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1343> RVFORD	LOOT_PANE_ACCESS	clothes	true	true	25606.5	13835.5
+LOG  : Lua          f:1343> RVFORD	DISK_CONTAINER_PASS	clothes
+LOG  : Lua          f:1343> RVFORD	CONTAINER_APPROACH	wardrobe	protection	25606	13837	25606.5	13835.5
+LOG  : Lua          f:1343> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1455> RVFORD	LOOT_PANE_ACCESS	protection	true	true	25605.5	13837.5
+LOG  : Lua          f:1455> RVFORD	DISK_CONTAINER_PASS	protection
+LOG  : Lua          f:1455> RVFORD	SAVE_RELOAD_PASS	9
+LOG  : Lua          f:1455> RVFORD	PHASE	finalExit
+LOG  : Lua          f:1527> RVFORD	CORRECT_RETURN_PASS	1	10677	10013
+LOG  : Lua          f:1527> RVFORD	PHASE	returnRear
+LOG  : Lua          f:1624> RVFORD	PHASE	done
+LOG  : Lua          f:1721> RVFORD	REENTRY_PASS
+LOG  : Lua          f:1721> RVFORD	PHASE	bedRest
+LOG  : Lua          f:2174> RVFORD	BED_REST_PASS	25605.142578125	13836.6552734375
+LOG  : Lua          f:2174> RVFORD	ALL_PASS

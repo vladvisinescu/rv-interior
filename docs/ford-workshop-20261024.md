@@ -22,14 +22,14 @@ Cell labels use columns A–C and rows 1–13, matching the user's planning imag
 | A1–A2 | Lengthwise popsicle freezer, facing east |
 | C1 | Entry and reachable north-wall light switch |
 | A3–B3 | Two military armory cabinets, both facing south |
-| A4–B4 | Clear cabinet service floor |
+| A4–B4 | Five loose propane tanks; C4 side aisle remains clear |
 | A5 | Fridge/freezer; clear front at B5 |
 | A6 | Electric oven and overhead cupboard |
 | A7 | Sink/storage counter and overhead cupboard |
-| A8 | Microwave/preparation/storage counter and overhead cupboard |
-| A9 | Existing three-high wall crate stack |
+| A8 | Microwave/preparation counter with cookware, 20 bowls and six filled water bottles |
+| A9 | Tools below, nails in the middle, books and magazines together on top |
 | B9 | Three-high crate stack moved from A12 |
-| A10 | Native water dispenser, facing east |
+| A10 | Native water dispenser and wall medicine cabinet, facing east |
 | B10–B13 | Clear service/bedside passage |
 | A11 | TV on storage table, facing south |
 | A12–A13 | Good bed, rotated 180° to face north |
@@ -39,9 +39,11 @@ The six crates retain their native capacities of 60 each. Three floating
 cupboards remain above the kitchen. All wardrobe-container sprites in the
 installed vanilla tile definitions have capacity 25 per tile; the matching
 west-facing oak pair `furniture_storage_02_21/20` provides 50 total. Native
-storage capacity is now 910 across 22 compartments. The dispenser's native
+storage capacity is now 920 across 23 compartments, including the medicine cabinet. The dispenser's native
 15-litre fluid capacity is separate from inventory capacity; starting fill is
 the engine's normal random amount. No capacities or water rules are overridden.
+See [the supplies record](ford-supplies-20261024.md) for the combined reading
+crate, medicine, wardrobe, kitchen, optional Marz armory and loose propane.
 The sink retains native water behavior; unlimited water and roof collection
 are not included.
 
@@ -52,7 +54,8 @@ and improves access from that side. B8 and B10 remain clear for crate access.
 
 `tools/ford-interior/layout.json` is the furniture source.
 `scripts/build-ford-interior.py` builds one native B42.21 LOTH/LOTP cell at
-100,54 with 25 independent room/building definitions. All 25 have the same
+100,54 with 25 independent room/building definitions, plus eight empty black
+neighbor cells covering its boundaries. All 25 have the same
 furnishing. The first entry is 25606,13825,0, with the existing 60-tile grid.
 The service-generator offset remains 0,14,0, outside the room.
 
@@ -68,8 +71,8 @@ been implemented or certified. Existing save files were not rewritten.
 
 ## Host verification
 
-The standard validator passes: 43 Lua files, 14 translation dictionaries,
-11 Lua specs and three Python specs. It checks upstream and converted-map
+The standard validator passes: 45 Lua files, 14 translation dictionaries,
+13 Lua specs and three Python specs. It checks upstream and converted-map
 checksums, reproducible Ford assets, Lua syntax/translations and the focused
 host suite. The binary map
 spec independently decodes all 25 rooms, checks their separate buildings,

@@ -1,0 +1,129 @@
+-- First-loot authority, physical stack identity, capacity and durable non-refill.
+local client, server = false, false
+function isClient() return client end
+function isServer() return server end
+package.preload['Items/Distributions'] = function() end
+local armorySides={}
+local roundTripStock
+package.preload['rvInteriorFordArmory'] = function() return {stock=function(side,add) armorySides[side]=true;if roundTripStock then roundTripStock(add) end end} end
+FluidType={Water='water'}
+local inherited = {fridge = {sentinel = 'original living room'}}
+Distributions = {{livingroom = inherited}}
+local handler, groundHandler
+Events = {OnFillContainer = {Add = function(fn) handler = fn end},
+    LoadGridsquare={Add=function(fn) groundHandler=fn end}}
+local durable = {}
+ModData = {getOrCreate = function(name)
+    assert(name == 'rvInteriorFordSupplies'); return durable
+end}
+local weights = {NailsBox = 2, Hammer = 1.5, Saw = 1,
+    DuctTape = 0.5, Vest_BulletSWAT = 5}
+function instanceItem(name)
+    local fluid={removeFluid=function() end, addFluid=function(_,kind,amount) assert(kind=='water' and amount==1) end, getCapacity=function() return 1 end}
+    return {name = name, getUnequippedWeight = function() return weights[name:sub(6)] or 0.1 end, getFluidContainer=function() return fluid end}
+end
+local function load()
+    handler = nil
+    dofile('common/media/lua/server/rvInteriorFordSupplies.lua')
+    return handler
+end
+load()
+assert(Distributions[1].rvfordhome.fridge == inherited.fridge)
+assert(Distributions[1].rvfordhome.crate.rolls == 0)
+local function fixture(role, opts)
+    opts = opts or {}
+    local coords = {tools={0,8,'crate','carpentry_01_16',0},
+        nails={0,8,'crate','carpentry_01_16',32},
+        magazines={0,8,'crate','carpentry_01_16',64},
+        books={1,8,'crate','carpentry_01_16',0},
+        armoryA={0,2,'militarylocker','location_military_generic_01_22',0},
+        armoryB={1,2,'militarylocker','location_military_generic_01_22',0},
+        kitchen={0,7,'counter','fixtures_counters_01_3',0},
+        medicine={0,9,'medicine','fixtures_bathroom_01_29',0},
+        clothes={2,11,'wardrobe','furniture_storage_02_21',0},
+        protection={2,12,'wardrobe','furniture_storage_02_20',0}}
+    local v = coords[role]
+    local items, data = {}, {}
+    local sq = {
+        getX=function() return 25604 + v[1] + (opts.shiftX or 0) end,
+        getY=function() return 13825 + v[2] + (opts.shiftY or 0) end,
+        getZ=function() return opts.z or 0 end,
+        getRoom=function() return {getName=function() return opts.room or 'rvfordhome' end} end,
+    }
+    local o = {getSquare=function() return sq end, getSpriteName=function() return opts.sprite or v[4] end,
+        getRenderYOffset=function() return opts.offset or v[5] end, getModData=function() return data end,
+        transmitModData=function() opts.sent=true end}
+    local c = {getParent=function() return o end, getType=function() return v[3] end,
+        getItems=function() return {size=function() return #items end} end,
+        isHasBeenLooted=function() return opts.looted or false end,
+        getCapacity=function() return opts.capacity or (v[3]=='crate' and 60 or v[3]=='medicine' and 10 or 25) end,
+        getContentsWeight=function() local sum=0;for _,it in ipairs(items) do sum=sum+it:getUnequippedWeight() end;return sum end,
+        AddItem=function(_,it) items[#items+1]=it;return it end}
+    return c, items, data
+end
+local function counts(items)
+    local out={};for _,it in ipairs(items) do out[it.name]=(out[it.name] or 0)+1 end;return out
+end
+local function fill(c) handler('rvfordhome', c:getType(), c) end
+for _,role in ipairs({'tools','nails','magazines','kitchen','medicine','clothes','protection'}) do
+    local c, items, data = fixture(role)
+    fill(c)
+    assert(#items>0 and data.rvInteriorFordSupplies==role)
+    assert(c:getContentsWeight()<=c:getCapacity()+0.0001)
+    local n=#items;fill(c);assert(#items==n,'duplicate event refilled '..role)
+    local cs=counts(items)
+    if role=='tools' then assert(cs['Base.Crowbar']==1 and cs['Base.BlowTorch']==2 and cs['Base.WeldingMask']==1);assert(c:getCapacity()-c:getContentsWeight()<0.5001) end
+    if role=='nails' then assert(cs['Base.NailsBox']==25 and cs['Base.Hammer']==1 and cs['Base.Saw']==1) end
+    if role=='kitchen' then assert(cs['Base.Bowl']==20 and cs['Base.WaterBottle']==6 and cs['Base.Pot']==2 and cs['Base.Pan']==2) end
+    if role=='magazines' then assert(#items==65 and cs['Base.BookCarpentry1']==1 and not cs['Base.BookCarpentry2'] and cs['Base.ElectronicsMag4']==1 and cs['Base.HerbalistMag']==1) end
+    if role=='clothes' then assert(cs['Base.Shoes_ArmyBoots']==2 and cs['Base.Shoes_TrainerTINT']==2 and cs['Base.Tshirt_DefaultTEXTURE_TINT']==5 and cs['Base.HoodieDOWN_WhiteTINT']==5 and cs['Base.PonchoGreen']==1) end
+    if role=='protection' then assert(cs['Base.Trousers_Denim']==5 and cs['Base.Vest_BulletSWAT']==2 and cs['Base.Needle']==2 and cs['Base.Scissors']==1) end
+    -- Removed stock and a replacement cabinet must stay empty even after reloading Lua.
+    for i=#items,1,-1 do items[i]=nil end
+    fill(c);assert(#items==0)
+    load();local replacement, ri=fixture(role);fill(replacement);assert(#ri==0)
+end
+-- Other physical rooms receive independent once-only kits.
+local c, items=fixture('magazines',{shiftX=240,shiftY=240});server=true;fill(c);assert(#items==65);server=false
+for _,opts in ipairs({{room='livingroom'},{shiftX=-60},{shiftY=300},{shiftX=3},
+        {z=1},{sprite='player_built_crate'},{offset=16}}) do
+    local wrong, wi=fixture('tools',opts);fill(wrong);assert(#wi==0)
+end
+-- Existing cargo and already-looted inventories are never overwritten or topped up.
+local c2, i2=fixture('magazines',{shiftY=60});i2[1]=instanceItem('Base.PlayerCargo');fill(c2);assert(#i2==1)
+i2[1]=nil;fill(c2);assert(#i2==0)
+local c3, i3=fixture('magazines',{shiftY=120,looted=true});fill(c3);assert(#i3==0)
+-- Capacity failures remain bounded and never bypass the native limit.
+local tiny, ti=fixture('medicine',{shiftY=180,capacity=0.25});fill(tiny);assert(tiny:getContentsWeight()<=0.25)
+for _,side in ipairs({'armoryA','armoryB'}) do local c=fixture(side);fill(c);assert(armorySides[side]) end
+-- Native rounds the weight left in a locker before adding the returned gun.
+-- These two items total less than 50, but the 8.6135 gun cannot return to
+-- 41.38598 rounded to 41.39. A small reserve must reject that last filler.
+roundTripStock=function(add)
+ local function item(w) return {getUnequippedWeight=function() return w end} end
+ assert(add(item(41.38598)))
+ assert(not add(item(8.6135)),'native rounding leaves rifle unable to return')
+ assert(add(item(8.60)))
+end
+local precise, pi=fixture('armoryA',{shiftY=60,capacity=50});fill(precise)
+for _,it in ipairs(pi) do
+ local remaining=precise:getContentsWeight()-it:getUnequippedWeight()
+ assert(math.floor(remaining*100+0.5)/100+it:getUnequippedWeight()<=50,'return blocked by native rounding')
+end
+roundTripStock=nil
+-- Freed B9 bottom is empty; ground supplies are limited to the two intended tiles.
+local freed, fi=fixture('books');fill(freed);assert(#fi==0)
+local placed=0
+local function ground(x,y,z)
+    return {getX=function() return x end,getY=function() return y end,getZ=function() return z or 0 end,
+        getRoom=function() return {getName=function() return 'rvfordhome' end} end,
+        AddWorldInventoryItem=function(_,name,dx,dy,dz)
+            assert(name=='Base.PropaneTank' and dx>0 and dx<1 and dy>0 and dy<1 and dz==0);placed=placed+1
+        end}
+end
+local a,b=ground(25604,13828),ground(25605,13828)
+groundHandler(a);groundHandler(b);assert(placed==5)
+groundHandler(a);load();groundHandler(b);assert(placed==5,'ground supplies duplicated')
+groundHandler(ground(25606,13828));groundHandler(ground(25604,13828,1));assert(placed==5)
+client=true;load();assert(handler==nil,'client registered a stock mutation');client=false
+print('Ford supplies: exact physical targets, independent durable claims, capacity bounds and server-only mutation pass')

@@ -1,5 +1,5 @@
 {
-  "description": "Ford home with side aisle into central bedside passage, north-facing bed, kitchen, armory, popsicle freezer, water dispenser and oak wardrobe; no seating or workbench",
+  "description": "Ford home with side aisle into central bedside passage, north-facing bed, kitchen, armory, popsicle freezer, water dispenser, medicine cabinet and oak wardrobe; no seating or workbench",
   "cell": [
     100,
     54
@@ -170,6 +170,12 @@
       "y": 12,
       "label": "Oak wardrobe",
       "sprite": "furniture_storage_02_20"
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "label": "Wall medicine cabinet",
+      "sprite": "fixtures_bathroom_01_29"
     }
   ],
   "aisle_x": 2,
@@ -177,5 +183,7 @@
     2,
     0
   ],
-  "aisle_length": 11
+  "aisle_length": 11,
+  "room_name": "rvfordhome",
+  "background_halo": 1
 }
