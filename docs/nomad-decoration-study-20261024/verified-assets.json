@@ -1,0 +1,1176 @@
+{
+  "research_date": "2026-10-24",
+  "build": "42.21.0 isolated installed snapshot",
+  "verification": "Static installed metadata, actual atlas art and placement-code inspection; no game execution or runtime placement acceptance.",
+  "layout_snapshots": {
+    "stepvan": {
+      "description": "Complete Repair Step-Van: six unstacked wooden supply crates C1-C6 then bed C7-C8 with overhead medicine; B1 arrival and clear B aisle; A1 radio, A2 armory, A7-A8 wardrobe; no popsicle freezer, TV or chairs",
+      "cell": [
+        103,
+        54
+      ],
+      "origin": [
+        4,
+        1
+      ],
+      "size": [
+        3,
+        8
+      ],
+      "stride": 60,
+      "grid": 5,
+      "entry": [
+        1,
+        0
+      ],
+      "room_name": "rvstepvanhome",
+      "background_halo": 1,
+      "clear_floor_runs": [
+        {
+          "x": 1,
+          "y": 0,
+          "length": 8
+        }
+      ],
+      "furniture": [
+        {
+          "x": 0,
+          "y": 2,
+          "label": "Electric oven",
+          "sprite": "appliances_cooking_01_12"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "label": "Steel wall cupboard",
+          "sprite": "fixtures_counters_01_31"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "label": "Steel sink counter",
+          "sprite": "fixtures_counters_01_35"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "label": "Sink",
+          "sprite": "fixtures_sinks_01_8"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "label": "Steel wall cupboard",
+          "sprite": "fixtures_counters_01_31"
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "label": "Fridge freezer",
+          "sprite": "appliances_refrigeration_01_13"
+        },
+        {
+          "x": 0,
+          "y": 5,
+          "label": "Water dispenser",
+          "sprite": "location_business_office_generic_01_48"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "label": "Blue bed",
+          "sprite": "furniture_bedding_01_77"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "label": "Blue bed",
+          "sprite": "furniture_bedding_01_76"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "label": "Military armory locker",
+          "sprite": "location_military_generic_01_23"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "label": "Radio utility table",
+          "sprite": "furniture_tables_high_01_16"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "label": "Military ham radio",
+          "sprite": "appliances_com_01_9"
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "label": "Oak wardrobe",
+          "sprite": "furniture_storage_01_37"
+        },
+        {
+          "x": 0,
+          "y": 7,
+          "label": "Oak wardrobe",
+          "sprite": "furniture_storage_01_36"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "label": "Medicine cabinet",
+          "sprite": "fixtures_bathroom_01_38"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "label": "Tools crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "label": "Building supplies crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "label": "Books and magazines crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "label": "Food pantry crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "label": "Kitchen supplies crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "label": "Emergency supplies crate",
+          "sprite": "carpentry_01_16"
+        }
+      ]
+    },
+    "ford": {
+      "description": "Ford home with B-column passage, north-facing blue bed, steel kitchen cabinets, front armory, lengthwise popsicle freezer with medicine cupboard, fridge with clear wall at A8 and steel floor/wall storage at A5, A9 storage stack, C4-C7 single wooden crates, water dispenser, medicine cabinet and oak wardrobe; military radio on C11 table; no seating or workbench",
+      "cell": [
+        100,
+        54
+      ],
+      "origin": [
+        4,
+        1
+      ],
+      "size": [
+        3,
+        13
+      ],
+      "stride": 60,
+      "grid": 5,
+      "furniture": [
+        {
+          "x": 0,
+          "y": 10,
+          "label": "TV storage table",
+          "sprite": "furniture_tables_low_01_13"
+        },
+        {
+          "x": 0,
+          "y": 10,
+          "label": "TV",
+          "sprite": "appliances_television_01_1"
+        },
+        {
+          "x": 0,
+          "y": 11,
+          "label": "Blue bed",
+          "sprite": "furniture_bedding_01_77"
+        },
+        {
+          "x": 0,
+          "y": 12,
+          "label": "Blue bed",
+          "sprite": "furniture_bedding_01_76"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "label": "Military armory cabinet",
+          "sprite": "location_military_generic_01_22"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "label": "Military armory cabinet",
+          "sprite": "location_military_generic_01_22"
+        },
+        {
+          "x": 0,
+          "y": 7,
+          "label": "Fridge / freezer",
+          "sprite": "appliances_refrigeration_01_13"
+        },
+        {
+          "x": 0,
+          "y": 5,
+          "label": "Oven",
+          "sprite": "appliances_cooking_01_12"
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "label": "Sink steel counter",
+          "sprite": "fixtures_counters_01_35"
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "label": "Sink",
+          "sprite": "fixtures_sinks_01_8"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "label": "Popsicle freezer",
+          "sprite": "appliances_refrigeration_01_21"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "label": "Popsicle freezer",
+          "sprite": "appliances_refrigeration_01_20"
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "label": "Wall storage stack 1/3",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "label": "Wall storage stack 2/3",
+          "sprite": "carpentry_01_17"
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "label": "Wall storage stack 3/3",
+          "sprite": "carpentry_01_18"
+        },
+        {
+          "x": 0,
+          "y": 5,
+          "label": "Steel overhead storage cupboard",
+          "sprite": "fixtures_counters_01_31"
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "label": "Steel overhead storage cupboard",
+          "sprite": "fixtures_counters_01_31"
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "label": "Steel storage cabinet",
+          "sprite": "fixtures_counters_01_35"
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "label": "Steel overhead storage cupboard",
+          "sprite": "fixtures_counters_01_31"
+        },
+        {
+          "x": 0,
+          "y": 9,
+          "label": "Water dispenser",
+          "sprite": "location_business_office_generic_01_48"
+        },
+        {
+          "x": 2,
+          "y": 11,
+          "label": "Oak wardrobe",
+          "sprite": "furniture_storage_02_21"
+        },
+        {
+          "x": 2,
+          "y": 12,
+          "label": "Oak wardrobe",
+          "sprite": "furniture_storage_02_20"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "label": "Wall medicine cabinet",
+          "sprite": "fixtures_bathroom_01_29"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "label": "Wooden storage crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "label": "Wooden storage crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "label": "Wooden storage crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "label": "Wooden storage crate",
+          "sprite": "carpentry_01_16"
+        },
+        {
+          "x": 2,
+          "y": 10,
+          "label": "Military radio table",
+          "sprite": "furniture_tables_high_01_16"
+        },
+        {
+          "x": 2,
+          "y": 10,
+          "label": "US Army communications HAM radio, facing west",
+          "sprite": "appliances_com_01_11"
+        }
+      ],
+      "entry": [
+        2,
+        0
+      ],
+      "room_name": "rvfordhome",
+      "background_halo": 1,
+      "clear_floor_runs": [
+        {
+          "x": 2,
+          "y": 0,
+          "length": 3
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "length": 12
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "length": 3
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "32d4c5cb36a52f42782af12dc60ce737ab30a6d3369e3fcc0eb794ee7d3f7102"
+    },
+    {
+      "path": "UPSTREAM.md",
+      "sha256": "763a95c2fd345fe3e388847aef7917208392224dd3bef4b71fec287377a15f07"
+    },
+    {
+      "path": "docs/compatibility.md",
+      "sha256": "e97ee5cb8756322bcd7d7d0dab6f1be72730ebd40643356cc91f9a03a9f40c02"
+    },
+    {
+      "path": "tools/stepvan-interior/layout.json",
+      "sha256": "ded380d31702c9c4801474fe60a7d5215e9e0096d2a1081e963a02353bbb287f"
+    },
+    {
+      "path": "tools/ford-interior/layout.json",
+      "sha256": "7e205f95c03c05eace9cd145681eb1dc969087cfb12ec7ac1c711d382bcf2fc5"
+    },
+    {
+      "path": "scripts/build-stepvan-interior.py",
+      "sha256": "7168d440b23bc8dd9e656c84a93d930c7edfea9e81f632097bb889c18c921bca"
+    },
+    {
+      "path": "scripts/build-ford-interior.py",
+      "sha256": "8533decb66207886608f1dc012fad0521a6792452f0b7332305de92adec6c9ef"
+    },
+    {
+      "path": "common/media/lua/server/rvInteriorFordSupplies.lua",
+      "sha256": "f1955ff2c846c96efe7800acf62da59d73ead72af02ecea85002ae329117bd12"
+    },
+    {
+      "path": "docs/stepvan-swap-20261024.md",
+      "sha256": "a446370044d18ce31b5ee7e631a2667e49adcc7af6f0482ab15dde49e07efaef"
+    },
+    {
+      "path": "docs/stepvan-crates-20261024.md",
+      "sha256": "1d3ae280594692e2a237f4eefa67e6d29541e59854c3b5a4f26362afb207e049"
+    },
+    {
+      "path": "docs/ford-workshop-20261024.md",
+      "sha256": "8c6c1d02ccbd113b13984a020ffeb4e65aca319634142f6c5893f657ccc57084"
+    },
+    {
+      "path": "docs/ford-survival-20261024.md",
+      "sha256": "6eaad41742a194aa817a6567c6e478e271fc0ad0c3b46c0c2d64b58c28e5db50"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/newtiledefinitions.tiles",
+      "sha256": "179e321d9123e58d791e535592102eab9422a409689661e9c38817f60e6bd5dc"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/tiledefinitions_erosion.tiles",
+      "sha256": "b02fc044865be788f0980c1053b0bbff3429852a6ea58e185402869befa943e4"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/tiledefinitions_noiseworks.patch.tiles",
+      "sha256": "e033e277d0a236e98e9f908e2964904a4d350a6b37b3138408602990081ccdef"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/newtiledefinitions.tiles.txt",
+      "sha256": "3c655f52c819fe5c64f104129fbb171d4eb55e9b84436ce44a9ee7987b7baff3"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/tiledefinitions_noiseworks.patch.tiles.txt",
+      "sha256": "c8ceb1c5646fb27e780d4dc62465a9daae25d799cf5d3ebc1bccec6b8561ed66"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/lua/shared/Moveables/ISMoveableSpriteProps.lua",
+      "sha256": "a6a5ab5b36da07ce53587218bffd33963d9caf0b53e571107cc66dbe9f77ab4c"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/lua/server/BuildingObjects/ISPlace3DItemCursor.lua",
+      "sha256": "60ac62234d09c99e22bb4f2f95b90442677098e248b435331334003a1f9dc2f4"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/scripts/generated/items/normal.txt",
+      "sha256": "b76cf5f91dce33567ca2bda305c4e450be297aae6b1fc11b5b34dcb280d74567"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/scripts/generated/items/literature.txt",
+      "sha256": "01f9950ecfa984eb1c874de0eeaee283b8ba265cd249cf34111df9f30268e293"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/scripts/generated/items/drainable.txt",
+      "sha256": "2fc00391613c83d581b53d1142f4f233f8392b29d8f8702fb1b3516b0c047732"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/scripts/generated/models_items.txt",
+      "sha256": "dda8aad64503778d679bcfd0fd2b7cc6f8a53faaa3e311f60f9da55aea3c541e"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/texturepacks/Tiles2x.pack",
+      "sha256": "c06bab79ecc9859fd581d34e9ae5e9cfb6b89ec0a107abe99c3a1af9c88f9df9"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/texturepacks/Tiles2x.floor.pack",
+      "sha256": "0edb8950cd40f08e57b2cca890a7769ddb9989152278c59a9f66fbf24d7c785d"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/texturepacks/UI2.pack",
+      "sha256": "7ce945d34a6a3700df5315b0590e4332c2127203b111cb5686740dcbb136920f"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Backups/installation-manifest.json",
+      "sha256": "8460825d2610b5462e3d002a4781bd8d659ff75181b3d55036e3c5f0f153bf76"
+    }
+  ],
+  "assets": {
+    "Item_Bowl": {
+      "atlas": {
+        "pack": "UI2.pack",
+        "page": "UI20",
+        "rect": [
+          228,
+          539,
+          30,
+          22
+        ],
+        "offset": [
+          1,
+          6
+        ],
+        "original": [
+          32,
+          32
+        ]
+      },
+      "properties": null,
+      "note": "Inventory icon, not world render"
+    },
+    "Item_MugWhite": {
+      "atlas": {
+        "pack": "UI2.pack",
+        "page": "UI22",
+        "rect": [
+          751,
+          770,
+          25,
+          27
+        ],
+        "offset": [
+          4,
+          4
+        ],
+        "original": [
+          32,
+          32
+        ]
+      },
+      "properties": null,
+      "note": "Inventory icon, not world render"
+    },
+    "Item_Notebook": {
+      "atlas": {
+        "pack": "UI2.pack",
+        "page": "UI22",
+        "rect": [
+          394,
+          916,
+          26,
+          30
+        ],
+        "offset": [
+          3,
+          1
+        ],
+        "original": [
+          32,
+          32
+        ]
+      },
+      "properties": null,
+      "note": "Inventory icon, not world render"
+    },
+    "Item_Soap": {
+      "atlas": {
+        "pack": "UI2.pack",
+        "page": "UI22",
+        "rect": [
+          0,
+          954,
+          29,
+          28
+        ],
+        "offset": [
+          2,
+          2
+        ],
+        "original": [
+          32,
+          32
+        ]
+      },
+      "properties": null,
+      "note": "Inventory icon, not world render"
+    },
+    "fixtures_windows_curtains_01_28": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x72",
+        "rect": [
+          206,
+          246,
+          62,
+          213
+        ],
+        "offset": [
+          4,
+          43
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "4,3",
+        "CanScrap": "",
+        "CustomName": "Curtain",
+        "Facing": "E",
+        "GroupName": "Blue",
+        "IsMoveAble": "",
+        "MoveType": "WindowObject",
+        "PickUpWeight": "20",
+        "ScrapUseSkill": "",
+        "ScrapUseTool": "",
+        "attachedW": "",
+        "curtainW": "",
+        "CurtainSound": "Short"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "floors_rugs_01_56": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x76",
+        "rect": [
+          493,
+          512,
+          112,
+          57
+        ],
+        "offset": [
+          11,
+          198
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "0,7",
+        "CustomName": "Door Mat Rug",
+        "IsMoveAble": "",
+        "Material": "Fabric",
+        "MoveType": "FloorRug",
+        "PickUpWeight": "10",
+        "attachedFloor": "",
+        "FootstepMaterial": "Carpet"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "floors_rugs_01_60": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x76",
+        "rect": [
+          128,
+          300,
+          126,
+          64
+        ],
+        "offset": [
+          0,
+          192
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "4,7",
+        "CustomName": "Rug",
+        "IsMoveAble": "",
+        "Material": "Fabric",
+        "MoveType": "FloorRug",
+        "PickUpWeight": "10",
+        "attachedFloor": "",
+        "FootstepMaterial": "Carpet"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "floors_rugs_02_6": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x76",
+        "rect": [
+          0,
+          158,
+          128,
+          77
+        ],
+        "offset": [
+          0,
+          179
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "6,0",
+        "CustomName": "Carpet",
+        "GroupName": "Grey Shag",
+        "IsMoveAble": "",
+        "Material": "Fabric",
+        "MoveType": "FloorRug",
+        "PickUpWeight": "10",
+        "FootstepMaterial": "Carpet"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "lighting_indoor_01_12": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x96",
+        "rect": [
+          731,
+          822,
+          38,
+          55
+        ],
+        "offset": [
+          38,
+          95
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "4,1",
+        "BlocksPlacement": "",
+        "CanScrap": "",
+        "CustomName": "Lamp",
+        "Facing": "E",
+        "GroupName": "Blue",
+        "HasLightOnSprite": "",
+        "IsMoveAble": "",
+        "IsSurfaceOffset": "",
+        "IsTableTop": "",
+        "LightRadius": "6",
+        "Material": "Electric",
+        "PickUpWeight": "20",
+        "ScrapSize": "Small",
+        "Surface": "34",
+        "lightB": "150",
+        "lightG": "80",
+        "lightR": "50",
+        "lightswitch": "",
+        "AmbientSound": "LightBulbAmbiance"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "lighting_indoor_01_9": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x96",
+        "rect": [
+          771,
+          919,
+          30,
+          57
+        ],
+        "offset": [
+          38,
+          96
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "1,1",
+        "BlocksPlacement": "",
+        "CanScrap": "",
+        "CustomName": "Lamp",
+        "Facing": "N",
+        "GroupName": "Grey",
+        "HasLightOnSprite": "",
+        "IsMoveAble": "",
+        "IsSurfaceOffset": "",
+        "IsTableTop": "",
+        "LightRadius": "6",
+        "Material": "Electric",
+        "PickUpWeight": "20",
+        "ScrapSize": "Small",
+        "Surface": "34",
+        "lightB": "200",
+        "lightG": "240",
+        "lightR": "240",
+        "lightswitch": "",
+        "AmbientSound": "LightBulbAmbiance"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "location_business_office_generic_01_15": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x101",
+        "rect": [
+          706,
+          650,
+          61,
+          88
+        ],
+        "offset": [
+          5,
+          59
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "7,1",
+        "CustomName": "Noteboard",
+        "Facing": "E",
+        "GroupName": "Cork",
+        "IsHigh": "",
+        "IsMoveAble": "",
+        "MoveType": "WallObject",
+        "PickUpWeight": "20"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "location_business_office_generic_01_7": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x101",
+        "rect": [
+          94,
+          900,
+          62,
+          89
+        ],
+        "offset": [
+          60,
+          59
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "7,0",
+        "CustomName": "Noteboard",
+        "Facing": "S",
+        "GroupName": "Cork",
+        "IsHigh": "",
+        "IsMoveAble": "",
+        "MoveType": "WallObject",
+        "PickUpWeight": "20"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "location_entertainment_gallery_01_102": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x114",
+        "rect": [
+          549,
+          853,
+          59,
+          74
+        ],
+        "offset": [
+          4,
+          37
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "6,12",
+        "CustomName": "Painting",
+        "Facing": "E",
+        "GroupName": "Riverside",
+        "IsMoveAble": "",
+        "MaterialType": "Wood",
+        "MoveType": "WallObject",
+        "PickUpWeight": "100",
+        "attachedW": ""
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "location_entertainment_gallery_01_32": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x113",
+        "rect": [
+          62,
+          929,
+          59,
+          74
+        ],
+        "offset": [
+          63,
+          43
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "0,4",
+        "CustomName": "Painting",
+        "Facing": "S",
+        "GroupName": "Riverside",
+        "IsMoveAble": "",
+        "MaterialType": "Wood",
+        "MoveType": "WallObject",
+        "PickUpWeight": "100",
+        "attachedN": ""
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "vegetation_indoor_01_6": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x244",
+        "rect": [
+          981,
+          43,
+          28,
+          49
+        ],
+        "offset": [
+          10,
+          114
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "6,0",
+        "BlocksPlacement": "",
+        "CustomName": "Orange Plant",
+        "IsMoveAble": "",
+        "IsSurfaceOffset": "",
+        "IsTableTop": "",
+        "PickUpWeight": "10",
+        "Surface": "34"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "walls_decoration_01_104": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x250",
+        "rect": [
+          742,
+          980,
+          28,
+          42
+        ],
+        "offset": [
+          27,
+          32
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "0,13",
+        "CanScrap": "",
+        "CustomName": "Clock",
+        "Facing": "E",
+        "GroupName": "Square Wall",
+        "IsHigh": "",
+        "IsMoveAble": "",
+        "Material": "Electric",
+        "MoveType": "WallObject",
+        "PickUpWeight": "30",
+        "ScrapSize": "Small"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "walls_decoration_01_105": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x250",
+        "rect": [
+          959,
+          854,
+          28,
+          42
+        ],
+        "offset": [
+          73,
+          32
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "1,13",
+        "CanScrap": "",
+        "CustomName": "Clock",
+        "Facing": "S",
+        "GroupName": "Square Wall",
+        "IsHigh": "",
+        "IsMoveAble": "",
+        "Material": "Electric",
+        "MoveType": "WallObject",
+        "PickUpWeight": "30",
+        "ScrapSize": "Small"
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "walls_decoration_01_34": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x249",
+        "rect": [
+          130,
+          883,
+          62,
+          84
+        ],
+        "offset": [
+          2,
+          43
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "2,4",
+        "CustomName": "Painting",
+        "Facing": "E",
+        "GroupName": "Waterbeach Hills",
+        "IsHigh": "",
+        "IsMoveAble": "",
+        "MoveType": "WallObject",
+        "PickUpWeight": "30",
+        "WallOverlay": "",
+        "attachedW": ""
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "walls_decoration_01_35": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x249",
+        "rect": [
+          264,
+          679,
+          63,
+          85
+        ],
+        "offset": [
+          62,
+          43
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "3,4",
+        "CustomName": "Painting",
+        "Facing": "S",
+        "GroupName": "Waterbeach Hills",
+        "IsHigh": "",
+        "IsMoveAble": "",
+        "MoveType": "WallObject",
+        "PickUpWeight": "30",
+        "WallOverlay": "",
+        "attachedN": ""
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "walls_decoration_01_42": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x249",
+        "rect": [
+          253,
+          947,
+          39,
+          71
+        ],
+        "offset": [
+          73,
+          65
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "2,5",
+        "CustomName": "Painting",
+        "Facing": "S",
+        "GroupName": "Lighthouse",
+        "IsHigh": "",
+        "IsMoveAble": "",
+        "MoveType": "WallObject",
+        "PickUpWeight": "30",
+        "WallOverlay": "",
+        "attachedN": ""
+      },
+      "note": "Cropped installed native tile texture"
+    },
+    "walls_decoration_01_43": {
+      "atlas": {
+        "pack": "Tiles2x.pack",
+        "page": "Tiles2x249",
+        "rect": [
+          935,
+          791,
+          38,
+          69
+        ],
+        "offset": [
+          15,
+          64
+        ],
+        "original": [
+          128,
+          256
+        ]
+      },
+      "properties": {
+        "xy": "3,5",
+        "CustomName": "Painting",
+        "Facing": "E",
+        "GroupName": "Lighthouse",
+        "IsHigh": "",
+        "IsMoveAble": "",
+        "MoveType": "WallObject",
+        "PickUpWeight": "30",
+        "WallOverlay": "",
+        "attachedW": ""
+      },
+      "note": "Cropped installed native tile texture"
+    }
+  },
+  "verification_checks": "See static-verification.json. All selected tile properties independently compared against installed binary .tiles files after patch merge.",
+  "verified_loose_item_models": {
+    "Base.MugWhite": {
+      "world_model": "MugWhite",
+      "mesh": "media/models_X/WorldItems/Mug.fbx",
+      "mesh_sha256": "e679263d18f776349c2a7bbd8667f405f3a2bdf5a3293ab7d1c1e2339b3f8343"
+    },
+    "Base.Notebook": {
+      "world_model": "EmptyNotebook",
+      "mesh": "media/models_X/WorldItems/EmptyNotebook.fbx",
+      "mesh_sha256": "134d32a4dce8bc51fde012e3b0faf2079ce26b540f11002f808da74dbe73752a"
+    },
+    "Base.Bowl": {
+      "world_model": "BowlGround",
+      "mesh": "media/models_X/WorldItems/Bowl.fbx",
+      "mesh_sha256": "ca77786f1d9e799525f738cbba9fc78918d004299c2e6bafcd0b6b597c9e24e1"
+    },
+    "Base.Soap2": {
+      "world_model": "Soap",
+      "mesh": "media/models_X/WorldItems/Soap.fbx",
+      "mesh_sha256": "26589a390560c80e2dee9660c7af7f30c773a401d71a350f1e439e1239d15990"
+    }
+  }
+}

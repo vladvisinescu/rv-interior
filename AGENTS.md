@@ -41,6 +41,17 @@ checks for meaningful changes.
 - Do not pretend unloaded rooms or vehicles are fully simulated. Bound work,
   gate recurring diagnostics and measure before optimizing.
 
+## Interior design preferences
+
+For new or revised interior designs, read [docs/decoration-design-guide.md](docs/decoration-design-guide.md).
+User defaults recorded 2026-10-24:
+
+- Include one red-variant lamp with colored red emitted light in every interior design.
+- Include shag carpet wherever it fits the room and preserves access and clearances.
+- Use mattresses in very small interiors and in suitable small interiors; verify the native footprint and usable bed access.
+
+These guide future designs; they do not authorize automatic retrofits, saved-world migrations or changes to an existing fixed layout during research.
+
 ## Workflow
 
 1. Inspect the Git state and relevant code; make small reviewable changes.

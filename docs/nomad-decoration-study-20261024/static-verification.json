@@ -1,0 +1,41 @@
+{
+  "binary_tile_definition_parses": {
+    "newtiledefinitions.tiles": {
+      "sheets": 425,
+      "tiles": 56606,
+      "complete_parse": true
+    },
+    "tiledefinitions_erosion.tiles": {
+      "sheets": 28,
+      "tiles": 1706,
+      "complete_parse": true
+    },
+    "tiledefinitions_noiseworks.patch.tiles": {
+      "sheets": 95,
+      "tiles": 11920,
+      "complete_parse": true
+    }
+  },
+  "selected_sprites_binary_equals_exported_text": [
+    "fixtures_windows_curtains_01_28",
+    "floors_rugs_01_56",
+    "floors_rugs_01_60",
+    "floors_rugs_02_6",
+    "lighting_indoor_01_12",
+    "lighting_indoor_01_9",
+    "location_business_office_generic_01_15",
+    "location_business_office_generic_01_7",
+    "location_entertainment_gallery_01_102",
+    "location_entertainment_gallery_01_32",
+    "vegetation_indoor_01_6",
+    "walls_decoration_01_104",
+    "walls_decoration_01_105",
+    "walls_decoration_01_34",
+    "walls_decoration_01_35",
+    "walls_decoration_01_42",
+    "walls_decoration_01_43"
+  ],
+  "rug_collision_and_single_tile_checks": true,
+  "compact_painting_overlay_checks": true,
+  "plan_layout_snapshots_still_match": true
+}
