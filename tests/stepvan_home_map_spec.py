@@ -48,22 +48,24 @@ for x,y,w,h in rooms:
         expected=('floors_interior_tilesandwood_01_42',)
         if dy==0:expected+=('f_rvinterior1_61',)
         assert grid[x+1,y+dy,0]==expected,'blocked B aisle or entry route'
-    assert grid[x,y,0][-2:]==('appliances_refrigeration_01_21','fixtures_bathroom_01_29')
-    assert grid[x,y+1,0][-1]=='appliances_refrigeration_01_20'
+    assert grid[x,y,0][-2:]==('furniture_tables_high_01_16','appliances_com_01_9')
+    assert grid[x,y+1,0][-1]=='location_military_generic_01_23'
+    for dy in (1,4):
+        assert grid[x+2,y+dy,0]==('floors_interior_tilesandwood_01_42',), 'freed C-side tile blocked'
     assert grid[x,y+2,0][-2:]==('appliances_cooking_01_12','fixtures_counters_01_31')
     assert grid[x,y+3,0][-3:]==('fixtures_counters_01_35','fixtures_sinks_01_8','fixtures_counters_01_31')
     assert grid[x,y+4,0][-1]=='appliances_refrigeration_01_13'
     assert 'fixtures_counters_01_31' not in grid[x,y+4,0],'cupboard intersects tall fridge'
     assert grid[x,y+5,0][-1]=='location_business_office_generic_01_48'
-    assert grid[x,y+6,0][-1]=='furniture_bedding_01_77'
-    assert grid[x,y+7,0][-1]=='furniture_bedding_01_76'
-    assert grid[x+2,y+1,0][-1]=='location_military_generic_01_31'
+    assert grid[x+2,y+6,0][-2:]==('furniture_bedding_01_77','fixtures_bathroom_01_38')
+    assert grid[x+2,y+7,0][-1]=='furniture_bedding_01_76'
     assert grid[x+2,y+2,0][-3:]==('carpentry_01_16','carpentry_01_17','carpentry_01_18')
     assert grid[x+2,y+3,0][-2:]==('fixtures_counters_01_39','fixtures_counters_01_28')
-    assert grid[x+2,y+4,0][-2:]==('furniture_tables_high_01_16','appliances_com_01_11')
     assert grid[x+2,y+5,0][-1]=='carpentry_01_16'
-    assert grid[x+2,y+6,0][-1]=='furniture_storage_02_21'
-    assert grid[x+2,y+7,0][-1]=='furniture_storage_02_20'
+    assert grid[x,y+6,0][-1]=='furniture_storage_01_37'
+    assert grid[x,y+7,0][-1]=='furniture_storage_01_36'
+    assert all(t not in ('appliances_refrigeration_01_20','appliances_refrigeration_01_21')
+               for dx in range(3) for dy in range(8) for t in grid[x+dx,y+dy,0]), 'popsicle freezer remains'
     assert all('seating' not in t and 'television' not in t
                for dx in range(3) for dy in range(8) for t in grid[x+dx,y+dy,0])
     assert 'f_rvinterior1_40' in grid[x+3,y+7,0]

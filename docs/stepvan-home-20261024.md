@@ -1,5 +1,7 @@
 # Complete Repair Step-Van survival home — 2026-10-24
 
+Later same-day revision: [rearranged furnishings and cleaning supplies](stepvan-swap-20261024.md). The layout and 735/18 totals below describe the first accepted baseline.
+
 The user approved the [3×8 mockup](stepvan-survival-proposal-20261024.md) and
 requested implementation. The exact variant
 `Base.85chevyStepVanTheCompleteRepair` now has its own 25 identically furnished

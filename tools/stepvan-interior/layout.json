@@ -1,5 +1,5 @@
 {
-  "description": "Approved Complete Repair Step-Van survival home: no TV or chairs; kitchen, freezer, water, bed, wardrobe, armory, tools, pantry, emergency kit and military radio around a clear B aisle",
+  "description": "Complete Repair Step-Van: A1 radio, A2 east-facing armory, A7-A8 oak wardrobe, C7-C8 bed and overhead medicine cabinet; kitchen with cleaning cupboard, pantry, water and emergency kit; clear B aisle, no popsicle freezer, TV or chairs",
   "cell": [
     103,
     54
@@ -29,28 +29,15 @@
     {
       "x": 2,
       "y": 0,
+      "length": 2
+    },
+    {
+      "x": 2,
+      "y": 4,
       "length": 1
     }
   ],
   "furniture": [
-    {
-      "x": 0,
-      "y": 0,
-      "label": "Popsicle freezer",
-      "sprite": "appliances_refrigeration_01_21"
-    },
-    {
-      "x": 0,
-      "y": 1,
-      "label": "Popsicle freezer",
-      "sprite": "appliances_refrigeration_01_20"
-    },
-    {
-      "x": 0,
-      "y": 0,
-      "label": "Medicine cabinet",
-      "sprite": "fixtures_bathroom_01_29"
-    },
     {
       "x": 0,
       "y": 2,
@@ -94,22 +81,22 @@
       "sprite": "location_business_office_generic_01_48"
     },
     {
-      "x": 0,
+      "x": 2,
       "y": 6,
       "label": "Blue bed",
       "sprite": "furniture_bedding_01_77"
     },
     {
-      "x": 0,
+      "x": 2,
       "y": 7,
       "label": "Blue bed",
       "sprite": "furniture_bedding_01_76"
     },
     {
-      "x": 2,
+      "x": 0,
       "y": 1,
       "label": "Military armory locker",
-      "sprite": "location_military_generic_01_31"
+      "sprite": "location_military_generic_01_23"
     },
     {
       "x": 2,
@@ -142,16 +129,16 @@
       "sprite": "fixtures_counters_01_28"
     },
     {
-      "x": 2,
-      "y": 4,
+      "x": 0,
+      "y": 0,
       "label": "Radio utility table",
       "sprite": "furniture_tables_high_01_16"
     },
     {
-      "x": 2,
-      "y": 4,
+      "x": 0,
+      "y": 0,
       "label": "Military ham radio",
-      "sprite": "appliances_com_01_11"
+      "sprite": "appliances_com_01_9"
     },
     {
       "x": 2,
@@ -160,16 +147,22 @@
       "sprite": "carpentry_01_16"
     },
     {
-      "x": 2,
+      "x": 0,
       "y": 6,
       "label": "Oak wardrobe",
-      "sprite": "furniture_storage_02_21"
+      "sprite": "furniture_storage_01_37"
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "label": "Oak wardrobe",
+      "sprite": "furniture_storage_01_36"
     },
     {
       "x": 2,
-      "y": 7,
-      "label": "Oak wardrobe",
-      "sprite": "furniture_storage_02_20"
+      "y": 6,
+      "label": "Medicine cabinet",
+      "sprite": "fixtures_bathroom_01_38"
     }
   ]
 }

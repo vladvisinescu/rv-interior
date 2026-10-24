@@ -356,3 +356,23 @@ migrated under the user's unpublished-prototype exception. Other Step-Vans retai
 their pools. See `stepvan-home-20261024.md`, `ford-survival-20261024.md` and
 `semi-interiors-20261024.md` for evidence and fixture corrections. Mac/Deck
 payload checksums pass; Deck/controller and independent-client MP remain separate.
+
+### 2026-10-24 Step-Van follow-up
+
+The Complete Repair home's approved revision swaps its bed/wardrobe sides,
+places radio/table at A1 and the east-facing military locker at A2, removes the
+popsicle freezer, and hangs the medicine cabinet over C7's bed tile. Storage is
+675 across 16 native compartments; A4's steel floor cabinet now contains 15
+cleaning items, including two empty buckets and native full cleaner/bleach
+bottles. See [revision and native checks](stepvan-swap-20261024.md).
+
+The separate original shared Chevy pool now omits cardboard-box and trashed
+layouts, retaining empty, oak double-bed, cold-storage and bed/toaster themes.
+Its 25 slot identities and room/square associations remain unchanged, with a
+7/6/6/6 distribution; the 16 already-retained slots are tile-identical. Only nine
+original ground footprints change. Complete Repair's fixed authored pool and
+SWAT's separate pool remain independent. Reproducible curation is reapplied
+by the converter and checked by the validator; an independent decoder compares
+all target and unrelated tiles against immutable upstream plus native metadata
+hashes. [Original catalogue and selection notes](stepvan-interior-options-20261024.md)
+retain the six-layout image as historical context.

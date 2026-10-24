@@ -1,0 +1,31 @@
+{
+  "game_build": "42.21.0",
+  "selection": "tools/stepvan-interiors/selection.json",
+  "source": "upstream/RV_Interior/media/maps/vehicle_interior/82_41",
+  "metadata_sha256": {
+    "96_48": "672892a16fabecc97a3b56271bd865736dfc6c4354c68b8c6ac3de1123f4e186",
+    "97_48": "4e3c27e4a400d9d2defffbf10504adc821cf5b68e3f5f4b1949bba12c5df524f"
+  },
+  "files": [
+    {
+      "path": "96_48.lotheader",
+      "bytes": 3297,
+      "sha256": "8e53da08679919bb3f9c4b6cdf81eed173425b12f86c7318614207dc51bbe89b"
+    },
+    {
+      "path": "97_48.lotheader",
+      "bytes": 2223,
+      "sha256": "889d37a8eaf12d8c65e0a2f0a1c21366649c733f4366fdb675e40483b346222f"
+    },
+    {
+      "path": "world_96_48.lotpack",
+      "bytes": 1068612,
+      "sha256": "5e72e9d6cdcfcc6744fe38fe2da7e16be3d1ec3380afba1ab3eda645e299c26b"
+    },
+    {
+      "path": "world_97_48.lotpack",
+      "bytes": 295852,
+      "sha256": "2bc688111a8d155c54157050bc01a478734b68fea25deecb9ac529c996f48e31"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "description": "Original shared Chevy pool without cardboard/trashed themes. Retained original rooms and all 25 slot identities stay; Complete Repair and SWAT are separate.",
+  "origin": [24600, 12300],
+  "stride": 60,
+  "grid": 5,
+  "size": [2, 4],
+  "templates": {
+    "empty": [24600, 12300],
+    "oak_double_bed": [24780, 12300],
+    "cold_storage": [24840, 12300],
+    "bed_toaster": [24660, 12360]
+  },
+  "slots": [
+    "empty", "empty", "oak_double_bed", "oak_double_bed", "cold_storage",
+    "empty", "bed_toaster", "cold_storage", "bed_toaster", "oak_double_bed",
+    "cold_storage", "bed_toaster", "empty", "empty", "oak_double_bed",
+    "bed_toaster", "cold_storage", "bed_toaster", "oak_double_bed", "empty",
+    "cold_storage", "empty", "bed_toaster", "cold_storage", "oak_double_bed"
+  ]
+}

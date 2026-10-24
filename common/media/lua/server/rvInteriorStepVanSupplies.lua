@@ -29,6 +29,8 @@ local kits = {
         {'OilVegetable',1}, {'Salt',1}, {'Pepper',1}, {'BouillonCube',4}, {'TinOpener',1}},
     kitchen = {{'Bowl',8}, {'Pot',2}, {'Pan',2}, {'Saucepan',1},
         {'WaterBottle',4}, {'Matches',2}},
+    cleaning = {{'CleaningLiquid2',2}, {'Bleach',2}, {'Soap2',4},
+        {'BucketEmpty',2}, {'Sponge',4}, {'Mop',1}},
     medicine = {{'Bandage',12}, {'AlcoholBandage',12}, {'Disinfectant',2},
         {'AlcoholWipes',2}, {'CottonBalls',10}, {'Tweezers',1}, {'SutureNeedle',4},
         {'SutureNeedleHolder',1}, {'Scissors',1}, {'Antibiotics',2}, {'Pills',2},
@@ -65,7 +67,7 @@ local function identify(container)
     local x, y = square:getX()-26372, square:getY()-13825
     if x < 0 or x > 242 or y < 0 or y > 247 then return end
     local dx, dy, kind, sprite = x%60, y%60, container:getType(), object:getSpriteName()
-    if dx==2 and dy==1 and kind=='militarylocker' and sprite=='location_military_generic_01_31' then
+    if dx==0 and dy==1 and kind=='militarylocker' and sprite=='location_military_generic_01_23' then
         return 'armory', object, square
     elseif dx==2 and dy==2 and kind=='crate' and sprite=='carpentry_01_16' then
         local offset = object:getRenderYOffset()
@@ -75,13 +77,15 @@ local function identify(container)
     elseif dx==2 and dy==3 and kind=='counter' then
         if sprite=='fixtures_counters_01_39' then return 'pantry',object,square end
         if sprite=='fixtures_counters_01_28' then return 'kitchen',object,square end
-    elseif dx==0 and dy==0 and kind=='medicine' and sprite=='fixtures_bathroom_01_29' then
+    elseif dx==0 and dy==3 and kind=='counter' and sprite=='fixtures_counters_01_35' then
+        return 'cleaning',object,square
+    elseif dx==2 and dy==6 and kind=='medicine' and sprite=='fixtures_bathroom_01_38' then
         return 'medicine',object,square
     elseif dx==2 and dy==5 and kind=='crate' and sprite=='carpentry_01_16' then
         return 'emergency',object,square
-    elseif dx==2 and kind=='wardrobe' then
-        if dy==6 and sprite=='furniture_storage_02_21' then return 'clothes',object,square end
-        if dy==7 and sprite=='furniture_storage_02_20' then return 'repair',object,square end
+    elseif dx==0 and kind=='wardrobe' then
+        if dy==6 and sprite=='furniture_storage_01_37' then return 'clothes',object,square end
+        if dy==7 and sprite=='furniture_storage_01_36' then return 'repair',object,square end
     end
 end
 

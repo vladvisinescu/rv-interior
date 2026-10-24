@@ -33,11 +33,16 @@ if map_manifest_path.is_file():
     extra = [row for manifest_name, _ in authored
              if (ROOT / manifest_name).is_file()
              for row in json.loads((ROOT / manifest_name).read_text())['files']]
-    curated_manifest = ROOT / 'docs/semi-interiors-map.json'
-    curated = json.loads(curated_manifest.read_text())['files'] if curated_manifest.is_file() else []
+    curations = [('docs/semi-interiors-map.json', 'scripts/curate-semi-interiors.py'),
+                 ('docs/stepvan-interiors-map.json', 'scripts/curate-stepvan-interiors.py')]
+    curated = [row for manifest_name, _ in curations
+               if (ROOT / manifest_name).is_file()
+               for row in json.loads((ROOT / manifest_name).read_text())['files']]
     overlays = {row['path']: row for row in curated}
+    if len(overlays) != len(curated):
+        raise SystemExit('Map curations overlap; combine their builders explicitly')
     if not overlays.keys() <= {row['path'] for row in converted['files']}:
-        raise SystemExit('Semi curation includes a non-converted map file')
+        raise SystemExit('Map curation includes a non-converted map file')
     if {p.name for p in map_root.iterdir() if p.is_file()} != {r['path'] for r in converted['files'] + extra}:
         raise SystemExit('Converted map inventory changed')
     for row in [overlays.get(row['path'], row) for row in converted['files']] + extra:
@@ -47,8 +52,9 @@ if map_manifest_path.is_file():
     for manifest_name, builder in authored:
         if (ROOT / manifest_name).is_file():
             subprocess.run(['python3', str(ROOT / builder), '--check'], check=True)
-    if curated:
-        subprocess.run(['python3', str(ROOT / 'scripts/curate-semi-interiors.py'), '--check'], check=True)
+    for manifest_name, builder in curations:
+        if (ROOT / manifest_name).is_file():
+            subprocess.run(['python3', str(ROOT / builder), '--check'], check=True)
 for payload in ('common', '42'):
     for path in (ROOT / payload).rglob('*'):
         if path.is_file() and path.suffix in ('.java', '.class', '.jar'):

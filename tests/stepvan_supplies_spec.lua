@@ -23,7 +23,7 @@ end
 -- Installed B42.21 weights. Inherited clothing defaults conservatively use 1;
 -- full water bottles include their native one-litre contents. Books and recipe
 -- magazines are 1/.5, so the complete reading kit must fit at its real 44.5.
-local weights={NailsBox=2,AlcoholBandage=.1,AlcoholWipes=.3,Antibiotics=.1,
+local weights={CleaningLiquid2=.8,Bleach=1.2,Soap2=.2,BucketEmpty=1,Sponge=.1,Mop=2,NailsBox=2,AlcoholBandage=.1,AlcoholWipes=.3,Antibiotics=.1,
     Bag_ALICEpack_Army=2,Bandage=.1,Battery=.1,BlowTorch=1,BouillonCube=.1,
     Bowl=.5,CannedBolognese=.8,CannedCorn=.8,CottonBalls=.1,Crowbar=2,
     DenimStrips=.2,Disinfectant=.2,DriedBlackBeans=2,DriedKidneyBeans=2,
@@ -51,13 +51,14 @@ local targets={
     tools={2,2,'crate','carpentry_01_16',0,60},
     nails={2,2,'crate','carpentry_01_16',32,60},
     reading={2,2,'crate','carpentry_01_16',64,60},
-    armory={2,1,'militarylocker','location_military_generic_01_31',0,50},
+    armory={0,1,'militarylocker','location_military_generic_01_23',0,50},
     pantry={2,3,'counter','fixtures_counters_01_39',0,50},
     kitchen={2,3,'counter','fixtures_counters_01_28',0,50},
-    medicine={0,0,'medicine','fixtures_bathroom_01_29',0,10},
+    cleaning={0,3,'counter','fixtures_counters_01_35',0,50},
+    medicine={2,6,'medicine','fixtures_bathroom_01_38',0,10},
     emergency={2,5,'crate','carpentry_01_16',0,60},
-    clothes={2,6,'wardrobe','furniture_storage_02_21',0,25},
-    repair={2,7,'wardrobe','furniture_storage_02_20',0,25}}
+    clothes={0,6,'wardrobe','furniture_storage_01_37',0,25},
+    repair={0,7,'wardrobe','furniture_storage_01_36',0,25}}
 local function fixture(role,opts)
     opts=opts or {};local v=targets[role]
     local data={}
@@ -80,6 +81,11 @@ for role in pairs(targets) do
     assert(data.rvInteriorStepVanSupplies==role and c:getContentsWeight()<=c:getCapacity())
     if role~='armory'then assert(#items>0)end
     local n=#items;fill(c);assert(#items==n,'duplicate grant '..role)
+    if role=='cleaning'then
+        local found={};for _,it in ipairs(items) do found[it.name]=(found[it.name] or 0)+1 end
+        assert(math.abs(c:getContentsWeight()-9.2)<.001)
+        assert(#items==15 and found['Base.BucketEmpty']==2 and found['Base.CleaningLiquid2']==2 and found['Base.Bleach']==2 and found['Base.Soap2']==4 and found['Base.Sponge']==4 and found['Base.Mop']==1)
+    end
     if role=='reading'then assert(#items==65 and math.abs(c:getContentsWeight()-44.5)<.001)end
     if role=='pantry'then assert(#items==35 and math.abs(c:getContentsWeight()-32.6)<.001)end
     if role=='kitchen'then
