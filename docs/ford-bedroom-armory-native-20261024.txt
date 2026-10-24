@@ -1,0 +1,52 @@
+Build 42.21.0 isolated Mac SP, disposable FordWorkshop_20261024_Run5
+Focused moved-container transfers; full room geometry/power inspection.
+
+Before full process restart:
+RVFORD PARKED_TOW_POWER_FIXTURE
+RVFORD ENTRY_STATE	Base.FordTranscontinentalTrailer	TrunkDoor	false	true	nil
+RVFORD ARMORY_CABINET	50	location_military_generic_01_22
+RVFORD COLD_STORAGE_POWER	appliances_refrigeration_01_13	fridge	true	0.20000000298023224
+RVFORD COLD_STORAGE_POWER	appliances_refrigeration_01_13	freezer	true	0.20000000298023224
+RVFORD SINK	fixtures_sinks_01_8	true	false
+RVFORD POTTERY_BENCH	crafted_01_70	Pottery_Bench
+RVFORD COLD_STORAGE_POWER	appliances_refrigeration_01_38	freezer	true	0.20000000298023224
+RVFORD ARMORY_CABINET	50	location_military_generic_01_22
+RVFORD POTTERY_BENCH	crafted_01_71	Pottery_Bench
+RVFORD COLD_STORAGE_POWER	appliances_refrigeration_01_39	freezer	true	0.20000000298023224
+RVFORD LIGHT_STATE	true	false
+RVFORD LIGHT_SET	true	true
+RVFORD STORAGE_CAPACITY	930	6	2
+RVFORD GEOMETRY_FURNITURE_PASS	15	39	2	2	2	1	1	22
+RVFORD REQUESTED_COORDINATES_PASS	A1-A2 bed	B1 TV	A3-B3 south armory	C1 switch
+RVFORD TOW_POWER_PASS	6.5	false
+RVFORD AISLE_WALK_PASS	25846.5	13957.5
+RVFORD CONTAINER_TRANSFER_PASS	militarylocker	location_military_generic_01_22	0:2:2:0
+RVFORD CONTAINER_TRANSFER_PASS	sidetable	furniture_tables_low_01_13	1:0:2:0
+RVFORD CONTAINER_TRANSFER_PASS	militarylocker	location_military_generic_01_22	1:2:1:0
+RVFORD TRANSFERS_PASS	3
+RVFORD CORRECT_RETURN_PASS	15	10678	10013
+RVFORD READY_FOR_SAVE_RELOAD
+
+After full process restart and native Rest:
+RVFORD ARMORY_CABINET	50	location_military_generic_01_22
+RVFORD COLD_STORAGE_POWER	appliances_refrigeration_01_13	fridge	true	0.20000000298023224
+RVFORD COLD_STORAGE_POWER	appliances_refrigeration_01_13	freezer	true	0.20000000298023224
+RVFORD SINK	fixtures_sinks_01_8	true	false
+RVFORD POTTERY_BENCH	crafted_01_70	Pottery_Bench
+RVFORD COLD_STORAGE_POWER	appliances_refrigeration_01_38	freezer	true	0.20000000298023224
+RVFORD ARMORY_CABINET	50	location_military_generic_01_22
+RVFORD POTTERY_BENCH	crafted_01_71	Pottery_Bench
+RVFORD COLD_STORAGE_POWER	appliances_refrigeration_01_39	freezer	true	0.20000000298023224
+RVFORD LIGHT_STATE	true	true
+RVFORD LIGHT_SET	true	true
+RVFORD STORAGE_CAPACITY	930	6	2
+RVFORD GEOMETRY_FURNITURE_PASS	15	39	2	2	2	1	1	22
+RVFORD REQUESTED_COORDINATES_PASS	A1-A2 bed	B1 TV	A3-B3 south armory	C1 switch
+RVFORD DISK_CONTAINER_PASS	militarylocker	0:2:2:0
+RVFORD DISK_CONTAINER_PASS	sidetable	1:0:2:0
+RVFORD DISK_CONTAINER_PASS	militarylocker	1:2:1:0
+RVFORD SAVE_RELOAD_PASS	3
+RVFORD CORRECT_RETURN_PASS	15	10678	10013
+RVFORD REENTRY_PASS
+RVFORD BED_REST_PASS	25845.1875	13946.4580078125
+RVFORD ALL_PASS

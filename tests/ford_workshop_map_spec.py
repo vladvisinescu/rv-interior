@@ -48,20 +48,20 @@ for x, y, w, h in rooms:
             assert grid[x + dx, y + dy, 0][0] == 'floors_interior_tilesandwood_01_42'
             assert grid[x + dx, y + dy, 1] == ('floors_exterior_street_01_14',)
     # Native collision still needs a game test; no furniture may occupy the side aisle.
-    assert grid[x + 2, y, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_61')
+    assert grid[x + 2, y, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_61', 'lighting_indoor_01_0')
     for dy in range(1, 13):
         assert grid[x + 2, y + dy, 0] == ('floors_interior_tilesandwood_01_42',)
-    assert grid[x, y + 1, 0][-1] == 'furniture_bedding_01_2'
-    assert grid[x + 1, y + 1, 0][-1] == 'furniture_bedding_01_3'
-    # Every single-tile fixture has a clear service square directly in front.
-    # Bed, bench and freezer span the other two columns and meet the side aisle.
-    for dy in (0, 2, 3, 4, 5, 6, 7, 8, 10, 11):
+    assert grid[x, y, 0][-1] == 'furniture_bedding_01_1'
+    assert grid[x, y + 1, 0][-1] == 'furniture_bedding_01_0'
+    assert grid[x + 1, y, 0][-2:] == ('furniture_tables_low_01_13', 'appliances_television_01_1')
+    # Bed and TV share B2 as service floor; both south-facing armory
+    # cabinets have clear fronts at A4/B4. The kitchen remains unchanged.
+    for dy in (1, 3, 4, 5, 6, 7, 8, 10, 11):
         expected = ('floors_interior_tilesandwood_01_42',)
-        if dy == 0:
-            expected += ('f_rvinterior1_61',)
         assert grid[x + 1, y + dy, 0] == expected, 'blocked fixture front'
-    assert grid[x, y + 2, 0][-1] == 'location_military_generic_01_23'
-    assert grid[x, y + 3, 0][-1] == 'location_military_generic_01_23'
+    assert grid[x, y + 2, 0][-1] == 'location_military_generic_01_22'
+    assert grid[x + 1, y + 2, 0][-1] == 'location_military_generic_01_22'
+    assert grid[x, y + 3, 0] == ('floors_interior_tilesandwood_01_42', 'f_rvinterior1_60')
     assert grid[x, y + 9, 0][-1] == 'crafted_01_70'
     assert grid[x + 1, y + 9, 0][-1] == 'crafted_01_71'
     assert all('seating' not in t for dx in range(3) for dy in range(13) for t in grid[x + dx, y + dy, 0])
