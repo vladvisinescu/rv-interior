@@ -1,5 +1,5 @@
 {
-  "description": "Ford workshop home with right-side aisle, clear bed/kitchen access, wall storage, two military cabinets, pottery bench and popsicle freezer; no seating",
+  "description": "Ford home with side aisle, north-facing bed at A12-A13, TV at A11, lengthwise popsicle freezer, kitchen, armory and pottery bench; no seating",
   "cell": [
     100,
     54
@@ -16,28 +16,28 @@
   "grid": 5,
   "furniture": [
     {
-      "x": 1,
-      "y": 0,
+      "x": 0,
+      "y": 10,
       "label": "TV storage table",
       "sprite": "furniture_tables_low_01_13"
     },
     {
-      "x": 1,
-      "y": 0,
+      "x": 0,
+      "y": 10,
       "label": "TV",
       "sprite": "appliances_television_01_1"
     },
     {
       "x": 0,
-      "y": 0,
+      "y": 11,
       "label": "Bed",
-      "sprite": "furniture_bedding_01_1"
+      "sprite": "furniture_bedding_01_69"
     },
     {
       "x": 0,
-      "y": 1,
+      "y": 12,
       "label": "Bed",
-      "sprite": "furniture_bedding_01_0"
+      "sprite": "furniture_bedding_01_68"
     },
     {
       "x": 0,
@@ -101,21 +101,15 @@
     },
     {
       "x": 0,
-      "y": 10,
-      "label": "Tool cabinet",
-      "sprite": "location_business_machinery_01_33"
+      "y": 0,
+      "label": "Popsicle freezer",
+      "sprite": "appliances_refrigeration_01_21"
     },
     {
       "x": 0,
-      "y": 12,
+      "y": 1,
       "label": "Popsicle freezer",
-      "sprite": "appliances_refrigeration_01_38"
-    },
-    {
-      "x": 1,
-      "y": 12,
-      "label": "Popsicle freezer",
-      "sprite": "appliances_refrigeration_01_39"
+      "sprite": "appliances_refrigeration_01_20"
     },
     {
       "x": 0,
@@ -136,20 +130,20 @@
       "sprite": "carpentry_01_18"
     },
     {
-      "x": 0,
-      "y": 11,
+      "x": 1,
+      "y": 8,
       "label": "Wall storage stack 1/3",
       "sprite": "carpentry_01_16"
     },
     {
-      "x": 0,
-      "y": 11,
+      "x": 1,
+      "y": 8,
       "label": "Wall storage stack 2/3",
       "sprite": "carpentry_01_17"
     },
     {
-      "x": 0,
-      "y": 11,
+      "x": 1,
+      "y": 8,
       "label": "Wall storage stack 3/3",
       "sprite": "carpentry_01_18"
     },
@@ -168,12 +162,6 @@
     {
       "x": 0,
       "y": 7,
-      "label": "Overhead storage cupboard",
-      "sprite": "fixtures_counters_01_203"
-    },
-    {
-      "x": 0,
-      "y": 10,
       "label": "Overhead storage cupboard",
       "sprite": "fixtures_counters_01_203"
     }

@@ -1,0 +1,151 @@
+Build 42.21.0 isolated Mac SP; disposable RVInteriorRepair_FordWorkshop_20261024_Run6.
+Temporary runner excluded from payload. Parked native tow relationship supplies test power; moving tow physics not certified.
+Focused native transfers cover two popsicle halves, all six crates and the TV table.
+Reload also checks real loot-panel container discovery and native canReachTo; bed uses native Rest.
+
+INITIAL TRANSFERS
+LOG  : Lua          f:80> RVFORD	PHASE	load
+LOG  : Lua          f:157> RVFORD	PHASE	hitch
+LOG  : Lua          f:254> RVFORD	PARKED_TOW_POWER_FIXTURE
+LOG  : Lua          f:254> RVFORD	PHASE	rear
+LOG  : Lua          f:351> RVFORD	PHASE	enter
+LOG  : Lua          f:448> RVFORD	ENTRY_STATE	Base.FordTranscontinentalTrailer	TrunkDoor	false	true	nil
+LOG  : Lua          f:448> RVFORD	PHASE	inside
+LOG  : Lua          f:539> RVFORD	COLD_STORAGE_POWER	appliances_refrigeration_01_21	freezer	true	0.20000000298023224
+LOG  : Lua          f:539> RVFORD	COLD_STORAGE_POWER	appliances_refrigeration_01_20	freezer	true	0.20000000298023224
+LOG  : Lua          f:539> RVFORD	ARMORY_CABINET	50	location_military_generic_01_22
+LOG  : Lua          f:539> RVFORD	COLD_STORAGE_POWER	appliances_refrigeration_01_13	fridge	true	0.20000000298023224
+LOG  : Lua          f:539> RVFORD	COLD_STORAGE_POWER	appliances_refrigeration_01_13	freezer	true	0.20000000298023224
+LOG  : Lua          f:539> RVFORD	SINK	fixtures_sinks_01_8	true	false
+LOG  : Lua          f:539> RVFORD	POTTERY_BENCH	crafted_01_70	Pottery_Bench
+LOG  : Lua          f:539> RVFORD	ARMORY_CABINET	50	location_military_generic_01_22
+LOG  : Lua          f:539> RVFORD	POTTERY_BENCH	crafted_01_71	Pottery_Bench
+LOG  : Lua          f:539> RVFORD	LIGHT_STATE	true	false
+LOG  : Lua          f:539> RVFORD	LIGHT_SET	true	true
+LOG  : Lua          f:539> RVFORD	STORAGE_CAPACITY	860	6	2
+LOG  : Lua          f:539> RVFORD	GEOMETRY_FURNITURE_PASS	21	39	2	2	2	1	1	20
+LOG  : Lua          f:539> RVFORD	REQUESTED_COORDINATES_PASS	A12-A13 north bed	A11 TV	A1-A2 east popsicle	A9/B9 crates	C1 switch
+LOG  : Lua          f:539> RVFORD	TOW_POWER_PASS	6.5	false
+LOG  : Lua          f:539> RVFORD	PHASE	walkAisle
+LOG  : Lua          f:946> RVFORD	AISLE_WALK_PASS	25606.5	14077.5
+LOG  : Lua          f:946> RVFORD	CONTAINER_APPROACH	freezer	0:0:2:0	25604	14065	25606.5	14077.5
+LOG  : Lua          f:946> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1332> RVFORD	PHASE	put
+LOG  : Lua          f:1429> RVFORD	PHASE	take
+LOG  : Lua          f:1526> RVFORD	PHASE	replace
+LOG  : Lua          f:1623> RVFORD	CONTAINER_TRANSFER_PASS	freezer	appliances_refrigeration_01_21	0:0:2:0
+LOG  : Lua          f:1623> RVFORD	CONTAINER_APPROACH	freezer	0:1:2:0	25604	14066	25605.53125	14065.5009765625
+LOG  : Lua          f:1623> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1719> RVFORD	PHASE	put
+LOG  : Lua          f:1816> RVFORD	PHASE	take
+LOG  : Lua          f:1912> RVFORD	PHASE	replace
+LOG  : Lua          f:2009> RVFORD	CONTAINER_TRANSFER_PASS	freezer	appliances_refrigeration_01_20	0:1:2:0
+LOG  : Lua          f:2009> RVFORD	CONTAINER_APPROACH	crate	0:8:2:0	25604	14073	25605.53125	14065.5009765625
+LOG  : Lua          f:2009> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:2259> RVFORD	PHASE	put
+LOG  : Lua          f:2356> RVFORD	PHASE	take
+LOG  : Lua          f:2451> RVFORD	PHASE	replace
+LOG  : Lua          f:2545> RVFORD	CONTAINER_TRANSFER_PASS	crate	carpentry_01_16	0:8:2:0
+LOG  : Lua          f:2545> RVFORD	CONTAINER_APPROACH	crate	0:8:3:0	25604	14073	25605.484375	14072.5078125
+LOG  : Lua          f:2545> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:2642> RVFORD	PHASE	put
+LOG  : Lua          f:2738> RVFORD	PHASE	take
+LOG  : Lua          f:2835> RVFORD	PHASE	replace
+LOG  : Lua          f:2931> RVFORD	CONTAINER_TRANSFER_PASS	crate	carpentry_01_16	0:8:3:0
+LOG  : Lua          f:2931> RVFORD	CONTAINER_APPROACH	crate	0:8:4:0	25604	14073	25605.484375	14072.5078125
+LOG  : Lua          f:2931> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:3027> RVFORD	PHASE	put
+LOG  : Lua          f:3124> RVFORD	PHASE	take
+LOG  : Lua          f:3221> RVFORD	PHASE	replace
+LOG  : Lua          f:3318> RVFORD	CONTAINER_TRANSFER_PASS	crate	carpentry_01_16	0:8:4:0
+LOG  : Lua          f:3318> RVFORD	CONTAINER_APPROACH	sidetable	0:10:2:0	25604	14075	25605.484375	14072.5078125
+LOG  : Lua          f:3318> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:3496> RVFORD	PHASE	put
+LOG  : Lua          f:3593> RVFORD	PHASE	take
+LOG  : Lua          f:3690> RVFORD	PHASE	replace
+LOG  : Lua          f:3787> RVFORD	CONTAINER_TRANSFER_PASS	sidetable	furniture_tables_low_01_13	0:10:2:0
+LOG  : Lua          f:3787> RVFORD	CONTAINER_APPROACH	crate	1:8:1:0	25605	14073	25605.5	14075.5
+LOG  : Lua          f:3787> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:3912> RVFORD	PHASE	put
+LOG  : Lua          f:4009> RVFORD	PHASE	take
+LOG  : Lua          f:4106> RVFORD	PHASE	replace
+LOG  : Lua          f:4202> RVFORD	CONTAINER_TRANSFER_PASS	crate	carpentry_01_16	1:8:1:0
+LOG  : Lua          f:4202> RVFORD	CONTAINER_APPROACH	crate	1:8:2:0	25605	14073	25606.51171875	14073.5
+LOG  : Lua          f:4202> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:4298> RVFORD	PHASE	put
+LOG  : Lua          f:4394> RVFORD	PHASE	take
+LOG  : Lua          f:4490> RVFORD	PHASE	replace
+LOG  : Lua          f:4586> RVFORD	CONTAINER_TRANSFER_PASS	crate	carpentry_01_16	1:8:2:0
+LOG  : Lua          f:4586> RVFORD	CONTAINER_APPROACH	crate	1:8:3:0	25605	14073	25606.51171875	14073.5
+LOG  : Lua          f:4586> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:4682> RVFORD	PHASE	put
+LOG  : Lua          f:4778> RVFORD	PHASE	take
+LOG  : Lua          f:4874> RVFORD	PHASE	replace
+LOG  : Lua          f:4971> RVFORD	CONTAINER_TRANSFER_PASS	crate	carpentry_01_16	1:8:3:0
+LOG  : Lua          f:4971> RVFORD	TRANSFERS_PASS	9
+LOG  : Lua          f:4971> RVFORD	PHASE	exit
+LOG  : Lua          f:5064> RVFORD	CORRECT_RETURN_PASS	21	10677	10013
+LOG  : Lua          f:5064> RVFORD	PHASE	returnRear
+LOG  : Lua          f:5161> RVFORD	PHASE	reentry
+LOG  : Lua          f:5258> RVFORD	READY_FOR_SAVE_RELOAD
+
+FULL PROCESS RELOAD
+LOG  : Lua          f:81> RVFORD	COLD_STORAGE_POWER	appliances_refrigeration_01_21	freezer	true	0.20000000298023224
+LOG  : Lua          f:81> RVFORD	COLD_STORAGE_POWER	appliances_refrigeration_01_20	freezer	true	0.20000000298023224
+LOG  : Lua          f:81> RVFORD	ARMORY_CABINET	50	location_military_generic_01_22
+LOG  : Lua          f:81> RVFORD	COLD_STORAGE_POWER	appliances_refrigeration_01_13	fridge	true	0.20000000298023224
+LOG  : Lua          f:81> RVFORD	COLD_STORAGE_POWER	appliances_refrigeration_01_13	freezer	true	0.20000000298023224
+LOG  : Lua          f:81> RVFORD	SINK	fixtures_sinks_01_8	true	false
+LOG  : Lua          f:81> RVFORD	POTTERY_BENCH	crafted_01_70	Pottery_Bench
+LOG  : Lua          f:81> RVFORD	ARMORY_CABINET	50	location_military_generic_01_22
+LOG  : Lua          f:81> RVFORD	POTTERY_BENCH	crafted_01_71	Pottery_Bench
+LOG  : Lua          f:81> RVFORD	LIGHT_STATE	true	true
+LOG  : Lua          f:81> RVFORD	LIGHT_SET	true	true
+LOG  : Lua          f:81> RVFORD	STORAGE_CAPACITY	860	6	2
+LOG  : Lua          f:81> RVFORD	GEOMETRY_FURNITURE_PASS	21	39	2	2	2	1	1	20
+LOG  : Lua          f:81> RVFORD	REQUESTED_COORDINATES_PASS	A12-A13 north bed	A11 TV	A1-A2 east popsicle	A9/B9 crates	C1 switch
+LOG  : Lua          f:81> RVFORD	CONTAINER_APPROACH	freezer	0:0:2:0	25604	14065	25606.5	14065.5
+LOG  : Lua          f:81> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:178> RVFORD	LOOT_PANE_ACCESS	0:0:2:0	true	true	25605.5	14065.5
+LOG  : Lua          f:178> RVFORD	DISK_CONTAINER_PASS	freezer	0:0:2:0
+LOG  : Lua          f:178> RVFORD	CONTAINER_APPROACH	freezer	0:1:2:0	25604	14066	25605.5	14065.5
+LOG  : Lua          f:178> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:275> RVFORD	LOOT_PANE_ACCESS	0:1:2:0	true	true	25605.5	14065.5
+LOG  : Lua          f:275> RVFORD	DISK_CONTAINER_PASS	freezer	0:1:2:0
+LOG  : Lua          f:275> RVFORD	CONTAINER_APPROACH	crate	0:8:2:0	25604	14073	25605.5	14065.5
+LOG  : Lua          f:275> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:526> RVFORD	LOOT_PANE_ACCESS	0:8:2:0	true	true	25605.5	14072.5
+LOG  : Lua          f:526> RVFORD	DISK_CONTAINER_PASS	crate	0:8:2:0
+LOG  : Lua          f:526> RVFORD	CONTAINER_APPROACH	crate	0:8:3:0	25604	14073	25605.5	14072.5
+LOG  : Lua          f:526> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:623> RVFORD	LOOT_PANE_ACCESS	0:8:3:0	true	true	25605.5	14072.5
+LOG  : Lua          f:623> RVFORD	DISK_CONTAINER_PASS	crate	0:8:3:0
+LOG  : Lua          f:623> RVFORD	CONTAINER_APPROACH	crate	0:8:4:0	25604	14073	25605.5	14072.5
+LOG  : Lua          f:623> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:720> RVFORD	LOOT_PANE_ACCESS	0:8:4:0	true	true	25605.5	14072.5
+LOG  : Lua          f:720> RVFORD	DISK_CONTAINER_PASS	crate	0:8:4:0
+LOG  : Lua          f:720> RVFORD	CONTAINER_APPROACH	sidetable	0:10:2:0	25604	14075	25605.5	14072.5
+LOG  : Lua          f:720> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:895> RVFORD	LOOT_PANE_ACCESS	0:10:2:0	true	true	25605.5	14075.5
+LOG  : Lua          f:895> RVFORD	DISK_CONTAINER_PASS	sidetable	0:10:2:0
+LOG  : Lua          f:895> RVFORD	CONTAINER_APPROACH	crate	1:8:1:0	25605	14073	25605.5	14075.5
+LOG  : Lua          f:895> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1019> RVFORD	LOOT_PANE_ACCESS	1:8:1:0	true	true	25606.5	14073.5
+LOG  : Lua          f:1019> RVFORD	DISK_CONTAINER_PASS	crate	1:8:1:0
+LOG  : Lua          f:1019> RVFORD	CONTAINER_APPROACH	crate	1:8:2:0	25605	14073	25606.5	14073.5
+LOG  : Lua          f:1019> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1115> RVFORD	LOOT_PANE_ACCESS	1:8:2:0	true	true	25606.5	14073.5
+LOG  : Lua          f:1115> RVFORD	DISK_CONTAINER_PASS	crate	1:8:2:0
+LOG  : Lua          f:1115> RVFORD	CONTAINER_APPROACH	crate	1:8:3:0	25605	14073	25606.5	14073.5
+LOG  : Lua          f:1115> RVFORD	PHASE	walkContainer
+LOG  : Lua          f:1211> RVFORD	LOOT_PANE_ACCESS	1:8:3:0	true	true	25606.5	14073.5
+LOG  : Lua          f:1211> RVFORD	DISK_CONTAINER_PASS	crate	1:8:3:0
+LOG  : Lua          f:1211> RVFORD	SAVE_RELOAD_PASS	9
+LOG  : Lua          f:1211> RVFORD	PHASE	finalExit
+LOG  : Lua          f:1289> RVFORD	CORRECT_RETURN_PASS	21	10677	10013
+LOG  : Lua          f:1289> RVFORD	PHASE	returnRear
+LOG  : Lua          f:1386> RVFORD	PHASE	done
+LOG  : Lua          f:1482> RVFORD	REENTRY_PASS
+LOG  : Lua          f:1482> RVFORD	PHASE	bedRest
+LOG  : Lua          f:1886> RVFORD	BED_REST_PASS	25605.142578125	14076.6552734375
+LOG  : Lua          f:1886> RVFORD	ALL_PASS

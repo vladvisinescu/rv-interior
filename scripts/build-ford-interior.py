@@ -39,8 +39,8 @@ def build(layout):
                         tile.append('f_rvinterior1_62' if dy == 0 else 'f_rvinterior1_60')
                     elif dy == 0:
                         tile.append('f_rvinterior1_61')
-                    # Keep the room switch reachable beside the entry after the bed
-                    # occupies A1-A2; use the north-wall native switch orientation.
+                    # Keep the room switch reachable beside the entry; use the
+                    # north-wall native switch orientation.
                     if dx == layout['aisle_x'] and dy == 0:
                         tile.append('lighting_indoor_01_0')
                     squares[x + dx, y + dy, 0] = tile

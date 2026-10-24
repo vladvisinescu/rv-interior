@@ -7,20 +7,17 @@ and no chairs. No seating is included.
 
 ## Layout
 
-The 39 floor tiles retain a continuous right-side aisle (column C). Following
-voice feedback against the cell diagram, the bed runs lengthwise at A1–A2,
-the TV and storage table occupy B1, and both military cabinets face south
-across A3–B3 as an armory partition. B2 provides access to the bed and TV;
-A4/B4 are clear in front of the cabinets. The native light switch moves to the
-north wall at C1 so the bed cannot block it. Kitchen changes discussed and
-withdrawn by the user are excluded.
+The 39 floor tiles retain a continuous right-side aisle (column C). The latest
+requested revision puts the north-facing bed at A12–A13, the TV/table at A11,
+and the east-facing lengthwise popsicle freezer at A1–A2. The old A11 tool
+cabinet and overhead cupboard are removed. Both military cabinets retain their
+south-facing positions across A3–B3. The kitchen is unchanged.
 
 Cell labels use columns A–C and rows 1–13, matching the user's planning image.
 
 | Cells | Furniture |
 | --- | --- |
-| A1–A2 | Lengthwise good bed |
-| B1 | TV on storage table, facing south |
+| A1–A2 | Lengthwise popsicle freezer, facing east |
 | C1 | Entry and reachable north-wall light switch |
 | A3–B3 | Two military armory cabinets, both facing south |
 | A4–B4 | Clear cabinet service floor |
@@ -28,23 +25,25 @@ Cell labels use columns A–C and rows 1–13, matching the user's planning imag
 | A6 | Electric oven and overhead cupboard |
 | A7 | Sink/storage counter and overhead cupboard |
 | A8 | Microwave/preparation/storage counter and overhead cupboard |
-| A9 | Three-high wall crate stack |
+| A9 | Existing three-high wall crate stack |
+| B9 | Three-high crate stack moved from A12 |
 | A10–B10 | Transverse pottery workbench |
-| A11 | Tool cabinet and overhead cupboard |
-| A12 | Three-high wall crate stack |
-| A13–B13 | Transverse popsicle freezer |
-
-The kitchen, workshop, freezer, crates and overhead storage remain at their
-previous coordinates. Storage capacity remains 930 across 22 compartments.
+| A11 | TV on storage table, facing south |
+| A12–A13 | Good bed, rotated 180° to face north |
 
 The pottery workbench uses vanilla `crafted_01_70/71`, registered by
-`Base.Pottery_Bench`. Two three-high crate stacks use native map sprites
-`carpentry_01_16/17/18`, providing six separate 60-capacity containers. Four
-native floating cupboards add storage above the fixtures without taking their
-service floor. Total native capacity is 930 across 22 compartments, including
-the stove and microwave compartments. The military cabinets contribute 50 each,
-the six crates 360 together, and the overhead cupboards 200. No native container
-capacities are modified. The sink uses native water behavior; unlimited water and roof collection are not part of this change.
+`Base.Pottery_Bench`. The six crates retain their native capacities of 60 each.
+Three floating cupboards remain above the kitchen. Native total capacity is
+860 across 20 compartments after removing the 20-capacity tool cabinet and
+50-capacity overhead cupboard from A11. The military cabinets contribute 50
+each; both popsicle freezer halves retain capacity 30. No native capacities
+are modified. The sink uses native water behavior; unlimited water and roof
+collection are not part of this change.
+
+The adjacent A9/B9 stacks have no tile overlap, but leave A9 without a free
+cardinal neighbor. Native checks confirm all three A9 crates remain reachable
+diagonally from B8, appear in the normal loot panel, and support item transfers.
+B8 must remain clear for this arrangement.
 
 ## Native map and fixed selection
 
@@ -131,12 +130,12 @@ remains disabled. This major prototype was not deployed to Deck.
 
 ## Voice revision: lengthwise bed and armory divider
 
-The latest native run uses fresh disposable world
+The previous voice-layout native run used fresh disposable world
 `RVInteriorRepair_FordWorkshop_20261024_Run5`. Installed vanilla definitions
 confirm the paired south-facing bed tiles (`furniture_bedding_01_1/0`),
 south-facing military lockers (`location_military_generic_01_22`), south-facing
 TV/table sprites and north-wall light-switch sprite. The binary regression spec
-checks these coordinates in all 25 rooms, the clear B2 bedroom service square,
+checked those coordinates in all 25 rooms, the clear B2 bedroom service square,
 clear A4/B4 armory fronts, the unblocked C aisle and unchanged workshop/storage.
 
 Native checks verify the requested cell coordinates, 39 enclosed floor/roof
@@ -155,3 +154,50 @@ main isolated Mac preview too. Deck and multiplayer remain untested for this
 revision; no Deck deployment or enabled-mod changes were made.
 
 ![Lengthwise bed and south-facing armory divider](images/ford-bedroom-armory-20261024.png)
+
+
+## Bed/freezer swap and storage revision
+
+Fresh disposable world `RVInteriorRepair_FordWorkshop_20261024_Run6`, native
+Build 42.21.0 single player. The installed vanilla definitions provide matching
+north-facing bed halves `furniture_bedding_01_69/68` and east-facing popsicle
+freezer halves `appliances_refrigeration_01_21/20`; the requested rotations use
+those native variants. The binary spec independently checks the new positions
+in all 25 rooms, A11 furniture removal and the clear side aisle.
+
+Native results, retained in `ford-bedroom-freezer-native-20261024.txt`:
+
+- All requested positions load correctly; all 25 room definitions are separate.
+  The occupied room retains 39 enclosed floor/roof tiles, six crates, two armory
+  cabinets, matching bed/bench halves and 20 compartments with capacity 860.
+- The entire C aisle is walkable. Both moved freezer halves, all six crates and
+  the moved TV table pass native timed deposit/withdraw/replace checks.
+- A full process restart preserves the same room and one marked test item in
+  each of those nine compartments. All nine appear in the standard loot panel
+  after walking into range and pass native `canReachTo`; A9 uses B8 diagonally.
+- The north-facing bed at A12–A13 passes native Rest. Getting up returns to
+  clear floor beside the bed. Cold storage remains powered at temperature 0.2,
+  the light switch remains usable, and normal exit/re-entry preserves ownership
+  and exterior cargo. The same parked tow-power fixture supplies 65% battery
+  charge; this does not certify moving tow physics.
+
+The temporary runner was removed and tour payload checksum parity verified.
+Temporary preferences were restored byte-for-byte before reopening the clean
+preview; Run6 is now open and paused with the clean payload.
+The main isolated Mac preview also passes `sync-previews.sh --mac`;
+its default enabled-mod list is unchanged. No Deck deployment was made.
+Multiplayer, actual sleep duration, TV viewing and new crafting recipes were
+not tested by this furniture revision.
+
+![Updated bed/freezer layout](images/ford-bedroom-freezer-20261024.png)
+
+![Reversed bed native access](images/ford-reversed-bed-access-20261024.png)
+
+
+## Ideas parked for later
+
+Requested on 2026-10-24; these are not part of the current furniture moves:
+
+- Stock the military cabinets with weapons, ammunition and protective vests.
+- Add one water dispenser.
+- Reconsider keeping the pottery bench; explore more useful replacements before changing it.
