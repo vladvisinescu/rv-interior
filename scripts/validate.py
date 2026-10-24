@@ -35,6 +35,9 @@ if map_manifest_path.is_file():
              for row in json.loads((ROOT / manifest_name).read_text())['files']]
     curations = [('docs/semi-interiors-map.json', 'scripts/curate-semi-interiors.py'),
                  ('docs/stepvan-interiors-map.json', 'scripts/curate-stepvan-interiors.py')]
+    if (ROOT / 'docs/interior-curation-map.json').is_file():
+        # This single overlay includes and supersedes both earlier curations.
+        curations = [('docs/interior-curation-map.json', 'scripts/curate-interiors.py')]
     curated = [row for manifest_name, _ in curations
                if (ROOT / manifest_name).is_file()
                for row in json.loads((ROOT / manifest_name).read_text())['files']]

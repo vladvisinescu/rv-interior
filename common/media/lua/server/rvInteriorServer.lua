@@ -290,10 +290,17 @@ clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
             sendServerCommandTo(player, "RVInterior", "serverNoFreeInteriors")
             return
         end
-        local interiorInstance
-        repeat
-            interiorInstance = ZombRand(maxInteriors) + 1
-        until not getInteriorModData(vehicleName, interiorInstance)
+        -- Bound the search and select by the authoritative vehicle's exact
+        -- script. Never accept a client-supplied theme or reroll an assignment.
+        local free = {}
+        for _, instance in ipairs(RVInterior.getInteriorAllocationSlots(vehicle:getScript():getFullName())) do
+            if not getInteriorModData(vehicleName, instance) then free[#free + 1] = instance end
+        end
+        if #free == 0 then
+            sendServerCommandTo(player, "RVInterior", "serverNoFreeInteriors")
+            return
+        end
+        local interiorInstance = free[ZombRand(#free) + 1]
         vehicleModData = {
             interiorInstance = interiorInstance
         }

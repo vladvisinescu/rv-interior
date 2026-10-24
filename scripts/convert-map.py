@@ -107,4 +107,6 @@ if args.install:
         subprocess.run(['python3', str(ROOT / 'scripts/curate-semi-interiors.py')], check=True)
     if (ROOT / 'tools/stepvan-interiors/selection.json').is_file():
         subprocess.run(['python3', str(ROOT / 'scripts/curate-stepvan-interiors.py')], check=True)
+    if (ROOT / 'tools/interior-curation/selection.json').is_file():
+        subprocess.run(['python3', str(ROOT / 'scripts/curate-interiors.py')], check=True)
 print(f'[RVInteriorRepair] Verified {len(cells)} B42 map cells. Installed={args.install}. Log: {log}')

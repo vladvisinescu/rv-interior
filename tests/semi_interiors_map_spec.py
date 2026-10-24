@@ -2,6 +2,7 @@
 from collections import Counter
 from io import BytesIO
 import hashlib
+import json
 from pathlib import Path
 import struct
 
@@ -62,8 +63,21 @@ def decode(folder, native):
 original, current = decode(UPSTREAM, False), decode(WORK, True)
 footprints = {(23400 + c * 60 + dx, 13200 + r * 60 + dy, 0)
               for c in range(5) for r in range(5) for dx in range(3) for dy in range(6)}
+# Other pools sharing these native cells are now intentionally curated too.
+selection = json.loads((ROOT / 'tools/interior-curation/selection.json').read_text())
+allowed = set(footprints)
+for pool in selection['pools']:
+    if pool.get('fixed'):
+        continue
+    for i, theme in enumerate(pool['slots']):
+        if not theme or theme == pool['before'][i]:
+            continue
+        for cell in pool['templates'][theme]:
+            if not cell.get('runtime_extension'):
+                allowed.add((pool['origin'][0] + i%5*60 - pool['entry'][0] + cell['x'],
+                             pool['origin'][1] + i//5*60 - pool['entry'][1] + cell['y'], cell['z']))
 for pos in original.keys() | current.keys():
-    if pos not in footprints:
+    if pos not in allowed:
         assert original.get(pos, ()) == current.get(pos, ()), ('Unrelated tile changed', pos)
 
 def pattern(grid, x, y):
@@ -79,9 +93,13 @@ themes = Counter()
 for slot in range(1, 26):
     x, y = 23400 + (slot - 1) % 5 * 60, 13200 + (slot - 1) // 5 * 60
     value = pattern(current, x, y)
-    assert value in (living, mixed), ('Removed theme still selectable', slot)
-    themes['living' if value == living else 'mixed'] += 1
+    if slot == 1:
+        assert all(not any(t.startswith(('furniture_', 'appliances_', 'carpentry_', 'trash')) for t in tiles) for tiles in value)
+        themes['empty'] += 1
+    else:
+        assert value in (living, mixed), ('Removed theme still selectable', slot)
+        themes['living' if value == living else 'mixed'] += 1
     if slot in (4, 6, 10, 12, 19, 22, 24):
         assert value == pattern(original, x, y), ('Retained original theme changed', slot)
-assert themes == {'living': 13, 'mixed': 12}
-print('Semi curation: 25 unchanged native room slots, two original themes, retained layouts and all unrelated tiles preserved')
+assert themes == {'living': 12, 'mixed': 12, 'empty': 1}
+print('Semi curation: 25 unchanged native room slots, two original furnished themes plus one empty design; retained layouts and unrelated tiles preserved')

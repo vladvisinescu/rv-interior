@@ -114,6 +114,25 @@ RVInterior.getInteriorParameters = function(vehicleName)
     return RVInterior.interior[RVInterior.getVehicleName(vehicleName)]
 end
 
+-- Fresh allocation only: the exact script selects compatible templates while
+-- durable ownership remains under the existing canonical pool and room number.
+-- The data file is loaded by PZ's shared-Lua loader before entry requests run.
+RVInterior.getInteriorAllocationSlots = function(scriptName)
+    local canonical = RVInterior.getVehicleName(scriptName, true)
+    if not canonical then return {} end
+    local policy = RVInteriorCuratedLayouts and RVInteriorCuratedLayouts[canonical]
+    local result = {}
+    for instance = 1, RVInterior.interiorSquare * RVInterior.interiorSquare do
+        local theme = policy and policy.slots[instance]
+        local allowed = theme and policy.restricted[theme]
+        if not policy or (theme and not policy.blocked[instance] and
+                (not allowed or allowed[scriptName])) then
+            result[#result + 1] = instance
+        end
+    end
+    return result
+end
+
 RVInterior.getInteriorCoordinates = function(vehicleName, interiorInstance)
     local interiorParams = RVInterior.getInteriorParameters(vehicleName)
     local interiorX = (interiorInstance - 1) % RVInterior.interiorSquare;

@@ -1,0 +1,66 @@
+{
+  "status": "reviewed for commit and push; standard Mac preview synced; native pruning acceptance pending",
+  "retired_designs": 43,
+  "logical_library": 104,
+  "selectable_designs": 103,
+  "furnished_designs": 89,
+  "empty_footprint_designs": 15,
+  "library_only_empty": "L148",
+  "new_empty_ids": [
+    "L144",
+    "L145",
+    "L146",
+    "L147",
+    "L148",
+    "L149",
+    "L150"
+  ],
+  "template_replacements": 231,
+  "quarantined_allocations": {
+    "P29": [
+      20
+    ]
+  },
+  "target_squares_checked": 4250,
+  "fixed_home_assets": "byte-identical to pre-pruning manifests and snapshot",
+  "saved_data": "not modified or migrated",
+  "builder_reproducibility": "pass",
+  "upstream_manifest": "verified",
+  "host_validation": {
+    "lua_files": 47,
+    "translation_dictionaries": 14,
+    "lua_specs": 15,
+    "python_specs": 7,
+    "result": "pass"
+  },
+  "browser": {
+    "designs": 104,
+    "cellCounts": "pass",
+    "overflow": false,
+    "camperEntry": "B3 correct",
+    "libraryOnlyLabel": "pass",
+    "errors": []
+  },
+  "coordination": {
+    "other_active_chat": "Plan exclusive RV or storage use",
+    "scope": "exterior/livery and Blender",
+    "overlap": "No exterior registration/assets, fixed-home files, decoration files or shared compatibility doc edited",
+    "sync": false,
+    "game_control": false,
+    "git_staging_commit_push": false
+  },
+  "native_runtime_checks": "pending",
+  "selection_sha256": "8c5b48d7f981ac454a84c0c571493a7e28977ad6099c5e4e63e5ca5f3e81cdb8",
+  "integration_host_validation": {
+    "lua_files": 48,
+    "translation_dictionaries": 15,
+    "lua_specs": 16,
+    "python_specs": 7,
+    "result": "pass"
+  },
+  "integration_deployment": {
+    "mac": "standard isolated preview checksum verified",
+    "deck": "deferred; user playing verified exterior snapshot 4ce55a6",
+    "tour": "exterior snapshot 4ce55a6; no pruning native checks claimed"
+  }
+}
