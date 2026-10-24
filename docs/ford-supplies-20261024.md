@@ -3,7 +3,8 @@
 This records the Run13 inventory baseline. The later steel-kitchen layout moves
 the armories to A1–B1, keeps all five ground tanks at B4, removes B9 crates and
 adds C4–C7 crates; see [the current layout](ford-workshop-20261024.md).
-The item loadouts below remain unchanged.
+The subsequent fridge revision puts the kitchen kit in the A5 wall cupboard
+and medicine above the A3 freezer half. The item loadouts below remain unchanged.
 
 The wall medicine cabinet uses native east-facing `fixtures_bathroom_01_29`
 above the water dispenser at A10. Native inventory capacity is now 920 across

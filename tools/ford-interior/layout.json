@@ -1,5 +1,5 @@
 {
-  "description": "Ford home with B-column passage, north-facing blue bed, steel kitchen cabinets, front armory, lengthwise popsicle freezer beside fridge, A9 storage stack, C4-C7 single wooden crates, water dispenser, medicine cabinet and oak wardrobe; no seating or workbench",
+  "description": "Ford home with B-column passage, north-facing blue bed, steel kitchen cabinets, front armory, lengthwise popsicle freezer with medicine cupboard, fridge with clear wall at A8 and steel floor/wall storage at A5, A9 storage stack, C4-C7 single wooden crates, water dispenser, medicine cabinet and oak wardrobe; no seating or workbench",
   "cell": [
     100,
     54
@@ -53,7 +53,7 @@
     },
     {
       "x": 0,
-      "y": 4,
+      "y": 7,
       "label": "Fridge / freezer",
       "sprite": "appliances_refrigeration_01_13"
     },
@@ -74,18 +74,6 @@
       "y": 6,
       "label": "Sink",
       "sprite": "fixtures_sinks_01_8"
-    },
-    {
-      "x": 0,
-      "y": 7,
-      "label": "Preparation / microwave steel counter",
-      "sprite": "fixtures_counters_01_35"
-    },
-    {
-      "x": 0,
-      "y": 7,
-      "label": "Chrome microwave",
-      "sprite": "appliances_cooking_01_29"
     },
     {
       "x": 0,
@@ -131,7 +119,13 @@
     },
     {
       "x": 0,
-      "y": 7,
+      "y": 4,
+      "label": "Steel storage cabinet",
+      "sprite": "fixtures_counters_01_35"
+    },
+    {
+      "x": 0,
+      "y": 4,
       "label": "Steel overhead storage cupboard",
       "sprite": "fixtures_counters_01_31"
     },
@@ -155,7 +149,7 @@
     },
     {
       "x": 0,
-      "y": 9,
+      "y": 2,
       "label": "Wall medicine cabinet",
       "sprite": "fixtures_bathroom_01_29"
     },

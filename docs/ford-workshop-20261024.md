@@ -9,10 +9,11 @@ and no chairs. No seating is included.
 
 The 39 floor tiles use C1–C3 at the entry, then the clear B2–B13 passage.
 The north-facing blue bed stays at A12–A13, with the TV/table at A11 and the
-east-facing lengthwise popsicle freezer now beside the fridge at A3–A4.
-The two military cabinets face south across A1–B1. The kitchen uses matching
-steel lower cabinets and floating cupboards. A10 has the native water dispenser
-and medicine cabinet; the west-facing oak wardrobe occupies C12–C13.
+east-facing lengthwise popsicle freezer at A3–A4 with the medicine cabinet
+above A3. The fridge occupies A8; its former wall cupboard moves to A5,
+with a matching steel floor cabinet below it.
+The two military cabinets face south across A1–B1. The kitchen uses steel
+floor cabinets and matching floating cupboards. A10 has the native water dispenser; the west-facing oak wardrobe occupies C12–C13.
 B9 is clear and four single wooden crates occupy C4–C7. No seating or workbench
 is included.
 
@@ -22,26 +23,27 @@ Cell labels use columns A–C and rows 1–13, matching the user's planning imag
 | --- | --- |
 | A1–B1 | Two military armory cabinets, both facing south |
 | C1 | Entry and reachable north-wall light switch |
-| A3–A4 | Lengthwise popsicle freezer, facing east |
+| A3–A4 | Lengthwise popsicle freezer, facing east; medicine cabinet above A3 |
 | B4 | Five loose propane tanks, clear of the freezer and passable on foot |
 | C4–C7 | Four single wooden crates, 60 capacity each |
-| A5 | Fridge/freezer; clear front at B5 |
+| A5 | Steel floor cabinet and relocated wall cupboard containing cookware, 20 bowls and six filled water bottles |
 | A6 | Electric oven and steel overhead cupboard |
 | A7 | Sink/steel storage counter and steel overhead cupboard |
-| A8 | Chrome microwave/steel preparation counter with cookware, 20 bowls and six filled water bottles; steel overhead cupboard |
+| A8 | Fridge/freezer; no wall cupboard intersects its tall artwork |
 | A9 | Tools below, nails in the middle, books and magazines together on top |
 | B9 | Empty floor; all three old crates removed |
-| A10 | Native water dispenser and wall medicine cabinet, facing east |
+| A10 | Native water dispenser, facing east |
 | B2–B13 | Clear service/bedside passage |
 | A11 | TV on storage table, facing south |
 | A12–A13 | Good bed, rotated 180° to face north |
 | C12–C13 | Two-tile oak wardrobe, facing west |
 
 The seven wooden crates retain their native capacities of 60 each. Three steel
-floating cupboards remain above the kitchen. All wardrobe-container sprites in the
+floating cupboards remain above the kitchen; the microwave and its lower
+counter are removed. All wardrobe-container sprites in the
 installed vanilla tile definitions have capacity 25 per tile; the matching
 west-facing oak pair `furniture_storage_02_21/20` provides 50 total. Native
-storage capacity is now 980 across 24 compartments, including the medicine cabinet. The dispenser's native
+storage capacity is now 975 across 23 compartments, including the medicine cabinet. The dispenser's native
 15-litre fluid capacity is separate from inventory capacity; starting fill is
 the engine's normal random amount. No capacities or water rules are overridden.
 See [the supplies record](ford-supplies-20261024.md) for the combined reading
@@ -318,3 +320,46 @@ game is left open and paused inside Run16. These are SP checks; multiplayer and
 Deck runtime were not rerun for this layout revision.
 
 ![Final steel kitchen and freezer beside fridge](images/ford-steel-layout-final-20261024.png)
+
+
+## Fridge relocation and medicine cupboard — 2026-10-24
+
+The medicine cupboard moves from A10 to the wall above A3's popsicle freezer
+half. Remove the A8 microwave and lower steel counter and move the two-compartment
+fridge from A5 into A8. The retained wall cupboard moves to A5 to avoid overlap
+with the fridge's tall artwork, with a newly requested matching steel floor
+cabinet below it. The kitchen starter kit now targets the A5 upper cupboard;
+the medicine kit targets A3. Native capacities remain unchanged, totaling 975
+across 23 compartments. Suggested additions remain unapplied.
+
+The binary map spec checks these placements across all 25 rooms. The supply spec
+checks the new physical targets, once-only grants, and refusal to stock the old
+counter or old medicine position. Native acceptance is recorded below.
+
+
+The isolated Mac stocked fixture Run17 transferred all 32 original kitchen items
+into the retained upper cupboard, using 23 of its native 50 capacity, while
+preserving all trailer inventory. Run18 clones that fixture, relocates the
+cupboard to A5 and adds the empty 50-capacity floor cabinet below it. These are
+temporary fixture edits to native objects, not a shipping migration. The first
+Run18 walking attempt started while the character was resting; after getting
+up and saving, the clean acceptance run passes both passage routes and all five
+changed compartments' normal timed withdrawal/deposit actions.
+
+After a full process restart, all five retain their exact item type/count
+snapshots and normal loot access. All trailer stock is preserved, both fridge
+compartments remain powered, the six loaded armory presets remain intact, and
+normal bed Rest succeeds. The final visual check confirms A5's floor/wall pair
+aligns and the tall fridge has no intersecting cupboard at A8. Selected evidence:
+[Run17/Run18 native log](ford-fridge-cabinets-native-20261024.txt).
+
+Host validation passes: 45 Lua files, 14 translations, 13 Lua specs and three
+Python specs, reproducible map assets and intact upstream hashes. Mac and Deck
+payloads are checksum synchronized without changing enabled lists or launching
+a Deck game. Temporary helpers are removed and backed-up tour preferences
+restored; the Mac game remains open paused in Run18. Native multiplayer and Deck
+runtime were not rerun.
+
+![Final fridge and medicine layout](images/ford-fridge-cabinets-final-20261024.png)
+
+![Steel cabinet pair and clear fridge artwork](images/ford-fridge-cabinets-detail-20261024.png)

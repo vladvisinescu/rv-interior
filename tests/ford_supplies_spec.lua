@@ -38,8 +38,8 @@ local function fixture(role, opts)
         books={1,8,'crate','carpentry_01_16',0},
         armoryA={0,0,'militarylocker','location_military_generic_01_22',0},
         armoryB={1,0,'militarylocker','location_military_generic_01_22',0},
-        kitchen={0,7,'counter','fixtures_counters_01_35',0},
-        medicine={0,9,'medicine','fixtures_bathroom_01_29',0},
+        kitchen={0,4,'counter','fixtures_counters_01_31',0},
+        medicine={0,2,'medicine','fixtures_bathroom_01_29',0},
         clothes={2,11,'wardrobe','furniture_storage_02_21',0},
         protection={2,12,'wardrobe','furniture_storage_02_20',0}}
     local v = coords[role]
@@ -113,6 +113,12 @@ end
 roundTripStock=nil
 -- Freed B9 bottom is empty; ground supplies are limited to B4, clear of the moved freezer.
 local freed, fi=fixture('books');fill(freed);assert(#fi==0)
+local oldKitchen, oldKitchenItems=fixture('kitchen',{sprite='fixtures_counters_01_35',shiftY=3})
+fill(oldKitchen);assert(#oldKitchenItems==0,'removed counter received cookware')
+local fridgeCupboard, fridgeCupboardItems=fixture('kitchen',{shiftY=3})
+fill(fridgeCupboard);assert(#fridgeCupboardItems==0,'fridge position received a duplicate kit')
+local oldMedicine, oldMedicineItems=fixture('medicine',{shiftY=7})
+fill(oldMedicine);assert(#oldMedicineItems==0,'old dispenser position received medicine')
 local placed=0
 local function ground(x,y,z)
     return {getX=function() return x end,getY=function() return y end,getZ=function() return z or 0 end,

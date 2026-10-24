@@ -90,9 +90,9 @@ local function target(container)
     local sprite, kind = object:getSpriteName(), container:getType()
     if (dx == 0 or dx == 1) and dy == 0 and kind == 'militarylocker' and sprite == 'location_military_generic_01_22' then
         return dx == 0 and 'armoryA' or 'armoryB', object, square
-    elseif dx == 0 and dy == 7 and kind == 'counter' and sprite == 'fixtures_counters_01_35' then
+    elseif dx == 0 and dy == 4 and kind == 'counter' and sprite == 'fixtures_counters_01_31' then
         return 'kitchen', object, square
-    elseif dx == 0 and dy == 9 and kind == 'medicine' and sprite == 'fixtures_bathroom_01_29' then
+    elseif dx == 0 and dy == 2 and kind == 'medicine' and sprite == 'fixtures_bathroom_01_29' then
         return 'medicine', object, square
     elseif dx == 2 and kind == 'wardrobe' then
         if dy == 11 and sprite == 'furniture_storage_02_21' then return 'clothes', object, square end
