@@ -40,8 +40,10 @@ local home = 'Base.85chevyStepVanTheCompleteRepair'
 assert(RVInterior.getVehicleName(home) == home, 'Complete Repair still uses random cargo rooms')
 assert(RVInterior.canEnterFromBackList[home])
 local params = RVInterior.getInteriorParameters(home)
-assert(params.entryPoint[1] == 26374 and params.entryPoint[2] == 13825)
-assert(params.generatorOffset[1] == 0 and params.generatorOffset[2] == 9)
+assert(params.entryPoint[1] == 26373 and params.entryPoint[2] == 13825)
+assert(params.generatorOffset[1] == 1 and params.generatorOffset[2] == 9)
+local gen = RVInterior.getGeneratorCoordinates(home, 1)
+assert(gen.x == 26374 and gen.y == 13834, 'landing shift moved reserved generator')
 local owned = {rvInterior={interiorInstance=17}, nativeCargo={kept=true}}
 assert(RVInterior.getVehicleModData({getModData=function() return owned end},params)==owned.rvInterior)
 assert(owned.rvInterior.interiorInstance==17 and owned.nativeCargo.kept)

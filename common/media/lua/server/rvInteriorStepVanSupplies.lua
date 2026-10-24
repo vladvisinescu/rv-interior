@@ -20,15 +20,23 @@ local kits = {
     tools = {{'Crowbar',1}, {'Hammer',1}, {'Screwdriver',2}, {'Wrench',1},
         {'PipeWrench',1}, {'GardenSaw',1}, {'BlowTorch',1}, {'WeldingMask',1},
         {'HandAxe',1}, {'Shovel',1}, {'Jack',1}, {'LugWrench',1},
-        {'TirePump',1}, {'DuctTape',4}, {'Rope',2}},
-    nails = {{'NailsBox',20}, {'Hammer',1}, {'Saw',1}, {'HacksawBlade',2}},
+        {'TirePump',1}, {'DuctTape',4}, {'Rope',3}, {'Sledgehammer',1},
+        {'CarBatteryCharger',1}, {'MetalworkingPliers',1}, {'File',1},
+        {'MetalworkingChisel',1}, {'MetalworkingPunch',1}, {'Pliers',1},
+        {'Saw',1}, {'GardenHoe',1}, {'Woodglue',2}, {'PropaneTank',2}, {'Scissors',1}},
+    nails = {{'NailsBox',20}, {'Hammer',1}, {'Saw',1}, {'HacksawBlade',2},
+        {'ScrewsBox',7}, {'Woodglue',2}},
     reading = {},
     pantry = {{'Pasta',2}, {'Macaroni',2}, {'DriedBlackBeans',2},
         {'DriedKidneyBeans',2}, {'DriedLentils',2}, {'CannedBolognese',4},
         {'TinnedBeans',4}, {'CannedCorn',4}, {'TunaTin',4}, {'OilOlive',1},
-        {'OilVegetable',1}, {'Salt',1}, {'Pepper',1}, {'BouillonCube',4}, {'TinOpener',1}},
-    kitchen = {{'Bowl',8}, {'Pot',2}, {'Pan',2}, {'Saucepan',1},
-        {'WaterBottle',4}, {'Matches',2}},
+        {'OilVegetable',1}, {'Salt',1}, {'Pepper',1}, {'BouillonCube',4}, {'TinOpener',1},
+        {'Rice',4}, {'Flour2',4}, {'Coffee2',2}, {'Sugar',2}, {'PeanutButter',4},
+        {'Teabag2',8}, {'Chocolate',10}, {'Lard',2}, {'DriedChickpeas',1}},
+    kitchen = {{'Bowl',20}, {'Pot',4}, {'Pan',4}, {'Saucepan',1},
+        {'WaterBottle',4}, {'Matches',2}, {'Bucket',2}, {'BoxOfJars',4}, {'Kettle',1},
+        {'MortarPestle',1}, {'Spatula',1}, {'BottleOpener',1}, {'KitchenKnife',1},
+        {'BreadKnife',1}, {'Fork',2}, {'Spoon',2}, {'DishCloth',4}},
     cleaning = {{'CleaningLiquid2',2}, {'Bleach',2}, {'Soap2',4},
         {'BucketEmpty',2}, {'Sponge',4}, {'Mop',1}},
     medicine = {{'Bandage',12}, {'AlcoholBandage',12}, {'Disinfectant',2},
@@ -40,7 +48,12 @@ local kits = {
     repair = {{'Trousers_Denim',5}, {'Vest_BulletSWAT',1}, {'Needle',2},
         {'Thread',5}, {'Scissors',1}, {'LeatherStrips',10}, {'DenimStrips',10},
         {'RippedSheets',10}},
-    emergency = {{'Bag_ALICEpack_Army',1}, {'Extinguisher',1}, {'HandTorch',2}, {'Battery',12}},
+    emergency = {{'Bag_ALICEpack_Army',1}, {'Extinguisher',1}, {'HandTorch',2}, {'Battery',12},
+        {'CampingTentKit2_Packed',1}, {'SleepingBag_Camo_Packed',1}, {'Tarp',1},
+        {'Pillow',1}, {'WaterBottle',8}, {'TinnedBeans',16}, {'TinOpener',1},
+        {'Bandage',10}, {'Disinfectant',2}, {'Pills',2}, {'WaterPurificationTablets',4},
+        {'BathTowel',4}, {'FishingRod',1}, {'FishingLine',2}, {'Rope',4},
+        {'Lighter',2}, {'Garbagebag',4}, {'HuntingKnife',1}, {'DuctTape',4}},
 }
 local backpackKit = {{'WaterBottle',2}, {'TinnedBeans',2}, {'TinOpener',1},
     {'Bandage',6}, {'Disinfectant',1}, {'Pills',1}, {'HandTorch',1},
@@ -57,6 +70,12 @@ for _, series in ipairs({{'ElectronicsMag',5},{'MechanicMag',3},{'MetalworkMag',
     for i=1,series[2] do kits.reading[#kits.reading+1] = {series[1]..i,1} end
 end
 kits.reading[#kits.reading+1] = {'HerbalistMag',1}
+for _, skill in ipairs({'Carpentry','Cooking','Electrician','Farming','FirstAid',
+        'Fishing','Foraging','Mechanic','MetalWelding','Blacksmith','Tailoring',
+        'Trapping','Maintenance','Carving'}) do
+    kits.reading[#kits.reading+1] = {'Book'..skill..'2',1}
+end
+local crateRoles = {'tools','nails','reading','pantry','kitchen','emergency'}
 
 local function identify(container)
     local object = container:getParent()
@@ -69,20 +88,13 @@ local function identify(container)
     local dx, dy, kind, sprite = x%60, y%60, container:getType(), object:getSpriteName()
     if dx==0 and dy==1 and kind=='militarylocker' and sprite=='location_military_generic_01_23' then
         return 'armory', object, square
-    elseif dx==2 and dy==2 and kind=='crate' and sprite=='carpentry_01_16' then
-        local offset = object:getRenderYOffset()
-        if math.abs(offset)<0.01 then return 'tools',object,square end
-        if math.abs(offset-32)<0.01 then return 'nails',object,square end
-        if math.abs(offset-64)<0.01 then return 'reading',object,square end
-    elseif dx==2 and dy==3 and kind=='counter' then
-        if sprite=='fixtures_counters_01_39' then return 'pantry',object,square end
-        if sprite=='fixtures_counters_01_28' then return 'kitchen',object,square end
+    elseif dx==2 and dy>=0 and dy<=5 and kind=='crate' and sprite=='carpentry_01_16'
+            and math.abs(object:getRenderYOffset())<0.01 then
+        return crateRoles[dy+1],object,square
     elseif dx==0 and dy==3 and kind=='counter' and sprite=='fixtures_counters_01_35' then
         return 'cleaning',object,square
     elseif dx==2 and dy==6 and kind=='medicine' and sprite=='fixtures_bathroom_01_38' then
         return 'medicine',object,square
-    elseif dx==2 and dy==5 and kind=='crate' and sprite=='carpentry_01_16' then
-        return 'emergency',object,square
     elseif dx==0 and kind=='wardrobe' then
         if dy==6 and sprite=='furniture_storage_01_37' then return 'clothes',object,square end
         if dy==7 and sprite=='furniture_storage_01_36' then return 'repair',object,square end
@@ -91,7 +103,7 @@ end
 
 local function prepare(name)
     local item = instanceItem('Base.'..name)
-    if item and name=='WaterBottle' then
+    if item and (name=='WaterBottle' or name=='Bucket') then
         local fluid = item:getFluidContainer()
         fluid:removeFluid()
         fluid:addFluid(FluidType.Water,fluid:getCapacity())

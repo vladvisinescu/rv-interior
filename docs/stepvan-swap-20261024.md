@@ -1,5 +1,7 @@
 # Step-Van revised furnishings — 2026-10-24
 
+Superseded later the same day by the [six-crate revision](stepvan-crates-20261024.md). This document records the previous accepted layout.
+
 This revision implements the user's follow-up to the approved Complete Repair
 home. It keeps the dedicated 25-room 3×8 pool, C1 entry and unobstructed B aisle.
 The original [approved layout](stepvan-home-20261024.md) is historical.

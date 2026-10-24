@@ -53,5 +53,5 @@ end
 
 -- Approved compact survival home for this exact livery only. Other Step-Vans
 -- retain their existing Chevy/SWAT rooms and rear-entry contracts.
-RVInterior.addInterior("Base.85chevyStepVanTheCompleteRepair", {26374, 13825, 0}, {0, 9, 0})
+RVInterior.addInterior("Base.85chevyStepVanTheCompleteRepair", {26373, 13825, 0}, {1, 9, 0})
 RVInterior.canEnterFromBack("Base.85chevyStepVanTheCompleteRepair", true)

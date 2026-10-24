@@ -1,5 +1,5 @@
 {
-  "description": "Complete Repair Step-Van: A1 radio, A2 east-facing armory, A7-A8 oak wardrobe, C7-C8 bed and overhead medicine cabinet; kitchen with cleaning cupboard, pantry, water and emergency kit; clear B aisle, no popsicle freezer, TV or chairs",
+  "description": "Complete Repair Step-Van: six unstacked wooden supply crates C1-C6 then bed C7-C8 with overhead medicine; B1 arrival and clear B aisle; A1 radio, A2 armory, A7-A8 wardrobe; no popsicle freezer, TV or chairs",
   "cell": [
     103,
     54
@@ -15,7 +15,7 @@
   "stride": 60,
   "grid": 5,
   "entry": [
-    2,
+    1,
     0
   ],
   "room_name": "rvstepvanhome",
@@ -25,16 +25,6 @@
       "x": 1,
       "y": 0,
       "length": 8
-    },
-    {
-      "x": 2,
-      "y": 0,
-      "length": 2
-    },
-    {
-      "x": 2,
-      "y": 4,
-      "length": 1
     }
   ],
   "furniture": [
@@ -99,36 +89,6 @@
       "sprite": "location_military_generic_01_23"
     },
     {
-      "x": 2,
-      "y": 2,
-      "label": "Tool storage stack 1",
-      "sprite": "carpentry_01_16"
-    },
-    {
-      "x": 2,
-      "y": 2,
-      "label": "Tool storage stack 2",
-      "sprite": "carpentry_01_17"
-    },
-    {
-      "x": 2,
-      "y": 2,
-      "label": "Tool storage stack 3",
-      "sprite": "carpentry_01_18"
-    },
-    {
-      "x": 2,
-      "y": 3,
-      "label": "Steel pantry cabinet",
-      "sprite": "fixtures_counters_01_39"
-    },
-    {
-      "x": 2,
-      "y": 3,
-      "label": "Steel kitchen cupboard",
-      "sprite": "fixtures_counters_01_28"
-    },
-    {
       "x": 0,
       "y": 0,
       "label": "Radio utility table",
@@ -139,12 +99,6 @@
       "y": 0,
       "label": "Military ham radio",
       "sprite": "appliances_com_01_9"
-    },
-    {
-      "x": 2,
-      "y": 5,
-      "label": "Emergency kit crate",
-      "sprite": "carpentry_01_16"
     },
     {
       "x": 0,
@@ -163,6 +117,42 @@
       "y": 6,
       "label": "Medicine cabinet",
       "sprite": "fixtures_bathroom_01_38"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "label": "Tools crate",
+      "sprite": "carpentry_01_16"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "label": "Building supplies crate",
+      "sprite": "carpentry_01_16"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "label": "Books and magazines crate",
+      "sprite": "carpentry_01_16"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "label": "Food pantry crate",
+      "sprite": "carpentry_01_16"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "label": "Kitchen supplies crate",
+      "sprite": "carpentry_01_16"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "label": "Emergency supplies crate",
+      "sprite": "carpentry_01_16"
     }
   ]
 }

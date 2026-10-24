@@ -376,3 +376,13 @@ by the converter and checked by the validator; an independent decoder compares
 all target and unrelated tiles against immutable upstream plus native metadata
 hashes. [Original catalogue and selection notes](stepvan-interior-options-20261024.md)
 retain the six-layout image as historical context.
+
+### 2026-10-24 Six-crate Step-Van revision
+
+The Complete Repair C side now has six unstacked 60-capacity wooden crates at
+C1–C6 before the C7–C8 bed, replacing the former stack and C4 steel pair. Each
+crate has a themed near-full kit retaining all original supplies. Total native
+storage is 695 in 16 compartments. The entry/light shifts one tile to clear B1;
+its generator offset compensates so the reserved generator's absolute position
+remains unchanged. The 25 room identities/floor origins and existing vehicle
+assignment data remain intact. See [layout, stock and checks](stepvan-crates-20261024.md).
