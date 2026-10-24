@@ -77,7 +77,10 @@ samples. All 25 slots are covered by the independent host decoder.
 fixture assertion and subsequent passing normal/reload checks.
 
 All temporary helpers were removed from the Tour snapshot, and clean common/42
-payload checksum parity was verified. Backed-up options were restored. The final
-clean-process reopening was blocked by the Mac lock screen; manual unlock is
-required before handing back a running paused inspection view. Earlier full
-restart/native checks above passed before cleanup.
+payload checksum parity was verified. After the user manually unlocked the Mac,
+a clean process loaded revised Run22 successfully with no temporary helper
+files. The game remains open and paused, with its debug console hidden, for
+inspection. [Final native view](images/stepvan-swap-final-20261024.png).
+Backed-up options and latest-save preferences were restored. A bounded native
+keep-awake/user-active assertion runs until 02:00 Madrid on 2026-10-25; no lock
+or security preferences were changed.
