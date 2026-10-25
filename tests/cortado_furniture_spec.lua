@@ -1,4 +1,5 @@
 -- Exercise lossless, exact-owner furniture replacement and retry behavior.
+package.path='common/media/lua/shared/?.lua;'..package.path
 local function list(values)
     return {size=function()return #values end,get=function(_,i)return values[i+1]end}
 end
@@ -37,7 +38,11 @@ getSprite=function(name)return name end
 isClient=function()return false end
 isServer=function()return false end
 IsoObject={new=function(_,s,sprite)assert(s==square);dest=container('fridge');return object(sprite,dest)end}
+-- PZ loads shared globals; the native require contract need not return data.
+local hostRequire=require
+require=function(name)hostRequire(name)end
 dofile('common/media/lua/server/rvInteriorCortadoFurniture.lua')
+require=hostRequire
 local room={vehicleName='Base.Trailercamperscamp',interiorInstance=21}
 assert(RVInterior.finishCortadoRoom(room,{vehicleScript='Base.Trailer87Scamp13'}))
 assert(loads==0 and #objects==1,'unrelated shared camper was touched')
@@ -46,6 +51,11 @@ assert(RVInterior.finishCortadoRoom(room,data))
 assert(#objects==1 and objects[1]:getSpriteName()=='appliances_refrigeration_01_24')
 assert(#source.items==0 and #dest.items==2 and dest.items[1]==a and dest.items[2]==b)
 assert(a.owner==dest and b.owner==dest and dest.explored)
+for _,name in ipairs({'Base.Cortado65Sunbrew','Base.Cortado65CriticalBrew'}) do
+    source=container('shelves',{a,b});shelf=object('furniture_shelving_01_45',source);objects={shelf}
+    assert(RVInterior.finishCortadoRoom(room,{vehicleScript=name}))
+    assert(#source.items==0 and dest.items[1]==a and dest.items[2]==b and a.owner==dest and b.owner==dest)
+end
 local oldLoads=loads
 assert(RVInterior.finishCortadoRoom(room,data) and loads==oldLoads,'repeat visit rebuilt furniture')
 -- A failed move rolls back every item, without changing objects or committing.

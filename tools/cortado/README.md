@@ -2,8 +2,10 @@
 
 Original authored Cortado assets, independent from the Nomad vehicle IDs and
 Blender masters. User authorized native Mac integration on 2026-10-25, then
-selected an existing furnished interior. Only the dark Nightcap is built.
-Sunbrew and Critical Brew remain approved concepts.
+selected an existing furnished interior. Nightcap has native Mac acceptance.
+The requested Sunbrew and Critical Brew editions now have HD review files,
+native asset exports and independent vehicle IDs; their native scene review is
+pending while the user reviews Nightcap.
 
 The high-definition master stays in the independent Clark Cortez study:
 `outputs/nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend`.
@@ -43,7 +45,7 @@ select its existing L026 furnished theme (eight shared slots). Existing durable
 allocations stay unchanged. On entry, only the Cortado's original tall bookcase
 is replaced with a native half fridge; all stored item objects transfer intact.
 Player-replaced furniture is preserved. Shared Scamp map assets stay unchanged.
-Only Nightcap is registered. There is no natural spawn
+All three exact Cortado editions are registered. There is no natural spawn
 distribution yet: use the native debug vehicle spawner for this development
 version, or the dedicated disposable-world smoke helper.
 
@@ -66,3 +68,35 @@ sub-pixel silver solar wires reduce harsh glints. This is asset polish, not a
 full-scene anti-aliasing implementation. Native Screen Filter = Linear was
 checked separately in the isolated game; the mod never forces global settings.
 See `docs/cortado-nightcap-polish-20261025.md` for the second native review.
+
+## Other paint editions and satin shader candidate
+
+`build-color-variants.py` opens the pinned v003 master in background Blender,
+changes material values, adds original flat paint/decal geometry and saves into
+a new output directory. It never changes the live scene or the Nightcap file.
+Sunbrew has a faded orange body, warm cream roof and paired cream side sweeps.
+Critical Brew has a petrol-teal body, cream roof, quiet period stripes, a small
+rear constellation/orbit and five small hobby badges per side. Its cab/front
+and armor carry no hobby motifs.
+
+Export each new .blend with `export-nightcap.py -- NEW_STAGE Sunbrew` or
+`CriticalBrew`, then run `install-color-variants.py SUNBREW_STAGE HOBBY_STAGE`.
+Edition atlases reserve the original Nightcap material slots so shared road
+wheel UVs remain correct. Original road-wheel mesh files are reused under
+edition-specific model IDs. Physics and access dimensions match Nightcap.
+
+The new editions use `CortadoSatinBody` / `CortadoSatinWheel`. Smooth native
+diffuse lighting replaces quantized bands. Mask RGB selects paint, metal,
+rubber, solar and cloth; mask alpha stores roughness without changing cab glass
+opacity. Three environment samples broaden rough reflections, native light
+and tint gate reflected color, and native bulb controls apply last. This is a
+lightweight native-compatible satin approximation, not a full PBR renderer or
+anti-aliasing implementation. Nightcap's accepted shaders/atlases remain intact
+for comparison. Do not claim a Blender render proves the game shader's result.
+
+`check-shaders.c` is development-only macOS OpenGL tooling. It compiles/links
+the candidate and draws into a one-pixel offscreen target to check dark versus
+lit materials, metal/rubber separation, glass opacity and native lamp switches.
+Translate the B42 static vertex's version/attribute syntax to GLSL 120 in an
+ignored staging copy before running it. This does not launch a game and does
+not certify engine uniform uploads or Steam Deck performance.

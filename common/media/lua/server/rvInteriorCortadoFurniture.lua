@@ -3,11 +3,13 @@
 if isClient() then return end
 
 local VERSION=1
+require 'rvInteriorCortadoFamily'
+local CORTADOS=RVInteriorCortadoFamily
 local BOOKCASE='furniture_shelving_01_45'
 local FRIDGE='appliances_refrigeration_01_24' -- native east-facing Mini Fridge
 
 RVInterior.finishCortadoRoom=function(interior,data)
-    if data.vehicleScript~='Base.Cortado65Nightcap' or data.cortadoFurnitureVersion==VERSION then return true end
+    if not CORTADOS[data.vehicleScript] or data.cortadoFurnitureVersion==VERSION then return true end
     if interior.vehicleName~='Base.Trailercamperscamp' then return true end
     local at=RVInterior.getInteriorCoordinates(interior.vehicleName,interior.interiorInstance)
     -- L026: x=0/y=3 is the tall bookcase; x=1 is the clear aisle.

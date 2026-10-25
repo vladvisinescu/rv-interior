@@ -1,0 +1,94 @@
+/* Offline macOS OpenGL shader execution checks, not a PZ runtime result.
+ * clang -Wno-deprecated-declarations THIS -framework OpenGL -o IGNORED_BINARY
+ * BINARY COMPATIBILITY_VERTEX FRAGMENT
+ * The caller translates B42 static-vertex attribute syntax to GLSL 120.
+ */
+#include <OpenGL/OpenGL.h>
+#include <OpenGL/gl.h>
+#include <OpenGL/glext.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+static char *read_file(const char *path) {
+    FILE *f=fopen(path,"rb");if(!f){perror(path);exit(1);}
+    fseek(f,0,SEEK_END);long n=ftell(f);rewind(f);
+    char *s=calloc((size_t)n+1,1);if(fread(s,1,n,f)!=(size_t)n)exit(1);
+    fclose(f);return s;
+}
+static GLuint compile(GLenum type,const char *path) {
+    const char *source=read_file(path);GLuint shader=glCreateShader(type);
+    glShaderSource(shader,1,&source,NULL);glCompileShader(shader);free((void*)source);
+    GLint ok;glGetShaderiv(shader,GL_COMPILE_STATUS,&ok);
+    if(!ok){char log[8192];glGetShaderInfoLog(shader,sizeof(log),NULL,log);fprintf(stderr,"%s: %s\n",path,log);exit(1);}
+    return shader;
+}
+static void v3(GLuint p,const char *name,float x,float y,float z) {
+    glUniform3f(glGetUniformLocation(p,name),x,y,z);
+}
+static void tex(GLuint p,int unit,const char *name,float r,float g,float b,float a) {
+    GLubyte pixel[4]={(GLubyte)(r*255+.5),(GLubyte)(g*255+.5),(GLubyte)(b*255+.5),(GLubyte)(a*255+.5)};
+    GLuint texture;glGenTextures(1,&texture);glActiveTexture(GL_TEXTURE0+unit);glBindTexture(GL_TEXTURE_2D,texture);
+    glTexParameteri(GL_TEXTURE_2D,GL_TEXTURE_MIN_FILTER,GL_NEAREST);glTexParameteri(GL_TEXTURE_2D,GL_TEXTURE_MAG_FILTER,GL_NEAREST);
+    glTexImage2D(GL_TEXTURE_2D,0,GL_RGBA8,1,1,0,GL_RGBA,GL_UNSIGNED_BYTE,pixel);
+    glUniform1i(glGetUniformLocation(p,name),unit);
+}
+static void sample(GLuint p,GLubyte out[4]) {
+    glDrawArrays(GL_TRIANGLE_STRIP,0,4);glFinish();glReadPixels(0,0,1,1,GL_RGBA,GL_UNSIGNED_BYTE,out);
+    if(glGetError()!=GL_NO_ERROR){fprintf(stderr,"OpenGL draw failed\n");exit(1);}
+}
+static void require(int ok,const char *message) {if(!ok){fprintf(stderr,"FAIL %s\n",message);exit(1);}}
+int main(int argc,char **argv) {
+    if(argc!=3)return 2;
+    CGLPixelFormatAttribute attrs[]={kCGLPFAAccelerated,kCGLPFAAllowOfflineRenderers,(CGLPixelFormatAttribute)0};
+    CGLPixelFormatObj format=NULL;GLint count=0;CGLContextObj context=NULL;
+    require(CGLChoosePixelFormat(attrs,&format,&count)==kCGLNoError && count>0,"offline pixel format");
+    require(CGLCreateContext(format,NULL,&context)==kCGLNoError,"offline context");
+    CGLDestroyPixelFormat(format);CGLSetCurrentContext(context);
+    GLuint p=glCreateProgram();glAttachShader(p,compile(GL_VERTEX_SHADER,argv[1]));glAttachShader(p,compile(GL_FRAGMENT_SHADER,argv[2]));
+    glBindAttribLocation(p,0,"vertex");glBindAttribLocation(p,1,"normal");glBindAttribLocation(p,2,"uv");glLinkProgram(p);
+    GLint linked;glGetProgramiv(p,GL_LINK_STATUS,&linked);
+    if(!linked){char log[8192];glGetProgramInfoLog(p,sizeof(log),NULL,log);fprintf(stderr,"%s\n",log);return 1;}
+    glUseProgram(p);
+    const GLfloat identity[]={1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1};
+    glUniformMatrix4fv(glGetUniformLocation(p,"ModelViewProjection"),1,GL_FALSE,identity);
+    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,identity);
+    glUniform1f(glGetUniformLocation(p,"targetDepth"),.5);
+    glUniform4f(glGetUniformLocation(p,"TexturePainColor"),0,0,1,1);
+    glUniform1f(glGetUniformLocation(p,"Alpha"),1);
+    v3(p,"TintColour",1,1,1);v3(p,"ReflectionParam",.5,.4,.4);
+    for(int i=0;i<5;i++){char key[64];snprintf(key,sizeof(key),"Light%dDirection",i);v3(p,key,0,0,1);snprintf(key,sizeof(key),"Light%dColour",i);v3(p,key,0,0,0);}
+    GLuint target,frame;glGenTextures(1,&target);glBindTexture(GL_TEXTURE_2D,target);
+    glTexImage2D(GL_TEXTURE_2D,0,GL_RGBA8,1,1,0,GL_RGBA,GL_UNSIGNED_BYTE,NULL);
+    glGenFramebuffersEXT(1,&frame);glBindFramebufferEXT(GL_FRAMEBUFFER_EXT,frame);
+    glFramebufferTexture2DEXT(GL_FRAMEBUFFER_EXT,GL_COLOR_ATTACHMENT0_EXT,GL_TEXTURE_2D,target,0);
+    require(glCheckFramebufferStatusEXT(GL_FRAMEBUFFER_EXT)==GL_FRAMEBUFFER_COMPLETE_EXT,"render target");glViewport(0,0,1,1);
+    const GLfloat vertices[]={-1,-1,0,1, 1,-1,0,1, -1,1,0,1, 1,1,0,1};
+    const GLfloat normals[]={0,0,1,0, 0,0,1,0, 0,0,1,0, 0,0,1,0};
+    const GLfloat uvs[]={.65,.03125,.65,.03125,.65,.03125,.65,.03125};
+    glVertexAttribPointer(0,4,GL_FLOAT,GL_FALSE,0,vertices);glEnableVertexAttribArray(0);
+    glVertexAttribPointer(1,4,GL_FLOAT,GL_FALSE,0,normals);glEnableVertexAttribArray(1);
+    glVertexAttribPointer(2,2,GL_FLOAT,GL_FALSE,0,uvs);glEnableVertexAttribArray(2);
+    int wheel=strstr(argv[2],"Wheel")!=NULL;
+    tex(p,0,wheel?"Texture":"Texture0",.3,.32,.34,1);
+    if(!wheel){
+        tex(p,1,"TextureMask",.125,.125,.125,.6);tex(p,2,"TextureLights",1,.87,.64,0);
+        tex(p,3,"TextureRust",0,0,0,0);tex(p,4,"TextureReflectionA",.8,.8,.8,1);tex(p,5,"TextureReflectionB",.8,.8,.8,1);
+    }
+    GLubyte pixel[4];v3(p,"AmbientColour",0,0,0);sample(p,pixel);
+    require(pixel[0]==0 && pixel[1]==0 && pixel[2]==0 && pixel[3]==255,"unlit material must stay dark and opaque");
+    v3(p,"AmbientColour",.6,.6,.6);sample(p,pixel);require(pixel[0]>20 && pixel[0]<230,"bounded daylight material");
+    if(!wheel){
+        tex(p,1,"TextureMask",.375,.875,.125,.94);sample(p,pixel);int rubber=pixel[0];
+        tex(p,1,"TextureMask",.125,.75,.875,.64);sample(p,pixel);require(pixel[0]>rubber,"metal must reflect more than rubber");
+        tex(p,0,"Texture0",.2,.27,.28,.58);tex(p,1,"TextureMask",.125,.5,.875,.24);sample(p,pixel);
+        require(pixel[3]>=147 && pixel[3]<=149,"cab glass opacity must survive shader");
+        v3(p,"AmbientColour",0,0,0);tex(p,0,"Texture0",.2,.27,.28,1);tex(p,1,"TextureMask",.75,0,0,.25);tex(p,2,"TextureLights",1,.87,.64,1);
+        float bulbs[16]={0};glUniformMatrix4fv(glGetUniformLocation(p,"TextureLightsEnables2"),1,GL_FALSE,bulbs);
+        sample(p,pixel);require(pixel[0]==0,"disabled bulb must not emit");bulbs[2]=1;
+        glUniformMatrix4fv(glGetUniformLocation(p,"TextureLightsEnables2"),1,GL_FALSE,bulbs);
+        sample(p,pixel);require(pixel[0]>240 && pixel[1]>200,"native enabled bulb must illuminate lens at night");
+    }
+    printf("PASS %s: compile/link and offscreen illumination%s\n",argv[2],wheel?"":"/material/opacity/bulb checks");
+    CGLSetCurrentContext(NULL);CGLDestroyContext(context);return 0;
+}

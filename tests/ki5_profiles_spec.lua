@@ -1,4 +1,5 @@
 -- Optional registrations must retain the canonical room/ownership contracts.
+package.path='common/media/lua/shared/?.lua;'..package.path
 Events = setmetatable({}, {__index = function() return {Add = function() end} end})
 RVInterior = nil
 dofile('common/media/lua/shared/rvInteriorShared.lua')

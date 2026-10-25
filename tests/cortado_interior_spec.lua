@@ -2,7 +2,10 @@
 package.path = 'common/media/lua/shared/?.lua;' .. package.path
 Events=setmetatable({}, {__index=function() return {Add=function() end} end})
 require 'rvInteriorShared'
+local hostRequire=require
+require=function(name)hostRequire(name)end
 dofile('common/media/lua/server/TrailercamperServerDeal.lua')
+require=hostRequire
 dofile('common/media/lua/shared/rvInteriorCuratedLayouts.lua')
 local name='Base.Cortado65Nightcap'
 assert(RVInterior.getVehicleName(name)=='Base.Trailercamperscamp')
@@ -15,9 +18,14 @@ for slot=1,25 do
     local owner=RVInterior.calculatePlayerInteriorInstance({getX=function()return a.x+.5 end,getY=function()return a.y+.5 end})
     assert(owner.vehicleName=='Base.Trailercamperscamp' and owner.interiorInstance==slot)
 end
-assert(not RVInterior.hasInteriorParameters('Base.Cortado65Sunbrew'))
-assert(not RVInterior.hasInteriorParameters('Base.Cortado65CriticalBrew'))
-print('Cortado furnished pool and rear-entry registration passed; unbuilt variants excluded')
+for _,name in ipairs({'Base.Cortado65Sunbrew','Base.Cortado65CriticalBrew'}) do
+    assert(RVInterior.getVehicleName(name)=='Base.Trailercamperscamp')
+    assert(RVInterior.canEnterFromBackList[name] and #RVInterior.getInteriorAllocationSlots(name)==8)
+    local at=RVInterior.getInteriorCoordinates(name,21)
+    assert(at.x==22501 and at.y==12244)
+end
+assert(not RVInterior.hasInteriorParameters('Base.Cortado65Unknown'))
+print('All three Cortado paint editions share furnished rooms with exact rear-entry registration')
 
 local slots=RVInterior.getInteriorAllocationSlots(name)
 assert(#slots==8)

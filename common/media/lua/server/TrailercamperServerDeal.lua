@@ -28,7 +28,10 @@ Events.OnServerStarted.Add(migrateTrailerCampersCamp)
 RVInterior.shareInterior("Base.Trailer87Scamp13", vehicleName)
 RVInterior.shareInterior("Base.Trailer87Scamp16", vehicleName)
 
--- Cortado uses this compact furnished pool; ownership stays per vehicle.
-RVInterior.shareInterior("Base.Cortado65Nightcap", vehicleName)
-RVInterior.canEnterFromBack("Base.Cortado65Nightcap", true)
-RVInterior.interior["Base.Cortado65Nightcap"].requiredLayout = "L026"
+-- All three paint editions use the furnished pool; ownership stays per vehicle.
+require 'rvInteriorCortadoFamily'
+for scriptName in pairs(RVInteriorCortadoFamily) do
+    RVInterior.shareInterior(scriptName, vehicleName)
+    RVInterior.canEnterFromBack(scriptName, true)
+    RVInterior.interior[scriptName].requiredLayout = "L026"
+end

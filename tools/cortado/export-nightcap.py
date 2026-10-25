@@ -18,16 +18,27 @@ ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'tools/motorhome'))
 from camper_materials import atlas_texel, LIGHT_ZONES, lit_lens_texel
 from finished_native import GLASS_MASK, MIRROR_MASK
+sys.path.insert(0,str(ROOT/'tools/cortado'))
+from finish_materials import MATERIAL_ZONES, finish_profile
 
-OUT=Path(sys.argv[sys.argv.index('--')+1]).resolve()
+args=sys.argv[sys.argv.index('--')+1:]
+OUT=Path(args[0]).resolve()
+VARIANT=args[1] if len(args)>1 else None
+assert VARIANT in (None,'Sunbrew','CriticalBrew')
 assert not OUT.exists(), 'Use a fresh staging directory'
 SOURCE=Path(bpy.data.filepath)
-assert SOURCE.name=='Cortado_Nightcap_HD.blend'
 source_hash=hashlib.sha256(SOURCE.read_bytes()).hexdigest()
-assert source_hash=='f5e08c50a2ac8ae2290b8bd2fe81714a5eb38ddc870fc79901d221863a5e7672', 'Review a changed master before exporting'
-root=bpy.data.objects['65 Cortado Nightcap']
+if VARIANT:
+    reviewed=json.loads((SOURCE.parent/'model-review.json').read_text())
+    assert SOURCE.name=='Cortado_'+VARIANT+'_HD.blend' and source_hash==reviewed['model_sha256']
+    root=bpy.data.objects[reviewed['root']]
+else:
+    assert SOURCE.name=='Cortado_Nightcap_HD.blend'
+    assert source_hash=='f5e08c50a2ac8ae2290b8bd2fe81714a5eb38ddc870fc79901d221863a5e7672', 'Review a changed master before exporting'
+    root=bpy.data.objects['65 Cortado Nightcap']
 objects=[o for o in root.children_recursive if o.type in ('MESH','CURVE','FONT')]
-assert len(objects)==1086
+assert len(objects)==(reviewed['renderable_objects'] if VARIANT else 1086)
+PREFIX='Cortado_'+(VARIANT or 'Nightcap')
 OUT.mkdir(parents=True);(OUT/'models').mkdir();(OUT/'textures').mkdir()
 
 def road_wheel(o):
@@ -45,6 +56,7 @@ def role(o,mat):
         return ('head' if center.y<0 else 'tail')+side,None
     if 'Clear neutral glazing' in material:
         return None,('privacy_glass' if ('living window glass' in name or 'Rear door divided glass' in name) else 'glass')
+    if 'Opaque smoked privacy glass' in material:return None,'privacy_glass'
     if 'mirror surface' in name:return None,'mirror'
     return None,None
 
@@ -60,7 +72,15 @@ for o in objects:
     for mat in o.data.materials:
         if mat:specs[alias_for(o,mat)]=(mat,*role(o,mat))
 aliases=sorted(specs);assert len(aliases)<=64
-slots={a:i for i,a in enumerate(aliases)}
+if VARIANT:
+    # Shared road-wheel FBXs retain Nightcap's UVs. Reserve every baseline
+    # material slot before appending the edition's paint/decal materials.
+    baseline=json.loads((ROOT/'tools/cortado/native-assets.json').read_text())
+    slots={t['alias']:t['tile'] for t in baseline['materials']}
+    for alias in aliases:
+        if alias not in slots:slots[alias]=max(slots.values())+1
+    assert max(slots.values())<64
+else:slots={a:i for i,a in enumerate(aliases)}
 SIZE=1024;TW=128;TH=64
 pixels={k:[0.]*(SIZE*SIZE*4) for k in ('color','mask','lights')}
 tiles=[]
@@ -81,6 +101,9 @@ for alias in aliases:
     if 'Bright worn metal' in mat.name:rgb=[v*.76 for v in rgb]
     if 'Aged ivory stripe' in mat.name:rgb=[v*.92 for v in rgb]
     zone=LIGHT_ZONES[lamp][1] if lamp else (GLASS_MASK if surface in ('glass','privacy_glass') else MIRROR_MASK if surface=='mirror' else (0,0,0))
+    kind,roughness=finish_profile(mat.name,surface)
+    if VARIANT and not lamp and surface not in ('glass','privacy_glass','mirror'):
+        zone=MATERIAL_ZONES.get(kind,(0,0,0))
     for y in range(TH):
         for x in range(TW):
             u,v=(x+.5)/TW,(y+.5)/TH
@@ -91,12 +114,13 @@ for alias in aliases:
             for yy in (tile//8*TH+y,SIZE-1-tile//8*TH-y):
                 i=(yy*SIZE+tile%8*TW+x)*4
                 pixels['color'][i:i+4]=color
-                pixels['mask'][i:i+4]=[*zone,1]
+                pixels['mask'][i:i+4]=[*zone,roughness if VARIANT else 1]
                 pixels['lights'][i:i+4]=lit
-    tiles.append(dict(alias=alias,tile=tile,lamp=lamp,surface=surface,mask_rgb=zone))
+    tiles.append(dict(alias=alias,tile=tile,lamp=lamp,surface=surface,mask_rgb=zone,
+        **(dict(material_kind=kind,roughness=roughness) if VARIANT else {})))
 for kind,suffix in (('color',''),('mask','_Mask'),('lights','_Lights')):
     image=bpy.data.images.new('Cortado atlas '+kind,width=SIZE,height=SIZE,alpha=True,is_data=kind=='mask')
-    image.pixels.foreach_set(pixels[kind]);image.filepath_raw=str(OUT/'textures'/('Cortado_Nightcap'+suffix+'.png'))
+    image.pixels.foreach_set(pixels[kind]);image.filepath_raw=str(OUT/'textures'/(PREFIX+suffix+'.png'))
     image.file_format='PNG';image.save()
 
 # Reduce temporary evaluated copies. Keep the master untouched. Fine optics and
@@ -173,11 +197,14 @@ def export(name,selected,origin):
         max_m=[max(p[i] for p in vertices)/10 for i in range(3)],discarded_degenerate=discarded,objects=stats))
     print('CORTADO_EXPORTED',name,len(vertices),len(faces),'split',len(split),flush=True)
 
-export('Cortado_Nightcap',[o for o in objects if not road_wheel(o)],(0,0,.365))
-export('Cortado_WheelDriver',[o for o in objects if road_wheel(o)=='Front driver'],(-.956,1.5867,.365))
-export('Cortado_WheelPassenger',[o for o in objects if road_wheel(o)=='Front passenger'],(.956,1.5867,.365))
+export(PREFIX,[o for o in objects if not road_wheel(o)],(0,0,.365))
+if not VARIANT:
+    export('Cortado_WheelDriver',[o for o in objects if road_wheel(o)=='Front driver'],(-.956,1.5867,.365))
+    export('Cortado_WheelPassenger',[o for o in objects if road_wheel(o)=='Front passenger'],(.956,1.5867,.365))
 files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(OUT.rglob('*')) if p.is_file()]
 (OUT/'manifest.json').write_text(json.dumps(dict(source_sha256=source_hash,source_name=SOURCE.name,
-    vehicle='Base.Cortado65Nightcap',atlas_size=SIZE,materials=tiles,assets=assets,files=files,
+    vehicle='Base.Cortado65'+(VARIANT or 'Nightcap'),atlas_size=SIZE,materials=tiles,assets=assets,files=files,
     omitted_micro_details=omitted,physics_wheels=4,native_doors='closed visual',source_front='-Y',native_front='+Y',
-    privacy_glazing='opaque smoked side living and rear door panes',living_area_mesh='omitted; front cab retained'),indent=2)+'\n')
+    privacy_glazing='opaque smoked side living and rear door panes',living_area_mesh='omitted; front cab retained',
+    **(dict(shader='CortadoSatinBody',material_mask_alpha='perceptual roughness',
+        shared_wheel_meshes=['Cortado_WheelDriver','Cortado_WheelPassenger']) if VARIANT else {})),indent=2)+'\n')

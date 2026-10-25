@@ -1,4 +1,5 @@
 -- Authoritative fresh allocation: profession routing, exhaustion and preserved saved rooms.
+package.path='common/media/lua/shared/?.lua;'..package.path
 local function fixture()
     getTimestampMs = function() return 1000 end
     getWorld = function() return {getMap = function() return 'vehicle_interior;Muldraugh, KY' end} end
