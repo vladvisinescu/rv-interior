@@ -16,7 +16,8 @@ OUT.mkdir(parents=True, exist_ok=True)
 LARGE = '--large' in sys.argv
 WHEEL_REVIEW = '--wheel-review' in sys.argv
 DETAIL_REVIEW = '--detail-review' in sys.argv
-assert not (WHEEL_REVIEW and LARGE), 'Wheel-clearance review currently covers the compact model only'
+assert not (WHEEL_REVIEW and LARGE) or DETAIL_REVIEW, (
+    'Larger wheel review requires --detail-review for its continuous tandem opening')
 assert not DETAIL_REVIEW or WHEEL_REVIEW or LARGE, (
     'Compact detail review requires --wheel-review; use --large for the larger concept')
 WHEEL_X = .84 if WHEEL_REVIEW else 1.06
@@ -189,21 +190,47 @@ def aircon():
     box('Low roof vent',(-.55,.66,2.77),(.4,.4,.075),M['roof'],.018)
 
 
-def travel_case(x,y,z,sx,sy,sz,mat):
+def travel_case(x,y,z,sx,sy,sz,mat,canvas_load=False):
     box('Secured roof case',(x,y,z),(sx,sy,sz),mat,.025)
     if DETAIL_REVIEW:
         box('Case mounting pad',(x,y,z-sz/2-.0075),
             (sx*.65,sy*.72,.015),M['dark'])
     box('Case lid seam',(x,y,z+sz*.25),(sx+.008,sy+.008,.016),M['strap'])
     for off in (-sx*.28,sx*.28):
-        box('Case securing strap',(x+off,y,z+sz/2+.009),(.035,sy+.015,.018),M['strap'])
-    box('Case handle',(x,y+sy/2+.012,z),(.12,.022,.035),M['trim'])
+        if not canvas_load:
+            box('Case securing strap',(x+off,y,z+sz/2+.009),(.035,sy+.015,.018),M['strap'])
+        if DETAIL_REVIEW:
+            for end in (-1,1):
+                box('Case strap return',(x+off,y+end*(sy/2+.008),z),
+                    (.035,.016,sz+.018),M['strap'])
+            box('Case strap buckle',(x+off,y+sy/2+.024,z+.02),
+                (min(.063,sx*.15),.018,.065),M['trim'],.003)
+            box('Case buckle webbing',(x+off,y+sy/2+.035,z+.02),(.033,.006,.041),M['strap'])
+    handle_width=min(.12,sx*.30) if DETAIL_REVIEW else .12
+    box('Case handle',(x,y+sy/2+.012,z),(handle_width,.022,.035),M['trim'])
+
+
+def secured_canvas():
+    # Rest the roll on the large olive case rather than bridging unrelated gear.
+    rod('Rolled canvas',(-.875,-1.13,3.325),(-.305,-1.13,3.325),.13,M['canvas'],12)
+    for x in (-.59-.62*.28,-.59+.62*.28):
+        box('Canvas saddle pad',(x,-1.13,3.19),(.065,.20,.01),M['dark'])
+        path=[(-1.4775,3.194),(-1.263,3.194)]
+        path += [(-1.13-.133*math.cos(i*math.pi/12),3.325+.133*math.sin(i*math.pi/12))
+                 for i in range(13)]
+        path += [(-.997,3.194),(-.7825,3.194)]
+        verts=[(x+dx,y,z) for y,z in path for dx in (-.0175,.0175)]
+        band=mesh('Canvas securing band',verts,
+                  [(2*i,2*i+1,2*i+3,2*i+2) for i in range(len(path)-1)],M['strap'])
+        mod=band.modifiers.new('Webbing thickness','SOLIDIFY')
+        mod.thickness=.004
+        mod.offset=0
 
 
 def roof_gear():
     for x in (-.98,.98):
         for y in (-2.4,-1.1,.4,1.9,2.4):
-            rod('Rack foot',(x,y,2.69),(x,y,2.89),.025,M['armor'])
+            rod('Rack foot',(x,y,2.69),(x,y,3.03 if DETAIL_REVIEW else 2.89),.025,M['armor'])
     for z in (2.80,3.03):
         outline('Rack rail',[(-1.01,-2.48,z),(-1.01,2.48,z),
                               (1.01,2.48,z),(1.01,-2.48,z)],.021,M['armor'])
@@ -231,7 +258,7 @@ def roof_gear():
             box('Solar grid',(x-.405+i*.135,1.43,2.893),(.004,1.65,.003),M['grid'])
         for i in range(1,11):
             box('Solar grid',(x,1.43-.825+i*.15,2.894),(.81,.004,.003),M['grid'])
-    travel_case(-.59,-1.13,3.015,.62,.68,.34,M['case'])
+    travel_case(-.59,-1.13,3.015,.62,.68,.34,M['case'],canvas_load=DETAIL_REVIEW)
     travel_case(-.52,-2.08,3.00,.78,.54,.30,M['brown'])
     travel_case(.40,-2.10,3.00,.70,.54,.30,M['case'])
     travel_case(-.77,-.29,2.97,.27,.66,.23,M['case'])
@@ -266,7 +293,10 @@ def roof_gear():
     mesh('Small conventional satellite dish',verts,faces,M['roof'])
     rod('Dish receiver arm',origin+Vector((0,-.20,.04)),origin+axis*.23,.011,M['trim'])
     box('Dish receiver',origin+axis*.23,(.07,.07,.06),M['dark'])
-    rod('Rolled canvas',(-.76,-.61,3.20),(-.19,-.61,3.20),.13,M['canvas'],12)
+    if DETAIL_REVIEW:
+        secured_canvas()
+    else:
+        rod('Rolled canvas',(-.76,-.61,3.20),(-.19,-.61,3.20),.13,M['canvas'],12)
 
 
 def build_variant(name, palette, armored, center):
@@ -288,7 +318,10 @@ def build_variant(name, palette, armored, center):
         box('Underbody chassis middle',(0,-.74,.60),(1.34,3.56,.18),M['dark'])
         box('Underbody chassis front',(0,1.76,.60),(.84,1.44,.18),M['dark'])
         for side in (-1,1):
-            for axle in ((-2.10,-1.30,1.66) if LARGE else (-1.70,1.66)):
+            if LARGE:
+                box('Wheel well backing tandem',(side*.665,-1.70,.72),
+                    (.02,1.66,.48),M['dark'])
+            for axle in ((1.66,) if LARGE else (-1.70,1.66)):
                 inner_x = .425 if axle > 0 else .665
                 box('Wheel well backing',(side*inner_x,axle,.72),
                     (.02,.86,.48),M['dark'])
@@ -498,6 +531,7 @@ for name,col,vehicle_root in variants:
     scene['wheel_center_x_m'] = WHEEL_X
     scene['large_review'] = LARGE
     scene['continuous_tandem_arch'] = LARGE and DETAIL_REVIEW
+    scene['secured_canvas_review'] = DETAIL_REVIEW
     if DETAIL_REVIEW:
         scene['detail_review'] = True
     # Useful solid/material viewport starting position as well as named cameras.

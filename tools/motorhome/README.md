@@ -72,8 +72,9 @@ From the repository root:
   .local/motorhome-wheel-review-20261025-v4-clearance --wheel-review
 ```
 
-Use a new output directory to preserve edits. For the larger review, use `--large`
-instead of `--wheel-review`; the compact wheel changes do not apply to it.
+Use a new output directory to preserve edits. For the larger previous-stance
+review, use `--large --detail-review`. The separate larger recessed-wheel review
+adds `--wheel-review`; see the latest 3D-only follow-up below.
 
 Before exporting the accepted compact review, run the actual-mesh regression:
 
@@ -389,3 +390,49 @@ Snapshots remain beside v1 and v3. The corrected closeup is
 `tandem-arch-detail.png` beside v3, and the new file is open in live Blender.
 Visual feedback is still required before native export. No payload or deployment
 change occurred.
+
+### Latest 3D-only refinement — larger wheel fit and roof cargo
+
+The user requested continued refinement, explicitly limited to the 3D models.
+The current reviews are:
+
+- Larger: `.local/motorhome-large-fit-review-20261025-v3/Nomad_Large_Motorhome_Review.blend`
+- Compact: `.local/motorhome-compact-detail-review-20261025-v5/Nomad_Block_Camper_Review.blend`
+
+The larger review now recesses its wheel centers to ±0.84 m, with a narrower
+central chassis, front relief and a single backing for each tandem opening.
+It preserves the corrected continuous rear arch and all 342 wheel-part meshes
+per variant after recentering; tire shape, radius, width and axle positions are
+unchanged. The front arch shoulders rise 40 mm with the revised fit. This is
+authored 3D geometry only; no vehicle scripts or physics settings were changed.
+
+Both equipped sizes now carry the rolled canvas on two pads atop the olive case,
+with conforming webbing over the roll. Case straps continue down the sides to
+buckles; the small case's handle/buckle widths leave 14.85 mm clearance. Existing
+rack posts now reach the upper perimeter rail, removing its unsupported gap.
+All compact wheel/chassis/arch geometry remains identical to detail v2, and its
+civilian variants are unchanged.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup \
+  --python-exit-code 1 --python tools/motorhome/build-preview.py -- \
+  NEW_LARGE_DIRECTORY --large --wheel-review --detail-review
+/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup \
+  --python-exit-code 1 --python tools/motorhome/build-preview.py -- \
+  NEW_COMPACT_DIRECTORY --wheel-review --detail-review
+```
+
+Run `verify-wheel-review.py` in each saved file. Larger 3D evidence is deliberately
+named `large-wheel-clearance.json`, distinct from the compact export certificate.
+For `verify-detail-review.py`, compare the larger file to larger detail v3 with
+`-- BASELINE.blend --refitted-wheels`; compare the compact file to compact detail
+v2 without the refit flag. Reports verify 936 larger and 912 compact authored
+wheel configurations, with 35 mm minimum obstacle clearance and 55 mm straight
+hub recess. They also check rack connections, canvas support/contact and hardware
+spacing. In-memory negative checks rejected a distorted tire, floating canvas
+and a shortened rack post without saving those test edits.
+
+All 18 Lua and 10 Python host specs pass, tool syntax passes and upstream hashes
+remain intact. Front/rear and roof close-up renders were inspected; the larger
+review is open in Blender. Earlier files remain preserved. These new reviews
+await visual feedback. No game assets, mechanics, export or deployment changed.

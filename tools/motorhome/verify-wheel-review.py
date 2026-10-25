@@ -2,7 +2,8 @@
 
 Blender --background REVIEW.blend --python tools/motorhome/verify-wheel-review.py
 Checks actual authored mesh bounds through a conservative steering/compression
-envelope, not native physics. Writes wheel-clearance.json beside the review.
+envelope, not native physics. Writes wheel-clearance.json for compact reviews,
+or large-wheel-clearance.json for the larger 3D-only concept.
 """
 import hashlib
 import json
@@ -16,7 +17,11 @@ report = {'scope': 'authored mesh AABB clearance; native suspension unverified',
           'wheel_center_x_m': .84, 'steering_rad': [-.9, .9],
           'compression_m': [0, .06, .12], 'variants': []}
 prefixes = ('Underbody chassis', 'Wheel well backing', 'Lower body panel',
-            'Angular wheel arch', 'Front/rear lower body', 'Period bumper')
+            'Angular wheel arch', 'Continuous tandem wheel arch', 'Front/rear lower body', 'Period bumper')
+
+
+def points(obj):
+    return [obj.matrix_local @ v.co for v in obj.data.vertices]
 
 
 def bounds(points):
@@ -33,17 +38,24 @@ def separation(a, b):
 for scene_name in ('01 Ivory Base', '02 Forest Base', '03 Ivory Armored', '04 Forest Armored'):
     scene = bpy.data.scenes[scene_name]
     assert scene.get('wheel_review'), 'Use the separate recessed-wheel review'
+    large = bool(scene.get('large_review'))
+    factor = 1.18 if large else 1
     objects = [o for o in bpy.data.collections[scene_name].objects if o.type == 'MESH']
-    obstacles = [(o.name, bounds([v.co for v in o.data.vertices]))
+    obstacles = [(o.name, bounds(points(o)))
                  for o in objects if o.name.startswith(prefixes)]
     assert len(obstacles) >= 20, 'Missing chassis/arch obstacles'
     groups = {}
     for obj in objects:
         axle = obj.get('wheel_axle_y')
         if axle is not None:
-            side = 1 if obj.data.vertices[0].co.x > 0 else -1
-            groups.setdefault((side, axle), []).extend(tuple(v.co) for v in obj.data.vertices)
-    assert len(groups) == 4, 'Expected the compact four-wheel review'
+            vertices = points(obj)
+            side = 1 if vertices[0].x > 0 else -1
+            if obj.name.split('.')[0] == 'Tire':
+                tire = bounds(vertices)
+                assert abs(sum(tire[0])/2-side*.84) < 1e-6, 'Tire center does not match the review track'
+                assert abs(sum(tire[1])/2-axle*factor) < 1e-6, 'Tire center does not match the review axle'
+            groups.setdefault((side, axle*factor), []).extend(tuple(p) for p in vertices)
+    assert len(groups) == (6 if large else 4), 'Unexpected authored wheel count'
     closest = float('inf')
     samples = 0
     for (side, axle), vertices in groups.items():
@@ -66,12 +78,14 @@ for scene_name in ('01 Ivory Base', '02 Forest Base', '03 Ivory Armored', '04 Fo
                 samples += 1
     doors = [o for o in objects if o.name.startswith('Cab door seam') and 'trim' not in o.name]
     assert len(doors) == 2
-    door_gap = min(1.19-max(v.co.y for v in door.data.vertices) for door in doors)
+    door_gap = min(1.19*factor-max(p.y for p in points(door)) for door in doors)
     assert door_gap >= .10, 'Door encroaches on front arch'
     report['variants'].append({'scene': scene_name, 'wheel_configurations': samples,
+        'authored_wheel_count': len(groups),
         'minimum_obstacle_clearance_m': closest, 'door_arch_gap_m': door_gap,
         'straight_hub_recess_m': 1.075-outer})
 
-target = Path(bpy.data.filepath).parent/'wheel-clearance.json'
+large_review = any(s.get('large_review') for s in bpy.data.scenes)
+target = Path(bpy.data.filepath).parent/('large-wheel-clearance.json' if large_review else 'wheel-clearance.json')
 target.write_text(json.dumps(report, indent=2)+'\n')
 print('WHEEL_REVIEW_PASS', json.dumps(report))
