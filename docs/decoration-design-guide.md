@@ -1,6 +1,6 @@
 # Nomad Wheels — living decoration and interior design guide
 
-Updated: **2026-10-24**. Scope: decoration exploration across this mod's interiors, including future new or revised layouts. This is the continuing record of the user's preferences, design ideas, asset findings and unresolved placement work. Keep it current as decisions are made; retain dated catalogs as historical evidence.
+Updated: **2026-10-25**. Scope: decoration exploration across this mod's interiors, including future new or revised layouts. This is the continuing record of the user's preferences, design ideas, asset findings and unresolved placement work. Keep it current as decisions are made; retain dated catalogs as historical evidence.
 
 ## Standing user preferences
 
@@ -47,9 +47,15 @@ Curtains remain unsuitable for these two current layouts: neither has window fra
 3. Develop a small set of fitting wall art, useful loose props and survival-home details for each retained interior theme. Keep some rooms sparse rather than filling every surface.
 4. For any later implementation, verify the functional red light, rendered carpet, full mattress pair, movement and normal interactions, then save/reload. Keep SP, MP and Deck/controller results distinct.
 
+## Vehicle concept queue — planning only
+
+- **Main concept under discussion:** an original Blender-modelled motorhome inspired by the compact 1970s Winnebago Brave, targeting the current custom Step-Van's 3×8 gameplay room. The user suggested an additional rear wheel pair. Exterior proportions, wheel support in B42 and the final layout remain undecided; this is not an implementation instruction.
+- **Separate side quest requested 2026-10-25: 1965 Clark Cortez.** Retain this as an additional vehicle project in this session, alongside the main motorhome concept. User reference: [1965 Clark Cortez restoration and specifications](https://soulofaseeker.com/our-1965-clark-cortez/). The intended character is a compact vehicle for quick local zombie “clean-ups” and getting away, with a smaller interior than the custom Step-Van home. Explore a mattress sleeping spot and a small weapon cabinet; exact room dimensions, cabinet asset and loadout are not selected. Preserve a clear entry/exit route and usable mattress/cabinet access, include the required red lamp, and consider shag where it fits. This is a design role, not a claim of verified speed, handling or armour. The additional rear wheel pair belongs to the main concept discussion and has not been requested for the Cortez. Keep the Cortez queued until implementation is explicitly requested; no Blender modelling, gameplay changes or deployment is authorized by this planning note.
+
 ## Decision history and references
 
 - **2026-10-24 — initial study:** [verified art catalog, two fixed-layout plans and placement limits](nomad-decoration-study-20261024/README.md). Its pictured grey/blue lamps and green-rug shortlist are historical alternatives; the standing preferences above now govern future designs.
 - **2026-10-24 — user direction:** one red lamp with colored light in every designed interior; shag where appropriate; mattresses for very small and selected small interiors; continue this chat as a broader mod decoration exploration and keep a living document.
+- **2026-10-25 — user direction:** remember the 1965 Clark Cortez as a separate side quest: a smaller cleanup-and-getaway camper, potentially furnished with a mattress and small weapon cabinet. Preserve the larger Brave-inspired motorhome as the main concept under discussion.
 
 Keep original RV Interior attribution to Maxwelt and RobRendell and the additional credits in [UPSTREAM.md](../UPSTREAM.md). This guide applies to Nomad Wheels / RVInteriorRepair and does not introduce rules or dependencies for the user's other projects.
