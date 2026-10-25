@@ -424,10 +424,10 @@
   "assets": [
     {
       "name": "Cortado_CriticalBrew",
-      "vertices": 41881,
-      "faces": 28107,
-      "triangles": 73431,
-      "split_vertices": 43068,
+      "vertices": 42075,
+      "faces": 28309,
+      "triangles": 73819,
+      "split_vertices": 43262,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -2483,7 +2483,9 @@
         {
           "object": "Crowned roof and rounded shoulders",
           "before_faces": 314,
-          "after_faces": 112
+          "after_faces": 314,
+          "crown_height_m": 2.2200000286102295,
+          "dissolve_degrees": 0.5
         },
         {
           "object": "Dashboard",
@@ -9021,7 +9023,7 @@
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_CriticalBrew.fbx",
-      "sha256": "c678a2fb49fa86150e139a84f2103e95ccb50bb885685233c8b1977d5e06cbe7"
+      "sha256": "1f58cb8344526da9f500f3334a522b8f12cc8f8789428ffd4aa3cc215b98baab"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_CriticalBrew.png",

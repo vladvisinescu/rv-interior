@@ -398,10 +398,10 @@
   "assets": [
     {
       "name": "Cortado_Sunbrew",
-      "vertices": 38809,
-      "faces": 27339,
-      "triangles": 71895,
-      "split_vertices": 39996,
+      "vertices": 39003,
+      "faces": 27541,
+      "triangles": 72283,
+      "split_vertices": 40190,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -1007,7 +1007,9 @@
         {
           "object": "Crowned roof and rounded shoulders",
           "before_faces": 314,
-          "after_faces": 112
+          "after_faces": 314,
+          "crown_height_m": 2.2200000286102295,
+          "dissolve_degrees": 0.5
         },
         {
           "object": "Dashboard",
@@ -5155,7 +5157,7 @@
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew.fbx",
-      "sha256": "aec34166cec9dfa7dd609758bddb1dfe0e399fba0da2da5dd6914245aa781add"
+      "sha256": "1dba0a6b70a592e73ca2cf1f1cb0d2f7166a3af758d9875bbcf9fd2838c80d46"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew.png",

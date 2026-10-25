@@ -338,10 +338,10 @@
   "assets": [
     {
       "name": "Cortado_Nightcap",
-      "vertices": 38793,
-      "faces": 27335,
-      "triangles": 71887,
-      "split_vertices": 39980,
+      "vertices": 38987,
+      "faces": 27537,
+      "triangles": 72275,
+      "split_vertices": 40174,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -947,7 +947,9 @@
         {
           "object": "Crowned roof and rounded shoulders",
           "before_faces": 314,
-          "after_faces": 112
+          "after_faces": 314,
+          "crown_height_m": 2.2200000286102295,
+          "dissolve_degrees": 0.5
         },
         {
           "object": "Dashboard",
@@ -5275,7 +5277,7 @@
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_Nightcap.fbx",
-      "sha256": "e2085d32e2889247123b75da52feb631d6fcb58ba7fa7d8df61611f535980eda"
+      "sha256": "d9c04258c8003105b22dab91d27ccf062d0fdd86c72f0d5d1ffc709ff3de12ce"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_WheelDriver.fbx",

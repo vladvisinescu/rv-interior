@@ -154,8 +154,15 @@ def export(name,selected,origin):
             boundary=[e for e in result['geom_cut'] if isinstance(e,bmesh.types.BMEdge) and e.is_boundary]
             if boundary:bmesh.ops.holes_fill(bm,edges=boundary,sides=0)
         bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=.000001)
-        bmesh.ops.dissolve_limit(bm,angle_limit=math.radians(8),use_dissolve_boundaries=False,
+        # The shallow roof crown changes by less than eight degrees between
+        # rings. The general reduction erased its highest ring (15 mm) and
+        # enlarged the flat top. Preserve that authored curve in every edition.
+        crowned_roof=o.name=='Crowned roof and rounded shoulders'
+        crown_height=max(v.co.z for v in bm.verts) if crowned_roof else None
+        bmesh.ops.dissolve_limit(bm,angle_limit=math.radians(.5 if crowned_roof else 8),use_dissolve_boundaries=False,
             verts=list(bm.verts),edges=list(bm.edges),delimit={'MATERIAL'})
+        if crowned_roof:
+            assert abs(max(v.co.z for v in bm.verts)-crown_height)<.0001, 'Roof crown lost during reduction'
         bm.to_mesh(mesh);bm.free();mesh.update()
         start=len(vertices)
         # Source front is -Y. Rotate 180 degrees into the tested +Y native FBX
@@ -175,7 +182,8 @@ def export(name,selected,origin):
             faces.append(tuple(start+i for i in poly.vertices))
             uvs.append(coherent_uvs(coords,axes,slots[alias_for(o,mat)]))
             smooth.append(poly.use_smooth)
-        stats.append(dict(object=o.name,before_faces=before,after_faces=len(mesh.polygons)))
+        stats.append(dict(object=o.name,before_faces=before,after_faces=len(mesh.polygons),
+            **(dict(crown_height_m=crown_height,dissolve_degrees=.5) if crowned_roof else {})))
         e.to_mesh_clear()
     data=bpy.data.meshes.new(name);data.from_pydata(vertices,[],faces);data.update()
     uv=data.uv_layers.new(name='UVMap')
