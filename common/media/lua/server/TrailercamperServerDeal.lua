@@ -27,3 +27,7 @@ Events.OnServerStarted.Add(migrateTrailerCampersCamp)
 -- KI5 B42 identities share the existing room pool; native vehicle parts stay unchanged.
 RVInterior.shareInterior("Base.Trailer87Scamp13", vehicleName)
 RVInterior.shareInterior("Base.Trailer87Scamp16", vehicleName)
+
+-- Cortado uses this compact furnished pool; ownership stays per vehicle.
+RVInterior.shareInterior("Base.Cortado65Nightcap", vehicleName)
+RVInterior.canEnterFromBack("Base.Cortado65Nightcap", true)

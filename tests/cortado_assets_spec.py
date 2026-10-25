@@ -1,0 +1,48 @@
+"""Cortado export identity, native limits, handed wheels and shader contracts."""
+from pathlib import Path
+import hashlib
+import json
+import struct
+import zlib
+
+root=Path(__file__).resolve().parents[1]
+m=json.loads((root/'tools/cortado/native-assets.json').read_text())
+assert m['vehicle']=='Base.Cortado65Nightcap' and m['physics_wheels']==4
+assets={a['name']:a for a in m['assets']}
+assert set(assets)=={'Cortado_Nightcap','Cortado_WheelDriver','Cortado_WheelPassenger'}
+body=assets['Cortado_Nightcap']
+assert 0<body['split_vertices']<65000 and body['triangles']<75000
+assert not any(o['object'].startswith(('Front driver ','Front passenger ','Rear driver ','Rear passenger ')) for o in body['objects'])
+assert any(o['object'].startswith('Rear spare ') for o in body['objects'])
+for name in ('Cortado_WheelDriver','Cortado_WheelPassenger'):
+    a=assets[name]
+    assert a['split_vertices']<6000 and a['triangles']<7000
+    assert -.39<a['min_m'][1]<-.33 and .33<a['max_m'][1]<.39
+    assert -.39<a['min_m'][2]<-.33 and .33<a['max_m'][2]<.39
+# The outer side of the native driver wheel points towards negative X.
+assert assets['Cortado_WheelDriver']['min_m'][0]<-.12
+assert assets['Cortado_WheelPassenger']['max_m'][0]>.12
+for f in m['files']:
+    b=(root/f['path']).read_bytes()
+    assert hashlib.sha256(b).hexdigest()==f['sha256'],f['path']
+    if f['path'].endswith('.fbx'):assert b.startswith(b'Kaydara FBX Binary  \x00\x1a\x00')
+    elif f['path'].endswith('.png'):
+        assert b[:8]==b'\x89PNG\r\n\x1a\n'
+        offset=8
+        while offset<len(b):
+            size=struct.unpack_from('>I',b,offset)[0]
+            chunk=b[offset+4:offset+8+size]
+            assert zlib.crc32(chunk)&0xffffffff==struct.unpack_from('>I',b,offset+8+size)[0]
+            offset+=size+12
+        assert offset==len(b)
+tiles=m['materials']
+assert len(tiles)<=64 and {t['lamp'] for t in tiles if t['lamp']}=={'headLeft','headRight','tailLeft','tailRight','brakeLeft','brakeRight'}
+assert any(t['surface']=='glass' for t in tiles) and any(t['surface']=='mirror' for t in tiles)
+script=(root/'common/media/scripts/vehicles/Cortado65Nightcap.txt').read_text()
+assert script.count('vehicle Cortado65Nightcap')==1
+assert 'template! = StepVan,' in script and 'NWBlockCamper' not in script
+for offset in ('0.956 0.0 1.5867','-0.956 0.0 1.5867','0.956 0.0 -1.4613','-0.956 0.0 -1.4613'):
+    assert 'offset = '+offset+',' in script
+for asset in assets:assert 'vehicles/'+asset+'|'+asset in script
+assert 'Cortado65Nightcap' not in '\n'.join(p.read_text() for p in (root/'common/media/lua').rglob('*VehicleZoneDistribution*.lua'))
+print('Cortado asset identities, four wheel contacts, optical/lamp roles and native limits passed')
