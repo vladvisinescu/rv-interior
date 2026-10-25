@@ -72,7 +72,7 @@ See the [dated native preview notes](../../docs/compact-camper-native-preview-20
 for the renderer binding correction, test evidence and remaining runtime checks.
 
 `export-native.py` exports the compact bodies, separate road wheels and original
-flat-color texture atlases. The four compact vehicle scripts are available for
+material texture atlases. The four compact vehicle scripts are available for
 the isolated Mac exterior test. All four have passed native spawning and direct
 driver-seat entry/exit checks in a disposable test world. Both paint colors and
 both armor styles are now visible in the native game. The Mac context is OpenGL
@@ -97,3 +97,26 @@ no mapped interior has been registered for these new vehicles. These prototypes
 do not change existing mapped interiors, room ownership, cargo or battery state.
 The current native trial is Mac-only, using the isolated testing installation;
 the normal game, production saves and Deck are outside this trial.
+
+## Code and graphics follow-up
+
+After the native review, the user reported that the engine runs but the vehicle
+does not move, and asked this chat to keep working on code and graphics while
+another session uses the game. The driving cause remains unresolved. No further
+live-game or preview-profile changes are made during this follow-up.
+
+The revised exporter uses spatial face UVs and deterministic original paint,
+metal, rubber, fabric and smoked-glass detail from `camper_materials.py`. Its
+manifest records actual assigned UV coverage and tile borders. Bounded zero-area
+bevel remnants are omitted; every retained face has nonconstant UVs. The fragment
+shaders add modest face contrast and smoother light bands while retaining native
+night lighting, tint and alpha. These revised materials await native review.
+
+For the next authorized game test, `native-driving-check.lua` exposes the manual,
+read-only `NWCompactDriveProbe.snapshot()` and `.start(10)` diagnostic. The monitor
+is world/vehicle guarded, samples at most four times per second, and stops within
+20 seconds, even while paused through the native render event. It reports throttle,
+transmission, engine, driver and movement-blocking state without changing them.
+The separate test-only `NWCompactReadyToDrive(index)` preparation helper repairs
+the selected fixture, supplies its key, resumes play, hides the console and uses
+the normal walking/door entry action. Preparation is not a successful drive test.

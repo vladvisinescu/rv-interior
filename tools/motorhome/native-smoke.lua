@@ -56,6 +56,30 @@ function NWCompactExit()
     UIManager.getDebugConsole():setVisible(false)
     setGameSpeed(0)
 end
+-- Explicit preparation for an ordinary input/drive check after visual review.
+-- The automatic smoke run intentionally pauses; its direct seat calls above do
+-- not establish that the walking/door animation/input path works.
+function NWCompactReadyToDrive(index)
+    assert(getWorld():getWorld() == WORLD)
+    local player = assert(getPlayer())
+    local vehicle = assert(fixtures()[index], 'missing compact fixture')
+    assert(not player:getVehicle() or player:getVehicle()==vehicle,
+        'Exit the current vehicle before selecting another fixture')
+    vehicle:repair()
+    local key = assert(vehicle:createVehicleKey(), 'could not create matching test key')
+    assert(player:getInventory():AddItem(key), 'could not give test key')
+    for j=0,vehicle:getPartCount()-1 do
+        local door=vehicle:getPartByIndex(j):getDoor()
+        if door then door:setLocked(false) end
+    end
+    UIManager.getDebugConsole():setVisible(false)
+    setGameSpeed(1)
+    if not player:getVehicle() then
+        require 'Vehicles/ISUI/ISVehicleMenu'
+        ISVehicleMenu.onEnter(player,vehicle,0)
+    end
+    print('NWCOMPACT ORDINARY_DRIVE_CHECK_PREPARED',index)
+end
 Events.OnGameStart.Add(function()
     if getWorld():getWorld() ~= WORLD then return end
     local player = getPlayer()

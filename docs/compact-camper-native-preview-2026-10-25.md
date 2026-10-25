@@ -91,3 +91,27 @@ vehicles. Existing mapped interiors and persisted ownership are unchanged.
 The generated Blender files, local test preferences and runtime logs remain in
 ignored `.local/`. Host validation and direct-seat smoke checks are narrower than
 a completed in-game vehicle acceptance test.
+
+## Subsequent code and graphics work
+
+The user then reported that the engine runs but the camper does not move. This
+remains an open native issue; the earlier direct-seat checks did not test driving.
+Source inspection did not establish a chassis-grounding, hidden-passenger or
+stock part-operation defect. The next test will distinguish input, pause,
+entry-animation blocking, transmission and physical movement using the manual
+[read-only driving probe](../tools/motorhome/native-driving-check.lua).
+
+At the user's request, work continues only in code and graphics while another
+session uses the game. The current live Mac view remains on the previously
+reviewed `322ea2d` assets; this follow-up has not been synchronized into either
+Mac profile or the Deck.
+
+The new material pass replaces constant per-face texel sampling with inset,
+spatial UVs, enabling original paint fade, brushed metal, rubber/fabric grain
+and a soft smoked-glass reflection. All six assets were regenerated in background
+Blender. Export assertions verify zero constant-UV faces and at least 2.5 pixels
+of material-tile inset. Exactly 78 zero-area bevel faces per base body and 80 per
+armored body were omitted; wheels and all nonzero-area surfaces are retained.
+The shaders add subtle face contrast and soften the existing light bands without
+emitting light or bypassing native alpha. These appearance changes are host/export
+checked and require a later native visual check.
