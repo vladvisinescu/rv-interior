@@ -1,6 +1,8 @@
 # A Nomad Step-Van — exterior development
 
-Current revision: the user's [armored paint and equipment trial](nomad-armored-paint-20261025.md)
+Current local paint: [Swamp Atlas option C](nomad-swamp-atlas-20261025.md),
+prepared but not synced while the Deck is off. The deployed version is the user's
+[armored paint and equipment trial](nomad-armored-paint-20261025.md), which
 removes the lettering, adds Moss + Ochre paint and a visual solar/tool roof,
 and replaces the rack's covered-cargo visual. The original acceptance record
 below describes the previous exterior, not acceptance of the new Deck trial.

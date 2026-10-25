@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PALETTES = {
     'moss-ochre': {'base': '#586448', 'dark': '#303C31', 'accent': '#8B9678', 'line': '#B49755'},
     'pine-verdigris': {'base': '#29473E', 'dark': '#282F2C', 'accent': '#548278', 'line': '#A2AC87'},
+    'swamp-atlas': {'base': '#9AA58C', 'dark': '#263D33', 'accent': '#77866D', 'line': '#A57958'},
 }
 def rgb(value):
     return np.array([int(value[i:i+2], 16) for i in (1, 3, 5)], dtype=float)
@@ -17,6 +18,34 @@ def paint(xyz, option):
     x, y, z = xyz[..., 0], xyz[..., 1], xyz[..., 2]
     palette = {key: rgb(value) for key, value in PALETTES[option].items()}
     result = np.broadcast_to(palette['base'], xyz.shape).copy()
+    if option == 'swamp-atlas':
+        # Quiet two-tone field with closed, irregular contour islands. Vehicle
+        # coordinates keep the artwork aligned across adjacent UV triangles.
+        result[z < .94] = palette['dark']
+        field = ((y+1.95)/.88)**2 + ((z-1.48)/.60)**2
+        field += .20*np.sin(7.2*y+1.4*np.cos(9*z))
+        field += .12*np.cos(11.5*y-6.3*z)+.08*np.sin(21*y+12*z)
+        distance = np.abs(np.mod(field+.12, .24)-.12)
+        contour = np.clip((.010-distance)/.006, 0, 1)
+        # Fewer lines at the cab keep the large side readable at game scale.
+        fade = np.clip((-y-.15)/1.15, 0, 1)*(z>1.02)
+        ink = (contour*fade*.68)[..., None]
+        result = result*(1-ink)+palette['accent']*ink
+        result[np.abs(z-.952)<.009] = palette['line']
+        # Rear doors and hood echo the contours without A/B's racing ribbons.
+        hood = (y>1.25)&(z>.65)
+        result[hood] = palette['base']
+        hood_field = ((x-.30)/.55)**2+((y-1.80)/.78)**2+.14*np.sin(17*x+8*y)
+        hood_line = np.abs(np.mod(hood_field+.14,.28)-.14)<.010
+        result[hood&hood_line] = palette['accent']*.55+palette['base']*.45
+        rear = (y<-3.08)&(z>1.01)
+        rear_field = (x/.83)**2+((z-1.52)/.48)**2+.12*np.sin(13*x+6*z)
+        rear_line = np.abs(np.mod(rear_field+.14,.28)-.14)<.012
+        result[rear&rear_line] = palette['accent']*.65+palette['base']*.35
+        # Small cab frame/fastener accents, rather than broad copper panels.
+        fittings = (np.abs(x)>.95)&(np.abs(y-.35)<.027)&(np.abs(z-1.15)<.10)
+        result[fittings] = palette['line']
+        return result
     result[z < .60] = palette['dark']
     travel = np.clip((1.25-y)/4.35, 0, 1)
     if option == 'moss-ochre':
