@@ -25,4 +25,12 @@ module Base
     {
         enabled = true,
     }
+    vehicle ANomadStepVan2
+    {
+        enabled = true,
+    }
+    vehicle ANomadStepVan3
+    {
+        enabled = true,
+    }
 }

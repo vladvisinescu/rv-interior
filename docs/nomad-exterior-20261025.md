@@ -1,7 +1,8 @@
 # A Nomad Step-Van — exterior development
 
-Current local paint: [Swamp Atlas option C](nomad-swamp-atlas-20261025.md),
-prepared but not synced while the Deck is off. The deployed version is the user's
+Current source: [three numbered spawnable paint variants](nomad-numbered-variants-20261025.md).
+Moss + Ochre is 1, Pine + Verdigris is 2 and Swamp Atlas is 3. Deck sync is pending
+while it is off. The deployed version is the user's
 [armored paint and equipment trial](nomad-armored-paint-20261025.md), which
 removes the lettering, adds Moss + Ochre paint and a visual solar/tool roof,
 and replaces the rack's covered-cargo visual. The original acceptance record

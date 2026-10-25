@@ -21,8 +21,21 @@ assert min(p[2] for p in data['gear']['verts'])>2, 'Accessory geometry below roo
 assert len(data['gear']['colors'])==len(data['gear']['faces'])
 assert all(0<=index<len(data['materials_linear'])<=16 for index in data['gear']['colors'])
 assert len(data['rack']['uvs'])==len(data['rack']['faces'])
-for path, size in [('NW_ANomad_Shell.png',(1024,1024)), ('NW_NomadSolar.png',(256,16))]:
+for path, size in [('NW_ANomad_Shell.png',(1024,1024)), ('NW_ANomad_Shell_2.png',(1024,1024)),
+                   ('NW_ANomad_Shell_3.png',(1024,1024)), ('NW_NomadSolar.png',(256,16))]:
     png=(root/'common/media/textures/Vehicles'/path).read_bytes()
     assert png[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',png[16:24])==size
     assert png[24:26]==bytes((8,6)), 'Expected native RGBA8 texture'
+skin_hashes=set()
+translations=json.loads((root/'common/media/lua/shared/Translate/EN/IG_UI.json').read_text())
+for i, manifest_name in enumerate(['livery-manifest.json','livery-2-manifest.json','livery-3-manifest.json'],1):
+    paint=json.loads((source.parent/manifest_name).read_text())
+    texture=root/'common/media/textures'/(paint['texture']+'.png')
+    actual=hashlib.sha256(texture.read_bytes()).hexdigest()
+    assert actual==paint['output_sha256'], 'Numbered paint file was overwritten by another option'
+    skin_hashes.add(actual)
+    script='ANomadStepVan'+(str(i) if i>1 else '')
+    assert paint['script']=='Base.'+script
+    assert translations['IGUI_VehicleName'+script]=='A Nomad Step-Van '+str(i)
+assert len(skin_hashes)==3, 'Numbered variants have identical paint instead of separate options'
 print('Nomad native asset bounds, topology, budgets, texture formats and export hashes passed')

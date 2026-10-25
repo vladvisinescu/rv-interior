@@ -1,5 +1,9 @@
 # Swamp Atlas paint option C
 
+Superseded packaging: Swamp Atlas is now the fixed paint for
+[A Nomad Step-Van 3](nomad-numbered-variants-20261025.md), alongside separate
+numbered A and B variants. The single-texture trial below is a historical record.
+
 The user approved continuing with the third armored exterior concept, then
 reported that the Deck was off. The new paint and a ready-to-sync exterior
 snapshot are prepared locally; **this revision has not been deployed**.

@@ -1,20 +1,23 @@
 {
   "source_name": "Vehicles_85chevyStepVan_Shell_white.png",
   "source_sha256": "18db92ef4e522ff8596649dea5257c373e9606730bf99d12347551b5833b800e",
-  "output_sha256": "de3fc62a99d0a72821b83254c3ad39a866727602a99dd5bede936ce612cba44e",
+  "output_sha256": "64e319c94868296ec5bb7fdc5eb977ee85ccec94caaf66b26462724465f794e5",
   "size": [
     1024,
     1024
   ],
-  "option": "swamp-atlas",
+  "option": "moss-ochre",
   "palette": {
-    "base": "#9AA58C",
-    "dark": "#263D33",
-    "accent": "#77866D",
-    "line": "#A57958"
+    "base": "#586448",
+    "dark": "#303C31",
+    "accent": "#8B9678",
+    "line": "#B49755"
   },
   "label": null,
   "count_per_side": 0,
+  "script": "Base.ANomadStepVan",
+  "display_name": "A Nomad Step-Van 1",
+  "texture": "Vehicles/NW_ANomad_Shell",
   "alpha_preserved": true,
   "signals_and_dark_trim_preserved": true
 }

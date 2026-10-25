@@ -11,6 +11,11 @@ PALETTES = {
     'pine-verdigris': {'base': '#29473E', 'dark': '#282F2C', 'accent': '#548278', 'line': '#A2AC87'},
     'swamp-atlas': {'base': '#9AA58C', 'dark': '#263D33', 'accent': '#77866D', 'line': '#A57958'},
 }
+VARIANTS = {
+    'moss-ochre': ('ANomadStepVan', 1, 'NW_ANomad_Shell', 'livery-manifest.json'),
+    'pine-verdigris': ('ANomadStepVan2', 2, 'NW_ANomad_Shell_2', 'livery-2-manifest.json'),
+    'swamp-atlas': ('ANomadStepVan3', 3, 'NW_ANomad_Shell_3', 'livery-3-manifest.json'),
+}
 def rgb(value):
     return np.array([int(value[i:i+2], 16) for i in (1, 3, 5)], dtype=float)
 
@@ -99,15 +104,23 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('source', type=Path)
     parser.add_argument('--option', choices=PALETTES, default='moss-ochre')
-    parser.add_argument('--output', type=Path, default=ROOT/'common/media/textures/Vehicles/NW_ANomad_Shell.png')
-    parser.add_argument('--manifest', type=Path, default=ROOT/'tools/nomad-exterior/livery-manifest.json')
+    parser.add_argument('--all', action='store_true', help='Build all three fixed, numbered paint variants')
+    parser.add_argument('--output', type=Path)
+    parser.add_argument('--manifest', type=Path)
     args = parser.parse_args()
-    image = build(args.source, args.option)
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    image.save(args.output)
-    record = {'source_name': args.source.name, 'source_sha256': hashlib.sha256(args.source.read_bytes()).hexdigest(),
-              'output_sha256': hashlib.sha256(args.output.read_bytes()).hexdigest(), 'size': list(image.size),
-              'option': args.option, 'palette': PALETTES[args.option], 'label': None, 'count_per_side': 0,
-              'alpha_preserved': True, 'signals_and_dark_trim_preserved': True}
-    args.manifest.write_text(json.dumps(record, indent=2)+'\n')
-    print(args.output)
+    if args.all and (args.output or args.manifest):
+        parser.error('--output/--manifest apply to a single --option, not --all')
+    for option in PALETTES if args.all else [args.option]:
+        script, number, texture, manifest = VARIANTS[option]
+        output = args.output or ROOT/'common/media/textures/Vehicles'/(texture+'.png')
+        manifest_path = args.manifest or ROOT/'tools/nomad-exterior'/manifest
+        image = build(args.source, option)
+        output.parent.mkdir(parents=True, exist_ok=True)
+        image.save(output)
+        record = {'source_name': args.source.name, 'source_sha256': hashlib.sha256(args.source.read_bytes()).hexdigest(),
+                  'output_sha256': hashlib.sha256(output.read_bytes()).hexdigest(), 'size': list(image.size),
+                  'option': option, 'palette': PALETTES[option], 'label': None, 'count_per_side': 0,
+                  'script': 'Base.'+script, 'display_name': 'A Nomad Step-Van '+str(number),
+                  'texture': 'Vehicles/'+texture, 'alpha_preserved': True, 'signals_and_dark_trim_preserved': True}
+        manifest_path.write_text(json.dumps(record, indent=2)+'\n')
+        print(output)
