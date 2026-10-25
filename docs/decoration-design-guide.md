@@ -49,6 +49,8 @@ Curtains remain unsuitable for these two current layouts: neither has window fra
 
 ## Vehicle concept queue — planning only
 
+**2026-10-25 Blender checkpoint:** the compact side project has progressed to an original exterior review model, now using a deliberately blocky Hymer Mobil 520-inspired shape rather than a faithful Cortez replica. Its two palettes are ivory/orange and dark faded forest green with an ivory roof. Each has a civilian base and armored/equipped version. See [review status and reproduction](../tools/motorhome/README.md). The user explicitly requested feedback in Blender **before** putting any version in-game; stop at this review checkpoint. No new vehicle has been exported, registered or deployed. The larger tandem-rear-wheel concept remains separate.
+
 - **Main concept under discussion:** an original Blender-modelled motorhome, targeting the current custom Step-Van's 3×8 gameplay room. The user suggested an additional rear wheel pair. Exterior proportions, wheel support in B42 and the final layout remain undecided; this is not an implementation instruction. Main-concept inspirations retained at the user's request on 2026-10-25:
   - **Compact 1970s Winnebago Brave:** the starting direction for its boxy vintage motorhome character. [1972 brochure](https://media.rvusa.com/library/72Bravebro.pdf).
   - **Travco 210 / 220:** an additional idea for its rounded vintage camper shape. [History and visual references](https://tincantourists.com/wiki/travco/).
