@@ -227,6 +227,24 @@ def secured_canvas():
         mod.offset=0
 
 
+def roof_spare():
+    before=set(collection.objects)
+    rod('Roof spare tire',(-.15,-1.58,2.91),(-.15,-1.58,3.12),.32,M['tire'],24)
+    if DETAIL_REVIEW:
+        box('Spare cradle',(-.15,-1.58,2.86),(.22,.20,.10),M['armor'])
+    rod('Spare wheel hub',(-.15,-1.58,3.12 if DETAIL_REVIEW else 3.125),
+        (-.15,-1.58,3.14),.15,M['wheel'],16)
+    if DETAIL_REVIEW:
+        rod('Spare retaining plate',(-.15,-1.58,3.14),(-.15,-1.58,3.153),.085,M['armor'],16)
+        rod('Spare retaining washer',(-.15,-1.58,3.153),(-.15,-1.58,3.158),.035,M['trim'],16)
+        rod('Spare hold-down nut',(-.15,-1.58,3.158),(-.15,-1.58,3.185),.025,M['bolt'],6)
+        rod('Spare hold-down stud',(-.15,-1.58,2.86),(-.15,-1.58,3.193),.012,M['trim'],12)
+        for obj in set(collection.objects)-before:
+            obj['rigid_roof_center_y']=-1.58
+    else:
+        box('Spare strap',(-.15,-1.58,3.151),(.055,.65,.02),M['strap'])
+
+
 def roof_gear():
     for x in (-.98,.98):
         for y in (-2.4,-1.1,.4,1.9,2.4):
@@ -268,11 +286,7 @@ def roof_gear():
         box('Generator mounting pad',(.57,-.76,2.8375),(.36,.40,.015),M['dark'])
     for i in range(6):
         box('Generator ventilation grille',(.813,-.96+i*.069,3.01),(.008,.035,.20),M['dark'])
-    rod('Roof spare tire',(-.15,-1.58,2.91),(-.15,-1.58,3.12),.32,M['tire'],24)
-    if DETAIL_REVIEW:
-        box('Spare cradle',(-.15,-1.58,2.86),(.22,.20,.10),M['armor'])
-    rod('Spare wheel hub',(-.15,-1.58,3.125),(-.15,-1.58,3.14),.15,M['wheel'],16)
-    box('Spare strap',(-.15,-1.58,3.151),(.055,.65,.02),M['strap'])
+    roof_spare()
     rod('Dish pedestal',(.65,-1.52,2.82),(.65,-1.52,3.14),.026,M['trim'])
     if DETAIL_REVIEW:
         box('Dish pedestal foot',(.65,-1.52,2.815),(.12,.16,.02),M['armor'])
@@ -311,6 +325,8 @@ def build_variant(name, palette, armored, center):
     box('Flat upper body',(0,0,1.86),(2.15,5.30,1.54),body,.055 if LARGE else .009)
     box('Dead flat roof',(0,0,2.66),(2.19,5.36,.12),M['roof'],.055 if LARGE else .009)
     box('Squared front brow',(0,2.665,2.56),(2.20,.17,.21),body,.008)
+    if DETAIL_REVIEW:
+        box('Rear body cap',(0,-2.6775,1.86),(2.15,.055,1.54),body,.009)
     if WHEEL_REVIEW:
         # Keep the broad middle clear of the rear tires and relieve the front
         # for the native 0.9-rad steering envelope. A narrower track alone
@@ -422,32 +438,50 @@ def build_variant(name, palette, armored, center):
         rod('Round sealed beam',(side*.86,2.755,.96),(side*.86,2.77,.96),.115,M['lamp'],20)
         box('Front indicator',(side*.88,2.744,.705),(.18,.025,.08),M['amber'],.006)
         for z in (1.38,1.52):
-            box('Rear light',(side*.94,-2.724,z),(.13,.025,.105),M['red'] if z>1.4 else M['amber'],.005)
+            box('Rear light',(side*(.57 if DETAIL_REVIEW else .94),-2.724,z),
+                (.13,.025,.105),M['red'] if z>1.4 else M['amber'],.005)
+        if DETAIL_REVIEW:
+            box('Rear lamp housing',(side*.57,-2.716,1.45),(.19,.036,.31),M['trim'],.009)
         for y in (-2.52,2.55):
             box('Roof marker',(side*.91,y,2.62),(.10,.06,.065),M['red'] if y<0 else M['amber'],.005)
     # Rear center door, two flank windows and door window.
-    box('Rear door',(0,-2.701,1.46),(.66,.024,1.72),body)
+    box('Rear door',(0,-2.725 if DETAIL_REVIEW else -2.701,1.46),
+        (.66,.036 if DETAIL_REVIEW else .024,1.72),body)
     outline('Rear door seal',[(-.34,-2.72,.59),(.34,-2.72,.59),
                             (.34,-2.72,2.33),(-.34,-2.72,2.33)],.012,M['dark'])
     box('Rear door handle',(.25,-2.744,1.27),(.035,.025,.15),M['trim'])
     if DETAIL_REVIEW:
+        box('Rear door mounting gasket',(0,-2.708,1.46),(.70,.018,1.76),M['dark'])
         box('Rear door belt stripe',(0,-2.741,1.25),(.62,.006,.27),stripe)
         box('Closed rear door threshold',(0,-2.742,.59),(.64,.06,.035),M['trim'])
         for z in (.93,2.14):
             box('Closed rear door hinge',(-.30,-2.742,z),(.04,.035,.10),M['trim'],.003)
-    for x,width in ((-.73,.45),(0,.43),(.73,.45)):
-        box('Rear window shutter' if armored else 'Rear window',(x,-2.728,1.99),
+    rear_windows=((-.57,.34),(0,.43),(.57,.34)) if DETAIL_REVIEW else ((-.73,.45),(0,.43),(.73,.45))
+    for x,width in rear_windows:
+        offset=-.03 if DETAIL_REVIEW and x==0 else 0
+        if DETAIL_REVIEW:
+            box('Rear window mounting gasket',(x,-2.716+offset,1.99),
+                (width+.04,.026,.65),M['dark'],.008)
+        box('Rear window shutter' if armored else 'Rear window',(x,-2.728+offset,1.99),
             (width,.025,.61),M['armor'] if armored else M['window'],.008)
-        outline('Rear window frame',[(x-width/2,-2.75,1.68),(x+width/2,-2.75,1.68),
-            (x+width/2,-2.75,2.30),(x-width/2,-2.75,2.30)],.012,M['trim'])
+        outline('Rear window frame',[(x-width/2,-2.75+offset,1.68),(x+width/2,-2.75+offset,1.68),
+            (x+width/2,-2.75+offset,2.30),(x-width/2,-2.75+offset,2.30)],.012,M['trim'])
         if armored:
             for z in (1.78,2.18):
-                box('Rear shutter brace',(x,-2.76,z),(width+.04,.025,.035),M['dark'])
-    for x in (.43,.78):
+                box('Rear shutter brace',(x,-2.76+offset,z),(width+.04,.025,.035),M['dark'])
+    ladder_x=(.80,1.04) if DETAIL_REVIEW else (.43,.78)
+    for x in ladder_x:
         rod('Rear ladder upright',(x,-2.83,.70),(x,-2.83,2.76),.018,M['trim'])
+        if DETAIL_REVIEW:
+            for z in (.88,2.42):
+                box('Rear ladder mount plate',(x,-2.708,z),(.07,.030,.10),M['trim'],.004)
+                rod('Rear ladder standoff',(x,-2.72,z),(x,-2.83,z),.012,M['trim'])
+            outline('Ladder roof return',[(x,-2.83,2.76),(x,-2.77,2.86),
+                (x-.10,-2.57,2.86),(x-.10,-2.57,2.72)],.018,M['trim'],False)
+            box('Ladder roof foot plate',(x-.10,-2.57,2.725),(.07,.07,.01),M['trim'],.003)
     for i in range(8):
         z = .81+i*.255
-        rod('Ladder rung',(.43,-2.83,z),(.78,-2.83,z),.015,M['trim'])
+        rod('Ladder rung',(ladder_x[0],-2.83,z),(ladder_x[1],-2.83,z),.015,M['trim'])
     aircon()
     if armored:
         roof_gear()
@@ -465,8 +499,11 @@ def build_variant(name, palette, armored, center):
             if obj.type != 'MESH':
                 continue
             axle_y = obj.get('wheel_axle_y')
+            rigid_y = obj.get('rigid_roof_center_y')
             for vert in obj.data.vertices:
-                if axle_y is None:
+                if rigid_y is not None:
+                    vert.co.y += rigid_y*.18
+                elif axle_y is None:
                     vert.co.y *= 1.18
                 else:
                     vert.co.y += axle_y*.18
@@ -532,6 +569,7 @@ for name,col,vehicle_root in variants:
     scene['large_review'] = LARGE
     scene['continuous_tandem_arch'] = LARGE and DETAIL_REVIEW
     scene['secured_canvas_review'] = DETAIL_REVIEW
+    scene['rear_fittings_review'] = DETAIL_REVIEW
     if DETAIL_REVIEW:
         scene['detail_review'] = True
     # Useful solid/material viewport starting position as well as named cameras.

@@ -101,6 +101,9 @@ for name in names:
         assert protected_new == Counter(signature(o) for o in old if protected(o, tandem)), (
             name, 'Wheel/chassis/arch geometry changed')
     if tandem:
+        if any(o.name.startswith('Continuous tandem wheel arch') for o in old):
+            assert Counter(signature(o) for o in objects if o.name.startswith('Continuous tandem wheel arch')) == Counter(
+                signature(o) for o in old if o.name.startswith('Continuous tandem wheel arch')), 'Established tandem opening changed'
         arches = [o for o in objects if o.name.startswith('Continuous tandem wheel arch')]
         assert len(arches) == 10, 'Expected five connected tandem trim segments per side'
         assert not any(o.name.startswith('Angular wheel arch') and

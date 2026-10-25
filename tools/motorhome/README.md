@@ -436,3 +436,38 @@ All 18 Lua and 10 Python host specs pass, tool syntax passes and upstream hashes
 remain intact. Front/rear and roof close-up renders were inspected; the larger
 review is open in Blender. Earlier files remain preserved. These new reviews
 await visual feedback. No game assets, mechanics, export or deployment changed.
+
+### Rear fittings and spare-wheel refinement
+
+The user accepted the preceding wheel-fit/roof-cargo views and requested more
+3D refinement. The 3D-only scope remains in force. New separate reviews:
+
+- `.local/motorhome-large-rear-review-20261025-v1/Nomad_Large_Motorhome_Review.blend`
+- `.local/motorhome-compact-rear-review-20261025-v1/Nomad_Block_Camper_Review.blend`
+
+Both sizes now place a narrower ladder in the rear corner, with four standoffs,
+body mounting plates and roof-return grab rails/feet. Symmetric flank windows
+and lamp housings move clear of it, preserving all three rear windows and the
+center door. A rear body cap and mounting gaskets connect the panels; the deeper
+door face now supports its stripe/handle, and its window moves with that face.
+The existing road wheels, chassis and corrected tandem opening remain unchanged.
+
+The roof spare gains a retaining plate, washer, hex nut and anchored central
+stud in place of the loose-looking bar. Its hub meets the tire. These parts
+move as a rigid group in the larger build, preserving the spare's circular
+footprint rather than stretching it with the body. All are visual details only.
+
+Rebuild with the preceding model commands into fresh directories. Run
+`verify-wheel-review.py` and `verify-detail-review.py` against the accepted larger
+fit v3 or compact detail v5 baseline, without `--refitted-wheels`. Then run
+`verify-rear-review.py` in each review. The latter checks rear projection gaps,
+mounting contacts, exposed glazing/door stripe and spare-wheel mounting/roundness,
+and writes `rear-fittings.json`. All eight variants pass: ladder/window clearance
+is 22 mm and ladder/lamp clearance is 117 mm. Road-wheel checks retain 35 mm
+minimum authored clearance and 55 mm straight hub recess. In-memory negative
+checks reject an overlapping ladder, buried glazing and an elongated spare.
+
+All 28 host specs and tool syntax checks pass; immutable upstream remains intact.
+Rear three-quarter, direct elevation and roof-detail renders were inspected, and
+the larger review is open in Blender. Earlier accepted files are preserved.
+This latest rear pass awaits visual feedback; there was no game change or export.
