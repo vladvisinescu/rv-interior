@@ -301,9 +301,10 @@ Build a separate visual review with the tested wheel fit retained:
   .local/motorhome-detail-review-20261025-v2 --wheel-review --detail-review
 ```
 
-`--detail-review` requires the compact `--wheel-review`. Without the detail flag,
-previous build geometry is retained. Use a new output directory for another
-iteration so earlier reviews and user edits remain recoverable.
+For the compact model, `--detail-review` requires `--wheel-review`; the larger
+concept uses `--large --detail-review`. Without the detail flag, previous build
+geometry is retained. Use a new output directory for another iteration so earlier
+reviews and user edits remain recoverable.
 
 This review removes the exterior curtain slabs, supports the existing roof gear,
 adds closed-door gaskets/hinges/thresholds and belt-stripe continuity, and adds
@@ -323,3 +324,44 @@ least 78.6 mm. Reports `wheel-clearance.json` and `detail-clearance.json` sit be
 the review. These are Blender geometry checks, with the native export still at
 the previously tested version. All 18 Lua and 10 Python host specs pass; immutable
 upstream hashes remain intact. No additional payload deployment was needed.
+
+### Larger detail review — subsequent 2026-10-25 follow-up
+
+The separate larger review now carries the roof supports, curtain removal,
+closed-door trim/stripe continuity and mirror panes into all four variants.
+Its rearward service hatch/armor is repositioned onto the solid body ahead of
+the tandem arch; the forward panel stops before the door. Earlier compact and
+larger files remain preserved. This visual pass is awaiting user review:
+
+`.local/motorhome-large-detail-review-20261025-v1/Nomad_Large_Motorhome_Review.blend`
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup \
+  --python-exit-code 1 --python tools/motorhome/build-preview.py -- \
+  NEW_OUTPUT_DIRECTORY --large --detail-review
+/Applications/Blender.app/Contents/MacOS/Blender --background REVIEW.blend \
+  --python-exit-code 1 --python tools/motorhome/verify-detail-review.py -- \
+  .local/motorhome-large-review-20261025-v3/Nomad_Large_Motorhome_Review.blend
+```
+
+The reusable verifier compares actual meshes, including individual object
+transforms, against the preserved baseline. It writes `detail-clearance.json`
+beside the review. All 373 wheel/chassis/arch meshes per larger variant match
+the earlier file exactly. Across 936 authored wheel configurations, changed
+details retain at least 243 mm wheel-envelope clearance, the door/arch gap is
+123.9 mm, and added roof supports clear AC/vent meshes by at least 91.6 mm.
+These checks cover new details, not clearance of every existing larger part.
+The larger model retains its earlier ±1.06 m wheel stance and chassis; adapting
+the compact recessed-wheel fit remains a separate geometry review. Three visible
+axles still imply only four native physics wheels plus a cosmetic rear pair
+in a future native prototype.
+
+The same verifier passes the existing compact detail review against accepted
+v4, retaining its 254 protected meshes per variant and 199 mm changed-part
+clearance. An in-memory negative check confirms a displaced wheel is rejected;
+it saved no review changes. All 18 Lua and 10 Python host specs pass, tool Python
+syntax passes, and upstream remains intact. The fresh larger file was inspected
+in live Blender and rendered from civilian front and armored front/rear cameras.
+No new native export, deployment, enabled-list change or game session occurred.
+Both detail reviews still need visual feedback before export; opaque glazing,
+closed doors and cosmetic equipment retain their previously documented limits.

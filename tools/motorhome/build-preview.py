@@ -17,8 +17,8 @@ LARGE = '--large' in sys.argv
 WHEEL_REVIEW = '--wheel-review' in sys.argv
 DETAIL_REVIEW = '--detail-review' in sys.argv
 assert not (WHEEL_REVIEW and LARGE), 'Wheel-clearance review currently covers the compact model only'
-assert not DETAIL_REVIEW or (WHEEL_REVIEW and not LARGE), (
-    'Detail review requires --wheel-review and currently covers the compact model only')
+assert not DETAIL_REVIEW or WHEEL_REVIEW or LARGE, (
+    'Compact detail review requires --wheel-review; use --large for the larger concept')
 WHEEL_X = .84 if WHEEL_REVIEW else 1.06
 bpy.ops.object.select_all(action='SELECT')
 bpy.ops.object.delete(use_global=False)
@@ -335,6 +335,10 @@ def build_variant(name, palette, armored, center):
         box('Cab door handle',(side*1.12,.54,1.38),(.035,.14,.035),M['dark'])
         for y in (-.92,.30):
             panel_y, panel_length = y, .95 if armored else .62
+            if DETAIL_REVIEW and LARGE and y < 0:
+                # The tandem front arch ends at -.83 before the body stretch.
+                # Keep this hatch/armor on the solid panel ahead of that arch.
+                panel_y, panel_length = -.52, .50
             if DETAIL_REVIEW and y > 0:
                 # Keep the original rear edge while clearing the closed door;
                 # the base hatch's 13mm trim also stays behind its seam.
@@ -484,6 +488,7 @@ for name,col,vehicle_root in variants:
     scene['review_note']='Original hand-built Blender concept. Review exterior first; no game export/install yet.'
     scene['wheel_review'] = WHEEL_REVIEW
     scene['wheel_center_x_m'] = WHEEL_X
+    scene['large_review'] = LARGE
     if DETAIL_REVIEW:
         scene['detail_review'] = True
     # Useful solid/material viewport starting position as well as named cameras.

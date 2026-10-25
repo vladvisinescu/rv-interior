@@ -86,3 +86,20 @@ Native Nomad initialization, all-four ordinary entry/driving/collision and lamp
 electrical/night acceptance still need fresh game access. The larger model keeps
 four physics wheels plus a static cosmetic rear pair; mapped interiors remain
 separate unfinished work.
+
+## Subsequent visual review follow-up
+
+The final Run28 section in the [native notes](compact-camper-native-preview-2026-10-25.md)
+supersedes the historical pending-status paragraphs above. The accepted compact
+wheel export has native ordinary entry/exit, forward/reverse and braking evidence
+on all four variants; full native steering/suspension clearance remains open.
+
+Model refinement now takes priority over further mechanics. The compact detail
+v2 and fresh larger detail v1 Blender reviews are awaiting feedback; neither
+detail pass has been exported. The larger pass adds supported roof equipment,
+removes exterior curtain slabs, restores door stripes and trim, adds mirror
+panes and moves lower panels out of the door/tandem-arch openings. It preserves
+the earlier larger wheel/chassis geometry, whose fit needs separate refinement.
+See the final [review instructions](../tools/motorhome/README.md) for exact files,
+rebuild commands and bounded actual-mesh evidence. Native reflections, damage,
+door apertures/animation and new mapped interiors remain future work.
