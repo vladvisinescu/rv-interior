@@ -56,6 +56,11 @@ and does not deploy the separately pending broader pruning. The normal sync
 script runs from that reviewed snapshot with `--deck`, checking the exact known
 Steam/Proton destination and checksums. No mod list or save file is changed.
 The prior two runtime payload directories are backed up locally before copying.
+Deployment completed with checksum parity for both payload folders. The 395
+backed-up runtime files matched the accepted baseline before the six-file
+exterior overlay was copied. Code commit `512ca20` is pushed to private main;
+[deployment hashes and scope](nomad-armored-deck-20261025.json) record exactly
+what was installed. The brief initial SSH outage recovered before copying.
 The game must be fully restarted to reload vehicle textures/models; the agent
 does not close or restart the user's session.
 

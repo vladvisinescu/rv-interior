@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-25",
+  "payload_commit": "512ca20",
+  "deck_baseline": "4ce55a6",
+  "scope": "exterior overlay only; broader pruning excluded",
+  "option": "moss-ochre",
+  "base": "4ce55a6",
+  "payload_changes": [
+    "common/media/lua/shared/rvInteriorNomadExterior.lua",
+    "common/media/models_X/vehicles/NW_NomadRoofrack.fbx",
+    "common/media/models_X/vehicles/NW_NomadSolar.fbx",
+    "common/media/scripts/vehicles/NW_ANomadStepVan.txt",
+    "common/media/textures/Vehicles/NW_ANomad_Shell.png",
+    "common/media/textures/Vehicles/NW_NomadSolar.png"
+  ],
+  "sha256": {
+    "common/media/lua/shared/rvInteriorNomadExterior.lua": "b19cdd5d6dd0a6d25558a280bed66994a204ddf9ebff8a572f013ea4c69461dc",
+    "common/media/scripts/vehicles/NW_ANomadStepVan.txt": "130cb94419396a5a5e9c7260c50d45dd36488a6b9c56580469342f30d05d945e",
+    "common/media/models_X/vehicles/NW_NomadSolar.fbx": "c4b9e62dad565dff6a38f1172ef64d2bd250014c80c276b0409c880ef4779c06",
+    "common/media/models_X/vehicles/NW_NomadRoofrack.fbx": "2e53aa289c96ec1219c68ab3682f3002ff125b08c648d84f9d605fa8daed38b4",
+    "common/media/textures/Vehicles/NW_ANomad_Shell.png": "64e319c94868296ec5bb7fdc5eb977ee85ccec94caaf66b26462724465f794e5",
+    "common/media/textures/Vehicles/NW_NomadSolar.png": "33b4767dbf4a5ab844f7f22d244fe0f8c4827642d92c9a08ad8dd83ecd9f1492"
+  },
+  "interior_and_42_payload_unchanged": true,
+  "backup": {
+    "files": 395,
+    "matches_accepted_4ce55a6": true,
+    "sha256": "dbbdd7a033d80694ff0d3aa43a9fbf62b49167192997b5140d73255455344c16"
+  },
+  "deck": {
+    "host": "steamdeck",
+    "destination": "/home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/mods/RVInteriorRepair",
+    "common_checksums": "pass",
+    "build42_checksums": "pass",
+    "enabled_mod_lists": "unchanged",
+    "saves": "unchanged",
+    "game_launched_or_closed_by_agent": false
+  },
+  "validation": {
+    "source": "48 Lua / 15 translation / 16 Lua specs / 8 Python specs",
+    "deck_snapshot": "47 Lua / 15 translation / 15 Lua specs / 7 Python specs",
+    "fbx_reimport_and_accepted_transform_comparison": "pass",
+    "new_in_game_checks": "pending user Deck test; no Mac runtime run"
+  },
+  "local_backup": ".local/nomad-exterior-design-study-20261025/deck-before-moss-ochre.tgz"
+}
