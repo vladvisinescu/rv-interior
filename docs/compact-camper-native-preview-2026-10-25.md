@@ -320,6 +320,14 @@ acceptance of the newly exported revision.
   open build, then was given a short manual rear-lamp check. That feedback is
   distinct from the instrumented captures and does not certify the new export.
 
+The user subsequently completed the requested manual rear-light check, reported
+that it all looked okay, and supplied a rear-view image identifying the
+ivory/orange armored variant (`Base.NWBlockCamperIvoryArmored`). Record this as
+user-reported acceptance of the requested tail/brake comparison on that variant
+in the pre-wheel-revision build. The single still identifies the tested vehicle;
+it does not independently demonstrate the change between brake states. No repeat
+manual check is required for that recorded result.
+
 The first-run helpers and Tour preference backups are listed in
 `.local/motorhome-focus-20261025/session.json`. At this record's writing, the
 Tour game remains open for the user's manual check; final preference restoration,
@@ -327,3 +335,63 @@ helper cleanup and revised-wheel native restart are still pending. The live Tour
 payload has not been replaced during manual gameplay. Deck and production remain
 untouched. The approved payload is available separately in the disabled main Mac
 preview after checksum sync; enabled-mod lists are unchanged.
+
+## Run28 — approved wheel export and final cleanup
+
+The user authorized autonomous tests while away for about an hour, asked this
+chat to take priority over another focus-taking session, and then set model
+refinement ahead of further mechanics after this test pass. A coordination
+message was sent to the other active chat; no acknowledgment is assumed.
+A one-hour `caffeinate -di` assertion and a user-activity assertion bounded to
+the same deadline keep the display/system awake without changing lock or
+authentication preferences. Both expire automatically.
+
+Fresh disposable `RVInteriorRepair_CompactCamper_20261025_Run28` clones the
+normally saved Run27. Its Tour common/42 snapshot matched `cf596ab` before
+launch. All four persisted tagged campers loaded with the revised wheel assets,
+35 native parts, four wheels, two passenger slots, battery, rear door and cargo.
+The startup direct-seat smoke check passed again; the following controls are
+separate ordinary native walking/door-entry and keyboard `E` exit checks.
+
+| Variant | Ordinary entry/exit | Drive samples | Observed km/h range | Final km/h |
+| --- | --- | ---: | ---: | ---: |
+| Ivory | pass / pass | 139 | −12.4 to +10.3 | 0 |
+| Forest | pass / pass | 59 | −27.1 to +14.5 | 0 |
+| Ivory armored | pass / pass | 59 | −26.7 to +21.8 | 0 |
+| Forest armored | pass / pass | 59 | −9.0 to +16.8 | 0 |
+
+Every drive capture observed forward, backward and brake inputs, a seated local
+driver, and released console text focus. Recessed wheels and the revised arches
+rendered on all four. These are short test routes, not speed, load or obstacle
+collision certifications. The ivory test route briefly reached a fence while
+reversing; that contact is not wheel-clearance evidence.
+
+Read-only native wheel-field samples on ivory base and forest armored reached
+both −0.89999998 and +0.89999998 radians on the front wheels during ordinary
+keyboard steering; the vehicles changed course. Sampling on the other two did
+not complete: an extra console-only event logger hit debug-console event lookup
+errors. The first logger also hit an expected missing-current-vehicle error
+when the player exited before expiry. Those diagnostic attempts do not establish
+a shipping fault or native acceptance for the unmeasured variants. The bounded
+traces were removed/expired, and normal application shutdown removes all session
+callbacks. Full native steering/suspension collision clearance remains open.
+
+Drive samples report native suspension lengths approximately 0.107–0.170 m.
+These are observed lengths on short routes, not compression relative to an
+established rest pose or maximum travel; they do not certify the authored
+0/0.06/0.12 m compression envelope.
+
+The user's ivory armored headlight feedback was explicitly in daylight. The
+previous forest armored night/bulb/battery checks remain the separate night
+evidence; no additional night result is inferred from the user's still.
+
+Evidence stays under `.local/motorhome-focus-20261025/`:
+`console-run27-final.txt`, `console-run28-final.txt`, `drive-summary-run28.json`,
+`session-run28.json` and `cleanup-run28.json`. Run28 saved and closed normally.
+Both temporary helpers were removed, and original `options.ini`/`latestSave.ini`
+were restored byte-for-byte against the original recorded SHA-256 values. Exact
+Tour payload file sets and hashes match canonical common/42 (422 and 3 files).
+The main Mac preview was already checksum-synced to this payload and remains
+disabled. Enabled-mod lists, production saves, Workshop references and Deck were
+not changed by this test pass. Next work is visual model refinement in a separate
+Blender review; further mechanics are deferred.
