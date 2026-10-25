@@ -41,7 +41,9 @@ def points(obj):
     return [obj.matrix_local @ v.co for v in obj.data.vertices]
 
 
-def protected(obj):
+def protected(obj, replace_tandem=False):
+    if replace_tandem and obj.name.startswith('Angular wheel arch') and max(p.y for p in points(obj)) < 0:
+        return False
     return obj.get('wheel_axle_y') is not None or obj.name.startswith(
         ('Underbody chassis', 'Wheel well backing', 'Angular wheel arch'))
 
@@ -64,11 +66,22 @@ for name in names:
     assert scene.get('detail_review'), 'Use a detail review file'
     large = bool(scene.get('large_review'))
     factor = 1.18 if large else 1
+    tandem = large and bool(scene.get('continuous_tandem_arch'))
     objects = [o for o in current[name].objects if o.type == 'MESH']
     old = [o for o in previous[name].objects if o.type == 'MESH']
-    protected_new = Counter(signature(o) for o in objects if protected(o))
-    assert protected_new == Counter(signature(o) for o in old if protected(o)), (
+    protected_new = Counter(signature(o) for o in objects if protected(o, tandem))
+    assert protected_new == Counter(signature(o) for o in old if protected(o, tandem)), (
         name, 'Wheel/chassis/arch geometry changed')
+    if tandem:
+        arches = [o for o in objects if o.name.startswith('Continuous tandem wheel arch')]
+        assert len(arches) == 10, 'Expected five connected tandem trim segments per side'
+        assert not any(o.name.startswith('Angular wheel arch') and
+                       max(p.y for p in points(o)) < 0 for o in objects), 'Overlapping rear arches remain'
+        # Only the high shared rail may cross between the rear wheel centers.
+        middle = -1.70*factor
+        crossing = [bounds(points(o)) for o in arches
+                    if min(p.y for p in points(o)) < middle < max(p.y for p in points(o))]
+        assert len(crossing) == 2 and all(b[2][0] > .98 for b in crossing), 'Central arch legs remain'
     assert not any(o.name.startswith('Curtain behind glass') for o in objects)
     retained = Counter(signature(o) for o in old)
     changed = []
@@ -125,6 +138,7 @@ for name in names:
     if 'Armored' in name:
         assert supports and hvac_gap >= .06, (name, 'Roof support encroaches on AC/vent', hvac_gap)
     report['variants'].append({'scene': name, 'protected_meshes': sum(protected_new.values()),
+        'continuous_tandem_arch': tandem,
         'new_or_reworked_meshes': len(changed), 'wheel_configurations': samples,
         'minimum_changed_part_wheel_clearance_m': closest, 'nearest_changed_part': nearest,
         'door_arch_gap_m': door_gap, 'minimum_support_hvac_gap_m': hvac_gap})

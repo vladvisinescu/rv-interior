@@ -302,11 +302,19 @@ def build_variant(name, palette, armored, center):
             box('Lower body panel',(side*1.04,(lo+hi)/2,.80),(.07,hi-lo,.55),body)
         for y in ((-2.10,-1.30,1.66) if LARGE else (-1.70,1.66)):
             arch_lift = .04 if WHEEL_REVIEW else 0
-            outline('Angular wheel arch',[(side*1.09,y-.47,.52),
-                (side*1.09,y-.47,.91+arch_lift),(side*1.09,y-.34,1.02+arch_lift),
-                (side*1.09,y+.34,1.02+arch_lift),(side*1.09,y+.47,.91+arch_lift),
-                (side*1.09,y+.47,.52)],.026,M['trim'],False)
+            if not (LARGE and DETAIL_REVIEW and y < 0):
+                outline('Angular wheel arch',[(side*1.09,y-.47,.52),
+                    (side*1.09,y-.47,.91+arch_lift),(side*1.09,y-.34,1.02+arch_lift),
+                    (side*1.09,y+.34,1.02+arch_lift),(side*1.09,y+.47,.91+arch_lift),
+                    (side*1.09,y+.47,.52)],.026,M['trim'],False)
             wheel(side,y)
+        if LARGE and DETAIL_REVIEW:
+            # One shared tandem opening: separate 0.94m arches overlap at
+            # this axle spacing, crossing their trim and adding central legs.
+            outline('Continuous tandem wheel arch',[(side*1.09,-2.57,.52),
+                (side*1.09,-2.57,.95),(side*1.09,-2.44,1.02),
+                (side*1.09,-.96,1.02),(side*1.09,-.83,.95),
+                (side*1.09,-.83,.52)],.026,M['trim'],False)
         box('Horizontal belt stripe',(side*1.082,0,1.25),(.012,5.30,.27),stripe)
         box('Stripe pinline',(side*1.091,0,1.089),(.009,5.30,.019),M['trim'])
         box('Upper drip rail',(side*1.10,-.12,2.48),(.022,4.98,.025),M['trim'])
@@ -489,6 +497,7 @@ for name,col,vehicle_root in variants:
     scene['wheel_review'] = WHEEL_REVIEW
     scene['wheel_center_x_m'] = WHEEL_X
     scene['large_review'] = LARGE
+    scene['continuous_tandem_arch'] = LARGE and DETAIL_REVIEW
     if DETAIL_REVIEW:
         scene['detail_review'] = True
     # Useful solid/material viewport starting position as well as named cameras.

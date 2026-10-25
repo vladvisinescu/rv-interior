@@ -365,3 +365,27 @@ in live Blender and rendered from civilian front and armored front/rear cameras.
 No new native export, deployment, enabled-list change or game session occurred.
 Both detail reviews still need visual feedback before export; opaque glazing,
 closed doors and cosmetic equipment retain their previously documented limits.
+
+### Tandem arch correction after user feedback
+
+The user identified crossing rear arch trims in the larger v1 review. The fresh
+`.local/motorhome-large-detail-review-20261025-v3/Nomad_Large_Motorhome_Review.blend`
+replaces the two overlapping rear outlines with one continuous opening on each
+side, removing the central legs. Its shoulders are 40 mm higher to preserve the
+authored compression envelope. All four variants receive this correction;
+compact geometry is unchanged. V2 was an intermediate clearance attempt.
+
+Against larger detail v1, all 353 wheel/chassis/front-arch meshes per variant
+remain identical. The ten replacement trim meshes per variant clear 936 sampled
+wheel configurations by at least 45.6 mm. The verifier now explicitly rejects
+remaining separate rear arches and central legs; an in-memory negative check
+confirms this rejection without saving its temporary mesh. These remain authored
+geometry checks, not native suspension certification. All 28 host specs pass,
+Python syntax passes and upstream hashes remain intact.
+
+The previously unsaved live Blender state was preserved before switching files;
+comparison confirmed identical authored geometry/transforms on all four models.
+Snapshots remain beside v1 and v3. The corrected closeup is
+`tandem-arch-detail.png` beside v3, and the new file is open in live Blender.
+Visual feedback is still required before native export. No payload or deployment
+change occurred.
