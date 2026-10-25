@@ -17,10 +17,20 @@ uniform vec3 Light3Direction; uniform vec3 Light3Colour;
 uniform vec3 Light4Direction; uniform vec3 Light4Colour;
 float lightAmount(vec3 n, vec3 direction) {
     vec3 unitDirection = direction / max(length(direction), 0.00001);
-    return floor(max(0.0, dot(n, unitDirection)) * 3.0 + 0.5) / 3.0;
+    float diffuse = max(0.0, dot(n, unitDirection));
+    float stepped = floor(diffuse * 3.0 + 0.5) / 3.0;
+    // Retain the game's broad light bands without abrupt jumps on small bevels.
+    return mix(diffuse, stepped, 0.40);
+}
+float surfaceShade(vec3 n) {
+    // Native static FBX meshes are Y-up. Keep modest face contrast when the
+    // native daylight sum saturates, especially on the ivory AC and roof.
+    // This multiplies native lighting; it cannot illuminate an unlit vehicle.
+    return clamp(0.80 + 0.18 * max(n.y, 0.0)
+        - 0.04 * max(-n.y, 0.0) + 0.02 * n.z, 0.72, 1.0);
 }
 void main() {
-    vec3 n = normalize(camperNormal);
+    vec3 n = camperNormal / max(length(camperNormal), 0.00001);
     vec3 light = AmbientColour;
     light += Light0Colour * lightAmount(n, Light0Direction);
     light += Light1Colour * lightAmount(n, Light1Direction);
@@ -30,5 +40,5 @@ void main() {
     vec3 paint = texture2D(Texture0, camperUV).rgb;
     vec4 rust = texture2D(TextureRust, camperUV);
     paint = mix(paint, rust.rgb, clamp(TextureRustA * rust.a, 0.0, 1.0));
-    gl_FragColor = vec4(paint * clamp(light, 0.0, 1.0) * TintColour, TexturePainColor.a);
+    gl_FragColor = vec4(paint * clamp(light, 0.0, 1.0) * surfaceShade(n) * TintColour, TexturePainColor.a);
 }

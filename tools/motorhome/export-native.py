@@ -5,13 +5,15 @@ No modification of the review file; no Workshop geometry or textures are used.
 """
 import hashlib
 import json
-import math
-import random
 import sys
 from pathlib import Path
 
 import bpy
 from mathutils import Vector
+
+# Blender does not consistently add the --python script directory to sys.path.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from camper_materials import atlas_texel, face_tile_uvs
 
 ROOT = Path(sys.argv[sys.argv.index('--')+1]).resolve()
 MODELS = ROOT/'common/media/models_X/vehicles'
@@ -21,6 +23,14 @@ TEXTURES.mkdir(parents=True, exist_ok=True)
 MANIFEST = ROOT/'tools/motorhome/native-assets.json'
 records = []
 wheel_prefixes = ('Tire','Rim','Hub cap','Tread block')
+# Thin bevels in the approved model can collapse to duplicate/collinear corner
+# faces. All inspected removals have area exactly zero. The 1e-12 m² tolerance
+# is one square micrometre; retain every larger face, including tiny bevels.
+# Approved bodies contain 78/80 such faces. Bound any future cleanup to 96 and
+# 4% of evaluated faces so changed authoring defects fail instead of disappearing.
+ZERO_AREA_THRESHOLD_M2 = 1e-12
+MAX_ZERO_AREA_FACES = 96
+MAX_ZERO_AREA_FRACTION = .04
 
 
 def is_wheel(obj):
@@ -31,13 +41,14 @@ def srgb(value):
     return value*12.92 if value <= .0031308 else 1.055*value**(1/2.4)-.055
 
 
+
+
 def export(name, objects, center, scene):
     mats = sorted({m.name for o in objects for m in o.data.materials if m})
     assert len(mats) <= 32
     slots = {m:i for i,m in enumerate(mats)}
     width = 512
     pixels = [0.0]*(width*width*4)
-    rng = random.Random(20261025)
     for mi, material_name in enumerate(mats):
         mat = bpy.data.materials[material_name]
         shader = next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
@@ -46,9 +57,10 @@ def export(name, objects, center, scene):
         x0, y0 = mi%8*64, mi//8*64
         for y in range(y0,y0+64):
             for x in range(x0,x0+64):
-                shade = rng.uniform(.89,1.07) if aged else rng.uniform(.98,1.02)
                 i=(y*width+x)*4
-                value=[max(0,min(1,c*shade)) for c in color]+[1.0]
+                # Local coordinates make every tile independently reproducible.
+                value=atlas_texel(material_name,color,aged,
+                                  (x-x0+.5)/64,(y-y0+.5)/64)
                 pixels[i:i+4]=value
                 # Symmetric rows tolerate the native loader's UV/image V convention.
                 mirror=((width-1-y)*width+x)*4
@@ -60,24 +72,65 @@ def export(name, objects, center, scene):
     image.save()
     # Flatten evaluated geometry; source objects remain untouched.
     depsgraph=bpy.context.evaluated_depsgraph_get()
-    vertices,faces,uvs=[],[],[]
+    vertices,faces,uvs,face_tiles,face_sources=[],[],[],[],[]
+    evaluated_faces=0
+    skipped_zero_area={}
     for obj in objects:
         evaluated=obj.evaluated_get(depsgraph)
         data=evaluated.to_mesh()
         start=len(vertices)
         vertices.extend(tuple((v.co-center)*10) for v in data.vertices)
         for poly in data.polygons:
+            evaluated_faces+=1
+            if poly.area <= ZERO_AREA_THRESHOLD_M2:
+                skipped_zero_area[obj.name]=skipped_zero_area.get(obj.name,0)+1
+                continue
             faces.append(tuple(start+i for i in poly.vertices))
+            face_sources.append((obj.name,poly.index,poly.area))
             mat=obj.data.materials[min(poly.material_index,len(obj.data.materials)-1)]
             tile=slots[mat.name]
-            uvs.append(((tile%8+.5)/8,(tile//8+.5)/8))
+            face_tiles.append(tile)
+            coords=[data.vertices[i].co for i in poly.vertices]
+            uvs.append(face_tile_uvs(coords,poly.normal,tile,
+                'glass' in mat.name.lower() or 'glazing' in mat.name.lower()))
         evaluated.to_mesh_clear()
+    skipped_count=sum(skipped_zero_area.values())
+    assert skipped_count <= MAX_ZERO_AREA_FACES, ('Unexpected zero-area face count',
+        name,skipped_count,skipped_zero_area)
+    assert skipped_count/max(evaluated_faces,1) <= MAX_ZERO_AREA_FRACTION, (
+        'Unexpected zero-area face fraction',name,skipped_count,evaluated_faces)
+    geometry_metrics={'evaluated_faces':evaluated_faces,
+        'skipped_zero_area_faces':skipped_count,
+        'zero_area_threshold_m2':ZERO_AREA_THRESHOLD_M2,
+        'skipped_by_object':skipped_zero_area}
+    print(name,'faces',len(faces),'skipped zero-area',skipped_count)
     data=bpy.data.meshes.new(name)
     data.from_pydata(vertices,[],faces);data.update()
     uv=data.uv_layers.new(name='UVMap')
-    for poly,coord in zip(data.polygons,uvs):
-        for li in poly.loop_indices:
+    uv_metrics={'mapped_faces':0,'constant_faces':0,'min_inset_px':float('inf'),
+                'by_material':{}}
+    for poly,coords,tile,source in zip(data.polygons,uvs,face_tiles,face_sources):
+        assert len(poly.loop_indices)==len(coords)
+        for li,coord in zip(poly.loop_indices,coords):
             uv.data[li].uv=coord
+        # Measure Blender's assigned float UVs, not just the helper's proposed
+        # coordinates, before this exact mesh is handed to the FBX exporter.
+        actual=[tuple(uv.data[li].uv) for li in poly.loop_indices]
+        constant=len(set(actual)) < 2
+        x0,y0=tile%8*64,tile//8*64
+        inset=min(min(u*512-x0,x0+64-u*512,
+                      v*512-y0,y0+64-v*512) for u,v in actual)
+        material=uv_metrics['by_material'].setdefault(mats[tile],
+            {'mapped_faces':0,'constant_faces':0,'min_inset_px':float('inf')})
+        for metrics in (uv_metrics,material):
+            metrics['mapped_faces']+=1
+            metrics['constant_faces']+=int(constant)
+            metrics['min_inset_px']=min(metrics['min_inset_px'],inset)
+        assert not constant, ('Nonzero-area face has constant UVs',name,
+            'source object/face/area_m2',source,'tile',tile,'UVs',actual)
+        assert inset >= 2.5-1e-4, ('Face UVs escape the 2.5px material-tile inset',
+            name,'source object/face/area_m2',source,'inset_px',inset)
+    assert uv_metrics['mapped_faces']==len(faces) > 0
     obj=bpy.data.objects.new(name,data)
     scene.collection.objects.link(obj)
     with bpy.context.temp_override(scene=scene,view_layer=scene.view_layers[0],
@@ -101,6 +154,8 @@ def export(name, objects, center, scene):
             assert all(hi < axle-.47 or lo > axle+.47 for axle in (-1.70,1.66)), 'Door intersects wheel arch'
             doors.append({'min_y':lo,'max_y':hi})
     records.append({'name':name,'vertices':len(vertices),'faces':len(faces),'doors':doors,
+        'uv_metrics':uv_metrics,
+        'geometry_metrics':geometry_metrics,
         'windshield_outward_normals':windshield_normals,
         'min_m':[min(v[i] for v in vertices)/10 for i in range(3)],
         'max_m':[max(v[i] for v in vertices)/10 for i in range(3)],

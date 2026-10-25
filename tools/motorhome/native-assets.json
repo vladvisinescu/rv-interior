@@ -5,7 +5,7 @@
     {
       "name": "NW_CamperIvoryBase",
       "vertices": 2900,
-      "faces": 2275,
+      "faces": 2197,
       "doors": [
         {
           "min_y": 0.41499999165534973,
@@ -16,6 +16,85 @@
           "max_y": 1.0850000381469727
         }
       ],
+      "uv_metrics": {
+        "mapped_faces": 2197,
+        "constant_faces": 0,
+        "min_inset_px": 2.5,
+        "by_material": {
+          "01 Ivory Base paint": {
+            "mapped_faces": 216,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Ivory roof and AC": {
+            "mapped_faces": 78,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Rubber seals": {
+            "mapped_faces": 390,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Brushed dull aluminium": {
+            "mapped_faces": 978,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "01 Ivory Base belt stripe": {
+            "mapped_faces": 24,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Dark living area glazing": {
+            "mapped_faces": 150,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Faded interior curtains": {
+            "mapped_faces": 48,
+            "constant_faces": 0,
+            "min_inset_px": 24.919998168945312
+          },
+          "Smoky panoramic cab glass": {
+            "mapped_faces": 9,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Headlight glass": {
+            "mapped_faces": 44,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Amber marker lenses": {
+            "mapped_faces": 156,
+            "constant_faces": 0,
+            "min_inset_px": 29.983993530273438
+          },
+          "Rear lamp lenses": {
+            "mapped_faces": 104,
+            "constant_faces": 0,
+            "min_inset_px": 30.559999465942383
+          }
+        }
+      },
+      "geometry_metrics": {
+        "evaluated_faces": 2275,
+        "skipped_zero_area_faces": 78,
+        "zero_area_threshold_m2": 1e-12,
+        "skipped_by_object": {
+          "Original living area window": 8,
+          "Original living area window.001": 8,
+          "Cab door seam": 8,
+          "Lower service hatch": 8,
+          "Lower service hatch.001": 7,
+          "Original living area window.002": 8,
+          "Original living area window.003": 8,
+          "Cab door seam.001": 8,
+          "Lower service hatch.002": 8,
+          "Lower service hatch.003": 7
+        }
+      },
       "windshield_outward_normals": [
         0.4958972632884979,
         0.5193736627697945,
@@ -37,8 +116,8 @@
         2.869999885559082,
         2.569999885559082
       ],
-      "fbx_sha256": "941ebffd985a79f1139e01d6f4b1d00ff368d2835864a32f2ad24f3a18d13d6f",
-      "texture_sha256": "db6c3c3a5531d491bc113ee34cac87491c1f62012861a3574f116813fda8d9f8",
+      "fbx_sha256": "44abfd1cdf7ac816f78e75aa7194f3b9ae71cb02fe274a0448147029118d9e36",
+      "texture_sha256": "75002b75070e7d38e45bd0f9d4e563fec988cb0c9270726ee3329be2d79d2146",
       "materials": [
         "01 Ivory Base belt stripe",
         "01 Ivory Base paint",
@@ -58,6 +137,39 @@
       "vertices": 608,
       "faces": 418,
       "doors": [],
+      "uv_metrics": {
+        "mapped_faces": 418,
+        "constant_faces": 0,
+        "min_inset_px": 23.239999771118164,
+        "by_material": {
+          "Tire rubber": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 23.239999771118164
+          },
+          "Period steel rims": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 26.119998931884766
+          },
+          "Brushed dull aluminium": {
+            "mapped_faces": 18,
+            "constant_faces": 0,
+            "min_inset_px": 28.880001068115234
+          },
+          "Rubber seals": {
+            "mapped_faces": 348,
+            "constant_faces": 0,
+            "min_inset_px": 30.860000610351562
+          }
+        }
+      },
+      "geometry_metrics": {
+        "evaluated_faces": 418,
+        "skipped_zero_area_faces": 0,
+        "zero_area_threshold_m2": 1e-12,
+        "skipped_by_object": {}
+      },
       "windshield_outward_normals": [],
       "min_m": [
         -0.12999993562698364,
@@ -69,8 +181,8 @@
         0.36900007724761963,
         0.368999981880188
       ],
-      "fbx_sha256": "6df3e3b46614efdc3a6dc13298ab42e39f056b1121f0c604964c2328afb30c5c",
-      "texture_sha256": "4c46ef64f676e0f28dcf8473d426447c67d365ed9cbd7931fce0e473b408fa16",
+      "fbx_sha256": "7d759ab4f17f17add270bbd1d27082628b83941d3f142331e84ed747c3bbe471",
+      "texture_sha256": "1e7f41c8677a498f2bb8beb73bb8da3e83aff956c6e20a59efcdc4b944f585e3",
       "materials": [
         "Brushed dull aluminium",
         "Period steel rims",
@@ -83,6 +195,39 @@
       "vertices": 608,
       "faces": 418,
       "doors": [],
+      "uv_metrics": {
+        "mapped_faces": 418,
+        "constant_faces": 0,
+        "min_inset_px": 23.239999771118164,
+        "by_material": {
+          "Tire rubber": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 23.239999771118164
+          },
+          "Period steel rims": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 26.119998931884766
+          },
+          "Brushed dull aluminium": {
+            "mapped_faces": 18,
+            "constant_faces": 0,
+            "min_inset_px": 28.880001068115234
+          },
+          "Rubber seals": {
+            "mapped_faces": 348,
+            "constant_faces": 0,
+            "min_inset_px": 30.860000610351562
+          }
+        }
+      },
+      "geometry_metrics": {
+        "evaluated_faces": 418,
+        "skipped_zero_area_faces": 0,
+        "zero_area_threshold_m2": 1e-12,
+        "skipped_by_object": {}
+      },
       "windshield_outward_normals": [],
       "min_m": [
         -0.18000006675720215,
@@ -94,8 +239,8 @@
         0.36900007724761963,
         0.368999981880188
       ],
-      "fbx_sha256": "1618f3abe2bb79bfc802221c6b20564ce918a9ce3538f6e636227e82ea607b2b",
-      "texture_sha256": "4c46ef64f676e0f28dcf8473d426447c67d365ed9cbd7931fce0e473b408fa16",
+      "fbx_sha256": "947ceac26f535d5d6ab3b0a346885a59ece5611690be7aa49a3a5188a68d2f53",
+      "texture_sha256": "1e7f41c8677a498f2bb8beb73bb8da3e83aff956c6e20a59efcdc4b944f585e3",
       "materials": [
         "Brushed dull aluminium",
         "Period steel rims",
@@ -106,7 +251,7 @@
     {
       "name": "NW_CamperForestBase",
       "vertices": 2900,
-      "faces": 2275,
+      "faces": 2197,
       "doors": [
         {
           "min_y": 0.41499999165534973,
@@ -117,6 +262,85 @@
           "max_y": 1.0850000381469727
         }
       ],
+      "uv_metrics": {
+        "mapped_faces": 2197,
+        "constant_faces": 0,
+        "min_inset_px": 2.5,
+        "by_material": {
+          "02 Forest Base paint": {
+            "mapped_faces": 216,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Ivory roof and AC": {
+            "mapped_faces": 78,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Rubber seals": {
+            "mapped_faces": 390,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Brushed dull aluminium": {
+            "mapped_faces": 978,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "02 Forest Base belt stripe": {
+            "mapped_faces": 24,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Dark living area glazing": {
+            "mapped_faces": 150,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Faded interior curtains": {
+            "mapped_faces": 48,
+            "constant_faces": 0,
+            "min_inset_px": 24.919998168945312
+          },
+          "Smoky panoramic cab glass": {
+            "mapped_faces": 9,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Headlight glass": {
+            "mapped_faces": 44,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Amber marker lenses": {
+            "mapped_faces": 156,
+            "constant_faces": 0,
+            "min_inset_px": 29.983993530273438
+          },
+          "Rear lamp lenses": {
+            "mapped_faces": 104,
+            "constant_faces": 0,
+            "min_inset_px": 30.559999465942383
+          }
+        }
+      },
+      "geometry_metrics": {
+        "evaluated_faces": 2275,
+        "skipped_zero_area_faces": 78,
+        "zero_area_threshold_m2": 1e-12,
+        "skipped_by_object": {
+          "Original living area window.004": 8,
+          "Original living area window.005": 8,
+          "Cab door seam.002": 8,
+          "Lower service hatch.004": 8,
+          "Lower service hatch.005": 7,
+          "Original living area window.006": 8,
+          "Original living area window.007": 8,
+          "Cab door seam.003": 8,
+          "Lower service hatch.006": 8,
+          "Lower service hatch.007": 7
+        }
+      },
       "windshield_outward_normals": [
         0.4958972632884979,
         0.5193736627697945,
@@ -138,8 +362,8 @@
         2.869999885559082,
         2.569999885559082
       ],
-      "fbx_sha256": "db0ce5f90c5d3881a2d588abfd38de66de95dff15ca7d033041592461b32cbc1",
-      "texture_sha256": "42606219652b6d04c8be7e0a37045eb32803a75453dfa9c46eb42b964ed9a428",
+      "fbx_sha256": "eb733f20e7c291f1e458fc3a3d193915c949679de121486914238bdd0b229f20",
+      "texture_sha256": "643bfd61432428e2867b679047f8f0dd99ccdf25ab7bf9c9b75a4e37ba7354ce",
       "materials": [
         "02 Forest Base belt stripe",
         "02 Forest Base paint",
@@ -157,7 +381,7 @@
     {
       "name": "NW_CamperIvoryArmored",
       "vertices": 4549,
-      "faces": 3475,
+      "faces": 3395,
       "doors": [
         {
           "min_y": 0.41499999165534973,
@@ -168,6 +392,125 @@
           "max_y": 1.0850000381469727
         }
       ],
+      "uv_metrics": {
+        "mapped_faces": 3395,
+        "constant_faces": 0,
+        "min_inset_px": 2.5,
+        "by_material": {
+          "03 Ivory Armored paint": {
+            "mapped_faces": 142,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Ivory roof and AC": {
+            "mapped_faces": 200,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Rubber seals": {
+            "mapped_faces": 516,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Brushed dull aluminium": {
+            "mapped_faces": 930,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "03 Ivory Armored belt stripe": {
+            "mapped_faces": 24,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Graphite steel armor": {
+            "mapped_faces": 534,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Zinc fasteners": {
+            "mapped_faces": 304,
+            "constant_faces": 0,
+            "min_inset_px": 31.100006103515625
+          },
+          "Smoky panoramic cab glass": {
+            "mapped_faces": 9,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Headlight glass": {
+            "mapped_faces": 44,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Amber marker lenses": {
+            "mapped_faces": 156,
+            "constant_faces": 0,
+            "min_inset_px": 29.983993530273438
+          },
+          "Rear lamp lenses": {
+            "mapped_faces": 104,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Blue photovoltaic cells": {
+            "mapped_faces": 12,
+            "constant_faces": 0,
+            "min_inset_px": 12.199996948242188
+          },
+          "Solar cell grid": {
+            "mapped_faces": 180,
+            "constant_faces": 0,
+            "min_inset_px": 12.199996948242188
+          },
+          "Olive utility cases": {
+            "mapped_faces": 78,
+            "constant_faces": 0,
+            "min_inset_px": 24.199996948242188
+          },
+          "Securing straps": {
+            "mapped_faces": 78,
+            "constant_faces": 0,
+            "min_inset_px": 22.54400634765625
+          },
+          "Brown travel cases": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 23.239990234375
+          },
+          "Tire rubber": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 24.319992065429688
+          },
+          "Period steel rims": {
+            "mapped_faces": 18,
+            "constant_faces": 0,
+            "min_inset_px": 28.399993896484375
+          },
+          "Rolled canvas bedding": {
+            "mapped_faces": 14,
+            "constant_faces": 0,
+            "min_inset_px": 25.160003662109375
+          }
+        }
+      },
+      "geometry_metrics": {
+        "evaluated_faces": 3475,
+        "skipped_zero_area_faces": 80,
+        "zero_area_threshold_m2": 1e-12,
+        "skipped_by_object": {
+          "Closed living window barricade": 8,
+          "Closed living window barricade.001": 8,
+          "Cab door seam.004": 8,
+          "Fitted lower armor": 8,
+          "Fitted lower armor.001": 8,
+          "Closed living window barricade.002": 8,
+          "Closed living window barricade.003": 8,
+          "Cab door seam.005": 8,
+          "Fitted lower armor.002": 8,
+          "Fitted lower armor.003": 8
+        }
+      },
       "windshield_outward_normals": [
         0.4958972632884979,
         0.5193736627697945,
@@ -189,8 +532,8 @@
         2.95,
         3.024888801574707
       ],
-      "fbx_sha256": "5c24c4305882b9f7ee3a4f8fc0a0b62e8845e0a42e68e187de30f8438c6a1d91",
-      "texture_sha256": "1cbc8fe1d8a6318305df0f2cfcaaba3dba6b1fc1600655adc8e97a9e9a8b515b",
+      "fbx_sha256": "5357226fb723d2d767f52bf0e5cdb1dabf61c04bf42e58c85023ca726b6c72de",
+      "texture_sha256": "e2ac52de8473e73482c248b0086a6b3bada36437e015d9ce558c521d475ad805",
       "materials": [
         "03 Ivory Armored belt stripe",
         "03 Ivory Armored paint",
@@ -216,7 +559,7 @@
     {
       "name": "NW_CamperForestArmored",
       "vertices": 4549,
-      "faces": 3475,
+      "faces": 3395,
       "doors": [
         {
           "min_y": 0.41499999165534973,
@@ -227,6 +570,125 @@
           "max_y": 1.0850000381469727
         }
       ],
+      "uv_metrics": {
+        "mapped_faces": 3395,
+        "constant_faces": 0,
+        "min_inset_px": 2.5,
+        "by_material": {
+          "04 Forest Armored paint": {
+            "mapped_faces": 142,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Ivory roof and AC": {
+            "mapped_faces": 200,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Rubber seals": {
+            "mapped_faces": 516,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Brushed dull aluminium": {
+            "mapped_faces": 930,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "04 Forest Armored belt stripe": {
+            "mapped_faces": 24,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Graphite steel armor": {
+            "mapped_faces": 534,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Zinc fasteners": {
+            "mapped_faces": 304,
+            "constant_faces": 0,
+            "min_inset_px": 31.100006103515625
+          },
+          "Smoky panoramic cab glass": {
+            "mapped_faces": 9,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Headlight glass": {
+            "mapped_faces": 44,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Amber marker lenses": {
+            "mapped_faces": 156,
+            "constant_faces": 0,
+            "min_inset_px": 29.983993530273438
+          },
+          "Rear lamp lenses": {
+            "mapped_faces": 104,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Blue photovoltaic cells": {
+            "mapped_faces": 12,
+            "constant_faces": 0,
+            "min_inset_px": 12.199996948242188
+          },
+          "Solar cell grid": {
+            "mapped_faces": 180,
+            "constant_faces": 0,
+            "min_inset_px": 12.199996948242188
+          },
+          "Olive utility cases": {
+            "mapped_faces": 78,
+            "constant_faces": 0,
+            "min_inset_px": 24.199996948242188
+          },
+          "Securing straps": {
+            "mapped_faces": 78,
+            "constant_faces": 0,
+            "min_inset_px": 22.54400634765625
+          },
+          "Brown travel cases": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 23.239990234375
+          },
+          "Tire rubber": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 24.319992065429688
+          },
+          "Period steel rims": {
+            "mapped_faces": 18,
+            "constant_faces": 0,
+            "min_inset_px": 28.399993896484375
+          },
+          "Rolled canvas bedding": {
+            "mapped_faces": 14,
+            "constant_faces": 0,
+            "min_inset_px": 25.160003662109375
+          }
+        }
+      },
+      "geometry_metrics": {
+        "evaluated_faces": 3475,
+        "skipped_zero_area_faces": 80,
+        "zero_area_threshold_m2": 1e-12,
+        "skipped_by_object": {
+          "Closed living window barricade.004": 8,
+          "Closed living window barricade.005": 8,
+          "Cab door seam.006": 8,
+          "Fitted lower armor.004": 8,
+          "Fitted lower armor.005": 8,
+          "Closed living window barricade.006": 8,
+          "Closed living window barricade.007": 8,
+          "Cab door seam.007": 8,
+          "Fitted lower armor.006": 8,
+          "Fitted lower armor.007": 8
+        }
+      },
       "windshield_outward_normals": [
         0.4958972632884979,
         0.5193736627697945,
@@ -248,8 +710,8 @@
         2.95,
         3.024888801574707
       ],
-      "fbx_sha256": "cf8113bb3df578663b4a7149e6b33f64e9abf996e0e23cd3816b19ba0761d625",
-      "texture_sha256": "3089147094f5facf7ae9d74eee1d8dc33a8bffcc72ed983ace5d18ce43c2ef5d",
+      "fbx_sha256": "c2a9ee63d7c43e94a82b56b9027e19f0ada08842693701e445ba4900ac38ead5",
+      "texture_sha256": "1bf6dfe63442859916ddd38da3e972ded1a838552ba652be19c009933ea7c204",
       "materials": [
         "04 Forest Armored belt stripe",
         "04 Forest Armored paint",

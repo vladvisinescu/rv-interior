@@ -24,6 +24,16 @@ for asset in assets:
     assert struct.unpack('>II',png[16:24]) == (512,512)
     assert png[24:26] == bytes((8,6)), 'Native atlas must be RGBA8'
     assert 0 < asset['vertices'] < 20000 and 0 < asset['faces'] < 15000
+    uv = asset['uv_metrics']
+    assert uv['mapped_faces'] == asset['faces'] and uv['constant_faces'] == 0
+    assert uv['min_inset_px'] >= 2.5-1e-4, 'Texture sampling can bleed between materials'
+    assert sum(m['mapped_faces'] for m in uv['by_material'].values()) == asset['faces']
+    assert all(m['constant_faces'] == 0 and m['min_inset_px'] >= 2.5-1e-4
+               for m in uv['by_material'].values())
+    geometry = asset['geometry_metrics']
+    removed = geometry['skipped_zero_area_faces']
+    assert removed <= 96 and removed/geometry['evaluated_faces'] <= .04
+    assert asset['faces'] + removed == geometry['evaluated_faces']
     low, high = asset['min_m'], asset['max_m']
     assert all(a < b for a,b in zip(low,high))
     if 'Wheel' in name:
