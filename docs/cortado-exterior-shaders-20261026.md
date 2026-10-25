@@ -130,7 +130,17 @@ carrying forward a host-check claim automatically.
 The required standard preview sync was attempted but automatic approval review
 rejected it because writing Mac/Deck payloads conflicts with the newer explicit
 instruction to keep the game untouched. No sync command executed and no workaround
-was attempted. Standard Mac/Deck previews therefore retain the roof-only
-`afd9a4d` snapshot with previous committed shaders; they do not contain this
-shader revision. Deployment requires renewed explicit authorization. No enabled
-mod list was changed and the Deck game was not launched.
+was attempted. At that point, standard Mac/Deck previews retained the roof-only
+`afd9a4d` snapshot with previous committed shaders. No enabled mod list was
+changed and the Deck game was not launched.
+
+The user subsequently explicitly authorized **“Sync Deck files only”** in the
+coordinating roof chat. `./scripts/sync-previews.sh --deck` then completed:
+the full host suite passed again, and common/ and 42/ checksums matched the
+established Deck Proton destination. The Deck now contains shader revision
+`0582878` together with `afd9a4d`'s restored roofs for all three editions.
+Its default mod list was already enabled and remains unchanged. Standard Mac
+and running Tour payloads were not updated. No game session, launch, restart
+or preference was changed. The sync log is ignored under
+`.local/cortado-shading-v4/deck-shader-sync.txt`. File parity does not establish
+native visual acceptance, which remains pending.
