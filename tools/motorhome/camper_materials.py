@@ -7,6 +7,53 @@ import hashlib
 import math
 
 
+# Native B42 vehicle mask zones 18..23. Values are data, not display colors.
+LIGHT_ZONES = {
+    'headRight': (18, (.25, 0.0, 0.0)),
+    'headLeft': (19, (.75, 0.0, 0.0)),
+    'tailRight': (20, (0.0, .75, 0.0)),
+    'tailLeft': (21, (0.0, .25, 0.0)),
+    'brakeRight': (22, (.5, .25, 0.0)),
+    'brakeLeft': (23, (.5, .75, 0.0)),
+}
+
+
+def light_role_for_object(object_name, center):
+    """Map only authored lamp lenses to native roles; indicators stay unassigned.
+
+    Coordinates are original Blender metres before wheel-height removal. The
+    provisional body handedness is +X native right, pending the one-bulb check.
+    Rear red lenses combine low tail illumination and full brake illumination in
+    the shader; no turn-signal behavior is introduced.
+    """
+    x, y, z = center
+    if abs(x) < 1e-6:
+        return None
+    side = 'Right' if x > 0 else 'Left'
+    if object_name.startswith('Round sealed beam'):
+        return 'head'+side
+    if object_name.startswith('Roof marker'):
+        return ('head' if y > 0 else 'tail')+side
+    if object_name.startswith('Rear light'):
+        return ('brake' if z > 1.4 else 'tail')+side
+    return None
+
+
+def lit_lens_texel(material_name, role, u, v):
+    """Original warm sealed beam, amber marker and red rear emission palette."""
+    assert role in LIGHT_ZONES
+    amber = 'amber' in material_name.lower()
+    if amber:
+        color, alpha = (1.0, .43, .075), .68
+    elif role.startswith('head'):
+        color, alpha = (1.0, .87, .64), 1.0
+    else:
+        color, alpha = (1.0, .055, .025), 1.0
+    # Restrained lens fluting adds original surface detail without a bloom halo.
+    fluting = .96+.04*math.cos(u*math.tau*13)**2
+    return [c*fluting for c in color]+[alpha]
+
+
 def noise2(x, y, seed):
     """Small deterministic value noise; all atlas detail is original."""
     ix, iy = math.floor(x), math.floor(y)

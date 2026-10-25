@@ -4,6 +4,24 @@ local WORLD = 'RVInteriorRepair_CompactCamper_20261025_Run26'
 local names = {'NWBlockCamperIvory', 'NWBlockCamperForest',
     'NWBlockCamperIvoryArmored', 'NWBlockCamperForestArmored'}
 local started, tick, phase
+local function closeTestConsole()
+    local console = UIManager.getDebugConsole()
+    if not console then return end
+    local entry
+    for index = 0, getNumClassFields(console)-1 do
+        local member = getClassField(console, index)
+        if member:getName() == 'commandLine' then
+            entry = getClassFieldVal(console, member)
+            break
+        end
+    end
+    assert(entry, 'Could not release the test console command entry')
+    -- Native setVisible(false) does not release keyboard focus. UITextBox2
+    -- unfocus clears Core.currentTextEntryBox only when it owns that focus,
+    -- preserving a different active UI entry instead of globally unfocusing.
+    entry:unfocus()
+    console:setVisible(false)
+end
 local function stop(message)
     if tick then Events.OnTick.Remove(tick) end
     print('NWCOMPACT', message)
@@ -41,7 +59,7 @@ function NWCompactEnter(index)
     triggerEvent('OnEnterVehicle', player)
     assert(player:getVehicle() == vehicle)
     print('NWCOMPACT SEAT_ENTER_PASS', index)
-    UIManager.getDebugConsole():setVisible(false)
+    closeTestConsole()
     setGameSpeed(1)
 end
 function NWCompactExit()
@@ -53,7 +71,7 @@ function NWCompactExit()
     player:teleportTo(pos:getX(),pos:getY(),0)
     assert(not player:getVehicle())
     print('NWCOMPACT SEAT_EXIT_PASS')
-    UIManager.getDebugConsole():setVisible(false)
+    closeTestConsole()
     setGameSpeed(0)
 end
 -- Explicit preparation for an ordinary input/drive check after visual review.
@@ -72,7 +90,7 @@ function NWCompactReadyToDrive(index)
         local door=vehicle:getPartByIndex(j):getDoor()
         if door then door:setLocked(false) end
     end
-    UIManager.getDebugConsole():setVisible(false)
+    closeTestConsole()
     setGameSpeed(1)
     if not player:getVehicle() then
         require 'Vehicles/ISUI/ISVehicleMenu'
@@ -139,7 +157,7 @@ Events.OnGameStart.Add(function()
                     print('NWCOMPACT DRIVER_ENTER_EXIT_PASS',i)
                 end
                 player:teleportTo(10832.5,9961.5,0)
-                UIManager.getDebugConsole():setVisible(false)
+                closeTestConsole()
                 stop('READY_FOUR_VARIANTS')
             end
         end)

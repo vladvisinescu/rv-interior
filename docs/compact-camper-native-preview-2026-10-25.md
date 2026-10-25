@@ -75,9 +75,12 @@ and outward steel rims in the live game view. The current review files are
 - **Pending:** full inspection from every angle, ordinary door entry/exit,
   driving and collision clearance. No multiplayer or Deck result is claimed.
 
-The temporary smoke and diagnostic helpers were removed after testing. The open
-trial uses canonical payload files with matching checksums. Original launch
-preferences were restored; the disposable world remains available for review.
+After the earlier renderer-only trial, temporary helpers were removed, canonical
+payload checksums matched and original launch preferences were restored. Testing
+has since resumed with explicit user authorization: temporary smoke/diagnostic
+helpers are currently present in the isolated trial, and final cleanup and
+preference restoration for this resumed run remain pending. The earlier cleanup
+does not describe the current live test state.
 
 ## Prototype limits
 
@@ -92,19 +95,18 @@ The generated Blender files, local test preferences and runtime logs remain in
 ignored `.local/`. Host validation and direct-seat smoke checks are narrower than
 a completed in-game vehicle acceptance test.
 
-## Subsequent code and graphics work
+## Subsequent material, lighting and driving work
 
-The user then reported that the engine runs but the camper does not move. This
-remains an open native issue; the earlier direct-seat checks did not test driving.
-Source inspection did not establish a chassis-grounding, hidden-passenger or
-stock part-operation defect. The next test will distinguish input, pause,
-entry-animation blocking, transmission and physical movement using the manual
+The user then reported that the engine runs but the camper does not move. The
+earlier direct-seat checks did not test driving. Initial source inspection alone
+did not establish the cause; the subsequent native mass A/B result below did.
+Input, pause, entry-animation, transmission and physical movement were examined
+using the manual
 [read-only driving probe](../tools/motorhome/native-driving-check.lua).
 
-At the user's request, work continues only in code and graphics while another
-session uses the game. The current live Mac view remains on the previously
-reviewed `322ea2d` assets; this follow-up has not been synchronized into either
-Mac profile or the Deck.
+The user temporarily requested code/graphics work while another session used the
+game, then explicitly authorized resuming isolated game testing. That later
+instruction supersedes the temporary restriction. This remains a Mac-only trial.
 
 The new material pass replaces constant per-face texel sampling with inset,
 spatial UVs, enabling original paint fade, brushed metal, rubber/fabric grain
@@ -112,6 +114,124 @@ and a soft smoked-glass reflection. All six assets were regenerated in backgroun
 Blender. Export assertions verify zero constant-UV faces and at least 2.5 pixels
 of material-tile inset. Exactly 78 zero-area bevel faces per base body and 80 per
 armored body were omitted; wheels and all nonzero-area surfaces are retained.
-The shaders add subtle face contrast and soften the existing light bands without
-emitting light or bypassing native alpha. These appearance changes are host/export
-checked and require a later native visual check.
+The material shaders add subtle face contrast and soften the existing light
+bands while preserving native night lighting, tint and alpha. The `1518d97`
+material pass was visually confirmed in the isolated native game on 2026-10-25:
+paint grain, smoky glass, outward steel rims and AC face contrast were visible.
+
+The subsequent original lamp pass splits only authored lenses into electrical
+role tiles. Each of the four body exports now has its own 512×512 RGBA mask and
+lit-lens atlas, mirrored for the native V convention. Host tests passed actual
+PNG dimensions, CRCs, hashes and script references; exact native zone colors;
+independent left/right tile assignments; zero support pixels outside lens tiles;
+and preserved diffuse colors across role aliases. Headlights and front roof
+markers follow head circuits, rear roof markers and lower amber rear lenses
+follow tails, and upper red rear lenses combine low tail and full brake light.
+There is no new turn-signal behavior. Both warm headlight lenses have since been
+visually confirmed with native `getHeadlightsOn()` true and a live battery.
+Complete native on/off, one-bulb handedness, brake and battery/night checks remain
+pending.
+
+Read-only native inspection found that hiding `UIDebugConsole` with
+`setVisible(false)` after `ProcessCommand` can retain the command line's
+`doingTextEntry`/Core entry focus. Targeted `commandLine:unfocus()` was confirmed
+to release that entry without globally unfocusing another UI. This verified
+test-helper correction did not itself resolve the separate chassis-grounding
+cause. The extended read-only probe includes engine-power diagnostics; 3700
+matches the inherited vanilla StepVan engine force. Subsequent native movement
+evidence is recorded below; complete four-variant driving acceptance is pending.
+
+## Larger vehicle wheel feasibility
+
+The larger Brave/Travco/GMC-inspired review has three visible axles, but installed
+B42.21 primary code has four-wheel integration bounds. `BaseVehicle` allocates
+`WheelInfo[4]` and a 24-float wheel-parameter array; its per-wheel update writes
+six values per script wheel. A fifth script wheel would exceed that array.
+`WorldSimulation` also uses four-element steering, rotation, skid and suspension
+arrays. `VehicleScript` accepts a variable wheel list and passes its count to
+native Bullet bindings, which alone does not establish working six-wheel
+support. These Java-side bounds prevent a six-physics-wheel claim regardless of
+the underlying native library's possible capabilities.
+
+The supported larger exterior prototype direction is four native physics wheels
+plus a static cosmetic extra rear pair. The additional pair has no independent
+contact, suspension or rotation in that approach. A separate cosmetic animation
+would need its own investigation; attaching offset wheel geometry to an existing
+spinning axle risks orbital movement. The larger native export remains pending.
+
+## Native movement diagnosis — subsequent A/B result
+
+The subsequent isolated test established a mass/suspension grounding cause for
+the stationary camper, superseding the earlier pending driving-capture status.
+With base mass 2300, parts, fuel and cargo added 273 for a native total of 2573.
+The native suspension force cap is 6000 per wheel; four wheels at game gravity
+10 provide an ideal total mass limit of approximately 2400. The loaded fixture
+exceeded that support capacity.
+
+On a clear street, the loaded chassis origin settled at native Y 0.125 with all
+four suspension lengths at 0.1. Tire pressure was valid at 30/30 and friction was
+1.3. Holding forward produced engine force 2312 with braking force 0 and native
+static state false, yet no motion. This separated the grounding failure from
+the previously corrected console-focus issue.
+
+A reversible runtime A/B changed the base mass to 1160, producing total mass
+1433 for the same fixture load. Suspension recovered to approximately 0.137,
+and the forward-input capture recorded more than 11 tiles of movement over four
+seconds with displayed speed around 7 km/h. This is a native movement result
+for the tested fixture, not acceptance of every variant or load condition.
+
+The source payload now sets base mass 1160. The forest fixture subsequently
+demonstrated forward and reverse movement, with observed speed around 27 km/h.
+Final native acceptance of the corrected payload across all four variants is
+still pending; the runtime A/B and forest result do not establish that pass.
+
+The attempted `steeringClampMax` property is unsupported by the actual B42
+parser; no corresponding field exists. `getSteeringClamp()` hardcodes 0.9 at
+standstill. The inert property was removed from source, so no 0.55 steering change
+was applied. Steering behavior remains pending. Final deployment, remaining lamp
+checks and current helper cleanup also remain pending.
+
+## Corrections and pre-existing reload issue for the next chat
+
+Our wheel stance needs to become narrower and more recessed, not wider. Current
+centers ±1.06 and tire width 0.26 put the outer tires approximately 0.1 beyond the
+body; the KI5 StepVan reference centers ±0.7778 leave approximately 0.16 of recess.
+Review our track and arches together, preserve door clearance and show revised
+original geometry before acceptance.
+
+The final reload also reproduced a pre-existing Nomad StepVan initialization
+failure in `prepareNomad`: `VehicleScript.Load` fails at native line 760. At
+`common/media/lua/shared/rvInteriorNomadExterior.lua:31`, the generated vehicle
+script contains a `/* ... */` comment with commas. Move this explanation outside
+the Lua long string and add a focused regression check in the next code-only
+block. It is not a new compact-camper script failure and is not being repaired
+in this stop/handover block. Read the README's fresh-chat focus restriction
+before resuming any native test.
+
+## Completed handoff block
+
+The final clean restart loaded base mass **1160** for all four compact scripts.
+The guarded disposable-world check corrected only the four tagged preview
+fixtures' saved initial masses to match those scripts and recomputed native
+part/cargo totals: forest 1433, ivory 1440, forest armored 1437 and ivory armored
+1445. This is test-fixture maintenance, not a shipping saved-world migration.
+`NWFINAL FOUR_CONFIGS_PASS` and a subsequent ordinary forward-key drive are
+recorded in `.local/motorhome-driving-20261025/console-final-reload.txt`. The
+forest body and wheels rendered again after simulation resumed. The previous
+A/B log records ordinary reverse reaching about 27 km/h and subsequent braking.
+
+Both warm headlight lenses visibly illuminate in the native renderer when the
+native headlight flag and live battery are true. Brake/tail intensity, one-bulb
+handedness, battery removal and night appearance remain unverified. Steering
+geometry remains open; no unsupported maximum-steering property is shipped.
+
+Host validation passed 18 Lua and 10 Python specs, including targeted console
+focus release, bounded diagnostic lifecycles, suspension weight headroom,
+original light-mask bytes and unlit palette preservation. Final Mac-only sync
+verified the normal isolated preview's common/42 checksums while preserving its
+disabled default status. The separate Tour common/42 snapshot also matches
+canonical source. All three temporary helpers and their console button were
+removed, original options.ini/latestSave.ini backups restored byte-for-byte,
+and the test game saved and closed to release focus. Production and Deck were
+untouched. The fresh-chat plan is in tools/motorhome/README.md; further game use
+must wait for the user's next focus authorization.

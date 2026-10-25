@@ -62,12 +62,16 @@ local function field(object, name)
     error('field not found: '..name)
 end
 
-local order = { 'wallMs', 'script', 'vehicleId', 'gameSpeed', 'paused',
+local order = { 'wallMs', 'script', 'vehicleId', 'gameSpeed', 'paused', 'textEntry',
     'seat', 'driverIsPlayer', 'blockMovement', 'playerState', 'entering',
     'enterAnimationFinished', 'engineState', 'operational', 'keyboard',
-    'joypad', 'transmission', 'speedKmHour', 'fuelPercent', 'liveBattery',
-    'engineForce', 'brakingForce', 'acceleratorOn', 'brakeOn',
-    'forward', 'backward', 'brake', 'shift', 'steering' }
+    'joypad', 'transmission', 'speedKmHour', 'worldX', 'worldY', 'fuelPercent', 'liveBattery',
+    'invalidChunkAhead', 'invalidChunkBehind', 'throttle', 'isPhysicsActive',
+    'isActive', 'isStatic', 'disableSimulationDueToLackOfSurroundingChunks',
+    'desirePhysicsActive', 'isEnable', 'wheel0SuspensionLength', 'wheel1SuspensionLength',
+    'wheel2SuspensionLength', 'wheel3SuspensionLength',
+    'engineForce', 'brakingForce', 'acceleratorOn', 'brakeOn', 'isGas', 'isGasR', 'isBreak',
+    'forward', 'backward', 'brake', 'shift', 'steering', 'forceBrake' }
 
 local function capture(player, vehicle)
     local snapshot = { errors = {} }
@@ -98,6 +102,7 @@ local function capture(player, vehicle)
         assert(type(snapshot.gameSpeed) == 'number', 'game speed unavailable')
         return snapshot.gameSpeed == 0
     end)
+    read('textEntry', function() return getCore():isDoingTextEntry() end)
     read('seat', function() return vehicle:getSeat(player) end)
     read('driverIsPlayer', function() return vehicle:getCharacter(0) == player end)
     read('blockMovement', function() return player:isBlockMovement() end)
@@ -110,12 +115,32 @@ local function capture(player, vehicle)
     read('joypad', function() return vehicle:getJoypad() end)
     read('transmission', function() return tostring(vehicle:getTransmissionNumberEnum()) end)
     read('speedKmHour', function() return vehicle:getCurrentSpeedKmHour() end)
+    read('worldX', function() return vehicle:getX() end)
+    read('worldY', function() return vehicle:getY() end)
     read('fuelPercent', function() return vehicle:getRemainingFuelPercentage() end)
     read('liveBattery', function() return vehicle:hasLiveBattery() end)
-    for _, name in ipairs({ 'engineForce', 'brakingForce', 'acceleratorOn', 'brakeOn' }) do
+    read('invalidChunkAhead', function() return vehicle:isInvalidChunkAhead() end)
+    read('invalidChunkBehind', function() return vehicle:isInvalidChunkBehind() end)
+    read('throttle', function() return vehicle:getThrottle() end)
+    read('isPhysicsActive', function() return vehicle:isPhysicsActive() end)
+    for _, name in ipairs({ 'isActive', 'isStatic',
+        'disableSimulationDueToLackOfSurroundingChunks', 'desirePhysicsActive' }) do
+        read(name, function() return field(vehicle, name) end)
+    end
+    read('isEnable', function() return field(controller, 'isEnable') end)
+    -- Native KahluaArrayConverter maps Java arrays to one-based Lua tables.
+    -- Observe only the four prototype wheels; missing exposure stays local.
+    for index = 0, 3 do
+        read('wheel'..index..'SuspensionLength', function()
+            return field(assert(field(vehicle, 'wheelInfo')[index+1], 'missing wheel'),
+                'suspensionLength')
+        end)
+    end
+    for _, name in ipairs({ 'engineForce', 'brakingForce', 'acceleratorOn', 'brakeOn',
+        'isGas', 'isGasR', 'isBreak' }) do
         read(name, function() return field(controller, name) end)
     end
-    for _, name in ipairs({ 'forward', 'backward', 'brake', 'shift', 'steering' }) do
+    for _, name in ipairs({ 'forward', 'backward', 'brake', 'shift', 'steering', 'forceBrake' }) do
         read(name, function() return field(controls, name) end)
     end
     local output = {}

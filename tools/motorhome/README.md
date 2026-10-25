@@ -4,8 +4,9 @@ The user requested both paint variants on the isolated Mac, then included armore
 versions too, and instructed: “let me give you feedback in blender before putting
 in game”. After reviewing the four compact variants, the user approved continuing
 with “looks good go on”, then requested the larger vehicle's variants and the
-side quest too. The compact exterior is now an isolated Mac prototype. The bodies, wraparound windshields and steel rims now render in the native
-Mac trial; this remains an exterior prototype, not a completed game-ready vehicle.
+side quest too. The compact exterior is now an isolated Mac prototype. The bodies,
+wraparound windshields and steel rims now render in the native Mac trial; this
+remains an exterior prototype, not a completed game-ready vehicle.
 
 This side project started with the 1965 Clark Cortez, then moved toward an original,
 much blockier Hymer Mobil 520-inspired body with a continuous wraparound cab
@@ -29,6 +30,10 @@ wheel/door-overlap feedback, the entry doors were moved behind the front wheel
 arches on both sizes. The larger version remains a Blender review; its native
 game export has not been implemented. The v3 reviews also correct inward-facing
 windshield face winding; the compact native export includes that correction.
+Read-only inspection of installed B42.21 code found fixed four-wheel physics
+storage. A larger game prototype can therefore use four physics wheels and a
+static cosmetic extra rear pair; six working physics wheels are not supported
+by this implementation. The three-axle Blender appearance remains available.
 
 Its scenes are:
 
@@ -98,25 +103,143 @@ do not change existing mapped interiors, room ownership, cargo or battery state.
 The current native trial is Mac-only, using the isolated testing installation;
 the normal game, production saves and Deck are outside this trial.
 
-## Code and graphics follow-up
+## Current graphics and driving checks
 
 After the native review, the user reported that the engine runs but the vehicle
-does not move, and asked this chat to keep working on code and graphics while
-another session uses the game. The driving cause remains unresolved. No further
-live-game or preview-profile changes are made during this follow-up.
+does not move. The temporary request to work only on code and graphics while
+another session used the game was later superseded by explicit authorization to
+resume isolated game testing. Subsequent native A/B testing identified excessive
+loaded mass grounding the chassis; reducing base mass restored movement on the
+tested forest fixture. Full variant acceptance and steering work remain pending.
 
 The revised exporter uses spatial face UVs and deterministic original paint,
 metal, rubber, fabric and smoked-glass detail from `camper_materials.py`. Its
 manifest records actual assigned UV coverage and tile borders. Bounded zero-area
 bevel remnants are omitted; every retained face has nonconstant UVs. The fragment
 shaders add modest face contrast and smoother light bands while retaining native
-night lighting, tint and alpha. These revised materials await native review.
+night lighting, tint and alpha. The `1518d97` material pass was visually confirmed
+in the isolated native game on 2026-10-25: paint grain, smoky glass, outward rims
+and AC face contrast were visible.
 
-For the next authorized game test, `native-driving-check.lua` exposes the manual,
+The subsequent original lamp pass adds per-body mask and lit-lens atlases for
+independent left/right head, tail and brake roles. All four body exports passed
+host checks for support image bytes, dimensions, hashes, distinct role tiles,
+preserved unlit colors and script references. Both warm headlight lenses were
+confirmed with native headlights on and a live battery. Complete native on/off,
+one-bulb and brake checks remain pending; indicators have no new turn-signal behavior.
+
+For the current isolated game test, `native-driving-check.lua` exposes the manual,
 read-only `NWCompactDriveProbe.snapshot()` and `.start(10)` diagnostic. The monitor
 is world/vehicle guarded, samples at most four times per second, and stops within
 20 seconds, even while paused through the native render event. It reports throttle,
 transmission, engine, driver and movement-blocking state without changing them.
+Engine-power diagnostics report 3700, matching the inherited vanilla StepVan
+engine force. The forest fixture has since demonstrated forward/reverse movement;
+the broader driving acceptance pass is still pending.
 The separate test-only `NWCompactReadyToDrive(index)` preparation helper repairs
 the selected fixture, supplies its key, resumes play, hides the console and uses
 the normal walking/door entry action. Preparation is not a successful drive test.
+Native inspection found that `UIDebugConsole.ProcessCommand` can leave text-entry
+focus active when the console is only hidden with `setVisible(false)`. Targeted
+`commandLine:unfocus()` was confirmed to release that entry; the separate chassis
+grounding cause was established by native mass A/B testing. Temporary helpers are present in the resumed
+isolated trial and still require cleanup after testing.
+
+## Fresh-chat handoff
+
+This is the current stopping point and supersedes the intermediate driving and
+lamp-check status above. Start the next chat by reading repository `AGENTS.md`,
+`UPSTREAM.md`, `docs/compatibility.md`, the
+[dated native evidence](../../docs/compact-camper-native-preview-2026-10-25.md)
+and the current Git status/log. Check the final cleanup, deployment and pushed
+commit recorded at the end of this block before resuming work.
+
+**Do not launch, focus, control or test the game until the user grants fresh game
+focus. Another session will own it after this block.** Source review, host checks
+and planning can proceed while waiting; the earlier authorization to test does
+not override this new focus handoff.
+
+Current evidence: all four compact variants have native assets; the larger four
+variants are Blender reviews only. The compact source now uses base mass 1160;
+final native acceptance of the payload across all four is pending. The attempted
+`steeringClampMax` setting was unsupported by the actual B42 parser and has been
+removed. `getSteeringClamp()` hardcodes 0.9 at standstill; no 0.55 steering change
+was applied. Steering remains pending. A forest fixture has demonstrated forward and
+reverse movement, with observed speed around 27 km/h. Both original warm
+headlight lenses were visually confirmed with native `getHeadlightsOn()` true
+and a live battery. These results do not establish every variant, electrical
+case or load condition. No Deck, multiplayer or functional armor result is
+claimed.
+
+Continue in this order:
+
+1. Fix the newly identified **pre-existing Nomad StepVan initialization error**
+   in code before any next native session. In
+   `common/media/lua/shared/rvInteriorNomadExterior.lua:31`, an embedded
+   `/* ... */` comment containing commas sits inside the generated vehicle-script
+   long string. The final reload reproduced `prepareNomad` calling
+   `VehicleScript.Load` and failing at native line 760. Move that explanatory
+   comment outside the generated script string and add a focused regression
+   check. This was identified at the stop/handover boundary and is **not fixed in
+   this block**; do not mistake it for a new compact-camper script failure.
+2. Once fresh game focus is granted, verify ordinary walking/door entry and exit,
+   forward/reverse driving, steering and collision clearance on **all four**
+   compact variants. Keep the successful forest movement result distinct from
+   this broader acceptance pass. Use only the isolated installation and disposable
+   test world; maintain bounded diagnostics and restore temporary preferences.
+3. Finish native light checks: on/off, one bulb at a time to verify left/right
+   handedness, brake versus tail intensity, battery dependence and night
+   appearance. Front indicators currently have no new turn-signal behavior.
+4. Narrow and recess our wheel track and adjust the arches against the KI5
+   StepVan reference. Our centers are ±1.06 with tire width 0.26, protruding
+   approximately 0.1 beyond the body. KI5's reference centers are ±0.7778, with
+   wheels recessed approximately 0.16. Do not widen our stance. Inspect widths,
+   offsets, outward rim orientation and body/door clearance together.
+   Show the revised original geometry in Blender before treating it as accepted.
+5. Improve original native glass environment reflection and material masks, then
+   damage visuals and separated door parts/animations. Preserve native alpha,
+   lighting, texture-mask roles and the tested mechanical behavior. Current
+   opaque smoky glass detail is an atlas reflection, not environment reflection.
+6. Build the larger Brave-dominant Travco/GMC exterior from its separate Blender
+   review. Keep three visible axles, **four native physics wheels plus a static
+   cosmetic rear pair**. Fixed B42.21 array bounds preclude a six-physics-wheel
+   claim; the extra pair has no independent contact, suspension or rotation yet.
+7. Return to the compact Cortez-origin side quest's smaller walkable interior:
+   mattress, small weapon cabinet, one red lamp with red emitted light and shag
+   carpet. Verify native footprints and access before registering an interior.
+   The larger concept still targets the custom Step-Van's 3×8 room; neither new
+   exterior has a new mapped interior supplied by this work.
+
+The user explicitly requested learning what we can from KI5. Review the active
+`42.13` vehicle scripts and DAMN `common` implementation as read-only references,
+then implement suitable patterns with our own geometry, textures and shaders.
+No KI5 vehicle assets have been copied into these campers. Reference root:
+
+`/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/mods`
+
+- `Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/85chevyStepVan.txt`
+  — body/model scale, mechanical dimensions, masks and lights.
+- `Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/template_STP85_tires.txt`
+  — wheel parts and visual attachment structure.
+- `Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/template_STP85_doors.txt`
+  and `template_STP85_windows.txt` in the same directory — separate animated door
+  models, window parts and interaction structure.
+- `Workshop_3171167894_damnlib/common/media/shaders/damn_vehicle_shader.frag`
+  and `damn_vehicle_shader_static.vert` in the same directory — active native
+  shader setup to compare with the installed game's primary shader/API contract.
+
+Do not edit these references, pull copied assets into the payload or introduce a
+new dependency through this comparison. The shipping camper assets remain our
+original implementation; roof equipment and armor remain cosmetic.
+
+Final state of this handoff block: all four compact source scripts loaded mass
+1160 after a clean native restart; the forest camper drove again after reload.
+The four tagged disposable preview fixtures were updated to the new base mass
+(native totals 1433–1445); this is not a production migration. Both warm headlight
+lenses work in the native view. Wider acceptance and electrical checks above
+remain pending. The game was saved and closed, all three temporary helpers were
+removed, Tour common/42 checksums match source, original Tour launch preferences
+were restored, and the main isolated Mac preview was synchronized without
+changing enabled-mod lists. No Deck deployment occurred. Evidence and exact
+limits are in the dated native document linked above. Commit identity is
+available from `git log -1` after this iteration is pushed.

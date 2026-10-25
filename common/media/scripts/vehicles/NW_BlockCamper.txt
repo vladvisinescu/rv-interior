@@ -62,7 +62,9 @@ module Base
         centerOfMassOffset = 0.0 1.0 0.0,
         shadowExtents = 2.25 5.60,
         shadowOffset = 0.0 0.0,
-        mass = 2300,
+        /* Retain StepVan-compatible suspension headroom for parts and cargo.
+           A 2300 base became 2573 loaded and grounded the native chassis. */
+        mass = 1160,
         seats = 2,
         wheel FrontLeft
         {
@@ -137,24 +139,32 @@ module Base
     vehicle NWBlockCamperIvory
     {
         template! = NWBlockCamper,
+        textureMask = Vehicles/NW_CamperIvoryBase_Mask,
+        textureLights = Vehicles/NW_CamperIvoryBase_Lights,
         model { file = NWCamperIvoryBase, scale = 1.0, offset = 0.0 0.0 0.0, }
         skin { texture = Vehicles/NW_CamperIvoryBase, }
     }
     vehicle NWBlockCamperForest
     {
         template! = NWBlockCamper,
+        textureMask = Vehicles/NW_CamperForestBase_Mask,
+        textureLights = Vehicles/NW_CamperForestBase_Lights,
         model { file = NWCamperForestBase, scale = 1.0, offset = 0.0 0.0 0.0, }
         skin { texture = Vehicles/NW_CamperForestBase, }
     }
     vehicle NWBlockCamperIvoryArmored
     {
         template! = NWBlockCamper,
+        textureMask = Vehicles/NW_CamperIvoryArmored_Mask,
+        textureLights = Vehicles/NW_CamperIvoryArmored_Lights,
         model { file = NWCamperIvoryArmored, scale = 1.0, offset = 0.0 0.0 0.0, }
         skin { texture = Vehicles/NW_CamperIvoryArmored, }
     }
     vehicle NWBlockCamperForestArmored
     {
         template! = NWBlockCamper,
+        textureMask = Vehicles/NW_CamperForestArmored_Mask,
+        textureLights = Vehicles/NW_CamperForestArmored_Lights,
         model { file = NWCamperForestArmored, scale = 1.0, offset = 0.0 0.0 0.0, }
         skin { texture = Vehicles/NW_CamperForestArmored, }
     }

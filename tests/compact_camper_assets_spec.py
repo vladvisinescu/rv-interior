@@ -6,6 +6,50 @@ import re
 import struct
 import zlib
 
+
+def rgba8_png(blob):
+    """Decode support atlases without Pillow, checking CRCs and PNG filters."""
+    assert blob[:8] == b'\x89PNG\r\n\x1a\n'
+    chunks, position = [], 8
+    while position < len(blob):
+        size = struct.unpack_from('>I',blob,position)[0]
+        kind = blob[position+4:position+8]
+        data = blob[position+8:position+8+size]
+        crc = struct.unpack_from('>I',blob,position+8+size)[0]
+        assert zlib.crc32(kind+data) & 0xffffffff == crc, 'Invalid PNG chunk'
+        chunks.append((kind,data))
+        position += size+12
+    assert position == len(blob) and chunks[0][0] == b'IHDR' and chunks[-1][0] == b'IEND'
+    width,height,depth,color,compression,filtering,interlace = struct.unpack('>IIBBBBB',chunks[0][1])
+    assert 0 < width <= 512 and 0 < height <= 512
+    assert (depth,color,compression,filtering,interlace) == (8,6,0,0,0)
+    scanlines = zlib.decompress(b''.join(data for kind,data in chunks if kind == b'IDAT'))
+    stride = width*4
+    assert len(scanlines) == height*(stride+1)
+    previous = bytearray(stride)
+    rows = []
+    for y in range(height):
+        start = y*(stride+1)
+        method = scanlines[start]
+        assert method in range(5)
+        row = bytearray(scanlines[start+1:start+1+stride])
+        if method:
+            for x in range(stride):
+                left = row[x-4] if x >= 4 else 0
+                up = previous[x]
+                upper_left = previous[x-4] if x >= 4 else 0
+                if method == 4:
+                    estimate = left+up-upper_left
+                    distances = (abs(estimate-left),abs(estimate-up),abs(estimate-upper_left))
+                    predictor = (left,up,upper_left)[distances.index(min(distances))]
+                else:
+                    predictor = (0,left,up,(left+up)//2)[method]
+                row[x] = (row[x]+predictor) & 255
+        rows.append(bytes(row))
+        previous = row
+    return width,height,rows
+
+
 root = Path(__file__).resolve().parents[1]
 manifest = json.loads((root/'tools/motorhome/native-assets.json').read_text())
 assets = manifest['assets']
@@ -24,6 +68,7 @@ for asset in assets:
     assert struct.unpack('>II',png[16:24]) == (512,512)
     assert png[24:26] == bytes((8,6)), 'Native atlas must be RGBA8'
     assert 0 < asset['vertices'] < 20000 and 0 < asset['faces'] < 15000
+    assert len(asset['materials']) <= 32
     uv = asset['uv_metrics']
     assert uv['mapped_faces'] == asset['faces'] and uv['constant_faces'] == 0
     assert uv['min_inset_px'] >= 2.5-1e-4, 'Texture sampling can bleed between materials'
@@ -37,6 +82,7 @@ for asset in assets:
     low, high = asset['min_m'], asset['max_m']
     assert all(a < b for a,b in zip(low,high))
     if 'Wheel' in name:
+        assert 'lighting' not in asset, 'Road wheels must not inherit lamp atlas roles'
         assert all(-.42 < v < .42 for v in low+high), 'Wheel escaped metre-sized envelope'
         assert .72 < high[1]-low[1] < .76
         assert .72 < high[2]-low[2] < .76
@@ -83,6 +129,13 @@ def output_dependencies(source, output):
 
 
 script = uncomment((root/'common/media/scripts/vehicles/NW_BlockCamper.txt').read_text())
+# Native B42 clamps suspension support to 6000 per wheel at gravity 10.
+# The four-wheel camper must carry parts/contents without grounding its shell:
+# the failed native fixture carried 273 beyond the script's empty mass. Reserve
+# at least another 500 of useful cargo headroom under that native support cap.
+empty_mass = float(re.search(r'\bmass\s*=\s*([0-9.]+)', script)[1])
+assert empty_mass + 273 + 500 < 4 * 6000 / 10, 'Loaded camper exceeds suspension support headroom'
+
 body_models = re.findall(r'\bmodel\s+(NWCamper\w+(?:Base|Armored))\s*\{([^{}]*)\}', script)
 assert len(body_models) == 4
 for name, body in body_models:
@@ -123,38 +176,95 @@ assert {attributes[0][1], 'ModelViewProjection', 'transform'} <= position_inputs
 rust_texture = re.search(r'\btextureRust\s*=\s*([^,\s]+)\s*,', script)
 assert rust_texture and rust_texture[1].startswith('Vehicles/NW_Camper')
 neutral = (root/'common/media/textures'/(rust_texture[1]+'.png')).read_bytes()
-assert neutral[:8] == b'\x89PNG\r\n\x1a\n'
-chunks, position = [], 8
-while position < len(neutral):
-    size = struct.unpack_from('>I', neutral, position)[0]
-    kind = neutral[position+4:position+8]
-    data = neutral[position+8:position+8+size]
-    crc = struct.unpack_from('>I', neutral, position+8+size)[0]
-    assert zlib.crc32(kind+data) & 0xffffffff == crc, 'Invalid neutral PNG chunk'
-    chunks.append((kind,data))
-    position += size+12
-assert position == len(neutral) and chunks[0][0] == b'IHDR' and chunks[-1][0] == b'IEND'
-width,height,depth,color,compression,filtering,interlace = struct.unpack('>IIBBBBB', chunks[0][1])
-assert 0 < width <= 512 and 0 < height <= 512
-assert (depth,color,compression,filtering,interlace) == (8,6,0,0,0)
-scanlines = zlib.decompress(b''.join(data for kind,data in chunks if kind == b'IDAT'))
-stride = width*4
-assert len(scanlines) == height*(stride+1)
-previous = bytearray(stride)
-for y in range(height):
-    start = y*(stride+1)
-    method = scanlines[start]
-    assert method in range(5)
-    row = bytearray(scanlines[start+1:start+1+stride])
-    for x in range(stride):
-        left = row[x-4] if x >= 4 else 0
-        up = previous[x]
-        upper_left = previous[x-4] if x >= 4 else 0
-        estimate = left+up-upper_left
-        distances = (abs(estimate-left),abs(estimate-up),abs(estimate-upper_left))
-        paeth = (left,up,upper_left)[distances.index(min(distances))]
-        predictor = (0,left,up,(left+up)//2,paeth)[method]
-        row[x] = (row[x]+predictor) & 255
-    assert not any(row[3::4]), 'Neutral rust texture must be completely transparent'
-    previous = row
-print('Compact camper: native mesh/atlas bounds and hashes, names, vehicle shader output/UV contracts and transparent support texture pass')
+width,height,neutral_rows = rgba8_png(neutral)
+assert not any(value for row in neutral_rows for value in row[3::4]), \
+    'Neutral rust texture must be completely transparent'
+
+# Check the generated bytes and UV/material assignments, not merely helper
+# constants. A shared left/right tile would couple two independent bulbs; a
+# nonzero support pixel outside lens tiles would illuminate bodywork.
+native_zones = {
+    'headRight': (18,(.25,0,0)), 'headLeft': (19,(.75,0,0)),
+    'tailRight': (20,(0,.75,0)), 'tailLeft': (21,(0,.25,0)),
+    'brakeRight': (22,(.5,.25,0)), 'brakeLeft': (23,(.5,.75,0)),
+}
+vehicles = {
+    'NW_CamperIvoryBase':'NWBlockCamperIvory',
+    'NW_CamperForestBase':'NWBlockCamperForest',
+    'NW_CamperIvoryArmored':'NWBlockCamperIvoryArmored',
+    'NW_CamperForestArmored':'NWBlockCamperForestArmored',
+}
+vehicle_blocks = {}
+for match in re.finditer(r'\bvehicle\s+(NWBlockCamper\w+)\s*\{',script):
+    start = match.end()-1
+    depth = 0
+    for end in range(start,len(script)):
+        depth += (script[end]=='{')-(script[end]=='}')
+        if depth == 0:
+            vehicle_blocks[match[1]] = script[start+1:end]
+            break
+assert set(vehicle_blocks) == set(vehicles.values())
+
+for asset in assets:
+    if 'Wheel' in asset['name']:
+        continue
+    name = asset['name']
+    lighting = asset['lighting']
+    decoded = {}
+    body = vehicle_blocks[vehicles[name]]
+    for kind,script_key in (('mask','textureMask'),('lights','textureLights')):
+        filename = lighting[kind+'_texture']
+        assert filename == name+('_Mask.png' if kind=='mask' else '_Lights.png')
+        blob = (root/'common/media/textures/Vehicles'/filename).read_bytes()
+        assert hashlib.sha256(blob).hexdigest() == lighting[kind+'_sha256']
+        width,height,rows = rgba8_png(blob)
+        assert (width,height) == (512,512)
+        decoded[kind] = rows
+        reference = re.search(r'\b'+script_key+r'\s*=\s*([^,\s]+)\s*,',body)
+        assert reference and reference[1] == 'Vehicles/'+filename[:-4], \
+            'Vehicle is using a missing or different lamp atlas'
+    roles = lighting['roles']
+    assert {entry['role'] for entry in roles} == set(native_zones)
+    role_tiles,material_tiles = {},{}
+    for entry in roles:
+        role,tile = entry['role'],entry['tile']
+        zone,rgb = native_zones[role]
+        assert entry['zone']==zone and tuple(entry['mask_rgb'])==rgb
+        assert role.endswith('Right' if entry['center_m'][0]>0 else 'Left'), \
+            'Current body handedness must be explicit and consistent'
+        alias = entry['base_material']+' ['+role+']'
+        assert asset['materials'][tile] == alias
+        assert asset['uv_metrics']['by_material'][alias]['mapped_faces'] > 0
+        assert tile not in role_tiles or role_tiles[tile] == role
+        role_tiles[tile] = role
+        material_tiles.setdefault(entry['base_material'],set()).add(tile)
+    for circuit in ('head','tail','brake'):
+        left = {tile for tile,role in role_tiles.items() if role==circuit+'Left'}
+        right = {tile for tile,role in role_tiles.items() if role==circuit+'Right'}
+        assert left and right and left.isdisjoint(right)
+    for y in range(512):
+        logical_y = min(y,511-y)
+        for column in range(8):
+            tile = logical_y//64*8+column
+            start = column*64*4
+            mask = decoded['mask'][y][start:start+64*4]
+            lit = decoded['lights'][y][start:start+64*4]
+            if tile in role_tiles:
+                rgb = native_zones[role_tiles[tile]][1]
+                expected = bytes([round(value*255) for value in rgb]+[255])
+                assert mask == expected*64, 'Lamp mask lost its exact native zone color'
+                assert all(lit[index]>0 for index in range(3,len(lit),4))
+            else:
+                assert not any(mask) and not any(lit), \
+                    'Non-lens body pixels must remain unaffected by light enable'
+    _,_,diffuse = rgba8_png((root/'common/media/textures/Vehicles'/(name+'.png')).read_bytes())
+    for material,tiles in material_tiles.items():
+        # Native off-state diffuse colors must not change when a lens is split
+        # into electrical roles. The original per-material detail stays equal.
+        originals = []
+        for tile in sorted(tiles):
+            x,y = tile%8*64,tile//8*64
+            originals.append(b''.join(row[x*4:(x+64)*4] for row in diffuse[y:y+64]))
+        assert all(tile==originals[0] for tile in originals), \
+            'Electrical role alias changed the original unlit '+material+' texture'
+print('Compact camper: native mesh/UV bounds, support atlas bytes/hashes, independent lamp roles, unlit colors, script references and shader contracts pass')

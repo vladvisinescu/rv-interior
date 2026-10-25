@@ -4,6 +4,8 @@ local source = 'tools/motorhome/native-driving-check.lua'
 local WORLD = 'RVInteriorRepair_CompactCamper_20261025_Run26'
 local now, worldName, scriptName = 1000, WORLD, 'Base.NWBlockCamperIvory'
 local mutations, additions, removals, logs = 0, 0, 0, 0
+local textEntry = true
+local invalidAhead, invalidBehind, throttle = false, false, 0
 local handlers, fields = {}, {}
 local function mutate() mutations = mutations+1; error('game mutation attempted') end
 local function readonly(methods)
@@ -18,11 +20,11 @@ local function readonly(methods)
 end
 local player, vehicle
 local controls, controller = readonly({}), readonly({})
-fields[controls] = { forward=false, backward=false, brake=false, shift=false, steering=0 }
-fields[controller] = { clientControls=controls, engineForce=0, brakingForce=10,
-    acceleratorOn=false, brakeOn=false }
+fields[controls] = { forward=false, backward=false, brake=false, shift=false, steering=0, forceBrake=0 }
+fields[controller] = { clientControls=controls, engineForce=0, brakingForce=10, isEnable=true,
+    acceleratorOn=false, brakeOn=false, isGas=false, isGasR=false, isBreak=false }
 local function newVehicle()
-    return readonly({
+    local v = readonly({
         getScriptName=function() return scriptName end, getId=function() return 26 end,
         getSeat=function(_, p) assert(p == player); return 0 end,
         getCharacter=function(_, seat) assert(seat == 0); return player end,
@@ -31,8 +33,22 @@ local function newVehicle()
         isOperational=function() return true end, isKeyboardControlled=function() return true end,
         getJoypad=function() return -1 end, getTransmissionNumberEnum=function() return 'N' end,
         getCurrentSpeedKmHour=function() return 0 end,
+        getX=function() return 10826 end, getY=function() return 9954 end,
         getRemainingFuelPercentage=function() return 100 end, hasLiveBattery=function() return true end,
+        isInvalidChunkAhead=function() return invalidAhead end,
+        isInvalidChunkBehind=function() return invalidBehind end,
+        getThrottle=function() return throttle end,
+        isPhysicsActive=function() return fields[controller].isEnable end,
     })
+    local wheels = {}
+    for index=1,4 do
+        wheels[index] = readonly({})
+        fields[wheels[index]] = { suspensionLength=index/10 }
+    end
+    fields[v] = { isActive=true, isStatic=false,
+        disableSimulationDueToLackOfSurroundingChunks=false, desirePhysicsActive=true,
+        wheelInfo=wheels }
+    return v
 end
 local function newPlayer()
     return readonly({
@@ -49,6 +65,7 @@ local world = readonly({ getWorld=function() return worldName end })
 getWorld=function() return world end
 getPlayer=function() return player end
 getTimestampMs=function() return now end
+getCore=function() return readonly({ isDoingTextEntry=function() return textEntry end }) end
 isClient=function() return false end
 isServer=function() return false end
 setGameSpeed, triggerEvent = mutate, mutate
@@ -95,8 +112,29 @@ assert(not probe.start(0/0)); clean(probe)
 local sample = assert(probe.snapshot())
 assert(next(sample.errors) == nil, 'supported native getters were not observed')
 assert(sample.paused and sample.gameSpeed == 0 and sample.seat == 0)
+assert(sample.textEntry and sample.worldX == 10826 and sample.worldY == 9954)
+textEntry = false
+assert(probe.snapshot().textEntry == false, 'released keyboard focus was not observed')
 assert(sample.driverIsPlayer and sample.engineState == 'Running' and sample.transmission == 'N')
 assert(sample.engineForce == 0 and sample.forward == false and sample.blockMovement == false)
+assert(not sample.invalidChunkAhead and not sample.invalidChunkBehind and sample.throttle == 0)
+assert(not sample.isGas and not sample.isGasR and not sample.isBreak and sample.forceBrake == 0)
+assert(sample.isPhysicsActive and sample.isActive and not sample.isStatic and sample.isEnable)
+assert(sample.desirePhysicsActive and not sample.disableSimulationDueToLackOfSurroundingChunks)
+for index=0,3 do assert(sample['wheel'..index..'SuspensionLength'] == (index+1)/10) end
+-- Observe changing native decisions and the brake timestamp without altering them.
+invalidAhead, throttle = true, .5
+fields[controller].isGas, fields[controller].isBreak, fields[controls].forceBrake = true, true, 987654
+fields[vehicle].isStatic, fields[controller].isEnable = true, false
+fields[fields[vehicle].wheelInfo[2]].suspensionLength = .075
+sample = assert(probe.snapshot())
+assert(sample.invalidChunkAhead and sample.throttle == .5 and sample.isGas and sample.isBreak)
+assert(sample.forceBrake == 987654 and fields[controls].forceBrake == 987654)
+assert(sample.isStatic and not sample.isEnable and not sample.isPhysicsActive)
+assert(sample.wheel1SuspensionLength == .075)
+fields[vehicle].isStatic, fields[controller].isEnable = false, true
+invalidAhead, throttle = false, 0
+fields[controller].isGas, fields[controller].isBreak, fields[controls].forceBrake = false, false, 0
 assert(mutations == 0, 'snapshot modified a game object')
 
 assert(probe.start(1))
@@ -126,6 +164,10 @@ UIManager, getClassFieldVal = nil, nil
 sample = assert(probe.snapshot())
 assert(sample.gameSpeed == 'unavailable' and sample.engineForce == 'unavailable')
 assert(sample.errors.gameSpeed and sample.errors.engineForce and sample.engineState == 'Running')
+assert(sample.isGas == 'unavailable' and sample.forceBrake == 'unavailable')
+assert(sample.errors.isGas and sample.errors.forceBrake and sample.throttle == 0)
+assert(sample.isStatic == 'unavailable' and sample.wheel0SuspensionLength == 'unavailable')
+assert(sample.errors.isStatic and sample.errors.wheel0SuspensionLength and sample.isPhysicsActive)
 assert(probe.start(.5)); render(2000); render(2500); clean(probe)
 assert(additions == removals and mutations == 0, 'monitor changed the game or leaked a callback')
 print = originalPrint

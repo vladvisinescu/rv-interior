@@ -61,20 +61,60 @@
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
-          "Headlight glass": {
-            "mapped_faces": 44,
+          "Headlight glass [headLeft]": {
+            "mapped_faces": 22,
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
           "Amber marker lenses": {
-            "mapped_faces": 156,
+            "mapped_faces": 52,
             "constant_faces": 0,
             "min_inset_px": 29.983993530273438
           },
-          "Rear lamp lenses": {
-            "mapped_faces": 104,
+          "Amber marker lenses [tailLeft]": {
+            "mapped_faces": 26,
             "constant_faces": 0,
-            "min_inset_px": 30.559999465942383
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [brakeLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [tailLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.920013427734375
+          },
+          "Amber marker lenses [headLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.919998168945312
+          },
+          "Headlight glass [headRight]": {
+            "mapped_faces": 22,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Amber marker lenses [tailRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [brakeRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [tailRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.920000076293945
+          },
+          "Amber marker lenses [headRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.920013427734375
           }
         }
       },
@@ -116,21 +156,208 @@
         2.869999885559082,
         2.569999885559082
       ],
-      "fbx_sha256": "44abfd1cdf7ac816f78e75aa7194f3b9ae71cb02fe274a0448147029118d9e36",
-      "texture_sha256": "75002b75070e7d38e45bd0f9d4e563fec988cb0c9270726ee3329be2d79d2146",
+      "fbx_sha256": "b91d9ef218270a403d6160646be0e405a3a6388f2db5dadf860c6c588c911d38",
+      "texture_sha256": "a9f76b1a6c107ffc9503dd9eefe071f14e9a2662330fad9c8e375adf7df3e206",
       "materials": [
         "01 Ivory Base belt stripe",
         "01 Ivory Base paint",
         "Amber marker lenses",
+        "Amber marker lenses [headLeft]",
+        "Amber marker lenses [headRight]",
+        "Amber marker lenses [tailLeft]",
+        "Amber marker lenses [tailRight]",
         "Brushed dull aluminium",
         "Dark living area glazing",
         "Faded interior curtains",
-        "Headlight glass",
+        "Headlight glass [headLeft]",
+        "Headlight glass [headRight]",
         "Ivory roof and AC",
-        "Rear lamp lenses",
+        "Rear lamp lenses [brakeLeft]",
+        "Rear lamp lenses [brakeRight]",
+        "Rear lamp lenses [tailLeft]",
+        "Rear lamp lenses [tailRight]",
         "Rubber seals",
         "Smoky panoramic cab glass"
-      ]
+      ],
+      "lighting": {
+        "mask_texture": "NW_CamperIvoryBase_Mask.png",
+        "lights_texture": "NW_CamperIvoryBase_Lights.png",
+        "mask_sha256": "db1fad9ca675084d08916efc9cef834dfe4dac6afd740e960fa804ca691aef5e",
+        "lights_sha256": "3f53a1753f6c1b4163c7282484e7cea9dc36c5b2eb64bab0c1851000db9493ac",
+        "handedness": "+Blender X = native Right; pending native one-bulb check",
+        "roles": [
+          {
+            "object": "Round sealed beam",
+            "center_m": [
+              -0.8600000143051147,
+              2.762500047683716,
+              0.9599999755620956
+            ],
+            "role": "headLeft",
+            "base_material": "Headlight glass",
+            "tile": 10,
+            "zone": 19,
+            "mask_rgb": [
+              0.75,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light",
+            "center_m": [
+              -0.9399999976158142,
+              -2.7239999771118164,
+              1.3799999952316284
+            ],
+            "role": "tailLeft",
+            "base_material": "Amber marker lenses",
+            "tile": 5,
+            "zone": 21,
+            "mask_rgb": [
+              0.0,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.001",
+            "center_m": [
+              -0.9399999976158142,
+              -2.7239999771118164,
+              1.5199999809265137
+            ],
+            "role": "brakeLeft",
+            "base_material": "Rear lamp lenses",
+            "tile": 13,
+            "zone": 23,
+            "mask_rgb": [
+              0.5,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker",
+            "center_m": [
+              -0.9099999964237213,
+              -2.5199999809265137,
+              2.6200000047683716
+            ],
+            "role": "tailLeft",
+            "base_material": "Rear lamp lenses",
+            "tile": 15,
+            "zone": 21,
+            "mask_rgb": [
+              0.0,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.001",
+            "center_m": [
+              -0.9099999964237213,
+              2.549999952316284,
+              2.6200000047683716
+            ],
+            "role": "headLeft",
+            "base_material": "Amber marker lenses",
+            "tile": 3,
+            "zone": 19,
+            "mask_rgb": [
+              0.75,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Round sealed beam.001",
+            "center_m": [
+              0.8600000143051147,
+              2.762500047683716,
+              0.9599999755620956
+            ],
+            "role": "headRight",
+            "base_material": "Headlight glass",
+            "tile": 11,
+            "zone": 18,
+            "mask_rgb": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.002",
+            "center_m": [
+              0.9399999976158142,
+              -2.7239999771118164,
+              1.3799999952316284
+            ],
+            "role": "tailRight",
+            "base_material": "Amber marker lenses",
+            "tile": 6,
+            "zone": 20,
+            "mask_rgb": [
+              0.0,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.003",
+            "center_m": [
+              0.9399999976158142,
+              -2.7239999771118164,
+              1.5199999809265137
+            ],
+            "role": "brakeRight",
+            "base_material": "Rear lamp lenses",
+            "tile": 14,
+            "zone": 22,
+            "mask_rgb": [
+              0.5,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.002",
+            "center_m": [
+              0.9099999964237213,
+              -2.5199999809265137,
+              2.6200000047683716
+            ],
+            "role": "tailRight",
+            "base_material": "Rear lamp lenses",
+            "tile": 16,
+            "zone": 20,
+            "mask_rgb": [
+              0.0,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.003",
+            "center_m": [
+              0.9099999964237213,
+              2.549999952316284,
+              2.6200000047683716
+            ],
+            "role": "headRight",
+            "base_material": "Amber marker lenses",
+            "tile": 4,
+            "zone": 18,
+            "mask_rgb": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
     },
     {
       "name": "NW_CamperWheelLeft",
@@ -181,7 +408,7 @@
         0.36900007724761963,
         0.368999981880188
       ],
-      "fbx_sha256": "7d759ab4f17f17add270bbd1d27082628b83941d3f142331e84ed747c3bbe471",
+      "fbx_sha256": "306d4532b19771d2a7145cd52c1f6bf081fbcffdd706c7e53763f8bdc4b526b6",
       "texture_sha256": "1e7f41c8677a498f2bb8beb73bb8da3e83aff956c6e20a59efcdc4b944f585e3",
       "materials": [
         "Brushed dull aluminium",
@@ -239,7 +466,7 @@
         0.36900007724761963,
         0.368999981880188
       ],
-      "fbx_sha256": "947ceac26f535d5d6ab3b0a346885a59ece5611690be7aa49a3a5188a68d2f53",
+      "fbx_sha256": "ec4cd05438942778970eca5178dc9da27b9992a91ce1834da8ba06b10e5f5d77",
       "texture_sha256": "1e7f41c8677a498f2bb8beb73bb8da3e83aff956c6e20a59efcdc4b944f585e3",
       "materials": [
         "Brushed dull aluminium",
@@ -307,20 +534,60 @@
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
-          "Headlight glass": {
-            "mapped_faces": 44,
+          "Headlight glass [headLeft]": {
+            "mapped_faces": 22,
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
           "Amber marker lenses": {
-            "mapped_faces": 156,
+            "mapped_faces": 52,
             "constant_faces": 0,
             "min_inset_px": 29.983993530273438
           },
-          "Rear lamp lenses": {
-            "mapped_faces": 104,
+          "Amber marker lenses [tailLeft]": {
+            "mapped_faces": 26,
             "constant_faces": 0,
-            "min_inset_px": 30.559999465942383
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [brakeLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [tailLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.920013427734375
+          },
+          "Amber marker lenses [headLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.919998168945312
+          },
+          "Headlight glass [headRight]": {
+            "mapped_faces": 22,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Amber marker lenses [tailRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [brakeRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [tailRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.920000076293945
+          },
+          "Amber marker lenses [headRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.920013427734375
           }
         }
       },
@@ -362,21 +629,208 @@
         2.869999885559082,
         2.569999885559082
       ],
-      "fbx_sha256": "eb733f20e7c291f1e458fc3a3d193915c949679de121486914238bdd0b229f20",
-      "texture_sha256": "643bfd61432428e2867b679047f8f0dd99ccdf25ab7bf9c9b75a4e37ba7354ce",
+      "fbx_sha256": "403f8e30a0ceaaaa1b7ff3f738f2011f72b3a9d7cb14446e3b2db34b710029d6",
+      "texture_sha256": "0ac606738d38edccf3c170bbad2cf65df1b233a387ec6b34bea56e8e9f1905c0",
       "materials": [
         "02 Forest Base belt stripe",
         "02 Forest Base paint",
         "Amber marker lenses",
+        "Amber marker lenses [headLeft]",
+        "Amber marker lenses [headRight]",
+        "Amber marker lenses [tailLeft]",
+        "Amber marker lenses [tailRight]",
         "Brushed dull aluminium",
         "Dark living area glazing",
         "Faded interior curtains",
-        "Headlight glass",
+        "Headlight glass [headLeft]",
+        "Headlight glass [headRight]",
         "Ivory roof and AC",
-        "Rear lamp lenses",
+        "Rear lamp lenses [brakeLeft]",
+        "Rear lamp lenses [brakeRight]",
+        "Rear lamp lenses [tailLeft]",
+        "Rear lamp lenses [tailRight]",
         "Rubber seals",
         "Smoky panoramic cab glass"
-      ]
+      ],
+      "lighting": {
+        "mask_texture": "NW_CamperForestBase_Mask.png",
+        "lights_texture": "NW_CamperForestBase_Lights.png",
+        "mask_sha256": "db1fad9ca675084d08916efc9cef834dfe4dac6afd740e960fa804ca691aef5e",
+        "lights_sha256": "3f53a1753f6c1b4163c7282484e7cea9dc36c5b2eb64bab0c1851000db9493ac",
+        "handedness": "+Blender X = native Right; pending native one-bulb check",
+        "roles": [
+          {
+            "object": "Round sealed beam.002",
+            "center_m": [
+              -0.8600000143051147,
+              2.762500047683716,
+              0.9599999755620956
+            ],
+            "role": "headLeft",
+            "base_material": "Headlight glass",
+            "tile": 10,
+            "zone": 19,
+            "mask_rgb": [
+              0.75,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.004",
+            "center_m": [
+              -0.9399999976158142,
+              -2.7239999771118164,
+              1.3799999952316284
+            ],
+            "role": "tailLeft",
+            "base_material": "Amber marker lenses",
+            "tile": 5,
+            "zone": 21,
+            "mask_rgb": [
+              0.0,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.005",
+            "center_m": [
+              -0.9399999976158142,
+              -2.7239999771118164,
+              1.5199999809265137
+            ],
+            "role": "brakeLeft",
+            "base_material": "Rear lamp lenses",
+            "tile": 13,
+            "zone": 23,
+            "mask_rgb": [
+              0.5,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.004",
+            "center_m": [
+              -0.9099999964237213,
+              -2.5199999809265137,
+              2.6200000047683716
+            ],
+            "role": "tailLeft",
+            "base_material": "Rear lamp lenses",
+            "tile": 15,
+            "zone": 21,
+            "mask_rgb": [
+              0.0,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.005",
+            "center_m": [
+              -0.9099999964237213,
+              2.549999952316284,
+              2.6200000047683716
+            ],
+            "role": "headLeft",
+            "base_material": "Amber marker lenses",
+            "tile": 3,
+            "zone": 19,
+            "mask_rgb": [
+              0.75,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Round sealed beam.003",
+            "center_m": [
+              0.8600000143051147,
+              2.762500047683716,
+              0.9599999755620956
+            ],
+            "role": "headRight",
+            "base_material": "Headlight glass",
+            "tile": 11,
+            "zone": 18,
+            "mask_rgb": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.006",
+            "center_m": [
+              0.9399999976158142,
+              -2.7239999771118164,
+              1.3799999952316284
+            ],
+            "role": "tailRight",
+            "base_material": "Amber marker lenses",
+            "tile": 6,
+            "zone": 20,
+            "mask_rgb": [
+              0.0,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.007",
+            "center_m": [
+              0.9399999976158142,
+              -2.7239999771118164,
+              1.5199999809265137
+            ],
+            "role": "brakeRight",
+            "base_material": "Rear lamp lenses",
+            "tile": 14,
+            "zone": 22,
+            "mask_rgb": [
+              0.5,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.006",
+            "center_m": [
+              0.9099999964237213,
+              -2.5199999809265137,
+              2.6200000047683716
+            ],
+            "role": "tailRight",
+            "base_material": "Rear lamp lenses",
+            "tile": 16,
+            "zone": 20,
+            "mask_rgb": [
+              0.0,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.007",
+            "center_m": [
+              0.9099999964237213,
+              2.549999952316284,
+              2.6200000047683716
+            ],
+            "role": "headRight",
+            "base_material": "Amber marker lenses",
+            "tile": 4,
+            "zone": 18,
+            "mask_rgb": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
     },
     {
       "name": "NW_CamperIvoryArmored",
@@ -437,20 +891,60 @@
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
-          "Headlight glass": {
-            "mapped_faces": 44,
+          "Headlight glass [headLeft]": {
+            "mapped_faces": 22,
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
           "Amber marker lenses": {
-            "mapped_faces": 156,
+            "mapped_faces": 52,
             "constant_faces": 0,
             "min_inset_px": 29.983993530273438
           },
-          "Rear lamp lenses": {
-            "mapped_faces": 104,
+          "Amber marker lenses [tailLeft]": {
+            "mapped_faces": 26,
             "constant_faces": 0,
             "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [brakeLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.559999465942383
+          },
+          "Rear lamp lenses [tailLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.919998168945312
+          },
+          "Amber marker lenses [headLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.919998168945312
+          },
+          "Headlight glass [headRight]": {
+            "mapped_faces": 22,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Amber marker lenses [tailRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [brakeRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [tailRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.919998168945312
+          },
+          "Amber marker lenses [headRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.920013427734375
           },
           "Blue photovoltaic cells": {
             "mapped_faces": 12,
@@ -465,7 +959,7 @@
           "Olive utility cases": {
             "mapped_faces": 78,
             "constant_faces": 0,
-            "min_inset_px": 24.199996948242188
+            "min_inset_px": 24.20001220703125
           },
           "Securing straps": {
             "mapped_faces": 78,
@@ -475,7 +969,7 @@
           "Brown travel cases": {
             "mapped_faces": 26,
             "constant_faces": 0,
-            "min_inset_px": 23.239990234375
+            "min_inset_px": 23.23999786376953
           },
           "Tire rubber": {
             "mapped_faces": 26,
@@ -532,21 +1026,29 @@
         2.95,
         3.024888801574707
       ],
-      "fbx_sha256": "5357226fb723d2d767f52bf0e5cdb1dabf61c04bf42e58c85023ca726b6c72de",
-      "texture_sha256": "e2ac52de8473e73482c248b0086a6b3bada36437e015d9ce558c521d475ad805",
+      "fbx_sha256": "8a6c31d85b472666138aeb1f3f720e8effa163a7292d96bd4ffcf86e32fc7883",
+      "texture_sha256": "570df7f397dd642561894df04178cdf78928dd8524645efc129bac85063704e7",
       "materials": [
         "03 Ivory Armored belt stripe",
         "03 Ivory Armored paint",
         "Amber marker lenses",
+        "Amber marker lenses [headLeft]",
+        "Amber marker lenses [headRight]",
+        "Amber marker lenses [tailLeft]",
+        "Amber marker lenses [tailRight]",
         "Blue photovoltaic cells",
         "Brown travel cases",
         "Brushed dull aluminium",
         "Graphite steel armor",
-        "Headlight glass",
+        "Headlight glass [headLeft]",
+        "Headlight glass [headRight]",
         "Ivory roof and AC",
         "Olive utility cases",
         "Period steel rims",
-        "Rear lamp lenses",
+        "Rear lamp lenses [brakeLeft]",
+        "Rear lamp lenses [brakeRight]",
+        "Rear lamp lenses [tailLeft]",
+        "Rear lamp lenses [tailRight]",
         "Rolled canvas bedding",
         "Rubber seals",
         "Securing straps",
@@ -554,7 +1056,186 @@
         "Solar cell grid",
         "Tire rubber",
         "Zinc fasteners"
-      ]
+      ],
+      "lighting": {
+        "mask_texture": "NW_CamperIvoryArmored_Mask.png",
+        "lights_texture": "NW_CamperIvoryArmored_Lights.png",
+        "mask_sha256": "22548f7e5b75a58f3214e7d292887ff17ba37c54d93441da0b03e6662b6b3ec7",
+        "lights_sha256": "4cb94dc677ad6d23b531feeda8b34d18b36906225b670a0737f1f6b623f11083",
+        "handedness": "+Blender X = native Right; pending native one-bulb check",
+        "roles": [
+          {
+            "object": "Round sealed beam.004",
+            "center_m": [
+              -0.8600000143051147,
+              2.762500047683716,
+              0.9599999755620956
+            ],
+            "role": "headLeft",
+            "base_material": "Headlight glass",
+            "tile": 11,
+            "zone": 19,
+            "mask_rgb": [
+              0.75,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.008",
+            "center_m": [
+              -0.9399999976158142,
+              -2.7239999771118164,
+              1.3799999952316284
+            ],
+            "role": "tailLeft",
+            "base_material": "Amber marker lenses",
+            "tile": 5,
+            "zone": 21,
+            "mask_rgb": [
+              0.0,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.009",
+            "center_m": [
+              -0.9399999976158142,
+              -2.7239999771118164,
+              1.5199999809265137
+            ],
+            "role": "brakeLeft",
+            "base_material": "Rear lamp lenses",
+            "tile": 16,
+            "zone": 23,
+            "mask_rgb": [
+              0.5,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.008",
+            "center_m": [
+              -0.9099999964237213,
+              -2.5199999809265137,
+              2.6200000047683716
+            ],
+            "role": "tailLeft",
+            "base_material": "Rear lamp lenses",
+            "tile": 18,
+            "zone": 21,
+            "mask_rgb": [
+              0.0,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.009",
+            "center_m": [
+              -0.9099999964237213,
+              2.549999952316284,
+              2.6200000047683716
+            ],
+            "role": "headLeft",
+            "base_material": "Amber marker lenses",
+            "tile": 3,
+            "zone": 19,
+            "mask_rgb": [
+              0.75,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Round sealed beam.005",
+            "center_m": [
+              0.8600000143051147,
+              2.762500047683716,
+              0.9599999755620956
+            ],
+            "role": "headRight",
+            "base_material": "Headlight glass",
+            "tile": 12,
+            "zone": 18,
+            "mask_rgb": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.010",
+            "center_m": [
+              0.9399999976158142,
+              -2.7239999771118164,
+              1.3799999952316284
+            ],
+            "role": "tailRight",
+            "base_material": "Amber marker lenses",
+            "tile": 6,
+            "zone": 20,
+            "mask_rgb": [
+              0.0,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.011",
+            "center_m": [
+              0.9399999976158142,
+              -2.7239999771118164,
+              1.5199999809265137
+            ],
+            "role": "brakeRight",
+            "base_material": "Rear lamp lenses",
+            "tile": 17,
+            "zone": 22,
+            "mask_rgb": [
+              0.5,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.010",
+            "center_m": [
+              0.9099999964237213,
+              -2.5199999809265137,
+              2.6200000047683716
+            ],
+            "role": "tailRight",
+            "base_material": "Rear lamp lenses",
+            "tile": 19,
+            "zone": 20,
+            "mask_rgb": [
+              0.0,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.011",
+            "center_m": [
+              0.9099999964237213,
+              2.549999952316284,
+              2.6200000047683716
+            ],
+            "role": "headRight",
+            "base_material": "Amber marker lenses",
+            "tile": 4,
+            "zone": 18,
+            "mask_rgb": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
     },
     {
       "name": "NW_CamperForestArmored",
@@ -615,20 +1296,60 @@
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
-          "Headlight glass": {
-            "mapped_faces": 44,
+          "Headlight glass [headLeft]": {
+            "mapped_faces": 22,
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
           "Amber marker lenses": {
-            "mapped_faces": 156,
+            "mapped_faces": 52,
             "constant_faces": 0,
             "min_inset_px": 29.983993530273438
           },
-          "Rear lamp lenses": {
-            "mapped_faces": 104,
+          "Amber marker lenses [tailLeft]": {
+            "mapped_faces": 26,
             "constant_faces": 0,
             "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [brakeLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.559999465942383
+          },
+          "Rear lamp lenses [tailLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.919998168945312
+          },
+          "Amber marker lenses [headLeft]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.919998168945312
+          },
+          "Headlight glass [headRight]": {
+            "mapped_faces": 22,
+            "constant_faces": 0,
+            "min_inset_px": 2.5
+          },
+          "Amber marker lenses [tailRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [brakeRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.55999755859375
+          },
+          "Rear lamp lenses [tailRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.919998168945312
+          },
+          "Amber marker lenses [headRight]": {
+            "mapped_faces": 26,
+            "constant_faces": 0,
+            "min_inset_px": 30.920013427734375
           },
           "Blue photovoltaic cells": {
             "mapped_faces": 12,
@@ -643,7 +1364,7 @@
           "Olive utility cases": {
             "mapped_faces": 78,
             "constant_faces": 0,
-            "min_inset_px": 24.199996948242188
+            "min_inset_px": 24.20001220703125
           },
           "Securing straps": {
             "mapped_faces": 78,
@@ -653,7 +1374,7 @@
           "Brown travel cases": {
             "mapped_faces": 26,
             "constant_faces": 0,
-            "min_inset_px": 23.239990234375
+            "min_inset_px": 23.23999786376953
           },
           "Tire rubber": {
             "mapped_faces": 26,
@@ -710,21 +1431,29 @@
         2.95,
         3.024888801574707
       ],
-      "fbx_sha256": "c2a9ee63d7c43e94a82b56b9027e19f0ada08842693701e445ba4900ac38ead5",
-      "texture_sha256": "1bf6dfe63442859916ddd38da3e972ded1a838552ba652be19c009933ea7c204",
+      "fbx_sha256": "d33964bde564d8faf6f331cab2638da8173769d351b6ea3a3ea2df9c0c678670",
+      "texture_sha256": "b0bdd5b01d820d5e3cc5f9c1ac33d3c0a19726890d7cf58ee5ef619896bdd652",
       "materials": [
         "04 Forest Armored belt stripe",
         "04 Forest Armored paint",
         "Amber marker lenses",
+        "Amber marker lenses [headLeft]",
+        "Amber marker lenses [headRight]",
+        "Amber marker lenses [tailLeft]",
+        "Amber marker lenses [tailRight]",
         "Blue photovoltaic cells",
         "Brown travel cases",
         "Brushed dull aluminium",
         "Graphite steel armor",
-        "Headlight glass",
+        "Headlight glass [headLeft]",
+        "Headlight glass [headRight]",
         "Ivory roof and AC",
         "Olive utility cases",
         "Period steel rims",
-        "Rear lamp lenses",
+        "Rear lamp lenses [brakeLeft]",
+        "Rear lamp lenses [brakeRight]",
+        "Rear lamp lenses [tailLeft]",
+        "Rear lamp lenses [tailRight]",
         "Rolled canvas bedding",
         "Rubber seals",
         "Securing straps",
@@ -732,7 +1461,186 @@
         "Solar cell grid",
         "Tire rubber",
         "Zinc fasteners"
-      ]
+      ],
+      "lighting": {
+        "mask_texture": "NW_CamperForestArmored_Mask.png",
+        "lights_texture": "NW_CamperForestArmored_Lights.png",
+        "mask_sha256": "22548f7e5b75a58f3214e7d292887ff17ba37c54d93441da0b03e6662b6b3ec7",
+        "lights_sha256": "4cb94dc677ad6d23b531feeda8b34d18b36906225b670a0737f1f6b623f11083",
+        "handedness": "+Blender X = native Right; pending native one-bulb check",
+        "roles": [
+          {
+            "object": "Round sealed beam.006",
+            "center_m": [
+              -0.8600000143051147,
+              2.762500047683716,
+              0.9599999755620956
+            ],
+            "role": "headLeft",
+            "base_material": "Headlight glass",
+            "tile": 11,
+            "zone": 19,
+            "mask_rgb": [
+              0.75,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.012",
+            "center_m": [
+              -0.9399999976158142,
+              -2.7239999771118164,
+              1.3799999952316284
+            ],
+            "role": "tailLeft",
+            "base_material": "Amber marker lenses",
+            "tile": 5,
+            "zone": 21,
+            "mask_rgb": [
+              0.0,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.013",
+            "center_m": [
+              -0.9399999976158142,
+              -2.7239999771118164,
+              1.5199999809265137
+            ],
+            "role": "brakeLeft",
+            "base_material": "Rear lamp lenses",
+            "tile": 16,
+            "zone": 23,
+            "mask_rgb": [
+              0.5,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.012",
+            "center_m": [
+              -0.9099999964237213,
+              -2.5199999809265137,
+              2.6200000047683716
+            ],
+            "role": "tailLeft",
+            "base_material": "Rear lamp lenses",
+            "tile": 18,
+            "zone": 21,
+            "mask_rgb": [
+              0.0,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.013",
+            "center_m": [
+              -0.9099999964237213,
+              2.549999952316284,
+              2.6200000047683716
+            ],
+            "role": "headLeft",
+            "base_material": "Amber marker lenses",
+            "tile": 3,
+            "zone": 19,
+            "mask_rgb": [
+              0.75,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Round sealed beam.007",
+            "center_m": [
+              0.8600000143051147,
+              2.762500047683716,
+              0.9599999755620956
+            ],
+            "role": "headRight",
+            "base_material": "Headlight glass",
+            "tile": 12,
+            "zone": 18,
+            "mask_rgb": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.014",
+            "center_m": [
+              0.9399999976158142,
+              -2.7239999771118164,
+              1.3799999952316284
+            ],
+            "role": "tailRight",
+            "base_material": "Amber marker lenses",
+            "tile": 6,
+            "zone": 20,
+            "mask_rgb": [
+              0.0,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Rear light.015",
+            "center_m": [
+              0.9399999976158142,
+              -2.7239999771118164,
+              1.5199999809265137
+            ],
+            "role": "brakeRight",
+            "base_material": "Rear lamp lenses",
+            "tile": 17,
+            "zone": 22,
+            "mask_rgb": [
+              0.5,
+              0.25,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.014",
+            "center_m": [
+              0.9099999964237213,
+              -2.5199999809265137,
+              2.6200000047683716
+            ],
+            "role": "tailRight",
+            "base_material": "Rear lamp lenses",
+            "tile": 19,
+            "zone": 20,
+            "mask_rgb": [
+              0.0,
+              0.75,
+              0.0
+            ]
+          },
+          {
+            "object": "Roof marker.015",
+            "center_m": [
+              0.9099999964237213,
+              2.549999952316284,
+              2.6200000047683716
+            ],
+            "role": "headRight",
+            "base_material": "Amber marker lenses",
+            "tile": 4,
+            "zone": 18,
+            "mask_rgb": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
     }
   ]
 }

@@ -3,6 +3,9 @@
 varying vec3 camperNormal;
 varying vec2 camperUV;
 uniform sampler2D Texture0;
+uniform sampler2D TextureMask;
+uniform sampler2D TextureLights;
+uniform mat4 TextureLightsEnables2;
 // B42 identifies vehicle shaders by an active TextureRust uniform. Keep this
 // sample live so the renderer supplies the body transform and vehicle alpha.
 uniform sampler2D TextureRust;
@@ -29,6 +32,27 @@ float surfaceShade(vec3 n) {
     return clamp(0.80 + 0.18 * max(n.y, 0.0)
         - 0.04 * max(-n.y, 0.0) + 0.02 * n.z, 0.72, 1.0);
 }
+float lampZone(vec3 mask, vec3 zone) {
+    // Native zone colors use quarter steps; tolerate RGBA8 rounding only.
+    return 1.0 - step(0.01, length(mask - zone));
+}
+float lampEnabled(vec3 mask) {
+    // B42 uploads this native matrix with transpose=true. These are the
+    // headlight/tail/brake entries; bulb and battery checks stay in the engine.
+    float rightHead = TextureLightsEnables2[0][1];
+    float leftHead = TextureLightsEnables2[0][2];
+    float rightTail = TextureLightsEnables2[0][3];
+    float leftTail = TextureLightsEnables2[1][0];
+    // The camper's red rear lenses combine a dim tail and a full brake lamp.
+    float rightBrake = max(0.35 * rightTail, TextureLightsEnables2[1][1]);
+    float leftBrake = max(0.35 * leftTail, TextureLightsEnables2[1][2]);
+    return clamp(lampZone(mask, vec3(0.25, 0.0, 0.0)) * rightHead
+        + lampZone(mask, vec3(0.75, 0.0, 0.0)) * leftHead
+        + lampZone(mask, vec3(0.0, 0.75, 0.0)) * rightTail
+        + lampZone(mask, vec3(0.0, 0.25, 0.0)) * leftTail
+        + lampZone(mask, vec3(0.5, 0.25, 0.0)) * rightBrake
+        + lampZone(mask, vec3(0.5, 0.75, 0.0)) * leftBrake, 0.0, 1.0);
+}
 void main() {
     vec3 n = camperNormal / max(length(camperNormal), 0.00001);
     vec3 light = AmbientColour;
@@ -40,5 +64,10 @@ void main() {
     vec3 paint = texture2D(Texture0, camperUV).rgb;
     vec4 rust = texture2D(TextureRust, camperUV);
     paint = mix(paint, rust.rgb, clamp(TextureRustA * rust.a, 0.0, 1.0));
-    gl_FragColor = vec4(paint * clamp(light, 0.0, 1.0) * surfaceShade(n) * TintColour, TexturePainColor.a);
+    vec3 color = paint * clamp(light, 0.0, 1.0) * surfaceShade(n) * TintColour;
+    vec3 mask = texture2D(TextureMask, camperUV).rgb;
+    vec4 lamp = texture2D(TextureLights, camperUV);
+    // Active lenses remain visible at night; they do not light other surfaces.
+    color = mix(color, lamp.rgb, clamp(lamp.a * lampEnabled(mask), 0.0, 1.0));
+    gl_FragColor = vec4(color, TexturePainColor.a);
 }

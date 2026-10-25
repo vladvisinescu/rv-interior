@@ -13,7 +13,8 @@ from mathutils import Vector
 
 # Blender does not consistently add the --python script directory to sys.path.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from camper_materials import atlas_texel, face_tile_uvs
+from camper_materials import (LIGHT_ZONES, atlas_texel, face_tile_uvs,
+                              light_role_for_object, lit_lens_texel)
 
 ROOT = Path(sys.argv[sys.argv.index('--')+1]).resolve()
 MODELS = ROOT/'common/media/models_X/vehicles'
@@ -41,15 +42,37 @@ def srgb(value):
     return value*12.92 if value <= .0031308 else 1.055*value**(1/2.4)-.055
 
 
+def save_atlas(name, pixels, is_data=False):
+    image=bpy.data.images.new(name,width=512,height=512,alpha=True,is_data=is_data)
+    image.pixels.foreach_set(pixels)
+    image.filepath_raw=str(TEXTURES/(name+'.png'))
+    image.file_format='PNG'
+    image.save()
 
 
 def export(name, objects, center, scene):
-    mats = sorted({m.name for o in objects for m in o.data.materials if m})
+    # Only lamp lens objects get role aliases. The paint and all other authored
+    # materials keep their original colors and procedural texture seeds.
+    object_centers={o.name:tuple(sum(v.co[a] for v in o.data.vertices)/len(o.data.vertices)
+                               for a in range(3)) for o in objects}
+    object_roles={o.name:light_role_for_object(o.name,object_centers[o.name])
+                  for o in objects}
+    material_specs={}
+    for source in objects:
+        role=object_roles[source.name]
+        for material in source.data.materials:
+            if material:
+                alias=material.name+' ['+role+']' if role else material.name
+                material_specs[alias]=(material.name,role)
+    mats = sorted(material_specs)
     assert len(mats) <= 32
     slots = {m:i for i,m in enumerate(mats)}
     width = 512
     pixels = [0.0]*(width*width*4)
-    for mi, material_name in enumerate(mats):
+    mask_pixels = [0.0]*(width*width*4)
+    lights_pixels = [0.0]*(width*width*4)
+    for mi, alias in enumerate(mats):
+        material_name,role=material_specs[alias]
         mat = bpy.data.materials[material_name]
         shader = next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
         color = [srgb(v) for v in shader.inputs['Base Color'].default_value[:3]]
@@ -59,17 +82,40 @@ def export(name, objects, center, scene):
             for x in range(x0,x0+64):
                 i=(y*width+x)*4
                 # Local coordinates make every tile independently reproducible.
-                value=atlas_texel(material_name,color,aged,
-                                  (x-x0+.5)/64,(y-y0+.5)/64)
+                u,v=(x-x0+.5)/64,(y-y0+.5)/64
+                value=atlas_texel(material_name,color,aged,u,v)
                 pixels[i:i+4]=value
                 # Symmetric rows tolerate the native loader's UV/image V convention.
                 mirror=((width-1-y)*width+x)*4
                 pixels[mirror:mirror+4]=value
-    image=bpy.data.images.new(name,width=width,height=width,alpha=True)
-    image.pixels.foreach_set(pixels)
-    image.filepath_raw=str(TEXTURES/(name+'.png'))
-    image.file_format='PNG'
-    image.save()
+                if role:
+                    mask=list(LIGHT_ZONES[role][1])+[1.0]
+                    lit=lit_lens_texel(material_name,role,u,v)
+                    for index in (i,mirror):
+                        mask_pixels[index:index+4]=mask
+                        lights_pixels[index:index+4]=lit
+    save_atlas(name,pixels)
+    lighting=None
+    if any(object_roles.values()):
+        save_atlas(name+'_Mask',mask_pixels,is_data=True)
+        save_atlas(name+'_Lights',lights_pixels)
+        roles=[]
+        for source in objects:
+            role=object_roles[source.name]
+            if not role:
+                continue
+            for mat in source.data.materials:
+                alias=mat.name+' ['+role+']'
+                zone,rgb=LIGHT_ZONES[role]
+                roles.append({'object':source.name,'center_m':object_centers[source.name],
+                    'role':role,'base_material':mat.name,'tile':slots[alias],
+                    'zone':zone,'mask_rgb':rgb})
+        assert {entry['role'] for entry in roles}==set(LIGHT_ZONES), 'Missing native lamp role'
+        lighting={'mask_texture':name+'_Mask.png','lights_texture':name+'_Lights.png',
+            'mask_sha256':hashlib.sha256((TEXTURES/(name+'_Mask.png')).read_bytes()).hexdigest(),
+            'lights_sha256':hashlib.sha256((TEXTURES/(name+'_Lights.png')).read_bytes()).hexdigest(),
+            'handedness':'+Blender X = native Right; pending native one-bulb check',
+            'roles':roles}
     # Flatten evaluated geometry; source objects remain untouched.
     depsgraph=bpy.context.evaluated_depsgraph_get()
     vertices,faces,uvs,face_tiles,face_sources=[],[],[],[],[]
@@ -88,7 +134,9 @@ def export(name, objects, center, scene):
             faces.append(tuple(start+i for i in poly.vertices))
             face_sources.append((obj.name,poly.index,poly.area))
             mat=obj.data.materials[min(poly.material_index,len(obj.data.materials)-1)]
-            tile=slots[mat.name]
+            role=object_roles[obj.name]
+            alias=mat.name+' ['+role+']' if role else mat.name
+            tile=slots[alias]
             face_tiles.append(tile)
             coords=[data.vertices[i].co for i in poly.vertices]
             uvs.append(face_tile_uvs(coords,poly.normal,tile,
@@ -153,7 +201,7 @@ def export(name, objects, center, scene):
             hi=max(v.co.y for v in source.data.vertices)
             assert all(hi < axle-.47 or lo > axle+.47 for axle in (-1.70,1.66)), 'Door intersects wheel arch'
             doors.append({'min_y':lo,'max_y':hi})
-    records.append({'name':name,'vertices':len(vertices),'faces':len(faces),'doors':doors,
+    record={'name':name,'vertices':len(vertices),'faces':len(faces),'doors':doors,
         'uv_metrics':uv_metrics,
         'geometry_metrics':geometry_metrics,
         'windshield_outward_normals':windshield_normals,
@@ -161,7 +209,10 @@ def export(name, objects, center, scene):
         'max_m':[max(v[i] for v in vertices)/10 for i in range(3)],
         'fbx_sha256':hashlib.sha256((MODELS/(name+'.fbx')).read_bytes()).hexdigest(),
         'texture_sha256':hashlib.sha256((TEXTURES/(name+'.png')).read_bytes()).hexdigest(),
-        'materials':mats})
+        'materials':mats}
+    if lighting:
+        record['lighting']=lighting
+    records.append(record)
 
 
 export_scene=bpy.data.scenes.new('Native Export Only')
