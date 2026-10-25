@@ -471,3 +471,69 @@ All 28 host specs and tool syntax checks pass; immutable upstream remains intact
 Rear three-quarter, direct elevation and roof-detail renders were inspected, and
 the larger review is open in Blender. Earlier accepted files are preserved.
 This latest rear pass awaits visual feedback; there was no game change or export.
+
+### Exterior and cab finishing — both paintjobs
+
+The user requested finishing the vehicle in forest and the lighter ivory/orange
+paintjob, following the proposed cab/glazing, real door openings and spare-wheel
+detail work. The existing **3D-only** scope remains in force. Final review files:
+
+- `.local/motorhome-large-finish-review-20261025-v4/Nomad_Large_Motorhome_Finished_Review.blend`
+- `.local/motorhome-compact-finish-review-20261025-v3/Nomad_Block_Camper_Finished_Review.blend`
+
+Each has the same four paint/equipment scenes. Matched paint pairs have identical
+geometry. The solid upper box is replaced by a hollow, lined shell with actual
+door/window apertures, recessed frames and glazing seals. Blender optical glass
+reveals the original cab: two upholstered seats, headrests/armrests/buckles,
+dashboard, three gauges, steering wheel/column, vents, radio/glovebox, pedals and
+gear lever. Floors, inner wheel housings and entry steps are modeled. The living
+volume is lined and empty; new living furniture and mapped interiors remain
+separate work.
+
+Side doors and the rear door have independent hinge parents, inner cards,
+handles and trim. **Frame 1 is closed; frame 40 is open.** The file contains named
+`Cab interior` and `Roof cargo` cameras. These are Blender model poses/materials;
+no game door animation, shader integration or vehicle mechanics were added.
+
+The user identified the original roof spare intersecting a green case. This
+finishing pass relocates the spare and dish with a wider pedestal foot, giving
+about **38.4 mm** clearance to case bodies in both sizes. Conservative individual
+part checks also retain 35.7 mm to surrounding case trim/hardware on the larger
+model and 32 mm on the compact model.
+The spare now has a shaped tire, 64 staggered tread blocks, a steel rim with six
+real vent slots, lugs and the retained central hold-down. The 20 mm minimum gap
+among primary roof equipment is a separate result. Road wheels/chassis remain
+identical to the rear-review baselines, including the corrected tandem opening.
+
+Reproduce from a rear-review baseline, without overwriting it:
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background BASELINE.blend \
+  --python-exit-code 1 --python tools/motorhome/finish-model.py -- NEW_DIRECTORY
+```
+
+Use larger rear v1 or compact rear v1 above as `BASELINE.blend`. If rebuilding
+from source, generate that stage first with `build-preview.py`, using the
+previous `--wheel-review --detail-review` flags and `--large` for the larger size.
+The finisher rejects an existing output directory or already-finished input.
+`source.json` records baseline path/hash and pose frames beside the result.
+
+Run `verify-wheel-review.py`, `verify-detail-review.py -- BASELINE.blend`,
+`verify-rear-review.py` and `verify-finished-model.py` on a saved finished file.
+The new geometry helpers handle nested door transforms relative to the vehicle
+root, excluding comparison-grid placement. Checks cover manifold shell/door
+plates, five real-aperture ray probes per variant, all three open/closed door
+poses, cab fixtures, paint-pair geometry identity and roof cargo separation.
+`verify-finished-regressions.py` runs background-only, reloading between deliberate
+blocked-windshield, stuck-hinge and old spare/case-overlap defects; no test edits
+are saved. All positive and negative checks pass on both model sizes. Existing
+wheel checks retain 35 mm minimum authored clearance and 55 mm straight recess.
+
+Finished model evidence uses `model-wheel-clearance.json`, deliberately separate
+from the compact native export certificate. Transparent Blender glass and these
+new meshes still require a separately reviewed native export/integration path.
+All 28 host specs, Python syntax and immutable upstream hashes pass. Closed/open
+views of both paintjobs, the cab and a top-down roof-clearance view were rendered
+and inspected. The cab inspection PNG uses temporary studio fill for readability;
+that light is absent from the saved model and game. Earlier reviews remain
+preserved. No native payload, enabled-list, game, save or Deck change occurred.

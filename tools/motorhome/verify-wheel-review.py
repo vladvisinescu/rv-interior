@@ -3,14 +3,19 @@
 Blender --background REVIEW.blend --python tools/motorhome/verify-wheel-review.py
 Checks actual authored mesh bounds through a conservative steering/compression
 envelope, not native physics. Writes wheel-clearance.json for compact reviews,
-or large-wheel-clearance.json for the larger 3D-only concept.
+or large-wheel-clearance.json for the larger 3D-only concept. Hollow-shell
+finishing reviews use model-wheel-clearance.json, outside the native export gate.
 """
 import hashlib
 import json
 import math
 from pathlib import Path
+import sys
 
 import bpy
+
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from model_geometry import model_points
 
 report = {'scope': 'authored mesh AABB clearance; native suspension unverified',
           'blend_sha256': hashlib.sha256(Path(bpy.data.filepath).read_bytes()).hexdigest(),
@@ -21,7 +26,7 @@ prefixes = ('Underbody chassis', 'Wheel well backing', 'Lower body panel',
 
 
 def points(obj):
-    return [obj.matrix_local @ v.co for v in obj.data.vertices]
+    return model_points(obj)
 
 
 def bounds(points):
@@ -86,6 +91,8 @@ for scene_name in ('01 Ivory Base', '02 Forest Base', '03 Ivory Armored', '04 Fo
         'straight_hub_recess_m': 1.075-outer})
 
 large_review = any(s.get('large_review') for s in bpy.data.scenes)
-target = Path(bpy.data.filepath).parent/('large-wheel-clearance.json' if large_review else 'wheel-clearance.json')
+finished_review = any(s.get('cab_finish_review') for s in bpy.data.scenes)
+filename='model-wheel-clearance.json' if finished_review else ('large-wheel-clearance.json' if large_review else 'wheel-clearance.json')
+target = Path(bpy.data.filepath).parent/filename
 target.write_text(json.dumps(report, indent=2)+'\n')
 print('WHEEL_REVIEW_PASS', json.dumps(report))

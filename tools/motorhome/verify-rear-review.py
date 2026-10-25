@@ -9,8 +9,12 @@ import json
 import math
 from pathlib import Path
 import re
+import sys
 
 import bpy
+
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from model_geometry import model_points
 
 
 def stem(obj):
@@ -18,7 +22,7 @@ def stem(obj):
 
 
 def bounds(obj):
-    verts = [obj.matrix_local @ v.co for v in obj.data.vertices]
+    verts = model_points(obj)
     return [(min(p[i] for p in verts),max(p[i] for p in verts)) for i in range(3)]
 
 

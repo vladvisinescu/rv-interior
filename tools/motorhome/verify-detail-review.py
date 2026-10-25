@@ -14,6 +14,9 @@ import sys
 
 import bpy
 
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from model_geometry import model_points
+
 baseline = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
 review = Path(bpy.data.filepath).resolve()
 assert baseline != review, 'Compare against the preserved earlier review'
@@ -39,7 +42,7 @@ def signature(obj):
 def points(obj):
     # Keep the vehicle root's comparison-grid placement out of local checks,
     # but include transforms applied to individual parts in Blender.
-    return [obj.matrix_local @ v.co for v in obj.data.vertices]
+    return model_points(obj)
 
 
 def protected(obj, replace_tandem=False):
