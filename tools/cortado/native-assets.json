@@ -5305,15 +5305,15 @@
     },
     {
       "path": "common/media/shaders/CortadoBody.frag",
-      "sha256": "a2fe9705ffc2a4c702af9bf675c526be007ca650da9e17acc607780d6ac2bae9"
+      "sha256": "9a7bb01c5c51593914878cada505fe56c2979c61ea76f70332f47433cf60b731"
     },
     {
       "path": "common/media/shaders/CortadoBody_static.vert",
-      "sha256": "e683f4d4a67c31529919aaf2aa9405849e50a166c5d89aa729eca73b896b5c2f"
+      "sha256": "f910a9f077fd4180cce72f8ae6c8c66c64148fc16107de2410b1cad682991c17"
     },
     {
       "path": "common/media/shaders/CortadoWheel.frag",
-      "sha256": "ef8cdbb4a23d6d6030f5cb737510fb7fa312e8e95d203d3b4cb17d684e0888e9"
+      "sha256": "540cf1d2e2b4056db5ce1d390f58e55e6ef0e0859a59db0811eaba6eee7437f5"
     },
     {
       "path": "common/media/shaders/CortadoWheel_static.vert",
@@ -5406,5 +5406,7 @@
   "source_front": "-Y",
   "native_front": "+Y",
   "privacy_glazing": "opaque smoked side living and rear door panes",
-  "living_area_mesh": "omitted; front cab retained"
+  "living_area_mesh": "omitted; front cab retained",
+  "shader_revision": "2026-10-26 native ambient/direct only; no skybox dependency",
+  "runtime_status": "Combined corrected-roof and shader native review pending; four-shader offscreen checks passed"
 }

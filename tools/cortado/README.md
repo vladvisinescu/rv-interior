@@ -85,7 +85,7 @@ Edition atlases reserve the original Nightcap material slots so shared road
 wheel UVs remain correct. Original road-wheel mesh files are reused under
 edition-specific model IDs. Physics and access dimensions match Nightcap.
 
-The new editions use `CortadoSatinBody` / `CortadoSatinWheel`. Smooth native
+The initial new-edition candidate used `CortadoSatinBody` / `CortadoSatinWheel`. Smooth native
 diffuse lighting replaces quantized bands. Mask RGB selects paint, metal,
 rubber, solar and cloth; mask alpha stores roughness without changing cab glass
 opacity. Three environment samples broaden rough reflections, native light
@@ -100,3 +100,26 @@ lit materials, metal/rubber separation, glass opacity and native lamp switches.
 Translate the B42 static vertex's version/attribute syntax to GLSL 120 in an
 ignored staging copy before running it. This does not launch a game and does
 not certify engine uniform uploads or Steam Deck performance.
+
+## Exterior lighting repair — 2026-10-26
+
+All three editions now use native ambient/direct lighting without environment
+samplers. The installed B42 OpenGL 2.1/reflections-off path skips skybox texture
+binding, while its automatic no-reflection fallback applies only to vanilla
+shader names. The previous custom shaders could read unavailable textures;
+Nightcap also applied optical reflections after lighting. Both issues are
+removed. Paint/rubber/cloth stay diffuse, metal has subdued roughness-dependent
+local sheen, and cab glass preserves its original tint and alpha. A bounded
+Y-up ambient hemisphere restores roof/side/underside form without inventing a
+sun input. Native light direction and bulb/battery controls are preserved.
+
+Run `python3 tools/cortado/check-shaders.py` for all four shader compile/link and
+framebuffer checks. This replaces the manual staging procedure above and checks
+native binding requirements, directed/transformed light, dark optics, matte
+materials and lamp switches. Only generated files under ignored `.local/` are
+written. Native combined roof/shader review remains pending: the user requested
+the running game be left untouched before that review completed. See
+`docs/cortado-exterior-shaders-20261026.md` for causes, evidence and limits.
+
+The requested working-door and hinge implementation is planned separately in
+`docs/cortado-doors-hinges-plan-20261026.md`. No animated doors ship in this pass.

@@ -16,16 +16,16 @@ float lightAmount(vec3 n, vec3 direction) {
     float diffuse = max(0.0, dot(n, unitDirection));
     return diffuse;
 }
-float surfaceShade(vec3 n) {
-    // Native static FBX meshes are Y-up. Keep modest face contrast when the
-    // native daylight sum saturates, especially on tire and rim curves.
-    // This multiplies native lighting; it cannot illuminate an unlit vehicle.
-    return clamp(0.86 + 0.12 * max(n.y, 0.0)
-        - 0.025 * max(-n.y, 0.0) + 0.015 * n.z, 0.80, 1.0);
+float ambientExposure(vec3 n) {
+    // B42 ModelSlotRenderData uses interpolated square lighting as ambient;
+    // it is already the full scene brightness, not a weak PBR ambient term.
+    // A bounded Y-up hemisphere gives roofs/sides/undersides readable form.
+    // Local native lights remain directional and are added separately below.
+    return 0.64 + 0.30 * max(n.y, 0.0) - 0.18 * max(-n.y, 0.0);
 }
 void main() {
     vec3 n = camperNormal / max(length(camperNormal), 0.00001);
-    vec3 light = AmbientColour;
+    vec3 light = AmbientColour * ambientExposure(n);
     light += Light0Colour * lightAmount(n, Light0Direction);
     light += Light1Colour * lightAmount(n, Light1Direction);
     light += Light2Colour * lightAmount(n, Light2Direction);
@@ -41,7 +41,7 @@ void main() {
     sheen += Light2Colour * pow(lightAmount(n, Light2Direction), 6.0);
     sheen += Light3Colour * pow(lightAmount(n, Light3Direction), 6.0);
     sheen += Light4Colour * pow(lightAmount(n, Light4Direction), 6.0);
-    vec3 color = paint * clamp(light, 0.0, 1.0) * surfaceShade(n);
-    color += metal * min(sheen, vec3(1.0)) * 0.045;
+    vec3 color = paint * clamp(light, 0.0, 1.0);
+    color += metal * min(sheen, vec3(1.0)) * 0.020;
     gl_FragColor = vec4(color * TintColour, Alpha);
 }

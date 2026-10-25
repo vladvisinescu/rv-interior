@@ -8,12 +8,10 @@ uniform mat4 transform;
 uniform float targetDepth = 0.5;
 varying vec3 camperNormal;
 varying vec2 camperUV;
-varying vec3 camperEye;
 void main() {
     camperUV = uv;
     camperNormal = (transform * vec4(normal.xyz, 0.0)).xyz;
     vec4 position = ModelViewProjection * transform * vec4(vertex.xyz, 1.0);
-    camperEye = position.xyz - vec3(-0.2, 0.2, 0.2);
     position.z += 2.0 * (targetDepth - 0.5);
     gl_Position = position;
 }

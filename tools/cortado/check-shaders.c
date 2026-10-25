@@ -64,7 +64,7 @@ int main(int argc,char **argv) {
     glFramebufferTexture2DEXT(GL_FRAMEBUFFER_EXT,GL_COLOR_ATTACHMENT0_EXT,GL_TEXTURE_2D,target,0);
     require(glCheckFramebufferStatusEXT(GL_FRAMEBUFFER_EXT)==GL_FRAMEBUFFER_COMPLETE_EXT,"render target");glViewport(0,0,1,1);
     const GLfloat vertices[]={-1,-1,0,1, 1,-1,0,1, -1,1,0,1, 1,1,0,1};
-    const GLfloat normals[]={0,0,1,0, 0,0,1,0, 0,0,1,0, 0,0,1,0};
+    GLfloat normals[]={0,0,1,0, 0,0,1,0, 0,0,1,0, 0,0,1,0};
     const GLfloat uvs[]={.65,.03125,.65,.03125,.65,.03125,.65,.03125};
     glVertexAttribPointer(0,4,GL_FLOAT,GL_FALSE,0,vertices);glEnableVertexAttribArray(0);
     glVertexAttribPointer(1,4,GL_FLOAT,GL_FALSE,0,normals);glEnableVertexAttribArray(1);
@@ -73,14 +73,61 @@ int main(int argc,char **argv) {
     tex(p,0,wheel?"Texture":"Texture0",.3,.32,.34,1);
     if(!wheel){
         tex(p,1,"TextureMask",.125,.125,.125,.6);tex(p,2,"TextureLights",1,.87,.64,0);
-        tex(p,3,"TextureRust",0,0,0,0);tex(p,4,"TextureReflectionA",.8,.8,.8,1);tex(p,5,"TextureReflectionB",.8,.8,.8,1);
+        tex(p,3,"TextureRust",0,0,0,0);
+        require(glGetUniformLocation(p,"TextureRust")>=0,"active TextureRust must preserve native vehicle classification");
+        require(glGetUniformLocation(p,"TextureReflectionA")==-1 && glGetUniformLocation(p,"TextureReflectionB")==-1,
+            "custom shader must not depend on skybox units skipped by OpenGL21/reflections-off");
     }
     GLubyte pixel[4];v3(p,"AmbientColour",0,0,0);sample(p,pixel);
     require(pixel[0]==0 && pixel[1]==0 && pixel[2]==0 && pixel[3]==255,"unlit material must stay dark and opaque");
     v3(p,"AmbientColour",.6,.6,.6);sample(p,pixel);require(pixel[0]>20 && pixel[0]<230,"bounded daylight material");
+    // Scene ambient is already bright in B42. Roof, side and underside must
+    // retain form without inventing a directional sun or an emissive floor.
+    v3(p,"AmbientColour",1,1,1);
+    for(int i=0;i<4;i++){normals[i*4]=0;normals[i*4+1]=1;normals[i*4+2]=0;}
+    sample(p,pixel);int roof=pixel[0];
+    for(int i=0;i<4;i++){normals[i*4+1]=-1;}
+    sample(p,pixel);int underside=pixel[0];
+    for(int i=0;i<4;i++){normals[i*4+1]=0;normals[i*4+2]=1;}
+    sample(p,pixel);int side=pixel[0];
+    require(roof>side+12 && side>underside+8,"scene ambient must retain hemisphere contrast");
+    // Move the actual supplied local light through opposite directions. No
+    // absolute dot products or fixed face multiplier may light the back face.
+    v3(p,"AmbientColour",0,0,0);v3(p,"Light0Colour",.65,.65,.65);
+    v3(p,"Light0Direction",0,0,1);sample(p,pixel);int facing=pixel[0];
+    v3(p,"Light0Direction",0,0,-1);sample(p,pixel);
+    require(facing>30 && pixel[0]==0,"local light must respect face direction");
+    // Native transform must affect normals as well as positions. This rotation
+    // leaves the test plane drawable while reversing its Z normal.
+    GLfloat turned[]={-1,0,0,0,0,1,0,0,0,0,-1,0,0,0,0,1};
+    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,turned);
+    sample(p,pixel);require(pixel[0]>30,"transformed normal must face reversed local light");
+    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,identity);
+    v3(p,"Light0Colour",0,0,0);v3(p,"AmbientColour",.6,.6,.6);
     if(!wheel){
+        // Changing the environment must not turn paint into glass.
+        tex(p,4,"TextureReflectionA",0,0,0,1);tex(p,5,"TextureReflectionB",0,0,0,1);
+        sample(p,pixel);int paintBlack=pixel[0];
+        tex(p,4,"TextureReflectionA",1,1,1,1);tex(p,5,"TextureReflectionB",1,1,1,1);
+        sample(p,pixel);require(pixel[0]==paintBlack,"paint must not reflect environment");
         tex(p,1,"TextureMask",.375,.875,.125,.94);sample(p,pixel);int rubber=pixel[0];
-        tex(p,1,"TextureMask",.125,.75,.875,.64);sample(p,pixel);require(pixel[0]>rubber,"metal must reflect more than rubber");
+        tex(p,1,"TextureMask",.875,.375,.125,.96);sample(p,pixel);
+        require(pixel[0]==rubber,"cloth and rubber must stay matte");
+        v3(p,"Light0Direction",0,0,1);v3(p,"Light0Colour",.8,.8,.8);
+        tex(p,1,"TextureMask",.125,.75,.875,.2);sample(p,pixel);int smoothMetal=pixel[0];
+        tex(p,1,"TextureMask",.125,.75,.875,.95);sample(p,pixel);
+        require(smoothMetal>pixel[0],"roughness must subdue metal local sheen");
+        v3(p,"Light0Colour",0,0,0);
+        for(int i=0;i<2;i++){
+            tex(p,1,"TextureMask",i?.875:.125,.5,i?.125:.875,.24);
+            v3(p,"AmbientColour",0,0,0);sample(p,pixel);
+            require(pixel[0]==0 && pixel[1]==0 && pixel[2]==0,"glass and mirror must not glow in darkness");
+        }
+        v3(p,"AmbientColour",.6,.6,.6);
+        v3(p,"Light0Colour",.8,.8,.8);
+        tex(p,1,"TextureMask",.375,.875,.125,.94);sample(p,pixel);rubber=pixel[0];
+        tex(p,1,"TextureMask",.125,.75,.875,.64);sample(p,pixel);require(pixel[0]>rubber,"metal must have more local sheen than rubber");
+        v3(p,"Light0Colour",0,0,0);
         tex(p,0,"Texture0",.2,.27,.28,.58);tex(p,1,"TextureMask",.125,.5,.875,.24);sample(p,pixel);
         require(pixel[3]>=147 && pixel[3]<=149,"cab glass opacity must survive shader");
         v3(p,"AmbientColour",0,0,0);tex(p,0,"Texture0",.2,.27,.28,1);tex(p,1,"TextureMask",.75,0,0,.25);tex(p,2,"TextureLights",1,.87,.64,1);
@@ -89,6 +136,6 @@ int main(int argc,char **argv) {
         glUniformMatrix4fv(glGetUniformLocation(p,"TextureLightsEnables2"),1,GL_FALSE,bulbs);
         sample(p,pixel);require(pixel[0]>240 && pixel[1]>200,"native enabled bulb must illuminate lens at night");
     }
-    printf("PASS %s: compile/link and offscreen illumination%s\n",argv[2],wheel?"":"/material/opacity/bulb checks");
+    printf("PASS %s: compile/link, hemisphere, directed/transformed light and offscreen illumination%s\n",argv[2],wheel?"":"/material/opacity/bulb checks");
     CGLSetCurrentContext(NULL);CGLDestroyContext(context);return 0;
 }

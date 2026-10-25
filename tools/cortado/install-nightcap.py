@@ -26,5 +26,7 @@ text=json.loads(translations.read_text());text['IGUI_VehicleNameCortado65Nightca
 translations.write_text(json.dumps(text,indent=2)+'\n')
 for p in [neutral,*[ROOT/'common/media/shaders'/(n+e) for n in ('CortadoBody','CortadoWheel') for e in ('.frag','_static.vert')]]:
     m['files'].append(dict(path=str(p.relative_to(ROOT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
+m['shader_revision']='2026-10-26 native ambient/direct only; no skybox dependency'
+m['runtime_status']='Native scene review required after rebuilding assets'
 (ROOT/'tools/cortado/native-assets.json').write_text(json.dumps(m,indent=2)+'\n')
 print('Installed independent Cortado assets into source; no game files changed')

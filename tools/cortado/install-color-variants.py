@@ -30,7 +30,8 @@ for stage in stages:
     script_path.write_text(script)
     for p in [script_path,*[ROOT/'common/media/shaders'/('CortadoSatin'+kind+ext) for kind in ('Body','Wheel') for ext in ('.frag','_static.vert')]]:
         m['files'].append(dict(path=str(p.relative_to(ROOT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
-    m['runtime_status']='Pending isolated native scene check; offscreen OpenGL shader checks passed'
+    m['shader_revision']='2026-10-26 native ambient/direct only; no skybox dependency'
+    m['runtime_status']='Native scene review required after rebuilding assets'
     (ROOT/'tools/cortado'/('assets-'+key.lower()+'.json')).write_text(json.dumps(m,indent=2)+'\n')
     results.append((vehicle,title))
 translations=ROOT/'common/media/lua/shared/Translate/EN/IG_UI.json'
