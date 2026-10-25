@@ -1,0 +1,142 @@
+"""Export approved compact review geometry to native FBX and original PNG atlases.
+
+Blender --background REVIEW.blend --python export-native.py -- PROJECT_ROOT
+No modification of the review file; no Workshop geometry or textures are used.
+"""
+import hashlib
+import json
+import math
+import random
+import sys
+from pathlib import Path
+
+import bpy
+from mathutils import Vector
+
+ROOT = Path(sys.argv[sys.argv.index('--')+1]).resolve()
+MODELS = ROOT/'common/media/models_X/vehicles'
+TEXTURES = ROOT/'common/media/textures/Vehicles'
+MODELS.mkdir(parents=True, exist_ok=True)
+TEXTURES.mkdir(parents=True, exist_ok=True)
+MANIFEST = ROOT/'tools/motorhome/native-assets.json'
+records = []
+wheel_prefixes = ('Tire','Rim','Hub cap','Tread block')
+
+
+def is_wheel(obj):
+    return obj.name.startswith(wheel_prefixes)
+
+
+def srgb(value):
+    return value*12.92 if value <= .0031308 else 1.055*value**(1/2.4)-.055
+
+
+def export(name, objects, center, scene):
+    mats = sorted({m.name for o in objects for m in o.data.materials if m})
+    assert len(mats) <= 32
+    slots = {m:i for i,m in enumerate(mats)}
+    width = 512
+    pixels = [0.0]*(width*width*4)
+    rng = random.Random(20261025)
+    for mi, material_name in enumerate(mats):
+        mat = bpy.data.materials[material_name]
+        shader = next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
+        color = [srgb(v) for v in shader.inputs['Base Color'].default_value[:3]]
+        aged = any(n.type=='TEX_NOISE' for n in mat.node_tree.nodes)
+        x0, y0 = mi%8*64, mi//8*64
+        for y in range(y0,y0+64):
+            for x in range(x0,x0+64):
+                shade = rng.uniform(.89,1.07) if aged else rng.uniform(.98,1.02)
+                i=(y*width+x)*4
+                value=[max(0,min(1,c*shade)) for c in color]+[1.0]
+                pixels[i:i+4]=value
+                # Symmetric rows tolerate the native loader's UV/image V convention.
+                mirror=((width-1-y)*width+x)*4
+                pixels[mirror:mirror+4]=value
+    image=bpy.data.images.new(name,width=width,height=width,alpha=True)
+    image.pixels.foreach_set(pixels)
+    image.filepath_raw=str(TEXTURES/(name+'.png'))
+    image.file_format='PNG'
+    image.save()
+    # Flatten evaluated geometry; source objects remain untouched.
+    depsgraph=bpy.context.evaluated_depsgraph_get()
+    vertices,faces,uvs=[],[],[]
+    for obj in objects:
+        evaluated=obj.evaluated_get(depsgraph)
+        data=evaluated.to_mesh()
+        start=len(vertices)
+        vertices.extend(tuple((v.co-center)*10) for v in data.vertices)
+        for poly in data.polygons:
+            faces.append(tuple(start+i for i in poly.vertices))
+            mat=obj.data.materials[min(poly.material_index,len(obj.data.materials)-1)]
+            tile=slots[mat.name]
+            uvs.append(((tile%8+.5)/8,(tile//8+.5)/8))
+        evaluated.to_mesh_clear()
+    data=bpy.data.meshes.new(name)
+    data.from_pydata(vertices,[],faces);data.update()
+    uv=data.uv_layers.new(name='UVMap')
+    for poly,coord in zip(data.polygons,uvs):
+        for li in poly.loop_indices:
+            uv.data[li].uv=coord
+    obj=bpy.data.objects.new(name,data)
+    scene.collection.objects.link(obj)
+    with bpy.context.temp_override(scene=scene,view_layer=scene.view_layers[0],
+        selected_objects=[obj],selected_editable_objects=[obj],active_object=obj,object=obj):
+        bpy.ops.export_scene.fbx(filepath=str(MODELS/(name+'.fbx')),use_selection=True,
+            object_types={'MESH'},global_scale=.01,apply_unit_scale=False,
+            apply_scale_options='FBX_SCALE_NONE',bake_space_transform=True,
+            axis_forward='-Z',axis_up='Y',add_leaf_bones=False)
+    doors=[]
+    windshield_normals=[]
+    for source in objects:
+        if source.name.startswith('Single continuous wraparound windshield'):
+            for poly in source.data.polygons:
+                outward=Vector((poly.center.x,poly.center.y,0)).normalized()
+                alignment=poly.normal.dot(outward)
+                assert alignment > .25, 'Windshield faces inward and will be culled in game'
+                windshield_normals.append(alignment)
+        if source.name.startswith('Cab door seam') and 'trim' not in source.name:
+            lo=min(v.co.y for v in source.data.vertices)
+            hi=max(v.co.y for v in source.data.vertices)
+            assert all(hi < axle-.47 or lo > axle+.47 for axle in (-1.70,1.66)), 'Door intersects wheel arch'
+            doors.append({'min_y':lo,'max_y':hi})
+    records.append({'name':name,'vertices':len(vertices),'faces':len(faces),'doors':doors,
+        'windshield_outward_normals':windshield_normals,
+        'min_m':[min(v[i] for v in vertices)/10 for i in range(3)],
+        'max_m':[max(v[i] for v in vertices)/10 for i in range(3)],
+        'fbx_sha256':hashlib.sha256((MODELS/(name+'.fbx')).read_bytes()).hexdigest(),
+        'texture_sha256':hashlib.sha256((TEXTURES/(name+'.png')).read_bytes()).hexdigest(),
+        'materials':mats})
+
+
+export_scene=bpy.data.scenes.new('Native Export Only')
+# The first exterior prototype has no authored rust/damage atlas yet.
+neutral=bpy.data.images.new('NW_CamperNeutral',width=4,height=4,alpha=True)
+neutral.pixels.foreach_set([0.0]*64)
+neutral.filepath_raw=str(TEXTURES/'NW_CamperNeutral.png')
+neutral.file_format='PNG'
+neutral.save()
+for scene_name, name in [('01 Ivory Base','NW_CamperIvoryBase'),
+                         ('02 Forest Base','NW_CamperForestBase'),
+                         ('03 Ivory Armored','NW_CamperIvoryArmored'),
+                         ('04 Forest Armored','NW_CamperForestArmored')]:
+    scene=bpy.data.scenes[scene_name]
+    bpy.context.window.scene=scene
+    col=bpy.data.collections[scene_name]
+    objs=[o for o in col.objects if o.type=='MESH']
+    export(name,[o for o in objs if not is_wheel(o)],Vector((0,0,.4)),export_scene)
+    if scene_name=='01 Ivory Base':
+        for side,suffix in [(1,'Left'),(-1,'Right')]:
+            group=[]
+            for o in objs:
+                if not is_wheel(o):continue
+                bounds=[v.co for v in o.data.vertices]
+                x=sum(v.x for v in bounds)/len(bounds)
+                y=sum(v.y for v in bounds)/len(bounds)
+                if x*side>0 and y>1:
+                    group.append(o)
+            export('NW_CamperWheel'+suffix,group,Vector((side*1.06,1.66,.4)),export_scene)
+MANIFEST.write_text(json.dumps({'source':'Original procedural Blender model',
+    'coordinate_convention':'Z-up metres; wheel centre height removed; mesh x10, script scale .1',
+    'assets':records},indent=2)+'\n')
+print('Exported',len(records),'original meshes and atlases. No review scene saved.')

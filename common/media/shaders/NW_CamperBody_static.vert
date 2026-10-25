@@ -1,0 +1,17 @@
+#version 330
+// B42 translates these bound attributes for its OpenGL 2.1 renderer.
+layout(location = 0) in vec4 vertex;
+layout(location = 1) in vec4 normal;
+layout(location = 2) in vec2 uv;
+uniform mat4 ModelViewProjection;
+uniform mat4 transform;
+uniform float targetDepth = 0.5;
+varying vec3 camperNormal;
+varying vec2 camperUV;
+void main() {
+    camperUV = uv;
+    camperNormal = (transform * vec4(normal.xyz, 0.0)).xyz;
+    vec4 position = ModelViewProjection * transform * vec4(vertex.xyz, 1.0);
+    position.z += 2.0 * (targetDepth - 0.5);
+    gl_Position = position;
+}

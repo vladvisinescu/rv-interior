@@ -13,6 +13,7 @@ from mathutils import Vector
 
 OUT = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
 OUT.mkdir(parents=True, exist_ok=True)
+LARGE = '--large' in sys.argv
 bpy.ops.object.select_all(action='SELECT')
 bpy.ops.object.delete(use_global=False)
 for scene in list(bpy.data.scenes)[1:]:
@@ -149,6 +150,7 @@ def shutter(side, y, z, length, height):
 
 
 def wheel(side, y):
+    before = set(collection.objects)
     x = side*1.06
     rod('Tire', (x-side*.13,y,.40),(x+side*.13,y,.40),.365,M['tire'],24)
     rod('Rim', (x+side*.131,y,.40),(x+side*.151,y,.40),.245,M['wheel'],24)
@@ -168,6 +170,8 @@ def wheel(side, y):
             rot = Matrix.Rotation(-a,4,'X')
             for vert in ob.data.vertices:
                 vert.co = center+rot.to_3x3()@(vert.co-center)
+    for obj in set(collection.objects)-before:
+        obj['wheel_axle_y'] = y
 
 
 def aircon():
@@ -242,16 +246,17 @@ def build_variant(name, palette, armored, center):
     root.location = center
     body = material(name+' paint',palette[0],.12,.68 if armored else .84,not armored)
     stripe = material(name+' belt stripe',palette[1],.10,.74,not armored)
-    box('Flat upper body',(0,0,1.86),(2.15,5.30,1.54),body,.009)
-    box('Dead flat roof',(0,0,2.66),(2.19,5.36,.12),M['roof'],.009)
+    box('Flat upper body',(0,0,1.86),(2.15,5.30,1.54),body,.055 if LARGE else .009)
+    box('Dead flat roof',(0,0,2.66),(2.19,5.36,.12),M['roof'],.055 if LARGE else .009)
     box('Squared front brow',(0,2.665,2.56),(2.20,.17,.21),body,.008)
     box('Underbody chassis',(0,-.04,.60),(1.78,4.96,.18),M['dark'])
     # Lower sides leave real wheel gaps rather than painting arches onto a box.
-    intervals = [(-2.65,-2.17),(-1.23,1.19),(2.13,2.65)]
+    intervals = ([(-2.65,-2.57),(-.83,1.19),(2.13,2.65)] if LARGE else
+                 [(-2.65,-2.17),(-1.23,1.19),(2.13,2.65)])
     for side in (-1,1):
         for lo,hi in intervals:
             box('Lower body panel',(side*1.04,(lo+hi)/2,.80),(.07,hi-lo,.55),body)
-        for y in (-1.70,1.66):
+        for y in ((-2.10,-1.30,1.66) if LARGE else (-1.70,1.66)):
             outline('Angular wheel arch',[(side*1.09,y-.47,.52),
                 (side*1.09,y-.47,.91),(side*1.09,y-.34,1.02),
                 (side*1.09,y+.34,1.02),(side*1.09,y+.47,.91),
@@ -269,8 +274,9 @@ def build_variant(name, palette, armored, center):
                     box('Curtain behind glass',(side*1.099,y+i*length*.37,1.98),
                         (.006,length*.18,.59),M['curtain'])
         # Cab side door and its handle remain distinct from the wraparound glass return.
-        side_panel('Cab door seam',side,1.83,1.41,.84,1.70,body)
-        box('Cab door handle',(side*1.12,1.63,1.38),(.035,.14,.035),M['dark'])
+        # Entry is behind the front wheel arch, with a real gap on both sides.
+        side_panel('Cab door seam',side,.75,1.41,.67,1.70,body)
+        box('Cab door handle',(side*1.12,.54,1.38),(.035,.14,.035),M['dark'])
         for y in (-.92,.30):
             if armored:
                 side_panel('Fitted lower armor',side,y,.83,.95,.40,M['armor'],False)
@@ -288,7 +294,7 @@ def build_variant(name, palette, armored, center):
     vertices = [(x,y,z) for z in (1.57,2.43) for x,y in path]
     n = len(path)
     mesh('Single continuous wraparound windshield',vertices,
-         [(i,i+1,i+1+n,i+n) for i in range(n-1)],M['glass'])
+         [(i+n,i+1+n,i+1,i) for i in range(n-1)],M['glass'])
     for z in (1.57,2.43):
         outline('Windshield perimeter',[(x,y,z) for x,y in path],.014,M['dark'],False)
     for x in (-.52,.52):
@@ -338,6 +344,18 @@ def build_variant(name, palette, armored, center):
     collection['status'] = 'Blender concept review only; not game-ready'
     collection['palette'] = 'Ivory and orange' if palette[0]=='d8cdb6' else 'Dark faded forest green'
     collection['specification'] = 'Armored equipped' if armored else 'Civilian base'
+    collection['wheel_axles'] = 3 if LARGE else 2
+    if LARGE:
+        # Stretch the room/body, keeping round wheels and the width unchanged.
+        for obj in collection.objects:
+            if obj.type != 'MESH':
+                continue
+            axle_y = obj.get('wheel_axle_y')
+            for vert in obj.data.vertices:
+                if axle_y is None:
+                    vert.co.y *= 1.18
+                else:
+                    vert.co.y += axle_y*.18
     return collection,root
 
 
@@ -386,13 +404,13 @@ def setup(scene):
 overview=bpy.context.scene
 overview.name='00 Four Variant Comparison'
 setup(overview)
-overview.camera=camera(overview,'Comparison camera',(0,0,0),(14,19,17),23)
+overview.camera=camera(overview,'Comparison camera',(0,0,0),(14,19,17),27)
 for name,col,vehicle_root in variants:
     scene=bpy.data.scenes.new(name)
     scene.collection.children.link(col);scene.collection.children.link(studio)
     setup(scene)
-    scene.camera=camera(scene,name+' Front',vehicle_root.location,(7,9,6.6),8)
-    camera(scene,name+' Rear',vehicle_root.location,(-7,-9,6.6),8)
+    scene.camera=camera(scene,name+' Front',vehicle_root.location,(7,9,6.6),9 if LARGE else 8)
+    camera(scene,name+' Rear',vehicle_root.location,(-7,-9,6.6),9 if LARGE else 8)
     camera(scene,name+' Top',vehicle_root.location,(.01,.01,12),7)
     scene['review_note']='Original hand-built Blender concept. Review exterior first; no game export/install yet.'
     # Useful solid/material viewport starting position as well as named cameras.
@@ -402,15 +420,15 @@ for name,col,vehicle_root in variants:
                 area.spaces.active.clip_end=500
                 area.spaces.active.shading.type='MATERIAL'
 
-# Open on the equipped forest-green version for immediate user inspection.
+# Open on all four variants for immediate comparison.
 review=bpy.data.scenes['04 Forest Armored']
-bpy.context.window.scene=review
+bpy.context.window.scene=overview
 for screen in bpy.data.screens:
     for area in screen.areas:
         if area.type=='VIEW_3D':
             area.spaces.active.region_3d.view_perspective='CAMERA'
             area.spaces.active.overlay.show_overlays=False
-bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'Nomad_Block_Camper_Review.blend'))
+bpy.ops.wm.save_as_mainfile(filepath=str(OUT/('Nomad_Large_Motorhome_Review.blend' if LARGE else 'Nomad_Block_Camper_Review.blend')))
 review.render.filepath=str(OUT/'forest-armored-preview.png')
 bpy.ops.render.render(write_still=True,scene=review.name)
 overview.render.filepath=str(OUT/'four-variant-preview.png')
