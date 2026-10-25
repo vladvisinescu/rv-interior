@@ -19,7 +19,14 @@ tandem rear wheels. This compact model has two axles and four road wheels.
 background Blender. It does not import another author's vehicle mesh or texture.
 The separate review file is generated at:
 
-`.local/motorhome-review-20261025-v3/Nomad_Block_Camper_Review.blend`
+`.local/motorhome-wheel-review-20261025-v4-clearance/Nomad_Block_Camper_Review.blend`
+
+This compact wheel/chassis/arch revision was shown in live Blender and explicitly
+approved for native export on 2026-10-25. It uses ±0.84 m wheel centers, front
+chassis relief, wheel-well backings and 4 cm higher arch shoulders. The v3 files
+remain historical. The native export and physics offsets now match this review;
+native acceptance of that revised geometry is pending. See the latest block in
+the [native notes](../../docs/compact-camper-native-preview-2026-10-25.md).
 
 The separate larger, three-axle review is generated at:
 
@@ -61,10 +68,28 @@ From the repository root:
 
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup \
-  --python tools/motorhome/build-preview.py -- .local/motorhome-review-20261025-v3
+  --python-exit-code 1 --python tools/motorhome/build-preview.py -- \
+  .local/motorhome-wheel-review-20261025-v4-clearance --wheel-review
 ```
 
-Use a separate output directory and append `--large` to build the larger review.
+Use a new output directory to preserve edits. For the larger review, use `--large`
+instead of `--wheel-review`; the compact wheel changes do not apply to it.
+
+Before exporting the accepted compact review, run the actual-mesh regression:
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background REVIEW.blend \
+  --python-exit-code 1 --python tools/motorhome/verify-wheel-review.py
+/Applications/Blender.app/Contents/MacOS/Blender --background REVIEW.blend \
+  --python-exit-code 1 --python tools/motorhome/export-native.py -- \
+  /Users/visinescu/Zomboid/mods/RVInteriorRepair --accepted-wheel-review
+```
+
+Replace `REVIEW.blend` with the accepted file's path. The regression writes a
+certificate tied to that file's SHA-256; export rejects a changed/unchecked
+review. It checks 228 actual-mesh configurations per variant through ±0.9 rad
+steering and 0/0.06/0.12 m authored compression. The 35 mm minimum clearance is
+an authored geometric envelope, not a measured native suspension travel limit.
 
 This replaces the generated review file and renders. Do not run it over user
 edits without preserving them first. The initial model build and both renders
@@ -154,10 +179,9 @@ lamp-check status above. Start the next chat by reading repository `AGENTS.md`,
 and the current Git status/log. Check the final cleanup, deployment and pushed
 commit recorded at the end of this block before resuming work.
 
-**Do not launch, focus, control or test the game until the user grants fresh game
-focus. Another session will own it after this block.** Source review, host checks
-and planning can proceed while waiting; the earlier authorization to test does
-not override this new focus handoff.
+The user granted this follow-on chat full Blender/game focus on 2026-10-25,
+superseding the previous focus restriction for this chat. Check the latest
+native-notes block and current user instructions before another handover.
 
 Current evidence: all four compact variants have native assets; the larger four
 variants are Blender reviews only. The compact source now uses base mass 1160;
@@ -189,11 +213,11 @@ Continue in this order:
    appearance. Front indicators currently have no new turn-signal behavior.
 4. Follow the [code-only graphics review](../../docs/motorhome-graphics-plan-2026-10-25.md).
    Narrow and recess our wheel track and adjust the arches against the KI5
-   StepVan reference. Our centers are ±1.06 with tire width 0.26, protruding
-   approximately 0.1 beyond the body. KI5's reference centers are ±0.7778, with
-   wheels recessed approximately 0.16. Do not widen our stance. Inspect widths,
-   offsets, outward rim orientation and body/door clearance together.
-   Show the revised original geometry in Blender before treating it as accepted.
+   StepVan reference. The approved compact revision now uses centers ±0.84 with
+   tire width 0.26; its straight hub recess is 0.055. The previous ±1.06 stance
+   protruded beyond the body. KI5's reference centers are ±0.7778. Blender review,
+   authored clearance checks and export are complete; native acceptance of the
+   new track remains pending. Preserve outward rim orientation and door access.
 5. Improve original native glass environment reflection and material masks, then
    damage visuals and separated door parts/animations. Preserve native alpha,
    lighting, texture-mask roles and the tested mechanical behavior. Current

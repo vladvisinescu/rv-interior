@@ -1,5 +1,10 @@
 # Motorhome graphics source review — 2026-10-25
 
+Follow-up: the user approved the recessed-wheel Blender revision and it has now
+been exported. The [latest native record](compact-camper-native-preview-2026-10-25.md)
+separates its host checks from the earlier-stance runtime results. Dimensions
+below retain the original proposal context; reflections and doors remain planned.
+
 Code-only follow-up to the [native handoff](compact-camper-native-preview-2026-10-25.md).
 These are proposed dimensions and implementation steps, not accepted geometry
 or native results. No game access or live Blender control was used. Existing

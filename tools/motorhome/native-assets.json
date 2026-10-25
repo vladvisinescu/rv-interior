@@ -4,8 +4,8 @@
   "assets": [
     {
       "name": "NW_CamperIvoryBase",
-      "vertices": 2900,
-      "faces": 2197,
+      "vertices": 2940,
+      "faces": 2227,
       "doors": [
         {
           "min_y": 0.41499999165534973,
@@ -17,7 +17,7 @@
         }
       ],
       "uv_metrics": {
-        "mapped_faces": 2197,
+        "mapped_faces": 2227,
         "constant_faces": 0,
         "min_inset_px": 2.5,
         "by_material": {
@@ -32,7 +32,7 @@
             "min_inset_px": 2.5
           },
           "Rubber seals": {
-            "mapped_faces": 390,
+            "mapped_faces": 420,
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
@@ -119,7 +119,7 @@
         }
       },
       "geometry_metrics": {
-        "evaluated_faces": 2275,
+        "evaluated_faces": 2305,
         "skipped_zero_area_faces": 78,
         "zero_area_threshold_m2": 1e-12,
         "skipped_by_object": {
@@ -149,14 +149,14 @@
       "min_m": [
         -1.3699999809265138,
         -2.869999885559082,
-        0.08750000596046448
+        0.07999998331069946
       ],
       "max_m": [
         1.3699999809265138,
         2.869999885559082,
         2.569999885559082
       ],
-      "fbx_sha256": "b91d9ef218270a403d6160646be0e405a3a6388f2db5dadf860c6c588c911d38",
+      "fbx_sha256": "ef70add5f841b8c4a9485eea4866e290ab4805d1d983c0beb9b4629c9246b0cd",
       "texture_sha256": "a9f76b1a6c107ffc9503dd9eefe071f14e9a2662330fad9c8e375adf7df3e206",
       "materials": [
         "01 Ivory Base belt stripe",
@@ -399,16 +399,16 @@
       },
       "windshield_outward_normals": [],
       "min_m": [
-        -0.12999993562698364,
+        -0.12999999523162842,
         -0.3689999580383301,
         -0.3690000057220459
       ],
       "max_m": [
-        0.18000006675720215,
+        0.18000000715255737,
         0.36900007724761963,
         0.368999981880188
       ],
-      "fbx_sha256": "306d4532b19771d2a7145cd52c1f6bf081fbcffdd706c7e53763f8bdc4b526b6",
+      "fbx_sha256": "d1601eb0605448b99d2fa40199044dd988065912fb7ebd383c06be583471b110",
       "texture_sha256": "1e7f41c8677a498f2bb8beb73bb8da3e83aff956c6e20a59efcdc4b944f585e3",
       "materials": [
         "Brushed dull aluminium",
@@ -457,16 +457,16 @@
       },
       "windshield_outward_normals": [],
       "min_m": [
-        -0.18000006675720215,
+        -0.18000000715255737,
         -0.3689999580383301,
         -0.3690000057220459
       ],
       "max_m": [
-        0.12999993562698364,
+        0.12999999523162842,
         0.36900007724761963,
         0.368999981880188
       ],
-      "fbx_sha256": "ec4cd05438942778970eca5178dc9da27b9992a91ce1834da8ba06b10e5f5d77",
+      "fbx_sha256": "8a733d1ca67830f377bffb66fc6ddb7caec466ba1ea01825e7851159b1b3e257",
       "texture_sha256": "1e7f41c8677a498f2bb8beb73bb8da3e83aff956c6e20a59efcdc4b944f585e3",
       "materials": [
         "Brushed dull aluminium",
@@ -477,8 +477,8 @@
     },
     {
       "name": "NW_CamperForestBase",
-      "vertices": 2900,
-      "faces": 2197,
+      "vertices": 2940,
+      "faces": 2227,
       "doors": [
         {
           "min_y": 0.41499999165534973,
@@ -490,7 +490,7 @@
         }
       ],
       "uv_metrics": {
-        "mapped_faces": 2197,
+        "mapped_faces": 2227,
         "constant_faces": 0,
         "min_inset_px": 2.5,
         "by_material": {
@@ -505,7 +505,7 @@
             "min_inset_px": 2.5
           },
           "Rubber seals": {
-            "mapped_faces": 390,
+            "mapped_faces": 420,
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
@@ -592,7 +592,7 @@
         }
       },
       "geometry_metrics": {
-        "evaluated_faces": 2275,
+        "evaluated_faces": 2305,
         "skipped_zero_area_faces": 78,
         "zero_area_threshold_m2": 1e-12,
         "skipped_by_object": {
@@ -622,14 +622,14 @@
       "min_m": [
         -1.3699999809265138,
         -2.869999885559082,
-        0.08750000596046448
+        0.07999998331069946
       ],
       "max_m": [
         1.3699999809265138,
         2.869999885559082,
         2.569999885559082
       ],
-      "fbx_sha256": "403f8e30a0ceaaaa1b7ff3f738f2011f72b3a9d7cb14446e3b2db34b710029d6",
+      "fbx_sha256": "19684e3aba78ddfab348b05f54ac5846ea80357266af8c4f0823020ce4f9b045",
       "texture_sha256": "0ac606738d38edccf3c170bbad2cf65df1b233a387ec6b34bea56e8e9f1905c0",
       "materials": [
         "02 Forest Base belt stripe",
@@ -834,8 +834,8 @@
     },
     {
       "name": "NW_CamperIvoryArmored",
-      "vertices": 4549,
-      "faces": 3395,
+      "vertices": 4589,
+      "faces": 3425,
       "doors": [
         {
           "min_y": 0.41499999165534973,
@@ -847,7 +847,7 @@
         }
       ],
       "uv_metrics": {
-        "mapped_faces": 3395,
+        "mapped_faces": 3425,
         "constant_faces": 0,
         "min_inset_px": 2.5,
         "by_material": {
@@ -862,7 +862,7 @@
             "min_inset_px": 2.5
           },
           "Rubber seals": {
-            "mapped_faces": 516,
+            "mapped_faces": 546,
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
@@ -989,7 +989,7 @@
         }
       },
       "geometry_metrics": {
-        "evaluated_faces": 3475,
+        "evaluated_faces": 3505,
         "skipped_zero_area_faces": 80,
         "zero_area_threshold_m2": 1e-12,
         "skipped_by_object": {
@@ -1026,7 +1026,7 @@
         2.95,
         3.024888801574707
       ],
-      "fbx_sha256": "8a6c31d85b472666138aeb1f3f720e8effa163a7292d96bd4ffcf86e32fc7883",
+      "fbx_sha256": "3de014e631b216082ce0dcd4d4d619dba090cacd53787f2df83afce26386cec0",
       "texture_sha256": "570df7f397dd642561894df04178cdf78928dd8524645efc129bac85063704e7",
       "materials": [
         "03 Ivory Armored belt stripe",
@@ -1239,8 +1239,8 @@
     },
     {
       "name": "NW_CamperForestArmored",
-      "vertices": 4549,
-      "faces": 3395,
+      "vertices": 4589,
+      "faces": 3425,
       "doors": [
         {
           "min_y": 0.41499999165534973,
@@ -1252,7 +1252,7 @@
         }
       ],
       "uv_metrics": {
-        "mapped_faces": 3395,
+        "mapped_faces": 3425,
         "constant_faces": 0,
         "min_inset_px": 2.5,
         "by_material": {
@@ -1267,7 +1267,7 @@
             "min_inset_px": 2.5
           },
           "Rubber seals": {
-            "mapped_faces": 516,
+            "mapped_faces": 546,
             "constant_faces": 0,
             "min_inset_px": 2.5
           },
@@ -1394,7 +1394,7 @@
         }
       },
       "geometry_metrics": {
-        "evaluated_faces": 3475,
+        "evaluated_faces": 3505,
         "skipped_zero_area_faces": 80,
         "zero_area_threshold_m2": 1e-12,
         "skipped_by_object": {
@@ -1431,7 +1431,7 @@
         2.95,
         3.024888801574707
       ],
-      "fbx_sha256": "d33964bde564d8faf6f331cab2638da8173769d351b6ea3a3ea2df9c0c678670",
+      "fbx_sha256": "f3d2a029de54b0a9591c8f37bf8fd7248f96934095e79d241ab986ea117709b4",
       "texture_sha256": "b0bdd5b01d820d5e3cc5f9c1ac33d3c0a19726890d7cf58ee5ef619896bdd652",
       "materials": [
         "04 Forest Armored belt stripe",
@@ -1642,5 +1642,49 @@
         ]
       }
     }
-  ]
+  ],
+  "wheel_clearance": {
+    "scope": "authored mesh AABB clearance; native suspension unverified",
+    "blend_sha256": "2ca7e1cf130f4bdeccaba465cbdd23421f15a4c438e286a4dd78339d1d7d264a",
+    "wheel_center_x_m": 0.84,
+    "steering_rad": [
+      -0.9,
+      0.9
+    ],
+    "compression_m": [
+      0,
+      0.06,
+      0.12
+    ],
+    "variants": [
+      {
+        "scene": "01 Ivory Base",
+        "wheel_configurations": 228,
+        "minimum_obstacle_clearance_m": 0.034999966621398926,
+        "door_arch_gap_m": 0.10499996185302729,
+        "straight_hub_recess_m": 0.055000019073486284
+      },
+      {
+        "scene": "02 Forest Base",
+        "wheel_configurations": 228,
+        "minimum_obstacle_clearance_m": 0.034999966621398926,
+        "door_arch_gap_m": 0.10499996185302729,
+        "straight_hub_recess_m": 0.055000019073486284
+      },
+      {
+        "scene": "03 Ivory Armored",
+        "wheel_configurations": 228,
+        "minimum_obstacle_clearance_m": 0.034999966621398926,
+        "door_arch_gap_m": 0.10499996185302729,
+        "straight_hub_recess_m": 0.055000019073486284
+      },
+      {
+        "scene": "04 Forest Armored",
+        "wheel_configurations": 228,
+        "minimum_obstacle_clearance_m": 0.034999966621398926,
+        "door_arch_gap_m": 0.10499996185302729,
+        "straight_hub_recess_m": 0.055000019073486284
+      }
+    ]
+  }
 }

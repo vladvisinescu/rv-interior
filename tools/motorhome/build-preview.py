@@ -14,6 +14,9 @@ from mathutils import Vector
 OUT = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
 OUT.mkdir(parents=True, exist_ok=True)
 LARGE = '--large' in sys.argv
+WHEEL_REVIEW = '--wheel-review' in sys.argv
+assert not (WHEEL_REVIEW and LARGE), 'Wheel-clearance review currently covers the compact model only'
+WHEEL_X = .84 if WHEEL_REVIEW else 1.06
 bpy.ops.object.select_all(action='SELECT')
 bpy.ops.object.delete(use_global=False)
 for scene in list(bpy.data.scenes)[1:]:
@@ -151,7 +154,7 @@ def shutter(side, y, z, length, height):
 
 def wheel(side, y):
     before = set(collection.objects)
-    x = side*1.06
+    x = side*WHEEL_X
     rod('Tire', (x-side*.13,y,.40),(x+side*.13,y,.40),.365,M['tire'],24)
     rod('Rim', (x+side*.131,y,.40),(x+side*.151,y,.40),.245,M['wheel'],24)
     rod('Hub cap',(x+side*.153,y,.40),(x+side*.18,y,.40),.13,M['trim'],16)
@@ -249,7 +252,19 @@ def build_variant(name, palette, armored, center):
     box('Flat upper body',(0,0,1.86),(2.15,5.30,1.54),body,.055 if LARGE else .009)
     box('Dead flat roof',(0,0,2.66),(2.19,5.36,.12),M['roof'],.055 if LARGE else .009)
     box('Squared front brow',(0,2.665,2.56),(2.20,.17,.21),body,.008)
-    box('Underbody chassis',(0,-.04,.60),(1.78,4.96,.18),M['dark'])
+    if WHEEL_REVIEW:
+        # Keep the broad middle clear of the rear tires and relieve the front
+        # for the native 0.9-rad steering envelope. A narrower track alone
+        # intersects the old full-width chassis.
+        box('Underbody chassis middle',(0,-.74,.60),(1.34,3.56,.18),M['dark'])
+        box('Underbody chassis front',(0,1.76,.60),(.84,1.44,.18),M['dark'])
+        for side in (-1,1):
+            for axle in ((-2.10,-1.30,1.66) if LARGE else (-1.70,1.66)):
+                inner_x = .425 if axle > 0 else .665
+                box('Wheel well backing',(side*inner_x,axle,.72),
+                    (.02,.86,.48),M['dark'])
+    else:
+        box('Underbody chassis',(0,-.04,.60),(1.78,4.96,.18),M['dark'])
     # Lower sides leave real wheel gaps rather than painting arches onto a box.
     intervals = ([(-2.65,-2.57),(-.83,1.19),(2.13,2.65)] if LARGE else
                  [(-2.65,-2.17),(-1.23,1.19),(2.13,2.65)])
@@ -257,9 +272,10 @@ def build_variant(name, palette, armored, center):
         for lo,hi in intervals:
             box('Lower body panel',(side*1.04,(lo+hi)/2,.80),(.07,hi-lo,.55),body)
         for y in ((-2.10,-1.30,1.66) if LARGE else (-1.70,1.66)):
+            arch_lift = .04 if WHEEL_REVIEW else 0
             outline('Angular wheel arch',[(side*1.09,y-.47,.52),
-                (side*1.09,y-.47,.91),(side*1.09,y-.34,1.02),
-                (side*1.09,y+.34,1.02),(side*1.09,y+.47,.91),
+                (side*1.09,y-.47,.91+arch_lift),(side*1.09,y-.34,1.02+arch_lift),
+                (side*1.09,y+.34,1.02+arch_lift),(side*1.09,y+.47,.91+arch_lift),
                 (side*1.09,y+.47,.52)],.026,M['trim'],False)
             wheel(side,y)
         box('Horizontal belt stripe',(side*1.082,0,1.25),(.012,5.30,.27),stripe)
@@ -413,6 +429,8 @@ for name,col,vehicle_root in variants:
     camera(scene,name+' Rear',vehicle_root.location,(-7,-9,6.6),9 if LARGE else 8)
     camera(scene,name+' Top',vehicle_root.location,(.01,.01,12),7)
     scene['review_note']='Original hand-built Blender concept. Review exterior first; no game export/install yet.'
+    scene['wheel_review'] = WHEEL_REVIEW
+    scene['wheel_center_x_m'] = WHEEL_X
     # Useful solid/material viewport starting position as well as named cameras.
     for screen in bpy.data.screens:
         for area in screen.areas:

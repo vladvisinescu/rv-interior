@@ -86,6 +86,10 @@ for asset in assets:
         assert all(-.42 < v < .42 for v in low+high), 'Wheel escaped metre-sized envelope'
         assert .72 < high[1]-low[1] < .76
         assert .72 < high[2]-low[2] < .76
+        # An unrecentered export can fit the broad envelope but orbit the axle.
+        assert abs(low[1]+high[1]) < .002 and abs(low[2]+high[2]) < .002
+        assert abs(min(abs(low[0]),abs(high[0]))-.13) < .002
+        assert abs(max(abs(low[0]),abs(high[0]))-.18) < .002
     else:
         assert len(asset['windshield_outward_normals']) == 9
         assert min(asset['windshield_outward_normals']) > .25, 'Windshield culled from outside'
@@ -129,6 +133,18 @@ def output_dependencies(source, output):
 
 
 script = uncomment((root/'common/media/scripts/vehicles/NW_BlockCamper.txt').read_text())
+clearance = manifest['wheel_clearance']
+assert len(clearance['variants']) == 4
+for variant in clearance['variants']:
+    assert variant['wheel_configurations'] >= 228
+    assert variant['minimum_obstacle_clearance_m'] >= .02
+    assert variant['straight_hub_recess_m'] >= .05
+    assert variant['door_arch_gap_m'] >= .10
+wheels = re.findall(r'\bwheel\s+\w+\s*\{([^{}]+)\}', script)
+assert len(wheels) == 4
+for wheel in wheels:
+    x, y, z = map(float, re.search(r'\boffset\s*=\s*([^,]+)', wheel)[1].split())
+    assert abs(abs(x)-clearance['wheel_center_x_m']) < 1e-6, 'Physics and approved mesh pivots differ'
 # Native B42 clamps suspension support to 6000 per wheel at gravity 10.
 # The four-wheel camper must carry parts/contents without grounding its shell:
 # the failed native fixture carried 273 beyond the script's empty mass. Reserve

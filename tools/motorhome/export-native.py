@@ -17,6 +17,13 @@ from camper_materials import (LIGHT_ZONES, atlas_texel, face_tile_uvs,
                               light_role_for_object, lit_lens_texel)
 
 ROOT = Path(sys.argv[sys.argv.index('--')+1]).resolve()
+wheel_clearance = None
+if any(s.get('wheel_review') for s in bpy.data.scenes):
+    assert '--accepted-wheel-review' in sys.argv, 'Explicitly accept the wheel review before export'
+    review_path = Path(bpy.data.filepath)
+    wheel_clearance = json.loads((review_path.parent/'wheel-clearance.json').read_text())
+    assert wheel_clearance['blend_sha256'] == hashlib.sha256(review_path.read_bytes()).hexdigest(), (
+        'Run the actual-mesh clearance regression on this exact review before export')
 MODELS = ROOT/'common/media/models_X/vehicles'
 TEXTURES = ROOT/'common/media/textures/Vehicles'
 MODELS.mkdir(parents=True, exist_ok=True)
@@ -241,8 +248,12 @@ for scene_name, name in [('01 Ivory Base','NW_CamperIvoryBase'),
                 y=sum(v.y for v in bounds)/len(bounds)
                 if x*side>0 and y>1:
                     group.append(o)
-            export('NW_CamperWheel'+suffix,group,Vector((side*1.06,1.66,.4)),export_scene)
-MANIFEST.write_text(json.dumps({'source':'Original procedural Blender model',
+            axle_x = scene.get('wheel_center_x_m', 1.06)
+            export('NW_CamperWheel'+suffix,group,Vector((side*axle_x,1.66,.4)),export_scene)
+manifest = {'source':'Original procedural Blender model',
     'coordinate_convention':'Z-up metres; wheel centre height removed; mesh x10, script scale .1',
-    'assets':records},indent=2)+'\n')
+    'assets':records}
+if wheel_clearance:
+    manifest['wheel_clearance'] = wheel_clearance
+MANIFEST.write_text(json.dumps(manifest,indent=2)+'\n')
 print('Exported',len(records),'original meshes and atlases. No review scene saved.')

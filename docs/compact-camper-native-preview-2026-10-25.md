@@ -255,3 +255,75 @@ No game was launched, focused or controlled. The Tour snapshot, session
 preferences, enabled lists, saves and Deck were untouched. Native Nomad boot
 confirmation remains pending fresh game access, alongside the compact vehicle
 acceptance checks above.
+
+## Resumed focus, ordinary controls and approved wheel revision
+
+The user granted full Blender/game focus to this chat, then approved the shown
+recessed-wheel version for native export. Work remains isolated Mac-only.
+The unsaved larger live Blender scene was preserved as
+`.local/motorhome-focus-20261025/Large_Review_Unsaved_Snapshot.blend`; its original
+file was not overwritten. The accepted compact review is
+`.local/motorhome-wheel-review-20261025-v4-clearance/Nomad_Block_Camper_Review.blend`.
+
+The new source/export uses wheel centers ±0.84 m, matching native script offsets
+and recentered wheel meshes. The chassis middle narrows to 1.34 m and its front
+to 0.84 m; separate well backings clear the wheels. A first mesh check caught
+only 3.8 mm of arch-shoulder clearance under the proposed full-steer/compression
+envelope. Raising the shoulders 4 cm produces at least 35 mm conservative AABB
+clearance across 912 configurations, retaining 55 mm straight hub recess and
+105 mm longitudinal door/arch separation. The exact-review certificate is
+recorded in `tools/motorhome/native-assets.json`. Native travel and steering
+clearance are still separate checks; the geometric compression samples are
+not measured engine suspension limits.
+
+All six original FBX assets were regenerated. Texture atlas bytes are unchanged.
+Host regressions now reject off-axis wheel pivots and mismatches between native
+track and the checked mesh dimensions. The full 18 Lua / 10 Python suite passes;
+upstream hashes remain intact. Base mass, mechanical parts and native rim-side
+assignments are retained.
+
+### Run27 native results before the new wheel export
+
+This fresh disposable clone is
+`RVInteriorRepair_CompactCamper_20261025_Run27`, sourced from Run26. Evidence is
+`.local/motorhome-focus-20261025/console-run27.txt` and `drive-summary.json`.
+These results use the previous wheel stance and must not be presented as native
+acceptance of the newly exported revision.
+
+- All three Nomad Step-Van scripts initialized with 51 parts, including
+  `NWNomadSolar`. This confirms the direct-Load comment fix in native B42.21.
+- All four compact variants completed ordinary native walking/door entry and
+  keyboard `E` exit. Input driving captures show both movement directions and
+  braking to zero, with console text focus released throughout.
+- Ivory: 60 samples, approximately −26.9 to +17.3 km/h. Forest: 60 samples,
+  −26.9 to +4.4. Ivory armored: 60 samples, −9.2 to +4.8. Forest armored:
+  139 samples across two captures, −25.4 to +22.2. These are sampled short routes,
+  not maximum-speed, load-capacity or collision-clearance certifications.
+- The original forest armored test fixture straddled a fence and failed its
+  approach. Only that tagged disposable fixture was replaced on pavement; normal
+  door entry then passed. Its first reverse input largely started the idle
+  engine; a second running-engine capture established reverse movement. A brief
+  ordinary steering input also changed its course. No saved-world migration or
+  production fixture change was made.
+- On the forest armored fixture at night, removing `HeadlightLeft` darkened the
+  front-view right lens; restoring it and removing `HeadlightRight` darkened the
+  front-view left lens. This confirms the intended front-lens handedness on the
+  tested asset. Native battery removal reported live=false, headlights=true,
+  emission=false, with both lenses dark. Restoring the original battery and
+  switching headlights off kept both dark. Original bulb and battery objects
+  were restored; no functional solar/armor behavior is implied.
+- Rear tail/brake visual comparison remains pending. Direct debug setup hit
+  console errors; a subsequent probe showed both stop-light bindings are
+  functions, correcting the initial guess that the setter was unexposed. No
+  successful rear-lamp result is claimed from that attempt.
+- The user gave positive informal gameplay feedback after trying the current
+  open build, then was given a short manual rear-lamp check. That feedback is
+  distinct from the instrumented captures and does not certify the new export.
+
+The first-run helpers and Tour preference backups are listed in
+`.local/motorhome-focus-20261025/session.json`. At this record's writing, the
+Tour game remains open for the user's manual check; final preference restoration,
+helper cleanup and revised-wheel native restart are still pending. The live Tour
+payload has not been replaced during manual gameplay. Deck and production remain
+untouched. The approved payload is available separately in the disabled main Mac
+preview after checksum sync; enabled-mod lists are unchanged.

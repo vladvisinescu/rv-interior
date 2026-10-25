@@ -69,28 +69,28 @@ module Base
         wheel FrontLeft
         {
             front = true,
-            offset = 1.06 0.0 1.66,
+            offset = 0.84 0.0 1.66,
             radius = 0.365,
             width = 0.26,
         }
         wheel FrontRight
         {
             front = true,
-            offset = -1.06 0.0 1.66,
+            offset = -0.84 0.0 1.66,
             radius = 0.365,
             width = 0.26,
         }
         wheel RearLeft
         {
             front = false,
-            offset = 1.06 0.0 -1.70,
+            offset = 0.84 0.0 -1.70,
             radius = 0.365,
             width = 0.26,
         }
         wheel RearRight
         {
             front = false,
-            offset = -1.06 0.0 -1.70,
+            offset = -0.84 0.0 -1.70,
             radius = 0.365,
             width = 0.26,
         }
