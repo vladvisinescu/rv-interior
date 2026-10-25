@@ -30,6 +30,24 @@ function CortadoCheck.ready()
     p:teleportTo(v:getX()+2,v:getY()+.6,0)
     closeConsole();setGameSpeed(1)
 end
+function CortadoCheck.pose(x,y,z)
+    local v=CortadoCheck.vehicle();local p=getPlayer()
+    assert(p:getVehicle()==v and v:getSeat(p)==0)
+    local position=v:getPassengerPosition(0,'inside')
+    position:getOffset():set(x,y,z)
+    v:exit(p);v:enter(0,p,position:getOffset())
+    print('CORTADO DRIVER_POSE',x,y,z)
+    closeConsole();setGameSpeed(1)
+end
+function CortadoCheck.normalEntry()
+    local v=CortadoCheck.vehicle();local p=getPlayer()
+    if p:getVehicle() then p:getVehicle():exit(p) end
+    local at=v:areaPositionWorld(v:getScript():getAreaById('SeatFrontLeft'))
+    p:teleportTo(at:getX(),at:getY(),0)
+    require 'Vehicles/ISUI/ISVehicleMenu'
+    ISVehicleMenu.onEnter(p,v,0)
+    closeConsole();setGameSpeed(1)
+end
 function CortadoCheck.enterRoom()
     local v=CortadoCheck.vehicle();local p=getPlayer()
     closeConsole();setGameSpeed(1)

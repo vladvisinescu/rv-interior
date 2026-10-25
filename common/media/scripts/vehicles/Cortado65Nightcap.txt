@@ -86,14 +86,14 @@ module Base
         }
         passenger FrontLeft
         {
-            showPassenger = false,
-            position inside { offset = 0.55 0.50 1.94, rotate = 0.0 0.0 0.0, }
+            showPassenger = true,
+            position inside { offset = 0.56 0.25 1.72, rotate = 0.0 0.0 0.0, }
             position outside { offset = 1.65 -0.40 1.70, rotate = 0.0 0.0 0.0, area = SeatFrontLeft, }
         }
         passenger FrontRight
         {
-            showPassenger = false,
-            position inside { offset = -0.55 0.50 1.94, rotate = 0.0 0.0 0.0, }
+            showPassenger = true,
+            position inside { offset = -0.56 0.25 1.72, rotate = 0.0 0.0 0.0, }
             position outside { offset = -1.65 -0.40 1.70, rotate = 0.0 0.0 0.0, area = SeatFrontRight, }
         }
         area SeatFrontLeft { xywh = 1.60 1.70 0.70 0.67, }

@@ -43,7 +43,8 @@ def role(o,mat):
     if name.startswith('Rear lamp lens') and 'Red tail lens' in material:return 'brake'+side,None
     if name.startswith('Upper side clearance lamp'):
         return ('head' if center.y<0 else 'tail')+side,None
-    if 'Clear neutral glazing' in material:return None,'glass'
+    if 'Clear neutral glazing' in material:
+        return None,('privacy_glass' if ('living window glass' in name or 'Rear door divided glass' in name) else 'glass')
     if 'mirror surface' in name:return None,'mirror'
     return None,None
 
@@ -75,12 +76,17 @@ for alias in aliases:
     bs=next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
     rgb=[srgb(v) for v in bs.inputs['Base Color'].default_value[:3]]
     if surface=='glass':rgb=[.20,.27,.28]
-    zone=LIGHT_ZONES[lamp][1] if lamp else (GLASS_MASK if surface=='glass' else MIRROR_MASK if surface=='mirror' else (0,0,0))
+    if surface=='privacy_glass':rgb=[.055,.075,.085]
+    # Readable fittings at game zoom without white pinprick highlights.
+    if 'Bright worn metal' in mat.name:rgb=[v*.76 for v in rgb]
+    if 'Aged ivory stripe' in mat.name:rgb=[v*.92 for v in rgb]
+    zone=LIGHT_ZONES[lamp][1] if lamp else (GLASS_MASK if surface in ('glass','privacy_glass') else MIRROR_MASK if surface=='mirror' else (0,0,0))
     for y in range(TH):
         for x in range(TW):
             u,v=(x+.5)/TW,(y+.5)/TH
             color=atlas_texel(mat.name,rgb,True,u,v)
             if surface=='glass':color[3]=.58
+            if surface=='privacy_glass':color[3]=1.0
             lit=lit_lens_texel(mat.name,lamp,u,v) if lamp else [0,0,0,0]
             for yy in (tile//8*TH+y,SIZE-1-tile//8*TH-y):
                 i=(yy*SIZE+tile%8*TW+x)*4
@@ -103,7 +109,8 @@ for o in objects:
             if 'tire tread' in o.name or max(o.dimensions)<.05:mod.show_viewport=False;mod.show_render=False
     if o.type=='CURVE':o.data.bevel_resolution=0;o.data.resolution_u=2
     if o.type=='FONT':o.data.resolution_u=3;o.data.bevel_resolution=0
-    if o.name.startswith(('Lens optical flute','Wound steel recovery cable')):omitted.append(o.name)
+    if o.name.startswith(('Lens optical flute','Wound steel recovery cable')) or 'silver bus' in o.name:
+        omitted.append(o.name)
 deps=bpy.context.evaluated_depsgraph_get()
 stage=bpy.data.scenes.new('Cortado game export')
 assets=[]
@@ -115,6 +122,13 @@ def export(name,selected,origin):
         e=o.evaluated_get(deps);mesh=e.to_mesh()
         bm=bmesh.new();bm.from_mesh(mesh)
         before=len(bm.faces)
+        if o.name=='Floor and cab sill':
+            # Keep the front cabin; omit the modeled living-area floor behind
+            # the opaque rear glazing. The walkable interior is a separate map.
+            result=bmesh.ops.bisect_plane(bm,geom=list(bm.verts)+list(bm.edges)+list(bm.faces),
+                plane_co=(0,-1.25,0),plane_no=(0,1,0),clear_outer=True,clear_inner=False)
+            boundary=[e for e in result['geom_cut'] if isinstance(e,bmesh.types.BMEdge) and e.is_boundary]
+            if boundary:bmesh.ops.holes_fill(bm,edges=boundary,sides=0)
         bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=.000001)
         bmesh.ops.dissolve_limit(bm,angle_limit=math.radians(8),use_dissolve_boundaries=False,
             verts=list(bm.verts),edges=list(bm.edges),delimit={'MATERIAL'})
@@ -165,4 +179,5 @@ export('Cortado_WheelPassenger',[o for o in objects if road_wheel(o)=='Front pas
 files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(OUT.rglob('*')) if p.is_file()]
 (OUT/'manifest.json').write_text(json.dumps(dict(source_sha256=source_hash,source_name=SOURCE.name,
     vehicle='Base.Cortado65Nightcap',atlas_size=SIZE,materials=tiles,assets=assets,files=files,
-    omitted_micro_details=omitted,physics_wheels=4,native_doors='closed visual',source_front='-Y',native_front='+Y'),indent=2)+'\n')
+    omitted_micro_details=omitted,physics_wheels=4,native_doors='closed visual',source_front='-Y',native_front='+Y',
+    privacy_glazing='opaque smoked side living and rear door panes',living_area_mesh='omitted; front cab retained'),indent=2)+'\n')

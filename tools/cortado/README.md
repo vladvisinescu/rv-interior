@@ -38,9 +38,12 @@ The StepVan-compatible base mass retains suspension headroom; it is gameplay
 tuning rather than a claim about the real vehicle's curb weight.
 
 Rear access shares the existing compact 2x4 furnished Scamp room pool, through
-the normal RV Interior ownership/allocation and transition guards. Existing
-allocations and furnishings are preserved. No custom layout or automatic room
-retrofit is included. Only Nightcap is registered. There is no natural spawn
+the normal RV Interior ownership/allocation and transition guards. New Cortados
+select its existing L026 furnished theme (eight shared slots). Existing durable
+allocations stay unchanged. On entry, only the Cortado's original tall bookcase
+is replaced with a native half fridge; all stored item objects transfer intact.
+Player-replaced furniture is preserved. Shared Scamp map assets stay unchanged.
+Only Nightcap is registered. There is no natural spawn
 distribution yet: use the native debug vehicle spawner for this development
 version, or the dedicated disposable-world smoke helper.
 
@@ -54,3 +57,12 @@ Custom destruction and animated door assets remain later production work.
 payload. It checks one exact disposable world and has bounded callbacks; drive
 sampling is opt-in and expires within 20 seconds. It never simulates input.
 See `docs/cortado-nightcap-mac-20261025.md` for observed Mac results and limits.
+
+The polish pass uses opaque smoked living/rear glazing, retains transparent
+front cab glazing and removes the residential section of the export's floor.
+Both seated characters are enabled, with the driver aligned to the cab seat
+and steering wheel. Softer diffuse shading, darker bright trim and removal of
+sub-pixel silver solar wires reduce harsh glints. This is asset polish, not a
+full-scene anti-aliasing implementation. Native Screen Filter = Linear was
+checked separately in the isolated game; the mod never forces global settings.
+See `docs/cortado-nightcap-polish-20261025.md` for the second native review.

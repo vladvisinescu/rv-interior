@@ -115,18 +115,18 @@
       ]
     },
     {
-      "alias": "Nightcap | Dark plum armor",
+      "alias": "Nightcap | Clear neutral glazing [privacy_glass]",
       "tile": 10,
       "lamp": null,
-      "surface": null,
+      "surface": "privacy_glass",
       "mask_rgb": [
-        0,
-        0,
-        0
+        0.125,
+        0.5,
+        0.875
       ]
     },
     {
-      "alias": "Nightcap | Faded plum paint",
+      "alias": "Nightcap | Dark plum armor",
       "tile": 11,
       "lamp": null,
       "surface": null,
@@ -137,7 +137,7 @@
       ]
     },
     {
-      "alias": "Nightcap | Faded red fuel can",
+      "alias": "Nightcap | Faded plum paint",
       "tile": 12,
       "lamp": null,
       "surface": null,
@@ -148,7 +148,7 @@
       ]
     },
     {
-      "alias": "Nightcap | Fluted headlight glass",
+      "alias": "Nightcap | Faded red fuel can",
       "tile": 13,
       "lamp": null,
       "surface": null,
@@ -159,8 +159,19 @@
       ]
     },
     {
-      "alias": "Nightcap | Fluted headlight glass [headLeft]",
+      "alias": "Nightcap | Fluted headlight glass",
       "tile": 14,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "alias": "Nightcap | Fluted headlight glass [headLeft]",
+      "tile": 15,
       "lamp": "headLeft",
       "surface": null,
       "mask_rgb": [
@@ -171,7 +182,7 @@
     },
     {
       "alias": "Nightcap | Fluted headlight glass [headRight]",
-      "tile": 15,
+      "tile": 16,
       "lamp": "headRight",
       "surface": null,
       "mask_rgb": [
@@ -182,17 +193,6 @@
     },
     {
       "alias": "Nightcap | Lavender roof",
-      "tile": 16,
-      "lamp": null,
-      "surface": null,
-      "mask_rgb": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "alias": "Nightcap | Lavender side ribbon",
       "tile": 17,
       "lamp": null,
       "surface": null,
@@ -203,7 +203,7 @@
       ]
     },
     {
-      "alias": "Nightcap | Olive storage cases",
+      "alias": "Nightcap | Lavender side ribbon",
       "tile": 18,
       "lamp": null,
       "surface": null,
@@ -214,7 +214,7 @@
       ]
     },
     {
-      "alias": "Nightcap | Red tail lens",
+      "alias": "Nightcap | Olive storage cases",
       "tile": 19,
       "lamp": null,
       "surface": null,
@@ -225,8 +225,19 @@
       ]
     },
     {
-      "alias": "Nightcap | Red tail lens [brakeLeft]",
+      "alias": "Nightcap | Red tail lens",
       "tile": 20,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "alias": "Nightcap | Red tail lens [brakeLeft]",
+      "tile": 21,
       "lamp": "brakeLeft",
       "surface": null,
       "mask_rgb": [
@@ -237,7 +248,7 @@
     },
     {
       "alias": "Nightcap | Red tail lens [brakeRight]",
-      "tile": 21,
+      "tile": 22,
       "lamp": "brakeRight",
       "surface": null,
       "mask_rgb": [
@@ -248,7 +259,7 @@
     },
     {
       "alias": "Nightcap | Red tail lens [tailLeft]",
-      "tile": 22,
+      "tile": 23,
       "lamp": "tailLeft",
       "surface": null,
       "mask_rgb": [
@@ -259,7 +270,7 @@
     },
     {
       "alias": "Nightcap | Red tail lens [tailRight]",
-      "tile": 23,
+      "tile": 24,
       "lamp": "tailRight",
       "surface": null,
       "mask_rgb": [
@@ -270,17 +281,6 @@
     },
     {
       "alias": "Nightcap | Roof equipment charcoal",
-      "tile": 24,
-      "lamp": null,
-      "surface": null,
-      "mask_rgb": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "alias": "Nightcap | Roof equipment slate lids",
       "tile": 25,
       "lamp": null,
       "surface": null,
@@ -291,7 +291,7 @@
       ]
     },
     {
-      "alias": "Nightcap | Rubber",
+      "alias": "Nightcap | Roof equipment slate lids",
       "tile": 26,
       "lamp": null,
       "surface": null,
@@ -302,7 +302,7 @@
       ]
     },
     {
-      "alias": "Nightcap | Sand canvas",
+      "alias": "Nightcap | Rubber",
       "tile": 27,
       "lamp": null,
       "surface": null,
@@ -313,8 +313,19 @@
       ]
     },
     {
-      "alias": "Nightcap | Satin dark steel",
+      "alias": "Nightcap | Sand canvas",
       "tile": 28,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "alias": "Nightcap | Satin dark steel",
+      "tile": 29,
       "lamp": null,
       "surface": null,
       "mask_rgb": [
@@ -327,10 +338,10 @@
   "assets": [
     {
       "name": "Cortado_Nightcap",
-      "vertices": 39137,
-      "faces": 27547,
-      "triangles": 72359,
-      "split_vertices": 40324,
+      "vertices": 38793,
+      "faces": 27335,
+      "triangles": 71887,
+      "split_vertices": 39980,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -1074,6 +1085,11 @@
           "after_faces": 26
         },
         {
+          "object": "Driver living window glass",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
           "object": "Driver living window metal trim",
           "before_faces": 208,
           "after_faces": 86
@@ -1166,7 +1182,7 @@
         {
           "object": "Floor and cab sill",
           "before_faces": 202,
-          "after_faces": 194
+          "after_faces": 86
         },
         {
           "object": "Fold-out entry step",
@@ -1507,86 +1523,6 @@
           "object": "Front solar panel dark backing",
           "before_faces": 26,
           "after_faces": 26
-        },
-        {
-          "object": "Front solar panel silver bus",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.009",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.010",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.011",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.012",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.013",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.014",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Front solar panel silver bus.015",
-          "before_faces": 4,
-          "after_faces": 4
         },
         {
           "object": "Front utility case clasp bolt",
@@ -2254,6 +2190,11 @@
           "after_faces": 26
         },
         {
+          "object": "Passenger living window glass",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
           "object": "Passenger living window metal trim",
           "before_faces": 208,
           "after_faces": 85
@@ -2787,6 +2728,11 @@
           "object": "Rear door armor fixing.003",
           "before_faces": 8,
           "after_faces": 8
+        },
+        {
+          "object": "Rear door divided glass glass",
+          "before_faces": 26,
+          "after_faces": 26
         },
         {
           "object": "Rear door divided glass metal trim",
@@ -3367,56 +3313,6 @@
           "object": "Rear solar panel dark backing",
           "before_faces": 26,
           "after_faces": 26
-        },
-        {
-          "object": "Rear solar panel silver bus",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear solar panel silver bus.009",
-          "before_faces": 4,
-          "after_faces": 4
         },
         {
           "object": "Rear spare Rear driver hub",
@@ -5159,24 +5055,9 @@
           "after_faces": 24
         },
         {
-          "object": "Driver living window glass",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
           "object": "Passenger cab door glass",
           "before_faces": 4672,
           "after_faces": 24
-        },
-        {
-          "object": "Passenger living window glass",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Rear door divided glass glass",
-          "before_faces": 26,
-          "after_faces": 26
         },
         {
           "object": "Split windshield -1 glass",
@@ -5394,27 +5275,27 @@
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_Nightcap.fbx",
-      "sha256": "cec0031dafbdd9d7a46505f083b3198dbe97940f24ad923f04976f81145b1f9e"
+      "sha256": "e2085d32e2889247123b75da52feb631d6fcb58ba7fa7d8df61611f535980eda"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_WheelDriver.fbx",
-      "sha256": "892579b68a892605ee4c958011e3954adbcb2404912abea57411741dd69a2dee"
+      "sha256": "c4e56fa7a632614f76f1b693060c8d5e2a2c084e70ebe08d9f78ec5d6603afc2"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_WheelPassenger.fbx",
-      "sha256": "4795ab6cab5fa1a5fb1df516a51c0aa924021d213554a969843ba8a724a07bef"
+      "sha256": "f285935221d90bf02cf6110f2afb795b0396500b5aca255b14eea66ceb733035"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap.png",
-      "sha256": "225c35b799b6323783d0b47f3b923744ab2126981b283cdfb04cba8983ad0428"
+      "sha256": "f2e9f9c31244e8005760d513f45981e27f8568576cc4ec9082389f31a6f68791"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap_Lights.png",
-      "sha256": "cb8715377b24172b750450673cb27dadb32fac4dc19f6fd012fc193128723e35"
+      "sha256": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap_Mask.png",
-      "sha256": "8c701f6e2a9c5d937def525e10d01a0201f8d2823055a0a76243059fb4e4fc6c"
+      "sha256": "232e71c413c25372dcae72d37dd94d72c11be400b0e7006be149eb4c11782047"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Neutral.png",
@@ -5422,7 +5303,7 @@
     },
     {
       "path": "common/media/shaders/CortadoBody.frag",
-      "sha256": "15684279b4470ca590ddea2a0a20859334dabd27b6d9a55826f71c2e9693216b"
+      "sha256": "a2fe9705ffc2a4c702af9bf675c526be007ca650da9e17acc607780d6ac2bae9"
     },
     {
       "path": "common/media/shaders/CortadoBody_static.vert",
@@ -5430,7 +5311,7 @@
     },
     {
       "path": "common/media/shaders/CortadoWheel.frag",
-      "sha256": "5a3d5bcc3102ef38ac8abfcce017f650a02e851afc269e7e48ac69d312bde856"
+      "sha256": "ef8cdbb4a23d6d6030f5cb737510fb7fa312e8e95d203d3b4cb17d684e0888e9"
     },
     {
       "path": "common/media/shaders/CortadoWheel_static.vert",
@@ -5438,6 +5319,22 @@
     }
   ],
   "omitted_micro_details": [
+    "Front solar panel silver bus",
+    "Front solar panel silver bus.001",
+    "Front solar panel silver bus.002",
+    "Front solar panel silver bus.003",
+    "Front solar panel silver bus.004",
+    "Front solar panel silver bus.005",
+    "Front solar panel silver bus.006",
+    "Front solar panel silver bus.007",
+    "Front solar panel silver bus.008",
+    "Front solar panel silver bus.009",
+    "Front solar panel silver bus.010",
+    "Front solar panel silver bus.011",
+    "Front solar panel silver bus.012",
+    "Front solar panel silver bus.013",
+    "Front solar panel silver bus.014",
+    "Front solar panel silver bus.015",
     "Lens optical flute",
     "Lens optical flute.001",
     "Lens optical flute.002",
@@ -5490,10 +5387,22 @@
     "Lens optical flute.049",
     "Lens optical flute.050",
     "Lens optical flute.051",
+    "Rear solar panel silver bus",
+    "Rear solar panel silver bus.001",
+    "Rear solar panel silver bus.002",
+    "Rear solar panel silver bus.003",
+    "Rear solar panel silver bus.004",
+    "Rear solar panel silver bus.005",
+    "Rear solar panel silver bus.006",
+    "Rear solar panel silver bus.007",
+    "Rear solar panel silver bus.008",
+    "Rear solar panel silver bus.009",
     "Wound steel recovery cable"
   ],
   "physics_wheels": 4,
   "native_doors": "closed visual",
   "source_front": "-Y",
-  "native_front": "+Y"
+  "native_front": "+Y",
+  "privacy_glazing": "opaque smoked side living and rear door panes",
+  "living_area_mesh": "omitted; front cab retained"
 }

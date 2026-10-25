@@ -46,3 +46,16 @@ for offset in ('0.956 0.0 1.5867','-0.956 0.0 1.5867','0.956 0.0 -1.4613','-0.95
 for asset in assets:assert 'vehicles/'+asset+'|'+asset in script
 assert 'Cortado65Nightcap' not in '\n'.join(p.read_text() for p in (root/'common/media/lua').rglob('*VehicleZoneDistribution*.lua'))
 print('Cortado asset identities, four wheel contacts, optical/lamp roles and native limits passed')
+
+# Decode the actual installed texels: privacy panes must not expose the rear.
+from png_rgba import rgba8_png
+_,_,rows=rgba8_png((root/'common/media/textures/Vehicles/Cortado_Nightcap.png').read_bytes())
+for t in tiles:
+    x=t['tile']%8*128+64;y=t['tile']//8*64+32
+    pixel=rows[y][x*4:x*4+4]
+    if t['surface']=='privacy_glass':assert pixel[3]==255
+    if t['surface']=='glass':assert 140<=pixel[3]<=155
+assert sum(t['surface']=='privacy_glass' for t in tiles)==1
+assert 'silver bus' in ' '.join(m['omitted_micro_details'])
+assert (root/'tools/cortado/vehicle-script.txt').read_text()==script
+assert script.count('showPassenger = true')==2

@@ -31,3 +31,4 @@ RVInterior.shareInterior("Base.Trailer87Scamp16", vehicleName)
 -- Cortado uses this compact furnished pool; ownership stays per vehicle.
 RVInterior.shareInterior("Base.Cortado65Nightcap", vehicleName)
 RVInterior.canEnterFromBack("Base.Cortado65Nightcap", true)
+RVInterior.interior["Base.Cortado65Nightcap"].requiredLayout = "L026"

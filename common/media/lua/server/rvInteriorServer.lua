@@ -316,6 +316,7 @@ clientCommandHandlers.clientStartEnterInterior = function (player, arguments)
     end
     -- Update the mod data for the interior
     local interiorData = updateVehicleBattery(vehicleName, interiorInstance, vehicle)
+    interiorData.vehicleScript = vehicle:getScript():getFullName()
     interiorData.vehicleX = vehicle:getX()
     interiorData.vehicleY = vehicle:getY()
     interiorData.vehicleZ = vehicle:getZ()
@@ -428,6 +429,10 @@ clientCommandHandlers.clientFinishEnterInterior = function(player)
         Events.OnTick.Remove(updateGeneratorClosure)
         generatorJobs[player] = nil
         updateInteriorGenerator(interior.vehicleName, interior.interiorInstance, generator)
+        if RVInterior.finishCortadoRoom then
+            local data = getInteriorModData(interior.vehicleName, interior.interiorInstance)
+            if data then RVInterior.finishCortadoRoom(interior, data) end
+        end
     end
     generatorJobs[player] = updateGeneratorClosure
     Events.OnTick.Add(updateGeneratorClosure)

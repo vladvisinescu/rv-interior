@@ -27,7 +27,7 @@ float lightAmount(vec3 n, vec3 direction) {
     float diffuse = max(0.0, dot(n, unitDirection));
     float stepped = floor(diffuse * 3.0 + 0.5) / 3.0;
     // Retain the game's broad light bands without abrupt jumps on small bevels.
-    return mix(diffuse, stepped, 0.40);
+    return mix(diffuse, stepped, 0.15);
 }
 float surfaceShade(vec3 n) {
     // Native static FBX meshes are Y-up. Keep modest face contrast when the

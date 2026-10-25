@@ -121,12 +121,14 @@ RVInterior.getInteriorAllocationSlots = function(scriptName)
     local canonical = RVInterior.getVehicleName(scriptName, true)
     if not canonical then return {} end
     local policy = RVInteriorCuratedLayouts and RVInteriorCuratedLayouts[canonical]
+    local exact = RVInterior.interior[scriptName]
+    local required = exact and exact.requiredLayout
     local result = {}
     for instance = 1, RVInterior.interiorSquare * RVInterior.interiorSquare do
         local theme = policy and policy.slots[instance]
         local allowed = theme and policy.restricted[theme]
-        if not policy or (theme and not policy.blocked[instance] and
-                (not allowed or allowed[scriptName])) then
+        if (not required or theme == required) and (not policy or (theme and not policy.blocked[instance] and
+                (not allowed or allowed[scriptName]))) then
             result[#result + 1] = instance
         end
     end
