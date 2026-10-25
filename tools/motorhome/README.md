@@ -1,5 +1,10 @@
 # Motorhome exterior prototypes, 2026-10-25
 
+Current high-detail follow-up: [COD-123 implementation plan](../../docs/cod-123-model-refinement-plan.md).
+It covers all eight finished variants, protected reference geometry, shared-wheel
+export work, measurement and per-step Jira progress images. Refinement is planned;
+the finished reviews and native preview below remain the accepted baseline.
+
 The user requested both paint variants on the isolated Mac, then included armored
 versions too, and instructed: “let me give you feedback in blender before putting
 in game”. After reviewing the four compact variants, the user approved continuing
