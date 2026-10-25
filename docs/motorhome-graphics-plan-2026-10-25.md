@@ -103,3 +103,12 @@ the earlier larger wheel/chassis geometry, whose fit needs separate refinement.
 See the final [review instructions](../tools/motorhome/README.md) for exact files,
 rebuild commands and bounded actual-mesh evidence. Native reflections, damage,
 door apertures/animation and new mapped interiors remain future work.
+
+The subsequent finished-model and native-preview work supersedes that detail-stage
+status. Both sizes now have hollow lined shells, real door/window apertures and
+cab details, with reviewed Blender hinge poses. Eight closed-door native exterior
+previews have been exported and loaded in the isolated Mac Tour session; the
+windshield revision was accepted by the user. See the
+[finished native record](finished-motorhomes-native-2026-10-25.md) for evidence
+and limits. Native door animations, damage models, larger-vehicle mechanics
+acceptance and new mapped interiors remain separate work.

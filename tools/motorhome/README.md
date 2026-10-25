@@ -537,3 +537,32 @@ views of both paintjobs, the cab and a top-down roof-clearance view were rendere
 and inspected. The cab inspection PNG uses temporary studio fill for readability;
 that light is absent from the saved model and game. Earlier reviews remain
 preserved. No native payload, enabled-list, game, save or Deck change occurred.
+
+## Finished models in the native Mac preview
+
+The user's subsequent request to see the finished models in game authorizes the
+separate closed-door export described in
+[the native preview record](../../docs/finished-motorhomes-native-2026-10-25.md).
+Use `export-finished-native.py` for these hollow, nested finished reviews. The
+earlier compact exporter and its certificate remain specific to its earlier
+wheel-review geometry.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background FINISHED.blend \
+  --python-exit-code 1 --python tools/motorhome/export-finished-native.py -- \
+  NEW_DIRECTORY --accepted-finished-review
+python3 tools/motorhome/install-finished-native.py COMPACT_STAGE LARGER_STAGE
+./scripts/validate.sh
+```
+
+The export requires matching finished-model and model-wheel SHA-256 certificates,
+flattens closed hinge transforms, and leaves the Blender review untouched. The
+installer checks both complete staged sets before copying native assets into
+this repository. Export each size into a fresh directory. Installed file hashes,
+geometry/UV budgets and decoded optical/lamp masks have host regressions.
+
+All eight new `NWNomadCompact*` / `NWNomadMotorhome*` IDs are manual previews;
+prior `NWBlockCamper*` IDs and assets remain unchanged. Glass opacity was revised
+after the first native review and the user accepted the corrected windshields.
+Closed visual doors, four physics wheels plus the larger cosmetic rear pair,
+visual-only equipment, and absent new mapped interiors remain explicit limits.

@@ -1,0 +1,3132 @@
+{
+  "sources": [
+    {
+      "source_sha256": "ecad29cb37357541ad595c033749cb5d07f09c9a12a01f009141f66ccffa0459",
+      "atlas_size": 1024,
+      "tile_size": [
+        128,
+        64
+      ],
+      "native_doors": "closed visual only"
+    },
+    {
+      "source_sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323",
+      "atlas_size": 1024,
+      "tile_size": [
+        128,
+        64
+      ],
+      "native_doors": "closed visual only"
+    }
+  ],
+  "assets": [
+    {
+      "name": "NW_FinishedCompactIvoryBase",
+      "large": false,
+      "factor": 1,
+      "vertices": 8480,
+      "faces": 7046,
+      "materials": [
+        {
+          "alias": "01 Ivory Base belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "01 Ivory Base paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 8,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 9,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 11,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 12,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 17,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 18,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 19,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 20,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 21,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 23,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        }
+      ],
+      "glass_faces": 188,
+      "opaque_faces": 6858,
+      "minimum_uv_inset_px": 2.4999999999999964,
+      "evaluated_faces": 7134,
+      "skipped_zero_area_faces": 88,
+      "skipped_by_object": {
+        "Cab door inner card": 12,
+        "Cab door inner card.001": 12,
+        "Lower service hatch": 8,
+        "Lower service hatch.001": 8,
+        "Lower service hatch.002": 8,
+        "Lower service hatch.003": 8,
+        "Original living area window": 8,
+        "Original living area window.001": 8,
+        "Original living area window.002": 8,
+        "Original living area window.003": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -2.869999885559082,
+        0.07999998331069946
+      ],
+      "max_m": [
+        1.3699999809265138,
+        2.869999885559082,
+        2.569999885559082
+      ],
+      "cosmetic_rear_wheels": 0,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "0ed2badaafbdf7910b0947344c206dc7d830a42d88a86cac89cb7a66046a7cd9",
+        "mask": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e",
+        "lights": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
+      },
+      "fbx_sha256": "827e8df8291621936354a713b77f04164157d95aaaae94f460725a8c232a1625",
+      "files": [
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryBase.fbx",
+          "sha256": "827e8df8291621936354a713b77f04164157d95aaaae94f460725a8c232a1625"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase.png",
+          "sha256": "0ed2badaafbdf7910b0947344c206dc7d830a42d88a86cac89cb7a66046a7cd9"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase_Mask.png",
+          "sha256": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase_Lights.png",
+          "sha256": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
+        }
+      ],
+      "source_sha256": "ecad29cb37357541ad595c033749cb5d07f09c9a12a01f009141f66ccffa0459",
+      "vehicle": "Base.NWNomadCompactIvory"
+    },
+    {
+      "name": "NW_FinishedCompactForestBase",
+      "large": false,
+      "factor": 1,
+      "vertices": 8480,
+      "faces": 7046,
+      "materials": [
+        {
+          "alias": "02 Forest Base belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "02 Forest Base paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 8,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 9,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 11,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 12,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 17,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 18,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 19,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 20,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 21,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 23,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        }
+      ],
+      "glass_faces": 188,
+      "opaque_faces": 6858,
+      "minimum_uv_inset_px": 2.4999999999999964,
+      "evaluated_faces": 7134,
+      "skipped_zero_area_faces": 88,
+      "skipped_by_object": {
+        "Cab door inner card.002": 12,
+        "Cab door inner card.003": 12,
+        "Lower service hatch.004": 8,
+        "Lower service hatch.005": 8,
+        "Lower service hatch.006": 8,
+        "Lower service hatch.007": 8,
+        "Original living area window.004": 8,
+        "Original living area window.005": 8,
+        "Original living area window.006": 8,
+        "Original living area window.007": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -2.869999885559082,
+        0.07999998331069946
+      ],
+      "max_m": [
+        1.3699999809265138,
+        2.869999885559082,
+        2.569999885559082
+      ],
+      "cosmetic_rear_wheels": 0,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "d9500389ba381d14612207fb5e625851ecacbe8ade09e1637d657a7865a8502b",
+        "mask": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e",
+        "lights": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
+      },
+      "fbx_sha256": "708bcdb6890c6cb3fec44c903d1c78c3c3e5d6b952f556705858fee93cec5ec8",
+      "files": [
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestBase.fbx",
+          "sha256": "708bcdb6890c6cb3fec44c903d1c78c3c3e5d6b952f556705858fee93cec5ec8"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase.png",
+          "sha256": "d9500389ba381d14612207fb5e625851ecacbe8ade09e1637d657a7865a8502b"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase_Mask.png",
+          "sha256": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase_Lights.png",
+          "sha256": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
+        }
+      ],
+      "source_sha256": "ecad29cb37357541ad595c033749cb5d07f09c9a12a01f009141f66ccffa0459",
+      "vehicle": "Base.NWNomadCompactForest"
+    },
+    {
+      "name": "NW_FinishedCompactIvoryArmored",
+      "large": false,
+      "factor": 1,
+      "vertices": 12477,
+      "faces": 10352,
+      "materials": [
+        {
+          "alias": "03 Ivory Armored belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "03 Ivory Armored paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Blue photovoltaic cells",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brown travel cases",
+          "tile": 8,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 9,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Graphite steel armor",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 11,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 12,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 17,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 18,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 19,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Olive utility cases",
+          "tile": 20,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Period steel rims",
+          "tile": 21,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 23,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 24,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 25,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 26,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rolled canvas bedding",
+          "tile": 27,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 28,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Securing straps",
+          "tile": 29,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 30,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        },
+        {
+          "alias": "Solar cell grid",
+          "tile": 31,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Tire rubber",
+          "tile": 32,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Zinc fasteners",
+          "tile": 33,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "glass_faces": 68,
+      "opaque_faces": 10284,
+      "minimum_uv_inset_px": 2.4999999999999964,
+      "evaluated_faces": 10440,
+      "skipped_zero_area_faces": 88,
+      "skipped_by_object": {
+        "Cab door inner card.004": 12,
+        "Cab door inner card.005": 12,
+        "Closed living window barricade": 8,
+        "Closed living window barricade.001": 8,
+        "Closed living window barricade.002": 8,
+        "Closed living window barricade.003": 8,
+        "Fitted lower armor": 8,
+        "Fitted lower armor.001": 8,
+        "Fitted lower armor.002": 8,
+        "Fitted lower armor.003": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -2.869999885559082,
+        0.04999998211860657
+      ],
+      "max_m": [
+        1.3699999809265138,
+        2.95,
+        3.0599998474121093
+      ],
+      "cosmetic_rear_wheels": 0,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429",
+        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+      },
+      "fbx_sha256": "633bb8f99b6ec24a0d8455e2ec7813eade6e8febea8fdb7e6da21c564eb4c291",
+      "files": [
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored.fbx",
+          "sha256": "633bb8f99b6ec24a0d8455e2ec7813eade6e8febea8fdb7e6da21c564eb4c291"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored.png",
+          "sha256": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored_Mask.png",
+          "sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored_Lights.png",
+          "sha256": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+        }
+      ],
+      "source_sha256": "ecad29cb37357541ad595c033749cb5d07f09c9a12a01f009141f66ccffa0459",
+      "vehicle": "Base.NWNomadCompactIvoryArmored"
+    },
+    {
+      "name": "NW_FinishedCompactForestArmored",
+      "large": false,
+      "factor": 1,
+      "vertices": 12477,
+      "faces": 10352,
+      "materials": [
+        {
+          "alias": "04 Forest Armored belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "04 Forest Armored paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Blue photovoltaic cells",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brown travel cases",
+          "tile": 8,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 9,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Graphite steel armor",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 11,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 12,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 17,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 18,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 19,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Olive utility cases",
+          "tile": 20,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Period steel rims",
+          "tile": 21,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 23,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 24,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 25,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 26,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rolled canvas bedding",
+          "tile": 27,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 28,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Securing straps",
+          "tile": 29,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 30,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        },
+        {
+          "alias": "Solar cell grid",
+          "tile": 31,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Tire rubber",
+          "tile": 32,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Zinc fasteners",
+          "tile": 33,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "glass_faces": 68,
+      "opaque_faces": 10284,
+      "minimum_uv_inset_px": 2.4999999999999964,
+      "evaluated_faces": 10440,
+      "skipped_zero_area_faces": 88,
+      "skipped_by_object": {
+        "Cab door inner card.006": 12,
+        "Cab door inner card.007": 12,
+        "Closed living window barricade.004": 8,
+        "Closed living window barricade.005": 8,
+        "Closed living window barricade.006": 8,
+        "Closed living window barricade.007": 8,
+        "Fitted lower armor.004": 8,
+        "Fitted lower armor.005": 8,
+        "Fitted lower armor.006": 8,
+        "Fitted lower armor.007": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -2.869999885559082,
+        0.04999998211860657
+      ],
+      "max_m": [
+        1.3699999809265138,
+        2.95,
+        3.0599998474121093
+      ],
+      "cosmetic_rear_wheels": 0,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f",
+        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+      },
+      "fbx_sha256": "f14299e86a1deb5cf57eb4447264f56afcd5a7a97d276f3e2cd672598a7d8104",
+      "files": [
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestArmored.fbx",
+          "sha256": "f14299e86a1deb5cf57eb4447264f56afcd5a7a97d276f3e2cd672598a7d8104"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored.png",
+          "sha256": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored_Mask.png",
+          "sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored_Lights.png",
+          "sha256": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+        }
+      ],
+      "source_sha256": "ecad29cb37357541ad595c033749cb5d07f09c9a12a01f009141f66ccffa0459",
+      "vehicle": "Base.NWNomadCompactForestArmored"
+    },
+    {
+      "name": "NW_FinishedMotorhomeIvoryBase",
+      "large": true,
+      "factor": 1.18,
+      "vertices": 9696,
+      "faces": 7882,
+      "materials": [
+        {
+          "alias": "01 Ivory Base belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "01 Ivory Base paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 8,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 9,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 11,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 12,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Period steel rims",
+          "tile": 17,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 18,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 19,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 20,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 21,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 22,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 23,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 24,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        },
+        {
+          "alias": "Tire rubber",
+          "tile": 25,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "glass_faces": 188,
+      "opaque_faces": 7694,
+      "minimum_uv_inset_px": 2.5,
+      "evaluated_faces": 7970,
+      "skipped_zero_area_faces": 88,
+      "skipped_by_object": {
+        "Cab door inner card": 12,
+        "Cab door inner card.001": 12,
+        "Lower service hatch": 8,
+        "Lower service hatch.001": 8,
+        "Lower service hatch.002": 8,
+        "Lower service hatch.003": 8,
+        "Original living area window": 8,
+        "Original living area window.001": 8,
+        "Original living area window.002": 8,
+        "Original living area window.003": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -3.3865997314453127,
+        -0.3690000057220459
+      ],
+      "max_m": [
+        1.3699999809265138,
+        3.3865997314453127,
+        2.569999885559082
+      ],
+      "cosmetic_rear_wheels": 2,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "2d1dc09c1abe595345fdc667af0e028858cb41d27084e48f7081c13ff5cf2254",
+        "mask": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f",
+        "lights": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
+      },
+      "fbx_sha256": "b23324d5a48d4ea7b41e7fe0182b5699987fc1037de2dfafb262d0b6299022f6",
+      "files": [
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase.fbx",
+          "sha256": "b23324d5a48d4ea7b41e7fe0182b5699987fc1037de2dfafb262d0b6299022f6"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase.png",
+          "sha256": "2d1dc09c1abe595345fdc667af0e028858cb41d27084e48f7081c13ff5cf2254"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase_Mask.png",
+          "sha256": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase_Lights.png",
+          "sha256": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
+        }
+      ],
+      "source_sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323",
+      "vehicle": "Base.NWNomadMotorhomeIvory"
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestBase",
+      "large": true,
+      "factor": 1.18,
+      "vertices": 9696,
+      "faces": 7882,
+      "materials": [
+        {
+          "alias": "02 Forest Base belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "02 Forest Base paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 8,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 9,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 11,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 12,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Period steel rims",
+          "tile": 17,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 18,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 19,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 20,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 21,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 22,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 23,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 24,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        },
+        {
+          "alias": "Tire rubber",
+          "tile": 25,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "glass_faces": 188,
+      "opaque_faces": 7694,
+      "minimum_uv_inset_px": 2.5,
+      "evaluated_faces": 7970,
+      "skipped_zero_area_faces": 88,
+      "skipped_by_object": {
+        "Cab door inner card.002": 12,
+        "Cab door inner card.003": 12,
+        "Lower service hatch.004": 8,
+        "Lower service hatch.005": 8,
+        "Lower service hatch.006": 8,
+        "Lower service hatch.007": 8,
+        "Original living area window.004": 8,
+        "Original living area window.005": 8,
+        "Original living area window.006": 8,
+        "Original living area window.007": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -3.3865997314453127,
+        -0.3690000057220459
+      ],
+      "max_m": [
+        1.3699999809265138,
+        3.3865997314453127,
+        2.569999885559082
+      ],
+      "cosmetic_rear_wheels": 2,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "33f72068169868c6e333929983565a2d11ecf651549513baf36baa377ca34c55",
+        "mask": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f",
+        "lights": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
+      },
+      "fbx_sha256": "26abe0f429f14cfc2113bbef6f524de740a89ff0db229b22c8972efc547f4a45",
+      "files": [
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase.fbx",
+          "sha256": "26abe0f429f14cfc2113bbef6f524de740a89ff0db229b22c8972efc547f4a45"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase.png",
+          "sha256": "33f72068169868c6e333929983565a2d11ecf651549513baf36baa377ca34c55"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase_Mask.png",
+          "sha256": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase_Lights.png",
+          "sha256": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
+        }
+      ],
+      "source_sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323",
+      "vehicle": "Base.NWNomadMotorhomeForest"
+    },
+    {
+      "name": "NW_FinishedMotorhomeIvoryArmored",
+      "large": true,
+      "factor": 1.18,
+      "vertices": 13693,
+      "faces": 11188,
+      "materials": [
+        {
+          "alias": "03 Ivory Armored belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "03 Ivory Armored paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Blue photovoltaic cells",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brown travel cases",
+          "tile": 8,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 9,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Graphite steel armor",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 11,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 12,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 17,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 18,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 19,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Olive utility cases",
+          "tile": 20,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Period steel rims",
+          "tile": 21,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 23,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 24,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 25,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 26,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rolled canvas bedding",
+          "tile": 27,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 28,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Securing straps",
+          "tile": 29,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 30,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        },
+        {
+          "alias": "Solar cell grid",
+          "tile": 31,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Tire rubber",
+          "tile": 32,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Zinc fasteners",
+          "tile": 33,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "glass_faces": 68,
+      "opaque_faces": 11120,
+      "minimum_uv_inset_px": 2.5,
+      "evaluated_faces": 11276,
+      "skipped_zero_area_faces": 88,
+      "skipped_by_object": {
+        "Cab door inner card.004": 12,
+        "Cab door inner card.005": 12,
+        "Closed living window barricade": 8,
+        "Closed living window barricade.001": 8,
+        "Closed living window barricade.002": 8,
+        "Closed living window barricade.003": 8,
+        "Fitted lower armor": 8,
+        "Fitted lower armor.001": 8,
+        "Fitted lower armor.002": 8,
+        "Fitted lower armor.003": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -3.3865997314453127,
+        -0.3690000057220459
+      ],
+      "max_m": [
+        1.3699999809265138,
+        3.480999755859375,
+        3.0599998474121093
+      ],
+      "cosmetic_rear_wheels": 2,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429",
+        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+      },
+      "fbx_sha256": "0d49467308762665b1b35ee81005957abd083e93a8bcbf7b31bfb43189a3acae",
+      "files": [
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored.fbx",
+          "sha256": "0d49467308762665b1b35ee81005957abd083e93a8bcbf7b31bfb43189a3acae"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored.png",
+          "sha256": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored_Mask.png",
+          "sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored_Lights.png",
+          "sha256": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+        }
+      ],
+      "source_sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323",
+      "vehicle": "Base.NWNomadMotorhomeIvoryArmored"
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestArmored",
+      "large": true,
+      "factor": 1.18,
+      "vertices": 13693,
+      "faces": 11188,
+      "materials": [
+        {
+          "alias": "04 Forest Armored belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "04 Forest Armored paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Blue photovoltaic cells",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brown travel cases",
+          "tile": 8,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 9,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Graphite steel armor",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 11,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 12,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 17,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 18,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 19,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Olive utility cases",
+          "tile": 20,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Period steel rims",
+          "tile": 21,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 23,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 24,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 25,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 26,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rolled canvas bedding",
+          "tile": 27,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 28,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Securing straps",
+          "tile": 29,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 30,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        },
+        {
+          "alias": "Solar cell grid",
+          "tile": 31,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Tire rubber",
+          "tile": 32,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Zinc fasteners",
+          "tile": 33,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "glass_faces": 68,
+      "opaque_faces": 11120,
+      "minimum_uv_inset_px": 2.5,
+      "evaluated_faces": 11276,
+      "skipped_zero_area_faces": 88,
+      "skipped_by_object": {
+        "Cab door inner card.006": 12,
+        "Cab door inner card.007": 12,
+        "Closed living window barricade.004": 8,
+        "Closed living window barricade.005": 8,
+        "Closed living window barricade.006": 8,
+        "Closed living window barricade.007": 8,
+        "Fitted lower armor.004": 8,
+        "Fitted lower armor.005": 8,
+        "Fitted lower armor.006": 8,
+        "Fitted lower armor.007": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -3.3865997314453127,
+        -0.3690000057220459
+      ],
+      "max_m": [
+        1.3699999809265138,
+        3.480999755859375,
+        3.0599998474121093
+      ],
+      "cosmetic_rear_wheels": 2,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f",
+        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+      },
+      "fbx_sha256": "e267a05e98e83b6ee6c8f13922c173cabac81b5cdad3b768553d5881ca96c048",
+      "files": [
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored.fbx",
+          "sha256": "e267a05e98e83b6ee6c8f13922c173cabac81b5cdad3b768553d5881ca96c048"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored.png",
+          "sha256": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored_Mask.png",
+          "sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6"
+        },
+        {
+          "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored_Lights.png",
+          "sha256": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+        }
+      ],
+      "source_sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323",
+      "vehicle": "Base.NWNomadMotorhomeForestArmored"
+    }
+  ]
+}
