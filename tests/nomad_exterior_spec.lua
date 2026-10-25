@@ -11,6 +11,13 @@ local function bootFixture(hasPack, hasPlaceholder)
         Load=function(_, name, body)
             assert(name=='ANomadStepVan')
             assert(body:find('85chevyStepVanStock',1,true))
+            -- Existing rack identity/model slot is retained, so installed rack
+            -- items and native cargo/install rules survive this visual override.
+            assert(body:find('part STP85Roofrack',1,true))
+            assert(body:find('model Roofrack0',1,true))
+            assert(body:find('file = NWNomadRoofrack',1,true))
+            assert(not body:find('itemType =',1,true))
+            assert(not body:find('container {',1,true))
             loads=loads+1
         end,
         LoadCommonBlock=function(_, body)

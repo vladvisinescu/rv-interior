@@ -27,6 +27,13 @@ local function prepareNomad()
         }
         template = DAMNglobal,
         template = DAMN85chevyStepVanTheCompleteRepair,
+        /* Replace only this variant's installed rack visual. The inherited
+           item, inventory capacity, access and install/remove rules stay intact. */
+        part STP85Roofrack {
+            model Roofrack0 {
+                file = NWNomadRoofrack,
+            }
+        }
         part NWNomadSolar {
             category = Other,
             model Panel {

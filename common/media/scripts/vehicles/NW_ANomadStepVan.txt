@@ -1,5 +1,14 @@
 module Base
 {
+    model NWNomadRoofrack
+    {
+        mesh = vehicles/NW_NomadRoofrack|NW_NomadRoofrack,
+        texture = Vehicles/Vehicles_85chevyStepVan_Interior,
+        shader = vehiclewheel,
+        static = TRUE,
+        scale = 0.1,
+    }
+
     model NWNomadSolar
     {
         mesh = vehicles/NW_NomadSolar|NW_NomadSolar,

@@ -1,0 +1,45 @@
+{
+  "source_sha256": "8c127daaf5229c7a9786ca2c8117fa6b9d870f2deb40e7ceb4aad34605ff1d21",
+  "assets": [
+    {
+      "file": "common/media/models_X/vehicles/NW_NomadSolar.fbx",
+      "vertices": 3234,
+      "faces": 2583,
+      "sha256": "c4b9e62dad565dff6a38f1172ef64d2bd250014c80c276b0409c880ef4779c06",
+      "bounds_m": [
+        [
+          -1.0175,
+          -3.08,
+          2.0508
+        ],
+        [
+          1.025,
+          1.04,
+          2.82375
+        ]
+      ]
+    },
+    {
+      "file": "common/media/models_X/vehicles/NW_NomadRoofrack.fbx",
+      "vertices": 224,
+      "faces": 308,
+      "sha256": "2e53aa289c96ec1219c68ab3682f3002ff125b08c648d84f9d605fa8daed38b4",
+      "bounds_m": [
+        [
+          -1.017079,
+          -3.070454,
+          0.04833
+        ],
+        [
+          1.121807,
+          0.249944,
+          2.367345
+        ]
+      ]
+    }
+  ],
+  "visual_only": true,
+  "native_rack_cargo_rules_preserved": true,
+  "native_reference": "KI5 Vehicles_85chevyStepVan_Body.fbx; only cargo cover component removed",
+  "attribution": "Native rack/ladder geometry and UVs remain KI5; private derived visual"
+}

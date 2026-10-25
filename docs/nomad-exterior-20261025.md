@@ -1,5 +1,10 @@
 # A Nomad Step-Van — exterior development
 
+Current revision: the user's [armored paint and equipment trial](nomad-armored-paint-20261025.md)
+removes the lettering, adds Moss + Ochre paint and a visual solar/tool roof,
+and replaces the rack's covered-cargo visual. The original acceptance record
+below describes the previous exterior, not acceptance of the new Deck trial.
+
 Requested design: muted olive-grey paint, dark trim, lowercase `nomad` once per
 side in tall, narrow lettering, and one low-profile solar panel. Display name:
 **A Nomad Step-Van**; vehicle script: **Base.ANomadStepVan**.
