@@ -15,7 +15,10 @@ OUT = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
 OUT.mkdir(parents=True, exist_ok=True)
 LARGE = '--large' in sys.argv
 WHEEL_REVIEW = '--wheel-review' in sys.argv
+DETAIL_REVIEW = '--detail-review' in sys.argv
 assert not (WHEEL_REVIEW and LARGE), 'Wheel-clearance review currently covers the compact model only'
+assert not DETAIL_REVIEW or (WHEEL_REVIEW and not LARGE), (
+    'Detail review requires --wheel-review and currently covers the compact model only')
 WHEEL_X = .84 if WHEEL_REVIEW else 1.06
 bpy.ops.object.select_all(action='SELECT')
 bpy.ops.object.delete(use_global=False)
@@ -188,6 +191,9 @@ def aircon():
 
 def travel_case(x,y,z,sx,sy,sz,mat):
     box('Secured roof case',(x,y,z),(sx,sy,sz),mat,.025)
+    if DETAIL_REVIEW:
+        box('Case mounting pad',(x,y,z-sz/2-.0075),
+            (sx*.65,sy*.72,.015),M['dark'])
     box('Case lid seam',(x,y,z+sz*.25),(sx+.008,sy+.008,.016),M['strap'])
     for off in (-sx*.28,sx*.28):
         box('Case securing strap',(x+off,y,z+sz/2+.009),(.035,sy+.015,.018),M['strap'])
@@ -201,6 +207,23 @@ def roof_gear():
     for z in (2.80,3.03):
         outline('Rack rail',[(-1.01,-2.48,z),(-1.01,2.48,z),
                               (1.01,2.48,z),(1.01,-2.48,z)],.021,M['armor'])
+    if DETAIL_REVIEW:
+        # Rear crossmembers and bearers support the existing case/generator
+        # positions. Keep the middle roof's AC and the forward vent clear.
+        for y in (-2.28,-1.50,-.66):
+            box('Rack load crossmember',(0,y,2.7925),(2.02,.04,.035),M['armor'])
+            for x in (-.94,.94):
+                box('Rack crossmember foot',(x,y,2.7475),(.045,.06,.055),M['armor'])
+        box('Rack left load bearer',(-.75,-1.205,2.8275),(.055,2.55,.035),M['armor'])
+        box('Rack right load bearer',(.65,-1.52,2.8275),(.055,1.92,.035),M['armor'])
+        for y in (-.53,-.05):
+            box('Utility case support bridge',(-.77,y,2.7925),(.31,.04,.035),M['armor'])
+            for x in (-.89,-.65):
+                box('Utility case support foot',(x,y,2.7475),(.04,.05,.055),M['armor'])
+        for y in (1.05,2.12):
+            box('Solar rack crossmember',(0,y,2.815),(2.02,.035,.045),M['armor'])
+            for x in (-.90,.90):
+                box('Solar support foot',(x,y,2.75625),(.04,.055,.0725),M['armor'])
     for x in (-.47,.47):
         box('Solar frame',(x,1.43,2.86),(.86,1.70,.045),M['trim'],.008)
         box('Solar cells',(x,1.43,2.888),(.81,1.65,.006),M['solar'])
@@ -214,12 +237,18 @@ def roof_gear():
     travel_case(-.77,-.29,2.97,.27,.66,.23,M['case'])
     # A compact enclosed generator; grille geometry is original, with no brand markings.
     box('Compact enclosed generator',(.57,-.76,3.015),(.48,.55,.34),M['roof'],.025)
+    if DETAIL_REVIEW:
+        box('Generator mounting pad',(.57,-.76,2.8375),(.36,.40,.015),M['dark'])
     for i in range(6):
         box('Generator ventilation grille',(.813,-.96+i*.069,3.01),(.008,.035,.20),M['dark'])
     rod('Roof spare tire',(-.15,-1.58,2.91),(-.15,-1.58,3.12),.32,M['tire'],24)
+    if DETAIL_REVIEW:
+        box('Spare cradle',(-.15,-1.58,2.86),(.22,.20,.10),M['armor'])
     rod('Spare wheel hub',(-.15,-1.58,3.125),(-.15,-1.58,3.14),.15,M['wheel'],16)
     box('Spare strap',(-.15,-1.58,3.151),(.055,.65,.02),M['strap'])
     rod('Dish pedestal',(.65,-1.52,2.82),(.65,-1.52,3.14),.026,M['trim'])
+    if DETAIL_REVIEW:
+        box('Dish pedestal foot',(.65,-1.52,2.815),(.12,.16,.02),M['armor'])
     # Small parabolic dish, shallow bowl with a restrained period appearance.
     origin = Vector((.65,-1.52,3.20))
     axis = Vector((0,.65,.76)).normalized()
@@ -286,23 +315,42 @@ def build_variant(name, palette, armored, center):
                 shutter(side,y,1.98,length,.66)
             else:
                 side_panel('Original living area window',side,y,1.98,length,.66,M['window'])
-                for i in (-1,1):
-                    box('Curtain behind glass',(side*1.099,y+i*length*.37,1.98),
-                        (.006,length*.18,.59),M['curtain'])
+                if not DETAIL_REVIEW:
+                    for i in (-1,1):
+                        box('Curtain behind glass',(side*1.099,y+i*length*.37,1.98),
+                            (.006,length*.18,.59),M['curtain'])
         # Cab side door and its handle remain distinct from the wraparound glass return.
         # Entry is behind the front wheel arch, with a real gap on both sides.
         side_panel('Cab door seam',side,.75,1.41,.67,1.70,body)
+        if DETAIL_REVIEW:
+            outline('Closed cab door gasket',[(side*1.107,.435,.580),
+                (side*1.107,1.065,.580),(side*1.107,1.065,2.240),
+                (side*1.107,.435,2.240)],.007,M['dark'])
+            box('Cab door belt stripe',(side*1.099,.75,1.25),(.006,.63,.27),stripe)
+            box('Cab door stripe pinline',(side*1.099,.75,1.089),(.006,.63,.019),M['trim'])
+            box('Closed cab door threshold',(side*1.105,.75,.560),(.07,.63,.04),M['trim'])
+            box('Cab door handle recess',(side*1.103,.54,1.38),(.009,.19,.085),M['dark'],.004)
+            for z in (.88,1.98):
+                box('Closed cab door hinge',(side*1.117,1.055,z),(.024,.036,.09),M['trim'],.003)
         box('Cab door handle',(side*1.12,.54,1.38),(.035,.14,.035),M['dark'])
         for y in (-.92,.30):
+            panel_y, panel_length = y, .95 if armored else .62
+            if DETAIL_REVIEW and y > 0:
+                # Keep the original rear edge while clearing the closed door;
+                # the base hatch's 13mm trim also stays behind its seam.
+                rear_edge = y-panel_length/2
+                panel_y, panel_length = (rear_edge+.395)/2, .395-rear_edge
             if armored:
-                side_panel('Fitted lower armor',side,y,.83,.95,.40,M['armor'],False)
-                bolts_side(side,y,.83,.95,.40)
+                side_panel('Fitted lower armor',side,panel_y,.83,panel_length,.40,M['armor'],False)
+                bolts_side(side,panel_y,.83,panel_length,.40)
             else:
-                side_panel('Lower service hatch',side,y,.79,.62,.31,body)
+                side_panel('Lower service hatch',side,panel_y,.79,panel_length,.31,body)
         for i in range(5):
             box('Side utility vent',(side*1.113,-1.02,1.47+i*.027),(.01,.34,.012),M['dark'])
         rod('Mirror support',(side*1.09,2.22,1.58),(side*1.32,2.26,1.67),.016,M['trim'])
         box('Cab mirror',(side*1.34,2.26,1.82),(.06,.15,.26),M['trim'],.012)
+        if DETAIL_REVIEW:
+            box('Rear-facing cab mirror pane',(side*1.34,2.182,1.82),(.038,.006,.216),M['glass'],.002)
     # One continuous panoramic glazing mesh wraps onto both side returns.
     path = [(-1.105,1.45),(-1.105,2.42),(-1.085,2.57),(-1.01,2.68),
             (-.91,2.709),(.91,2.709),(1.01,2.68),(1.085,2.57),
@@ -337,6 +385,11 @@ def build_variant(name, palette, armored, center):
     outline('Rear door seal',[(-.34,-2.72,.59),(.34,-2.72,.59),
                             (.34,-2.72,2.33),(-.34,-2.72,2.33)],.012,M['dark'])
     box('Rear door handle',(.25,-2.744,1.27),(.035,.025,.15),M['trim'])
+    if DETAIL_REVIEW:
+        box('Rear door belt stripe',(0,-2.741,1.25),(.62,.006,.27),stripe)
+        box('Closed rear door threshold',(0,-2.742,.59),(.64,.06,.035),M['trim'])
+        for z in (.93,2.14):
+            box('Closed rear door hinge',(-.30,-2.742,z),(.04,.035,.10),M['trim'],.003)
     for x,width in ((-.73,.45),(0,.43),(.73,.45)):
         box('Rear window shutter' if armored else 'Rear window',(x,-2.728,1.99),
             (width,.025,.61),M['armor'] if armored else M['window'],.008)
@@ -431,6 +484,8 @@ for name,col,vehicle_root in variants:
     scene['review_note']='Original hand-built Blender concept. Review exterior first; no game export/install yet.'
     scene['wheel_review'] = WHEEL_REVIEW
     scene['wheel_center_x_m'] = WHEEL_X
+    if DETAIL_REVIEW:
+        scene['detail_review'] = True
     # Useful solid/material viewport starting position as well as named cameras.
     for screen in bpy.data.screens:
         for area in screen.areas:

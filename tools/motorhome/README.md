@@ -265,3 +265,61 @@ were restored, and the main isolated Mac preview was synchronized without
 changing enabled-mod lists. No Deck deployment occurred. Evidence and exact
 limits are in the dated native document linked above. Commit identity is
 available from `git log -1` after this iteration is pushed.
+
+## Latest follow-up — approved wheels tested, model refinement next
+
+This supersedes the earlier intermediate handoff/checklist status. The approved
+±0.84 m compact wheel revision was exported in `cf596ab`, then cleanly booted in
+disposable Run28. All four variants passed ordinary walking/door entry, keyboard
+exit, forward/reverse movement and braking to zero. Ivory base and forest armored
+also produced native front-wheel samples at both ±0.9 rad steering limits.
+Full native steering/suspension collision clearance remains open; the extra
+logger did not complete on the other two variants. See the precise evidence and
+limits in the [native notes](../../docs/compact-camper-native-preview-2026-10-25.md).
+
+Run28 was saved and closed normally. Both temporary helpers were removed,
+original Tour launch preferences restored byte-for-byte, and Tour common/42 file
+sets/hashes verified against source. The disabled main Mac preview already has
+the approved export; no enabled-list or Deck change was made. The user confirmed
+the ivory armored manual rear-light comparison and daylight headlights; separate
+forest armored night/electrical evidence is recorded in the native notes.
+
+The user now prioritizes refining the models before more mechanics work. Keep
+visual changes in a fresh Blender review, preserve the accepted wheel/chassis
+fit, and show the review before another native export. Roof equipment supports,
+protruding curtain slabs, closed-door detail/stripe continuity and mirror faces
+are the first bounded visual pass. Larger-vehicle export and mapped interiors
+remain separate future work.
+
+### Compact detail review
+
+Build a separate visual review with the tested wheel fit retained:
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup \
+  --python-exit-code 1 --python tools/motorhome/build-preview.py -- \
+  .local/motorhome-detail-review-20261025-v2 --wheel-review --detail-review
+```
+
+`--detail-review` requires the compact `--wheel-review`. Without the detail flag,
+previous build geometry is retained. Use a new output directory for another
+iteration so earlier reviews and user edits remain recoverable.
+
+This review removes the exterior curtain slabs, supports the existing roof gear,
+adds closed-door gaskets/hinges/thresholds and belt-stripe continuity, and adds
+rear-facing mirror panes. The forward lower hatch/armor panel stops before the
+side door instead of overlapping its lower half; its fasteners follow the shorter
+panel. These are visual geometry changes, with existing material roles reused.
+Glass remains opaque, doors remain closed geometry, and roof equipment remains
+cosmetic. This review has not been approved or exported to the native payload.
+
+The v2 review was inspected in front/rear renders and opened in live Blender.
+Its actual-mesh comparison against accepted v4 preserves all 254 protected
+wheel/chassis/well/arch meshes per variant exactly. The existing 912-configuration
+wheel test retains 35 mm minimum clearance, 55 mm straight hub recess and 105 mm
+door/arch separation. Additional new/reworked detail meshes clear that authored
+wheel envelope by at least 199 mm, and roof supports clear AC/vent meshes by at
+least 78.6 mm. Reports `wheel-clearance.json` and `detail-clearance.json` sit beside
+the review. These are Blender geometry checks, with the native export still at
+the previously tested version. All 18 Lua and 10 Python host specs pass; immutable
+upstream hashes remain intact. No additional payload deployment was needed.
