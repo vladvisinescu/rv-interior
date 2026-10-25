@@ -173,15 +173,12 @@ claimed.
 
 Continue in this order:
 
-1. Fix the newly identified **pre-existing Nomad StepVan initialization error**
-   in code before any next native session. In
-   `common/media/lua/shared/rvInteriorNomadExterior.lua:31`, an embedded
-   `/* ... */` comment containing commas sits inside the generated vehicle-script
-   long string. The final reload reproduced `prepareNomad` calling
-   `VehicleScript.Load` and failing at native line 760. Move that explanatory
-   comment outside the generated script string and add a focused regression
-   check. This was identified at the stop/handover boundary and is **not fixed in
-   this block**; do not mistake it for a new compact-camper script failure.
+1. The **pre-existing Nomad StepVan initialization error** is fixed in `35c3ba7`.
+   The comma-bearing explanation now sits outside the generated vehicle-script
+   string. The focused host regression first reproduced the malformed top-level
+   value and passes with the fix; all 28 host specs pass. Mac-only preview sync
+   verified checksums and preserved disabled status. Native boot confirmation
+   still needs fresh game focus; the Tour snapshot was not changed by this fix.
 2. Once fresh game focus is granted, verify ordinary walking/door entry and exit,
    forward/reverse driving, steering and collision clearance on **all four**
    compact variants. Keep the successful forest movement result distinct from
@@ -190,7 +187,8 @@ Continue in this order:
 3. Finish native light checks: on/off, one bulb at a time to verify left/right
    handedness, brake versus tail intensity, battery dependence and night
    appearance. Front indicators currently have no new turn-signal behavior.
-4. Narrow and recess our wheel track and adjust the arches against the KI5
+4. Follow the [code-only graphics review](../../docs/motorhome-graphics-plan-2026-10-25.md).
+   Narrow and recess our wheel track and adjust the arches against the KI5
    StepVan reference. Our centers are ±1.06 with tire width 0.26, protruding
    approximately 0.1 beyond the body. KI5's reference centers are ±0.7778, with
    wheels recessed approximately 0.16. Do not widen our stance. Inspect widths,
