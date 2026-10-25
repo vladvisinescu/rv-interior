@@ -19,6 +19,9 @@ local function prepareNomad()
     local hasPack = manager:getVehicle('Base.85chevyStepVanTheCompleteRepair') ~= nil
     -- Native Load/Loaded are also used by the repair's existing conditional
     -- camper integration. All original part and animation assets stay external.
+    -- Replace only this variant's installed rack visual. The inherited item,
+    -- inventory capacity, access and install/remove rules stay intact. Keep
+    -- explanations outside the string: direct Load does not strip comments.
     local body = [[{
         enabled = true,
         forcedColor = 0 0 1,
@@ -28,8 +31,6 @@ local function prepareNomad()
         }
         template = DAMNglobal,
         template = DAMN85chevyStepVanTheCompleteRepair,
-        /* Replace only this variant's installed rack visual. The inherited
-           item, inventory capacity, access and install/remove rules stay intact. */
         part STP85Roofrack {
             model Roofrack0 {
                 file = NWNomadRoofrack,

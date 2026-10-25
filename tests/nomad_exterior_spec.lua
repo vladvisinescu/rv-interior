@@ -4,6 +4,23 @@ local source = 'common/media/lua/shared/rvInteriorNomadExterior.lua'
 package.loaded.rvInteriorShared = true
 local names = {'ANomadStepVan','ANomadStepVan2','ANomadStepVan3'}
 local textures = {'Vehicles/NW_ANomad_Shell','Vehicles/NW_ANomad_Shell_2','Vehicles/NW_ANomad_Shell_3'}
+local function assertLoadValues(body)
+    -- Native VehicleScript.Load calls ScriptParser.parse without stripping
+    -- comments, then reads split('=')[1] for each top-level comma-delimited
+    -- value (B42.21 line 760). Check that boundary, including comment fragments;
+    -- this is deliberately not a complete native vehicle-script parser.
+    local depth = 0
+    for token, delimiter in body:gmatch('([^{},]*)([{},])') do
+        if delimiter == '{' then
+            depth = depth + 1
+        elseif delimiter == '}' then
+            depth = depth - 1
+        elseif depth == 1 then
+            assert(token:match('^%s*[^=]+=%s*%S'),
+                'VehicleScript.Load received a top-level value without key/value: ' .. token)
+        end
+    end
+end
 local function bootFixture(hasPack, missing)
     local callbacks, loads, disabled, finalized, scripts = {}, {}, {}, {}, {}
     RVInterior = {}
@@ -14,6 +31,7 @@ local function bootFixture(hasPack, missing)
       scripts[id] = {
         Load=function(_, name, body)
             assert(name==id)
+            assertLoadValues(body)
             assert(body:find('85chevyStepVanStock',1,true))
             local texture = body:match('texture%s*=%s*([^,%s]+)')
             assert(texture==expectedTexture, 'paint variant loaded the wrong fixed skin')

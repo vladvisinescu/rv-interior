@@ -235,3 +235,23 @@ removed, original options.ini/latestSave.ini backups restored byte-for-byte,
 and the test game saved and closed to release focus. Production and Deck were
 untouched. The fresh-chat plan is in tools/motorhome/README.md; further game use
 must wait for the user's next focus authorization.
+
+## Code-only Nomad initialization correction
+
+The follow-on chat moved the roof-rack explanation outside the generated string
+in `rvInteriorNomadExterior.lua`. Read-only installed bytecode inspection confirms
+that direct `VehicleScript.Load` invokes `ScriptParser.parse` without the normal
+file loader's comment stripping, then indexes the second `=` split element at
+line 760. Commas inside the embedded comment therefore created invalid values.
+
+The existing Nomad host spec now checks the actual generated top-level values at
+the Load boundary for every paint variant. It failed on the original comment's
+first comma-delimited fragment and passes with the corrected payload. All 18 Lua
+and 10 Python host specs pass; upstream hashes remain intact. Mac-only preview
+sync verified common/42 checksums and retained the disabled default mod status.
+The sync log is `.local/nomad-init-fix-sync-20261025.log`.
+
+No game was launched, focused or controlled. The Tour snapshot, session
+preferences, enabled lists, saves and Deck were untouched. Native Nomad boot
+confirmation remains pending fresh game access, alongside the compact vehicle
+acceptance checks above.
