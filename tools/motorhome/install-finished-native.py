@@ -16,8 +16,28 @@ for directory in map(Path, sys.argv[1:]):
     manifest = json.loads((directory/'manifest.json').read_text())
     assert len(manifest['assets']) == 4
     sources.append({key: manifest[key] for key in ('source_sha256', 'atlas_size', 'tile_size', 'native_doors')})
+    refinement=any(r.get('native_lod') for r in manifest['assets'])
+    if refinement:
+        checked=json.loads((directory/'export-checks.json').read_text())
+        imported=json.loads((directory/'native-import-checks.json').read_text())
+        assert checked['source_sha256']==manifest['source_sha256']
+        assert {r['name'] for r in checked['assets']}=={r['name'] for r in manifest['assets']}
+        assert len(imported)==4
     for record in manifest['assets']:
         name = record['name']
+        if refinement:
+            source_check=next(r for r in checked['assets'] if r['name']==name)
+            assert source_check['fbx_sha256']==record['fbx_sha256']
+            assert source_check['ownership_sha256']==record['ownership_sha256']
+            native=next(r for r in imported if r['name']==name)
+            assert native['sha256']==record['fbx_sha256'] and 0<native['imported_vertices']<65000
+            record['native_imported_vertices']=native['imported_vertices']
+            owner=directory/record['ownership_file']
+            assert hashlib.sha256(owner.read_bytes()).hexdigest()==record['ownership_sha256']
+            destination=ROOT/'tools/motorhome/owners'/owner.name
+            destination.parent.mkdir(exist_ok=True)
+            pending.append((owner,destination))
+            record['ownership_path']=str(destination.relative_to(ROOT))
         files = []
         for suffix, subdir, extension, digest in [
             ('', 'models', '.fbx', record['fbx_sha256']),
@@ -86,6 +106,9 @@ for record in records:
 lines += ['}', '']
 (ROOT/'common/media/scripts/vehicles/NW_FinishedMotorhomes.txt').write_text('\n'.join(lines))
 translations_path.write_text(json.dumps(translations, indent=2)+'\n')
-(ROOT/'tools/motorhome/finished-native-assets.json').write_text(json.dumps(
-    {'sources':sources,'assets':records,'rendering':rendering_record(ROOT)},indent=2)+'\n')
+delivery={'sources':sources,'assets':records,'rendering':rendering_record(ROOT)}
+if any(r.get('native_lod') for r in records):
+    delivery['refinement']=dict(revision='shell-cab-v1',evidence='docs/motorhome-refinement-20261027.md',
+        scope='source/export/import checked; full runtime matrix pending for each delivery')
+(ROOT/'tools/motorhome/finished-native-assets.json').write_text(json.dumps(delivery,indent=2)+'\n')
 print('Installed eight finished native exterior previews; no game files changed')

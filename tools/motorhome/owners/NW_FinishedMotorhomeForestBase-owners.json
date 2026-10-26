@@ -1,0 +1,8560 @@
+{
+  "source_sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6",
+  "name": "NW_FinishedMotorhomeForestBase",
+  "vertices": 12728,
+  "faces": 10974,
+  "corners": 45232,
+  "owners": [
+    {
+      "name": "AC louvre.016",
+      "door_group": "fixed",
+      "vertices": [
+        0,
+        8
+      ],
+      "faces": [
+        0,
+        6
+      ],
+      "corners": [
+        0,
+        24
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.017",
+      "door_group": "fixed",
+      "vertices": [
+        8,
+        16
+      ],
+      "faces": [
+        6,
+        12
+      ],
+      "corners": [
+        24,
+        48
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.018",
+      "door_group": "fixed",
+      "vertices": [
+        16,
+        24
+      ],
+      "faces": [
+        12,
+        18
+      ],
+      "corners": [
+        48,
+        72
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.019",
+      "door_group": "fixed",
+      "vertices": [
+        24,
+        32
+      ],
+      "faces": [
+        18,
+        24
+      ],
+      "corners": [
+        72,
+        96
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.020",
+      "door_group": "fixed",
+      "vertices": [
+        32,
+        40
+      ],
+      "faces": [
+        24,
+        30
+      ],
+      "corners": [
+        96,
+        120
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.021",
+      "door_group": "fixed",
+      "vertices": [
+        40,
+        48
+      ],
+      "faces": [
+        30,
+        36
+      ],
+      "corners": [
+        120,
+        144
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.022",
+      "door_group": "fixed",
+      "vertices": [
+        48,
+        56
+      ],
+      "faces": [
+        36,
+        42
+      ],
+      "corners": [
+        144,
+        168
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.023",
+      "door_group": "fixed",
+      "vertices": [
+        56,
+        64
+      ],
+      "faces": [
+        42,
+        48
+      ],
+      "corners": [
+        168,
+        192
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.024",
+      "door_group": "fixed",
+      "vertices": [
+        64,
+        72
+      ],
+      "faces": [
+        48,
+        54
+      ],
+      "corners": [
+        192,
+        216
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.025",
+      "door_group": "fixed",
+      "vertices": [
+        72,
+        80
+      ],
+      "faces": [
+        54,
+        60
+      ],
+      "corners": [
+        216,
+        240
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.026",
+      "door_group": "fixed",
+      "vertices": [
+        80,
+        88
+      ],
+      "faces": [
+        60,
+        66
+      ],
+      "corners": [
+        240,
+        264
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.027",
+      "door_group": "fixed",
+      "vertices": [
+        88,
+        96
+      ],
+      "faces": [
+        66,
+        72
+      ],
+      "corners": [
+        264,
+        288
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.028",
+      "door_group": "fixed",
+      "vertices": [
+        96,
+        104
+      ],
+      "faces": [
+        72,
+        78
+      ],
+      "corners": [
+        288,
+        312
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.029",
+      "door_group": "fixed",
+      "vertices": [
+        104,
+        112
+      ],
+      "faces": [
+        78,
+        84
+      ],
+      "corners": [
+        312,
+        336
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.030",
+      "door_group": "fixed",
+      "vertices": [
+        112,
+        120
+      ],
+      "faces": [
+        84,
+        90
+      ],
+      "corners": [
+        336,
+        360
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC louvre.031",
+      "door_group": "fixed",
+      "vertices": [
+        120,
+        128
+      ],
+      "faces": [
+        90,
+        96
+      ],
+      "corners": [
+        360,
+        384
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "AC mounting gasket.001",
+      "door_group": "fixed",
+      "vertices": [
+        128,
+        136
+      ],
+      "faces": [
+        96,
+        102
+      ],
+      "corners": [
+        384,
+        408
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Angular wheel arch0.002",
+      "door_group": "fixed",
+      "vertices": [
+        136,
+        148
+      ],
+      "faces": [
+        102,
+        110
+      ],
+      "corners": [
+        408,
+        444
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch0.003",
+      "door_group": "fixed",
+      "vertices": [
+        148,
+        160
+      ],
+      "faces": [
+        110,
+        118
+      ],
+      "corners": [
+        444,
+        480
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch1.002",
+      "door_group": "fixed",
+      "vertices": [
+        160,
+        172
+      ],
+      "faces": [
+        118,
+        126
+      ],
+      "corners": [
+        480,
+        516
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch1.003",
+      "door_group": "fixed",
+      "vertices": [
+        172,
+        184
+      ],
+      "faces": [
+        126,
+        134
+      ],
+      "corners": [
+        516,
+        552
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch2.002",
+      "door_group": "fixed",
+      "vertices": [
+        184,
+        196
+      ],
+      "faces": [
+        134,
+        142
+      ],
+      "corners": [
+        552,
+        588
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch2.003",
+      "door_group": "fixed",
+      "vertices": [
+        196,
+        208
+      ],
+      "faces": [
+        142,
+        150
+      ],
+      "corners": [
+        588,
+        624
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch3.002",
+      "door_group": "fixed",
+      "vertices": [
+        208,
+        220
+      ],
+      "faces": [
+        150,
+        158
+      ],
+      "corners": [
+        624,
+        660
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch3.003",
+      "door_group": "fixed",
+      "vertices": [
+        220,
+        232
+      ],
+      "faces": [
+        158,
+        166
+      ],
+      "corners": [
+        660,
+        696
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch4.002",
+      "door_group": "fixed",
+      "vertices": [
+        232,
+        244
+      ],
+      "faces": [
+        166,
+        174
+      ],
+      "corners": [
+        696,
+        732
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Angular wheel arch4.003",
+      "door_group": "fixed",
+      "vertices": [
+        244,
+        256
+      ],
+      "faces": [
+        174,
+        182
+      ],
+      "corners": [
+        732,
+        768
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Body side shell.002",
+      "door_group": "fixed",
+      "vertices": [
+        256,
+        728
+      ],
+      "faces": [
+        182,
+        656
+      ],
+      "corners": [
+        768,
+        2664
+      ],
+      "triangles": 948
+    },
+    {
+      "name": "Body side shell.003",
+      "door_group": "fixed",
+      "vertices": [
+        728,
+        1200
+      ],
+      "faces": [
+        656,
+        1130
+      ],
+      "corners": [
+        2664,
+        4560
+      ],
+      "triangles": 948
+    },
+    {
+      "name": "Cab door belt stripe.002",
+      "door_group": "left_cab",
+      "vertices": [
+        1200,
+        1208
+      ],
+      "faces": [
+        1130,
+        1136
+      ],
+      "corners": [
+        4560,
+        4584
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Cab door belt stripe.003",
+      "door_group": "right_cab",
+      "vertices": [
+        1208,
+        1216
+      ],
+      "faces": [
+        1136,
+        1142
+      ],
+      "corners": [
+        4584,
+        4608
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Cab door handle recess.002",
+      "door_group": "left_cab",
+      "vertices": [
+        1216,
+        1240
+      ],
+      "faces": [
+        1142,
+        1168
+      ],
+      "corners": [
+        4608,
+        4704
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab door handle recess.003",
+      "door_group": "right_cab",
+      "vertices": [
+        1240,
+        1264
+      ],
+      "faces": [
+        1168,
+        1194
+      ],
+      "corners": [
+        4704,
+        4800
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab door handle.002",
+      "door_group": "left_cab",
+      "vertices": [
+        1264,
+        1272
+      ],
+      "faces": [
+        1194,
+        1200
+      ],
+      "corners": [
+        4800,
+        4824
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Cab door handle.003",
+      "door_group": "right_cab",
+      "vertices": [
+        1272,
+        1280
+      ],
+      "faces": [
+        1200,
+        1206
+      ],
+      "corners": [
+        4824,
+        4848
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Cab door inner armrest.002",
+      "door_group": "left_cab",
+      "vertices": [
+        1280,
+        1376
+      ],
+      "faces": [
+        1206,
+        1304
+      ],
+      "corners": [
+        4848,
+        5232
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Cab door inner armrest.003",
+      "door_group": "right_cab",
+      "vertices": [
+        1376,
+        1472
+      ],
+      "faces": [
+        1304,
+        1402
+      ],
+      "corners": [
+        5232,
+        5616
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Cab door inner card.002",
+      "door_group": "left_cab",
+      "vertices": [
+        1472,
+        1568
+      ],
+      "faces": [
+        1402,
+        1484
+      ],
+      "corners": [
+        5616,
+        5936
+      ],
+      "triangles": 156
+    },
+    {
+      "name": "Cab door inner card.003",
+      "door_group": "right_cab",
+      "vertices": [
+        1568,
+        1664
+      ],
+      "faces": [
+        1484,
+        1566
+      ],
+      "corners": [
+        5936,
+        6256
+      ],
+      "triangles": 156
+    },
+    {
+      "name": "Cab door inner pocket.002",
+      "door_group": "left_cab",
+      "vertices": [
+        1664,
+        1760
+      ],
+      "faces": [
+        1566,
+        1664
+      ],
+      "corners": [
+        6256,
+        6640
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Cab door inner pocket.003",
+      "door_group": "right_cab",
+      "vertices": [
+        1760,
+        1856
+      ],
+      "faces": [
+        1664,
+        1762
+      ],
+      "corners": [
+        6640,
+        7024
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Cab door inner pull.002",
+      "door_group": "left_cab",
+      "vertices": [
+        1856,
+        1880
+      ],
+      "faces": [
+        1762,
+        1776
+      ],
+      "corners": [
+        7024,
+        7096
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab door inner pull.003",
+      "door_group": "right_cab",
+      "vertices": [
+        1880,
+        1904
+      ],
+      "faces": [
+        1776,
+        1790
+      ],
+      "corners": [
+        7096,
+        7168
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab door seam trim0.002",
+      "door_group": "fixed",
+      "vertices": [
+        1904,
+        1916
+      ],
+      "faces": [
+        1790,
+        1798
+      ],
+      "corners": [
+        7168,
+        7204
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Cab door seam trim0.003",
+      "door_group": "fixed",
+      "vertices": [
+        1916,
+        1928
+      ],
+      "faces": [
+        1798,
+        1806
+      ],
+      "corners": [
+        7204,
+        7240
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Cab door seam trim1.002",
+      "door_group": "fixed",
+      "vertices": [
+        1928,
+        1940
+      ],
+      "faces": [
+        1806,
+        1814
+      ],
+      "corners": [
+        7240,
+        7276
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Cab door seam trim1.003",
+      "door_group": "fixed",
+      "vertices": [
+        1940,
+        1952
+      ],
+      "faces": [
+        1814,
+        1822
+      ],
+      "corners": [
+        7276,
+        7312
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Cab door seam trim2.002",
+      "door_group": "fixed",
+      "vertices": [
+        1952,
+        1964
+      ],
+      "faces": [
+        1822,
+        1830
+      ],
+      "corners": [
+        7312,
+        7348
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Cab door seam trim2.003",
+      "door_group": "fixed",
+      "vertices": [
+        1964,
+        1976
+      ],
+      "faces": [
+        1830,
+        1838
+      ],
+      "corners": [
+        7348,
+        7384
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Cab door seam trim3.002",
+      "door_group": "fixed",
+      "vertices": [
+        1976,
+        1988
+      ],
+      "faces": [
+        1838,
+        1846
+      ],
+      "corners": [
+        7384,
+        7420
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Cab door seam trim3.003",
+      "door_group": "fixed",
+      "vertices": [
+        1988,
+        2000
+      ],
+      "faces": [
+        1846,
+        1854
+      ],
+      "corners": [
+        7420,
+        7456
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Cab door seam.002",
+      "door_group": "left_cab",
+      "vertices": [
+        2000,
+        2096
+      ],
+      "faces": [
+        1854,
+        1952
+      ],
+      "corners": [
+        7456,
+        7840
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Cab door seam.003",
+      "door_group": "right_cab",
+      "vertices": [
+        2096,
+        2192
+      ],
+      "faces": [
+        1952,
+        2050
+      ],
+      "corners": [
+        7840,
+        8224
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Cab door stripe pinline.002",
+      "door_group": "left_cab",
+      "vertices": [
+        2192,
+        2200
+      ],
+      "faces": [
+        2050,
+        2056
+      ],
+      "corners": [
+        8224,
+        8248
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Cab door stripe pinline.003",
+      "door_group": "right_cab",
+      "vertices": [
+        2200,
+        2208
+      ],
+      "faces": [
+        2056,
+        2062
+      ],
+      "corners": [
+        8248,
+        8272
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Cab entrance step.002",
+      "door_group": "fixed",
+      "vertices": [
+        2208,
+        2216
+      ],
+      "faces": [
+        2062,
+        2068
+      ],
+      "corners": [
+        8272,
+        8296
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Cab entrance step.003",
+      "door_group": "fixed",
+      "vertices": [
+        2216,
+        2224
+      ],
+      "faces": [
+        2068,
+        2074
+      ],
+      "corners": [
+        8296,
+        8320
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Cab fixed hinge pin.004",
+      "door_group": "fixed",
+      "vertices": [
+        2224,
+        2248
+      ],
+      "faces": [
+        2074,
+        2088
+      ],
+      "corners": [
+        8320,
+        8392
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab fixed hinge pin.005",
+      "door_group": "fixed",
+      "vertices": [
+        2248,
+        2272
+      ],
+      "faces": [
+        2088,
+        2102
+      ],
+      "corners": [
+        8392,
+        8464
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab fixed hinge pin.006",
+      "door_group": "fixed",
+      "vertices": [
+        2272,
+        2296
+      ],
+      "faces": [
+        2102,
+        2116
+      ],
+      "corners": [
+        8464,
+        8536
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab fixed hinge pin.007",
+      "door_group": "fixed",
+      "vertices": [
+        2296,
+        2320
+      ],
+      "faces": [
+        2116,
+        2130
+      ],
+      "corners": [
+        8536,
+        8608
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab glass end reveal.002",
+      "door_group": "fixed",
+      "vertices": [
+        2320,
+        2376
+      ],
+      "faces": [
+        2130,
+        2184
+      ],
+      "corners": [
+        8608,
+        8824
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Cab glass end reveal.003",
+      "door_group": "fixed",
+      "vertices": [
+        2376,
+        2432
+      ],
+      "faces": [
+        2184,
+        2238
+      ],
+      "corners": [
+        8824,
+        9040
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Cab glass end seal.002",
+      "door_group": "fixed",
+      "vertices": [
+        2432,
+        2448
+      ],
+      "faces": [
+        2238,
+        2248
+      ],
+      "corners": [
+        9040,
+        9088
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Cab glass end seal.003",
+      "door_group": "fixed",
+      "vertices": [
+        2448,
+        2464
+      ],
+      "faces": [
+        2248,
+        2258
+      ],
+      "corners": [
+        9088,
+        9136
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Cab hinge leaf strap.004",
+      "door_group": "left_cab",
+      "vertices": [
+        2464,
+        2520
+      ],
+      "faces": [
+        2258,
+        2312
+      ],
+      "corners": [
+        9136,
+        9352
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Cab hinge leaf strap.005",
+      "door_group": "left_cab",
+      "vertices": [
+        2520,
+        2576
+      ],
+      "faces": [
+        2312,
+        2366
+      ],
+      "corners": [
+        9352,
+        9568
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Cab hinge leaf strap.006",
+      "door_group": "right_cab",
+      "vertices": [
+        2576,
+        2632
+      ],
+      "faces": [
+        2366,
+        2420
+      ],
+      "corners": [
+        9568,
+        9784
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Cab hinge leaf strap.007",
+      "door_group": "right_cab",
+      "vertices": [
+        2632,
+        2688
+      ],
+      "faces": [
+        2420,
+        2474
+      ],
+      "corners": [
+        9784,
+        10000
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Cab mirror.002",
+      "door_group": "fixed",
+      "vertices": [
+        2688,
+        2712
+      ],
+      "faces": [
+        2474,
+        2500
+      ],
+      "corners": [
+        10000,
+        10096
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab mirror.003",
+      "door_group": "fixed",
+      "vertices": [
+        2712,
+        2736
+      ],
+      "faces": [
+        2500,
+        2526
+      ],
+      "corners": [
+        10096,
+        10192
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Cab transition step.001",
+      "door_group": "fixed",
+      "vertices": [
+        2736,
+        2744
+      ],
+      "faces": [
+        2526,
+        2532
+      ],
+      "corners": [
+        10192,
+        10216
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Central rear floor.001",
+      "door_group": "fixed",
+      "vertices": [
+        2744,
+        2752
+      ],
+      "faces": [
+        2532,
+        2538
+      ],
+      "corners": [
+        10216,
+        10240
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Closed cab door gasket0.002",
+      "door_group": "left_cab",
+      "vertices": [
+        2752,
+        2764
+      ],
+      "faces": [
+        2538,
+        2546
+      ],
+      "corners": [
+        10240,
+        10276
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Closed cab door gasket0.003",
+      "door_group": "right_cab",
+      "vertices": [
+        2764,
+        2776
+      ],
+      "faces": [
+        2546,
+        2554
+      ],
+      "corners": [
+        10276,
+        10312
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Closed cab door gasket1.002",
+      "door_group": "left_cab",
+      "vertices": [
+        2776,
+        2788
+      ],
+      "faces": [
+        2554,
+        2562
+      ],
+      "corners": [
+        10312,
+        10348
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Closed cab door gasket1.003",
+      "door_group": "right_cab",
+      "vertices": [
+        2788,
+        2800
+      ],
+      "faces": [
+        2562,
+        2570
+      ],
+      "corners": [
+        10348,
+        10384
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Closed cab door gasket2.002",
+      "door_group": "left_cab",
+      "vertices": [
+        2800,
+        2812
+      ],
+      "faces": [
+        2570,
+        2578
+      ],
+      "corners": [
+        10384,
+        10420
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Closed cab door gasket2.003",
+      "door_group": "right_cab",
+      "vertices": [
+        2812,
+        2824
+      ],
+      "faces": [
+        2578,
+        2586
+      ],
+      "corners": [
+        10420,
+        10456
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Closed cab door gasket3.002",
+      "door_group": "left_cab",
+      "vertices": [
+        2824,
+        2836
+      ],
+      "faces": [
+        2586,
+        2594
+      ],
+      "corners": [
+        10456,
+        10492
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Closed cab door gasket3.003",
+      "door_group": "right_cab",
+      "vertices": [
+        2836,
+        2848
+      ],
+      "faces": [
+        2594,
+        2602
+      ],
+      "corners": [
+        10492,
+        10528
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Closed cab door hinge.004",
+      "door_group": "left_cab",
+      "vertices": [
+        2848,
+        2872
+      ],
+      "faces": [
+        2602,
+        2628
+      ],
+      "corners": [
+        10528,
+        10624
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Closed cab door hinge.005",
+      "door_group": "left_cab",
+      "vertices": [
+        2872,
+        2896
+      ],
+      "faces": [
+        2628,
+        2654
+      ],
+      "corners": [
+        10624,
+        10720
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Closed cab door hinge.006",
+      "door_group": "right_cab",
+      "vertices": [
+        2896,
+        2920
+      ],
+      "faces": [
+        2654,
+        2680
+      ],
+      "corners": [
+        10720,
+        10816
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Closed cab door hinge.007",
+      "door_group": "right_cab",
+      "vertices": [
+        2920,
+        2944
+      ],
+      "faces": [
+        2680,
+        2706
+      ],
+      "corners": [
+        10816,
+        10912
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Closed cab door threshold.002",
+      "door_group": "fixed",
+      "vertices": [
+        2944,
+        2952
+      ],
+      "faces": [
+        2706,
+        2712
+      ],
+      "corners": [
+        10912,
+        10936
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Closed cab door threshold.003",
+      "door_group": "fixed",
+      "vertices": [
+        2952,
+        2960
+      ],
+      "faces": [
+        2712,
+        2718
+      ],
+      "corners": [
+        10936,
+        10960
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Closed rear door hinge.002",
+      "door_group": "rear",
+      "vertices": [
+        2960,
+        2984
+      ],
+      "faces": [
+        2718,
+        2744
+      ],
+      "corners": [
+        10960,
+        11056
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Closed rear door hinge.003",
+      "door_group": "rear",
+      "vertices": [
+        2984,
+        3008
+      ],
+      "faces": [
+        2744,
+        2770
+      ],
+      "corners": [
+        11056,
+        11152
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Closed rear door threshold.001",
+      "door_group": "fixed",
+      "vertices": [
+        3008,
+        3016
+      ],
+      "faces": [
+        2770,
+        2776
+      ],
+      "corners": [
+        11152,
+        11176
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Continuous tandem wheel arch0.002",
+      "door_group": "fixed",
+      "vertices": [
+        3016,
+        3028
+      ],
+      "faces": [
+        2776,
+        2784
+      ],
+      "corners": [
+        11176,
+        11212
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch0.003",
+      "door_group": "fixed",
+      "vertices": [
+        3028,
+        3040
+      ],
+      "faces": [
+        2784,
+        2792
+      ],
+      "corners": [
+        11212,
+        11248
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch1.002",
+      "door_group": "fixed",
+      "vertices": [
+        3040,
+        3052
+      ],
+      "faces": [
+        2792,
+        2800
+      ],
+      "corners": [
+        11248,
+        11284
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch1.003",
+      "door_group": "fixed",
+      "vertices": [
+        3052,
+        3064
+      ],
+      "faces": [
+        2800,
+        2808
+      ],
+      "corners": [
+        11284,
+        11320
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch2.002",
+      "door_group": "fixed",
+      "vertices": [
+        3064,
+        3076
+      ],
+      "faces": [
+        2808,
+        2816
+      ],
+      "corners": [
+        11320,
+        11356
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch2.003",
+      "door_group": "fixed",
+      "vertices": [
+        3076,
+        3088
+      ],
+      "faces": [
+        2816,
+        2824
+      ],
+      "corners": [
+        11356,
+        11392
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch3.002",
+      "door_group": "fixed",
+      "vertices": [
+        3088,
+        3100
+      ],
+      "faces": [
+        2824,
+        2832
+      ],
+      "corners": [
+        11392,
+        11428
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch3.003",
+      "door_group": "fixed",
+      "vertices": [
+        3100,
+        3112
+      ],
+      "faces": [
+        2832,
+        2840
+      ],
+      "corners": [
+        11428,
+        11464
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch4.002",
+      "door_group": "fixed",
+      "vertices": [
+        3112,
+        3124
+      ],
+      "faces": [
+        2840,
+        2848
+      ],
+      "corners": [
+        11464,
+        11500
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Continuous tandem wheel arch4.003",
+      "door_group": "fixed",
+      "vertices": [
+        3124,
+        3136
+      ],
+      "faces": [
+        2848,
+        2856
+      ],
+      "corners": [
+        11500,
+        11536
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Dark radiator grille.001",
+      "door_group": "fixed",
+      "vertices": [
+        3136,
+        3144
+      ],
+      "faces": [
+        2856,
+        2862
+      ],
+      "corners": [
+        11536,
+        11560
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.010",
+      "door_group": "fixed",
+      "vertices": [
+        3144,
+        3152
+      ],
+      "faces": [
+        2862,
+        2868
+      ],
+      "corners": [
+        11560,
+        11584
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.011",
+      "door_group": "fixed",
+      "vertices": [
+        3152,
+        3160
+      ],
+      "faces": [
+        2868,
+        2874
+      ],
+      "corners": [
+        11584,
+        11608
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.012",
+      "door_group": "fixed",
+      "vertices": [
+        3160,
+        3168
+      ],
+      "faces": [
+        2874,
+        2880
+      ],
+      "corners": [
+        11608,
+        11632
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.013",
+      "door_group": "fixed",
+      "vertices": [
+        3168,
+        3176
+      ],
+      "faces": [
+        2880,
+        2886
+      ],
+      "corners": [
+        11632,
+        11656
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.014",
+      "door_group": "fixed",
+      "vertices": [
+        3176,
+        3184
+      ],
+      "faces": [
+        2886,
+        2892
+      ],
+      "corners": [
+        11656,
+        11680
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.015",
+      "door_group": "fixed",
+      "vertices": [
+        3184,
+        3192
+      ],
+      "faces": [
+        2892,
+        2898
+      ],
+      "corners": [
+        11680,
+        11704
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.016",
+      "door_group": "fixed",
+      "vertices": [
+        3192,
+        3200
+      ],
+      "faces": [
+        2898,
+        2904
+      ],
+      "corners": [
+        11704,
+        11728
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.017",
+      "door_group": "fixed",
+      "vertices": [
+        3200,
+        3208
+      ],
+      "faces": [
+        2904,
+        2910
+      ],
+      "corners": [
+        11728,
+        11752
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.018",
+      "door_group": "fixed",
+      "vertices": [
+        3208,
+        3216
+      ],
+      "faces": [
+        2910,
+        2916
+      ],
+      "corners": [
+        11752,
+        11776
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent slot.019",
+      "door_group": "fixed",
+      "vertices": [
+        3216,
+        3224
+      ],
+      "faces": [
+        2916,
+        2922
+      ],
+      "corners": [
+        11776,
+        11800
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent.002",
+      "door_group": "fixed",
+      "vertices": [
+        3224,
+        3232
+      ],
+      "faces": [
+        2922,
+        2928
+      ],
+      "corners": [
+        11800,
+        11824
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard vent.003",
+      "door_group": "fixed",
+      "vertices": [
+        3232,
+        3240
+      ],
+      "faces": [
+        2928,
+        2934
+      ],
+      "corners": [
+        11824,
+        11848
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Dashboard.001",
+      "door_group": "fixed",
+      "vertices": [
+        3240,
+        3336
+      ],
+      "faces": [
+        2934,
+        3032
+      ],
+      "corners": [
+        11848,
+        12232
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Dead flat roof.001",
+      "door_group": "fixed",
+      "vertices": [
+        3336,
+        3360
+      ],
+      "faces": [
+        3032,
+        3058
+      ],
+      "corners": [
+        12232,
+        12328
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Front cab shell.001",
+      "door_group": "fixed",
+      "vertices": [
+        3360,
+        3472
+      ],
+      "faces": [
+        3058,
+        3166
+      ],
+      "corners": [
+        12328,
+        12760
+      ],
+      "triangles": 216
+    },
+    {
+      "name": "Front grille surround.001",
+      "door_group": "fixed",
+      "vertices": [
+        3472,
+        3480
+      ],
+      "faces": [
+        3166,
+        3172
+      ],
+      "corners": [
+        12760,
+        12784
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Front indicator.002",
+      "door_group": "fixed",
+      "vertices": [
+        3480,
+        3504
+      ],
+      "faces": [
+        3172,
+        3198
+      ],
+      "corners": [
+        12784,
+        12880
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Front indicator.003",
+      "door_group": "fixed",
+      "vertices": [
+        3504,
+        3528
+      ],
+      "faces": [
+        3198,
+        3224
+      ],
+      "corners": [
+        12880,
+        12976
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Front/rear belt stripe.002",
+      "door_group": "fixed",
+      "vertices": [
+        3528,
+        3544
+      ],
+      "faces": [
+        3224,
+        3236
+      ],
+      "corners": [
+        12976,
+        13024
+      ],
+      "triangles": 24
+    },
+    {
+      "name": "Front/rear belt stripe.003",
+      "door_group": "fixed",
+      "vertices": [
+        3544,
+        3552
+      ],
+      "faces": [
+        3236,
+        3242
+      ],
+      "corners": [
+        13024,
+        13048
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Front/rear lower body.002",
+      "door_group": "fixed",
+      "vertices": [
+        3552,
+        3576
+      ],
+      "faces": [
+        3242,
+        3264
+      ],
+      "corners": [
+        13048,
+        13136
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Front/rear lower body.003",
+      "door_group": "fixed",
+      "vertices": [
+        3576,
+        3584
+      ],
+      "faces": [
+        3264,
+        3270
+      ],
+      "corners": [
+        13136,
+        13160
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Gauge bezel.003",
+      "door_group": "fixed",
+      "vertices": [
+        3584,
+        3624
+      ],
+      "faces": [
+        3270,
+        3292
+      ],
+      "corners": [
+        13160,
+        13280
+      ],
+      "triangles": 76
+    },
+    {
+      "name": "Gauge bezel.004",
+      "door_group": "fixed",
+      "vertices": [
+        3624,
+        3664
+      ],
+      "faces": [
+        3292,
+        3314
+      ],
+      "corners": [
+        13280,
+        13400
+      ],
+      "triangles": 76
+    },
+    {
+      "name": "Gauge bezel.005",
+      "door_group": "fixed",
+      "vertices": [
+        3664,
+        3704
+      ],
+      "faces": [
+        3314,
+        3336
+      ],
+      "corners": [
+        13400,
+        13520
+      ],
+      "triangles": 76
+    },
+    {
+      "name": "Gauge face.003",
+      "door_group": "fixed",
+      "vertices": [
+        3704,
+        3744
+      ],
+      "faces": [
+        3336,
+        3358
+      ],
+      "corners": [
+        13520,
+        13640
+      ],
+      "triangles": 76
+    },
+    {
+      "name": "Gauge face.004",
+      "door_group": "fixed",
+      "vertices": [
+        3744,
+        3784
+      ],
+      "faces": [
+        3358,
+        3380
+      ],
+      "corners": [
+        13640,
+        13760
+      ],
+      "triangles": 76
+    },
+    {
+      "name": "Gauge face.005",
+      "door_group": "fixed",
+      "vertices": [
+        3784,
+        3824
+      ],
+      "faces": [
+        3380,
+        3402
+      ],
+      "corners": [
+        13760,
+        13880
+      ],
+      "triangles": 76
+    },
+    {
+      "name": "Gauge needle.003",
+      "door_group": "fixed",
+      "vertices": [
+        3824,
+        3836
+      ],
+      "faces": [
+        3402,
+        3410
+      ],
+      "corners": [
+        13880,
+        13916
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Gauge needle.004",
+      "door_group": "fixed",
+      "vertices": [
+        3836,
+        3848
+      ],
+      "faces": [
+        3410,
+        3418
+      ],
+      "corners": [
+        13916,
+        13952
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Gauge needle.005",
+      "door_group": "fixed",
+      "vertices": [
+        3848,
+        3860
+      ],
+      "faces": [
+        3418,
+        3426
+      ],
+      "corners": [
+        13952,
+        13988
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Gear knob.001",
+      "door_group": "fixed",
+      "vertices": [
+        3860,
+        3916
+      ],
+      "faces": [
+        3426,
+        3480
+      ],
+      "corners": [
+        13988,
+        14204
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Gear lever.001",
+      "door_group": "fixed",
+      "vertices": [
+        3916,
+        3940
+      ],
+      "faces": [
+        3480,
+        3494
+      ],
+      "corners": [
+        14204,
+        14276
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Glovebox face.001",
+      "door_group": "fixed",
+      "vertices": [
+        3940,
+        4036
+      ],
+      "faces": [
+        3494,
+        3592
+      ],
+      "corners": [
+        14276,
+        14660
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Glovebox pull.001",
+      "door_group": "fixed",
+      "vertices": [
+        4036,
+        4044
+      ],
+      "faces": [
+        3592,
+        3598
+      ],
+      "corners": [
+        14660,
+        14684
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Glovebox seam.001",
+      "door_group": "fixed",
+      "vertices": [
+        4044,
+        4100
+      ],
+      "faces": [
+        3598,
+        3652
+      ],
+      "corners": [
+        14684,
+        14900
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Headlight bezel.002",
+      "door_group": "fixed",
+      "vertices": [
+        4100,
+        4124
+      ],
+      "faces": [
+        3652,
+        3678
+      ],
+      "corners": [
+        14900,
+        14996
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Headlight bezel.003",
+      "door_group": "fixed",
+      "vertices": [
+        4124,
+        4148
+      ],
+      "faces": [
+        3678,
+        3704
+      ],
+      "corners": [
+        14996,
+        15092
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Headrest post.004",
+      "door_group": "fixed",
+      "vertices": [
+        4148,
+        4168
+      ],
+      "faces": [
+        3704,
+        3716
+      ],
+      "corners": [
+        15092,
+        15152
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Headrest post.005",
+      "door_group": "fixed",
+      "vertices": [
+        4168,
+        4188
+      ],
+      "faces": [
+        3716,
+        3728
+      ],
+      "corners": [
+        15152,
+        15212
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Headrest post.006",
+      "door_group": "fixed",
+      "vertices": [
+        4188,
+        4208
+      ],
+      "faces": [
+        3728,
+        3740
+      ],
+      "corners": [
+        15212,
+        15272
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Headrest post.007",
+      "door_group": "fixed",
+      "vertices": [
+        4208,
+        4228
+      ],
+      "faces": [
+        3740,
+        3752
+      ],
+      "corners": [
+        15272,
+        15332
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Horizontal belt stripe.002",
+      "door_group": "fixed",
+      "vertices": [
+        4228,
+        4244
+      ],
+      "faces": [
+        3752,
+        3764
+      ],
+      "corners": [
+        15332,
+        15380
+      ],
+      "triangles": 24
+    },
+    {
+      "name": "Horizontal belt stripe.003",
+      "door_group": "fixed",
+      "vertices": [
+        4244,
+        4260
+      ],
+      "faces": [
+        3764,
+        3776
+      ],
+      "corners": [
+        15380,
+        15428
+      ],
+      "triangles": 24
+    },
+    {
+      "name": "Horizontal grille bar.007",
+      "door_group": "fixed",
+      "vertices": [
+        4260,
+        4268
+      ],
+      "faces": [
+        3776,
+        3782
+      ],
+      "corners": [
+        15428,
+        15452
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Horizontal grille bar.008",
+      "door_group": "fixed",
+      "vertices": [
+        4268,
+        4276
+      ],
+      "faces": [
+        3782,
+        3788
+      ],
+      "corners": [
+        15452,
+        15476
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Horizontal grille bar.009",
+      "door_group": "fixed",
+      "vertices": [
+        4276,
+        4284
+      ],
+      "faces": [
+        3788,
+        3794
+      ],
+      "corners": [
+        15476,
+        15500
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Horizontal grille bar.010",
+      "door_group": "fixed",
+      "vertices": [
+        4284,
+        4292
+      ],
+      "faces": [
+        3794,
+        3800
+      ],
+      "corners": [
+        15500,
+        15524
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Horizontal grille bar.011",
+      "door_group": "fixed",
+      "vertices": [
+        4292,
+        4300
+      ],
+      "faces": [
+        3800,
+        3806
+      ],
+      "corners": [
+        15524,
+        15548
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Horizontal grille bar.012",
+      "door_group": "fixed",
+      "vertices": [
+        4300,
+        4308
+      ],
+      "faces": [
+        3806,
+        3812
+      ],
+      "corners": [
+        15548,
+        15572
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Horizontal grille bar.013",
+      "door_group": "fixed",
+      "vertices": [
+        4308,
+        4316
+      ],
+      "faces": [
+        3812,
+        3818
+      ],
+      "corners": [
+        15572,
+        15596
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Hub cap.006",
+      "door_group": "fixed",
+      "vertices": [
+        4316,
+        4348
+      ],
+      "faces": [
+        3818,
+        3836
+      ],
+      "corners": [
+        15596,
+        15692
+      ],
+      "triangles": 60
+    },
+    {
+      "name": "Hub cap.009",
+      "door_group": "fixed",
+      "vertices": [
+        4348,
+        4380
+      ],
+      "faces": [
+        3836,
+        3854
+      ],
+      "corners": [
+        15692,
+        15788
+      ],
+      "triangles": 60
+    },
+    {
+      "name": "Instrument binnacle.001",
+      "door_group": "fixed",
+      "vertices": [
+        4380,
+        4476
+      ],
+      "faces": [
+        3854,
+        3952
+      ],
+      "corners": [
+        15788,
+        16172
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Interior curtain rail.004",
+      "door_group": "fixed",
+      "vertices": [
+        4476,
+        4492
+      ],
+      "faces": [
+        3952,
+        3962
+      ],
+      "corners": [
+        16172,
+        16220
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Interior curtain rail.005",
+      "door_group": "fixed",
+      "vertices": [
+        4492,
+        4508
+      ],
+      "faces": [
+        3962,
+        3972
+      ],
+      "corners": [
+        16220,
+        16268
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Interior curtain rail.006",
+      "door_group": "fixed",
+      "vertices": [
+        4508,
+        4524
+      ],
+      "faces": [
+        3972,
+        3982
+      ],
+      "corners": [
+        16268,
+        16316
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Interior curtain rail.007",
+      "door_group": "fixed",
+      "vertices": [
+        4524,
+        4540
+      ],
+      "faces": [
+        3982,
+        3992
+      ],
+      "corners": [
+        16316,
+        16364
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Interior folded curtain.008",
+      "door_group": "fixed",
+      "vertices": [
+        4540,
+        4592
+      ],
+      "faces": [
+        3992,
+        4042
+      ],
+      "corners": [
+        16364,
+        16564
+      ],
+      "triangles": 100
+    },
+    {
+      "name": "Interior folded curtain.009",
+      "door_group": "fixed",
+      "vertices": [
+        4592,
+        4644
+      ],
+      "faces": [
+        4042,
+        4092
+      ],
+      "corners": [
+        16564,
+        16764
+      ],
+      "triangles": 100
+    },
+    {
+      "name": "Interior folded curtain.010",
+      "door_group": "fixed",
+      "vertices": [
+        4644,
+        4696
+      ],
+      "faces": [
+        4092,
+        4142
+      ],
+      "corners": [
+        16764,
+        16964
+      ],
+      "triangles": 100
+    },
+    {
+      "name": "Interior folded curtain.011",
+      "door_group": "fixed",
+      "vertices": [
+        4696,
+        4748
+      ],
+      "faces": [
+        4142,
+        4192
+      ],
+      "corners": [
+        16964,
+        17164
+      ],
+      "triangles": 100
+    },
+    {
+      "name": "Interior folded curtain.012",
+      "door_group": "fixed",
+      "vertices": [
+        4748,
+        4800
+      ],
+      "faces": [
+        4192,
+        4242
+      ],
+      "corners": [
+        17164,
+        17364
+      ],
+      "triangles": 100
+    },
+    {
+      "name": "Interior folded curtain.013",
+      "door_group": "fixed",
+      "vertices": [
+        4800,
+        4852
+      ],
+      "faces": [
+        4242,
+        4292
+      ],
+      "corners": [
+        17364,
+        17564
+      ],
+      "triangles": 100
+    },
+    {
+      "name": "Interior folded curtain.014",
+      "door_group": "fixed",
+      "vertices": [
+        4852,
+        4904
+      ],
+      "faces": [
+        4292,
+        4342
+      ],
+      "corners": [
+        17564,
+        17764
+      ],
+      "triangles": 100
+    },
+    {
+      "name": "Interior folded curtain.015",
+      "door_group": "fixed",
+      "vertices": [
+        4904,
+        4956
+      ],
+      "faces": [
+        4342,
+        4392
+      ],
+      "corners": [
+        17764,
+        17964
+      ],
+      "triangles": 100
+    },
+    {
+      "name": "Ladder roof foot plate.002",
+      "door_group": "fixed",
+      "vertices": [
+        4956,
+        4980
+      ],
+      "faces": [
+        4392,
+        4418
+      ],
+      "corners": [
+        17964,
+        18060
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder roof foot plate.003",
+      "door_group": "fixed",
+      "vertices": [
+        4980,
+        5004
+      ],
+      "faces": [
+        4418,
+        4444
+      ],
+      "corners": [
+        18060,
+        18156
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder roof return0.002",
+      "door_group": "fixed",
+      "vertices": [
+        5004,
+        5016
+      ],
+      "faces": [
+        4444,
+        4452
+      ],
+      "corners": [
+        18156,
+        18192
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Ladder roof return0.003",
+      "door_group": "fixed",
+      "vertices": [
+        5016,
+        5028
+      ],
+      "faces": [
+        4452,
+        4460
+      ],
+      "corners": [
+        18192,
+        18228
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Ladder roof return1.002",
+      "door_group": "fixed",
+      "vertices": [
+        5028,
+        5040
+      ],
+      "faces": [
+        4460,
+        4468
+      ],
+      "corners": [
+        18228,
+        18264
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Ladder roof return1.003",
+      "door_group": "fixed",
+      "vertices": [
+        5040,
+        5052
+      ],
+      "faces": [
+        4468,
+        4476
+      ],
+      "corners": [
+        18264,
+        18300
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Ladder roof return2.002",
+      "door_group": "fixed",
+      "vertices": [
+        5052,
+        5064
+      ],
+      "faces": [
+        4476,
+        4484
+      ],
+      "corners": [
+        18300,
+        18336
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Ladder roof return2.003",
+      "door_group": "fixed",
+      "vertices": [
+        5064,
+        5076
+      ],
+      "faces": [
+        4484,
+        4492
+      ],
+      "corners": [
+        18336,
+        18372
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Ladder rung.008",
+      "door_group": "fixed",
+      "vertices": [
+        5076,
+        5100
+      ],
+      "faces": [
+        4492,
+        4506
+      ],
+      "corners": [
+        18372,
+        18444
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder rung.009",
+      "door_group": "fixed",
+      "vertices": [
+        5100,
+        5124
+      ],
+      "faces": [
+        4506,
+        4520
+      ],
+      "corners": [
+        18444,
+        18516
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder rung.010",
+      "door_group": "fixed",
+      "vertices": [
+        5124,
+        5148
+      ],
+      "faces": [
+        4520,
+        4534
+      ],
+      "corners": [
+        18516,
+        18588
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder rung.011",
+      "door_group": "fixed",
+      "vertices": [
+        5148,
+        5172
+      ],
+      "faces": [
+        4534,
+        4548
+      ],
+      "corners": [
+        18588,
+        18660
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder rung.012",
+      "door_group": "fixed",
+      "vertices": [
+        5172,
+        5196
+      ],
+      "faces": [
+        4548,
+        4562
+      ],
+      "corners": [
+        18660,
+        18732
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder rung.013",
+      "door_group": "fixed",
+      "vertices": [
+        5196,
+        5220
+      ],
+      "faces": [
+        4562,
+        4576
+      ],
+      "corners": [
+        18732,
+        18804
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder rung.014",
+      "door_group": "fixed",
+      "vertices": [
+        5220,
+        5244
+      ],
+      "faces": [
+        4576,
+        4590
+      ],
+      "corners": [
+        18804,
+        18876
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Ladder rung.015",
+      "door_group": "fixed",
+      "vertices": [
+        5244,
+        5268
+      ],
+      "faces": [
+        4590,
+        4604
+      ],
+      "corners": [
+        18876,
+        18948
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Living floor.002",
+      "door_group": "fixed",
+      "vertices": [
+        5268,
+        5276
+      ],
+      "faces": [
+        4604,
+        4610
+      ],
+      "corners": [
+        18948,
+        18972
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Living floor.003",
+      "door_group": "fixed",
+      "vertices": [
+        5276,
+        5284
+      ],
+      "faces": [
+        4610,
+        4616
+      ],
+      "corners": [
+        18972,
+        18996
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Living window depth gasket.004",
+      "door_group": "fixed",
+      "vertices": [
+        5284,
+        5444
+      ],
+      "faces": [
+        4616,
+        4776
+      ],
+      "corners": [
+        18996,
+        19636
+      ],
+      "triangles": 320
+    },
+    {
+      "name": "Living window depth gasket.005",
+      "door_group": "fixed",
+      "vertices": [
+        5444,
+        5604
+      ],
+      "faces": [
+        4776,
+        4936
+      ],
+      "corners": [
+        19636,
+        20276
+      ],
+      "triangles": 320
+    },
+    {
+      "name": "Living window depth gasket.006",
+      "door_group": "fixed",
+      "vertices": [
+        5604,
+        5764
+      ],
+      "faces": [
+        4936,
+        5096
+      ],
+      "corners": [
+        20276,
+        20916
+      ],
+      "triangles": 320
+    },
+    {
+      "name": "Living window depth gasket.007",
+      "door_group": "fixed",
+      "vertices": [
+        5764,
+        5924
+      ],
+      "faces": [
+        5096,
+        5256
+      ],
+      "corners": [
+        20916,
+        21556
+      ],
+      "triangles": 320
+    },
+    {
+      "name": "Low roof vent.001",
+      "door_group": "fixed",
+      "vertices": [
+        5924,
+        5948
+      ],
+      "faces": [
+        5256,
+        5282
+      ],
+      "corners": [
+        21556,
+        21652
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Lower body panel.006",
+      "door_group": "fixed",
+      "vertices": [
+        5948,
+        5960
+      ],
+      "faces": [
+        5282,
+        5292
+      ],
+      "corners": [
+        21652,
+        21692
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower body panel.007",
+      "door_group": "fixed",
+      "vertices": [
+        5960,
+        5984
+      ],
+      "faces": [
+        5292,
+        5314
+      ],
+      "corners": [
+        21692,
+        21780
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Lower body panel.008",
+      "door_group": "fixed",
+      "vertices": [
+        5984,
+        5996
+      ],
+      "faces": [
+        5314,
+        5324
+      ],
+      "corners": [
+        21780,
+        21820
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower body panel.009",
+      "door_group": "fixed",
+      "vertices": [
+        5996,
+        6008
+      ],
+      "faces": [
+        5324,
+        5334
+      ],
+      "corners": [
+        21820,
+        21860
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower body panel.010",
+      "door_group": "fixed",
+      "vertices": [
+        6008,
+        6032
+      ],
+      "faces": [
+        5334,
+        5356
+      ],
+      "corners": [
+        21860,
+        21948
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Lower body panel.011",
+      "door_group": "fixed",
+      "vertices": [
+        6032,
+        6044
+      ],
+      "faces": [
+        5356,
+        5366
+      ],
+      "corners": [
+        21948,
+        21988
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim0.004",
+      "door_group": "fixed",
+      "vertices": [
+        6044,
+        6056
+      ],
+      "faces": [
+        5366,
+        5374
+      ],
+      "corners": [
+        21988,
+        22024
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim0.005",
+      "door_group": "fixed",
+      "vertices": [
+        6056,
+        6068
+      ],
+      "faces": [
+        5374,
+        5382
+      ],
+      "corners": [
+        22024,
+        22060
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim0.006",
+      "door_group": "fixed",
+      "vertices": [
+        6068,
+        6080
+      ],
+      "faces": [
+        5382,
+        5390
+      ],
+      "corners": [
+        22060,
+        22096
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim0.007",
+      "door_group": "fixed",
+      "vertices": [
+        6080,
+        6092
+      ],
+      "faces": [
+        5390,
+        5398
+      ],
+      "corners": [
+        22096,
+        22132
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim1.004",
+      "door_group": "fixed",
+      "vertices": [
+        6092,
+        6104
+      ],
+      "faces": [
+        5398,
+        5406
+      ],
+      "corners": [
+        22132,
+        22168
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim1.005",
+      "door_group": "fixed",
+      "vertices": [
+        6104,
+        6116
+      ],
+      "faces": [
+        5406,
+        5414
+      ],
+      "corners": [
+        22168,
+        22204
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim1.006",
+      "door_group": "fixed",
+      "vertices": [
+        6116,
+        6128
+      ],
+      "faces": [
+        5414,
+        5422
+      ],
+      "corners": [
+        22204,
+        22240
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim1.007",
+      "door_group": "fixed",
+      "vertices": [
+        6128,
+        6140
+      ],
+      "faces": [
+        5422,
+        5430
+      ],
+      "corners": [
+        22240,
+        22276
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim2.004",
+      "door_group": "fixed",
+      "vertices": [
+        6140,
+        6152
+      ],
+      "faces": [
+        5430,
+        5438
+      ],
+      "corners": [
+        22276,
+        22312
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim2.005",
+      "door_group": "fixed",
+      "vertices": [
+        6152,
+        6164
+      ],
+      "faces": [
+        5438,
+        5446
+      ],
+      "corners": [
+        22312,
+        22348
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim2.006",
+      "door_group": "fixed",
+      "vertices": [
+        6164,
+        6176
+      ],
+      "faces": [
+        5446,
+        5454
+      ],
+      "corners": [
+        22348,
+        22384
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim2.007",
+      "door_group": "fixed",
+      "vertices": [
+        6176,
+        6188
+      ],
+      "faces": [
+        5454,
+        5462
+      ],
+      "corners": [
+        22384,
+        22420
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim3.004",
+      "door_group": "fixed",
+      "vertices": [
+        6188,
+        6200
+      ],
+      "faces": [
+        5462,
+        5470
+      ],
+      "corners": [
+        22420,
+        22456
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim3.005",
+      "door_group": "fixed",
+      "vertices": [
+        6200,
+        6212
+      ],
+      "faces": [
+        5470,
+        5478
+      ],
+      "corners": [
+        22456,
+        22492
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim3.006",
+      "door_group": "fixed",
+      "vertices": [
+        6212,
+        6224
+      ],
+      "faces": [
+        5478,
+        5486
+      ],
+      "corners": [
+        22492,
+        22528
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch trim3.007",
+      "door_group": "fixed",
+      "vertices": [
+        6224,
+        6236
+      ],
+      "faces": [
+        5486,
+        5494
+      ],
+      "corners": [
+        22528,
+        22564
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Lower service hatch.004",
+      "door_group": "fixed",
+      "vertices": [
+        6236,
+        6260
+      ],
+      "faces": [
+        5494,
+        5512
+      ],
+      "corners": [
+        22564,
+        22628
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Lower service hatch.005",
+      "door_group": "fixed",
+      "vertices": [
+        6260,
+        6284
+      ],
+      "faces": [
+        5512,
+        5530
+      ],
+      "corners": [
+        22628,
+        22692
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Lower service hatch.006",
+      "door_group": "fixed",
+      "vertices": [
+        6284,
+        6308
+      ],
+      "faces": [
+        5530,
+        5548
+      ],
+      "corners": [
+        22692,
+        22756
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Lower service hatch.007",
+      "door_group": "fixed",
+      "vertices": [
+        6308,
+        6332
+      ],
+      "faces": [
+        5548,
+        5566
+      ],
+      "corners": [
+        22756,
+        22820
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Mirror support.002",
+      "door_group": "fixed",
+      "vertices": [
+        6332,
+        6356
+      ],
+      "faces": [
+        5566,
+        5580
+      ],
+      "corners": [
+        22820,
+        22892
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Mirror support.003",
+      "door_group": "fixed",
+      "vertices": [
+        6356,
+        6380
+      ],
+      "faces": [
+        5580,
+        5594
+      ],
+      "corners": [
+        22892,
+        22964
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Original living area window trim0.004",
+      "door_group": "fixed",
+      "vertices": [
+        6380,
+        6392
+      ],
+      "faces": [
+        5594,
+        5602
+      ],
+      "corners": [
+        22964,
+        23000
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim0.005",
+      "door_group": "fixed",
+      "vertices": [
+        6392,
+        6404
+      ],
+      "faces": [
+        5602,
+        5610
+      ],
+      "corners": [
+        23000,
+        23036
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim0.006",
+      "door_group": "fixed",
+      "vertices": [
+        6404,
+        6416
+      ],
+      "faces": [
+        5610,
+        5618
+      ],
+      "corners": [
+        23036,
+        23072
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim0.007",
+      "door_group": "fixed",
+      "vertices": [
+        6416,
+        6428
+      ],
+      "faces": [
+        5618,
+        5626
+      ],
+      "corners": [
+        23072,
+        23108
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim1.004",
+      "door_group": "fixed",
+      "vertices": [
+        6428,
+        6440
+      ],
+      "faces": [
+        5626,
+        5634
+      ],
+      "corners": [
+        23108,
+        23144
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim1.005",
+      "door_group": "fixed",
+      "vertices": [
+        6440,
+        6452
+      ],
+      "faces": [
+        5634,
+        5642
+      ],
+      "corners": [
+        23144,
+        23180
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim1.006",
+      "door_group": "fixed",
+      "vertices": [
+        6452,
+        6464
+      ],
+      "faces": [
+        5642,
+        5650
+      ],
+      "corners": [
+        23180,
+        23216
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim1.007",
+      "door_group": "fixed",
+      "vertices": [
+        6464,
+        6476
+      ],
+      "faces": [
+        5650,
+        5658
+      ],
+      "corners": [
+        23216,
+        23252
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim2.004",
+      "door_group": "fixed",
+      "vertices": [
+        6476,
+        6488
+      ],
+      "faces": [
+        5658,
+        5666
+      ],
+      "corners": [
+        23252,
+        23288
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim2.005",
+      "door_group": "fixed",
+      "vertices": [
+        6488,
+        6500
+      ],
+      "faces": [
+        5666,
+        5674
+      ],
+      "corners": [
+        23288,
+        23324
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim2.006",
+      "door_group": "fixed",
+      "vertices": [
+        6500,
+        6512
+      ],
+      "faces": [
+        5674,
+        5682
+      ],
+      "corners": [
+        23324,
+        23360
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim2.007",
+      "door_group": "fixed",
+      "vertices": [
+        6512,
+        6524
+      ],
+      "faces": [
+        5682,
+        5690
+      ],
+      "corners": [
+        23360,
+        23396
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim3.004",
+      "door_group": "fixed",
+      "vertices": [
+        6524,
+        6536
+      ],
+      "faces": [
+        5690,
+        5698
+      ],
+      "corners": [
+        23396,
+        23432
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim3.005",
+      "door_group": "fixed",
+      "vertices": [
+        6536,
+        6548
+      ],
+      "faces": [
+        5698,
+        5706
+      ],
+      "corners": [
+        23432,
+        23468
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim3.006",
+      "door_group": "fixed",
+      "vertices": [
+        6548,
+        6560
+      ],
+      "faces": [
+        5706,
+        5714
+      ],
+      "corners": [
+        23468,
+        23504
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Original living area window trim3.007",
+      "door_group": "fixed",
+      "vertices": [
+        6560,
+        6572
+      ],
+      "faces": [
+        5714,
+        5722
+      ],
+      "corners": [
+        23504,
+        23540
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Pedal pad.002",
+      "door_group": "fixed",
+      "vertices": [
+        6572,
+        6628
+      ],
+      "faces": [
+        5722,
+        5776
+      ],
+      "corners": [
+        23540,
+        23756
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Pedal pad.003",
+      "door_group": "fixed",
+      "vertices": [
+        6628,
+        6684
+      ],
+      "faces": [
+        5776,
+        5830
+      ],
+      "corners": [
+        23756,
+        23972
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Pedal stem.002",
+      "door_group": "fixed",
+      "vertices": [
+        6684,
+        6704
+      ],
+      "faces": [
+        5830,
+        5842
+      ],
+      "corners": [
+        23972,
+        24032
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Pedal stem.003",
+      "door_group": "fixed",
+      "vertices": [
+        6704,
+        6724
+      ],
+      "faces": [
+        5842,
+        5854
+      ],
+      "corners": [
+        24032,
+        24092
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Period bumper.002",
+      "door_group": "fixed",
+      "vertices": [
+        6724,
+        6748
+      ],
+      "faces": [
+        5854,
+        5880
+      ],
+      "corners": [
+        24092,
+        24188
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Period bumper.003",
+      "door_group": "fixed",
+      "vertices": [
+        6748,
+        6772
+      ],
+      "faces": [
+        5880,
+        5906
+      ],
+      "corners": [
+        24188,
+        24284
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Radio face.001",
+      "door_group": "fixed",
+      "vertices": [
+        6772,
+        6780
+      ],
+      "faces": [
+        5906,
+        5912
+      ],
+      "corners": [
+        24284,
+        24308
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Radio knob.002",
+      "door_group": "fixed",
+      "vertices": [
+        6780,
+        6804
+      ],
+      "faces": [
+        5912,
+        5926
+      ],
+      "corners": [
+        24308,
+        24380
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Radio knob.003",
+      "door_group": "fixed",
+      "vertices": [
+        6804,
+        6828
+      ],
+      "faces": [
+        5926,
+        5940
+      ],
+      "corners": [
+        24380,
+        24452
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Radio surround.001",
+      "door_group": "fixed",
+      "vertices": [
+        6828,
+        6884
+      ],
+      "faces": [
+        5940,
+        5994
+      ],
+      "corners": [
+        24452,
+        24668
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Raised cab floor.001",
+      "door_group": "fixed",
+      "vertices": [
+        6884,
+        6892
+      ],
+      "faces": [
+        5994,
+        6000
+      ],
+      "corners": [
+        24668,
+        24692
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear body cap.001",
+      "door_group": "fixed",
+      "vertices": [
+        6892,
+        7244
+      ],
+      "faces": [
+        6000,
+        6354
+      ],
+      "corners": [
+        24692,
+        26108
+      ],
+      "triangles": 708
+    },
+    {
+      "name": "Rear door belt stripe.001",
+      "door_group": "rear",
+      "vertices": [
+        7244,
+        7252
+      ],
+      "faces": [
+        6354,
+        6360
+      ],
+      "corners": [
+        26108,
+        26132
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear door handle.001",
+      "door_group": "rear",
+      "vertices": [
+        7252,
+        7260
+      ],
+      "faces": [
+        6360,
+        6366
+      ],
+      "corners": [
+        26132,
+        26156
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear door inner card.001",
+      "door_group": "rear",
+      "vertices": [
+        7260,
+        7420
+      ],
+      "faces": [
+        6366,
+        6526
+      ],
+      "corners": [
+        26156,
+        26796
+      ],
+      "triangles": 320
+    },
+    {
+      "name": "Rear door inner kick panel.001",
+      "door_group": "rear",
+      "vertices": [
+        7420,
+        7476
+      ],
+      "faces": [
+        6526,
+        6580
+      ],
+      "corners": [
+        26796,
+        27012
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Rear door inner pull.001",
+      "door_group": "rear",
+      "vertices": [
+        7476,
+        7500
+      ],
+      "faces": [
+        6580,
+        6594
+      ],
+      "corners": [
+        27012,
+        27084
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear door mounting gasket.001",
+      "door_group": "fixed",
+      "vertices": [
+        7500,
+        7660
+      ],
+      "faces": [
+        6594,
+        6754
+      ],
+      "corners": [
+        27084,
+        27724
+      ],
+      "triangles": 320
+    },
+    {
+      "name": "Rear door seal0.001",
+      "door_group": "fixed",
+      "vertices": [
+        7660,
+        7672
+      ],
+      "faces": [
+        6754,
+        6762
+      ],
+      "corners": [
+        27724,
+        27760
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear door seal1.001",
+      "door_group": "fixed",
+      "vertices": [
+        7672,
+        7684
+      ],
+      "faces": [
+        6762,
+        6770
+      ],
+      "corners": [
+        27760,
+        27796
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear door seal2.001",
+      "door_group": "fixed",
+      "vertices": [
+        7684,
+        7696
+      ],
+      "faces": [
+        6770,
+        6778
+      ],
+      "corners": [
+        27796,
+        27832
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear door seal3.001",
+      "door_group": "fixed",
+      "vertices": [
+        7696,
+        7708
+      ],
+      "faces": [
+        6778,
+        6786
+      ],
+      "corners": [
+        27832,
+        27868
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear door.001",
+      "door_group": "rear",
+      "vertices": [
+        7708,
+        7868
+      ],
+      "faces": [
+        6786,
+        6946
+      ],
+      "corners": [
+        27868,
+        28508
+      ],
+      "triangles": 320
+    },
+    {
+      "name": "Rear entrance step.001",
+      "door_group": "fixed",
+      "vertices": [
+        7868,
+        7876
+      ],
+      "faces": [
+        6946,
+        6952
+      ],
+      "corners": [
+        28508,
+        28532
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear fixed hinge pin.002",
+      "door_group": "fixed",
+      "vertices": [
+        7876,
+        7900
+      ],
+      "faces": [
+        6952,
+        6966
+      ],
+      "corners": [
+        28532,
+        28604
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear fixed hinge pin.003",
+      "door_group": "fixed",
+      "vertices": [
+        7900,
+        7924
+      ],
+      "faces": [
+        6966,
+        6980
+      ],
+      "corners": [
+        28604,
+        28676
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear inner wheel housing.002",
+      "door_group": "fixed",
+      "vertices": [
+        7924,
+        7932
+      ],
+      "faces": [
+        6980,
+        6986
+      ],
+      "corners": [
+        28676,
+        28700
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear inner wheel housing.003",
+      "door_group": "fixed",
+      "vertices": [
+        7932,
+        7940
+      ],
+      "faces": [
+        6986,
+        6992
+      ],
+      "corners": [
+        28700,
+        28724
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear ladder mount plate.004",
+      "door_group": "fixed",
+      "vertices": [
+        7940,
+        7964
+      ],
+      "faces": [
+        6992,
+        7018
+      ],
+      "corners": [
+        28724,
+        28820
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder mount plate.005",
+      "door_group": "fixed",
+      "vertices": [
+        7964,
+        7988
+      ],
+      "faces": [
+        7018,
+        7044
+      ],
+      "corners": [
+        28820,
+        28916
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder mount plate.006",
+      "door_group": "fixed",
+      "vertices": [
+        7988,
+        8012
+      ],
+      "faces": [
+        7044,
+        7070
+      ],
+      "corners": [
+        28916,
+        29012
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder mount plate.007",
+      "door_group": "fixed",
+      "vertices": [
+        8012,
+        8036
+      ],
+      "faces": [
+        7070,
+        7096
+      ],
+      "corners": [
+        29012,
+        29108
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder standoff.004",
+      "door_group": "fixed",
+      "vertices": [
+        8036,
+        8060
+      ],
+      "faces": [
+        7096,
+        7110
+      ],
+      "corners": [
+        29108,
+        29180
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder standoff.005",
+      "door_group": "fixed",
+      "vertices": [
+        8060,
+        8084
+      ],
+      "faces": [
+        7110,
+        7124
+      ],
+      "corners": [
+        29180,
+        29252
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder standoff.006",
+      "door_group": "fixed",
+      "vertices": [
+        8084,
+        8108
+      ],
+      "faces": [
+        7124,
+        7138
+      ],
+      "corners": [
+        29252,
+        29324
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder standoff.007",
+      "door_group": "fixed",
+      "vertices": [
+        8108,
+        8132
+      ],
+      "faces": [
+        7138,
+        7152
+      ],
+      "corners": [
+        29324,
+        29396
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder upright.002",
+      "door_group": "fixed",
+      "vertices": [
+        8132,
+        8156
+      ],
+      "faces": [
+        7152,
+        7166
+      ],
+      "corners": [
+        29396,
+        29468
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear ladder upright.003",
+      "door_group": "fixed",
+      "vertices": [
+        8156,
+        8180
+      ],
+      "faces": [
+        7166,
+        7180
+      ],
+      "corners": [
+        29468,
+        29540
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear lamp housing.002",
+      "door_group": "fixed",
+      "vertices": [
+        8180,
+        8204
+      ],
+      "faces": [
+        7180,
+        7206
+      ],
+      "corners": [
+        29540,
+        29636
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear lamp housing.003",
+      "door_group": "fixed",
+      "vertices": [
+        8204,
+        8228
+      ],
+      "faces": [
+        7206,
+        7232
+      ],
+      "corners": [
+        29636,
+        29732
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear light.004",
+      "door_group": "fixed",
+      "vertices": [
+        8228,
+        8252
+      ],
+      "faces": [
+        7232,
+        7258
+      ],
+      "corners": [
+        29732,
+        29828
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear light.005",
+      "door_group": "fixed",
+      "vertices": [
+        8252,
+        8276
+      ],
+      "faces": [
+        7258,
+        7284
+      ],
+      "corners": [
+        29828,
+        29924
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear light.006",
+      "door_group": "fixed",
+      "vertices": [
+        8276,
+        8300
+      ],
+      "faces": [
+        7284,
+        7310
+      ],
+      "corners": [
+        29924,
+        30020
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear light.007",
+      "door_group": "fixed",
+      "vertices": [
+        8300,
+        8324
+      ],
+      "faces": [
+        7310,
+        7336
+      ],
+      "corners": [
+        30020,
+        30116
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear wheel housing end.004",
+      "door_group": "fixed",
+      "vertices": [
+        8324,
+        8332
+      ],
+      "faces": [
+        7336,
+        7342
+      ],
+      "corners": [
+        30116,
+        30140
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear wheel housing end.005",
+      "door_group": "fixed",
+      "vertices": [
+        8332,
+        8340
+      ],
+      "faces": [
+        7342,
+        7348
+      ],
+      "corners": [
+        30140,
+        30164
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear wheel housing end.006",
+      "door_group": "fixed",
+      "vertices": [
+        8340,
+        8348
+      ],
+      "faces": [
+        7348,
+        7354
+      ],
+      "corners": [
+        30164,
+        30188
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear wheel housing end.007",
+      "door_group": "fixed",
+      "vertices": [
+        8348,
+        8356
+      ],
+      "faces": [
+        7354,
+        7360
+      ],
+      "corners": [
+        30188,
+        30212
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear wheel housing top.002",
+      "door_group": "fixed",
+      "vertices": [
+        8356,
+        8364
+      ],
+      "faces": [
+        7360,
+        7366
+      ],
+      "corners": [
+        30212,
+        30236
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear wheel housing top.003",
+      "door_group": "fixed",
+      "vertices": [
+        8364,
+        8372
+      ],
+      "faces": [
+        7366,
+        7372
+      ],
+      "corners": [
+        30236,
+        30260
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Rear window frame0.003",
+      "door_group": "fixed",
+      "vertices": [
+        8372,
+        8384
+      ],
+      "faces": [
+        7372,
+        7380
+      ],
+      "corners": [
+        30260,
+        30296
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame0.004",
+      "door_group": "rear",
+      "vertices": [
+        8384,
+        8396
+      ],
+      "faces": [
+        7380,
+        7388
+      ],
+      "corners": [
+        30296,
+        30332
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame0.005",
+      "door_group": "fixed",
+      "vertices": [
+        8396,
+        8408
+      ],
+      "faces": [
+        7388,
+        7396
+      ],
+      "corners": [
+        30332,
+        30368
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame1.003",
+      "door_group": "fixed",
+      "vertices": [
+        8408,
+        8420
+      ],
+      "faces": [
+        7396,
+        7404
+      ],
+      "corners": [
+        30368,
+        30404
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame1.004",
+      "door_group": "rear",
+      "vertices": [
+        8420,
+        8432
+      ],
+      "faces": [
+        7404,
+        7412
+      ],
+      "corners": [
+        30404,
+        30440
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame1.005",
+      "door_group": "fixed",
+      "vertices": [
+        8432,
+        8444
+      ],
+      "faces": [
+        7412,
+        7420
+      ],
+      "corners": [
+        30440,
+        30476
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame2.003",
+      "door_group": "fixed",
+      "vertices": [
+        8444,
+        8456
+      ],
+      "faces": [
+        7420,
+        7428
+      ],
+      "corners": [
+        30476,
+        30512
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame2.004",
+      "door_group": "rear",
+      "vertices": [
+        8456,
+        8468
+      ],
+      "faces": [
+        7428,
+        7436
+      ],
+      "corners": [
+        30512,
+        30548
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame2.005",
+      "door_group": "fixed",
+      "vertices": [
+        8468,
+        8480
+      ],
+      "faces": [
+        7436,
+        7444
+      ],
+      "corners": [
+        30548,
+        30584
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame3.003",
+      "door_group": "fixed",
+      "vertices": [
+        8480,
+        8492
+      ],
+      "faces": [
+        7444,
+        7452
+      ],
+      "corners": [
+        30584,
+        30620
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame3.004",
+      "door_group": "rear",
+      "vertices": [
+        8492,
+        8504
+      ],
+      "faces": [
+        7452,
+        7460
+      ],
+      "corners": [
+        30620,
+        30656
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window frame3.005",
+      "door_group": "fixed",
+      "vertices": [
+        8504,
+        8516
+      ],
+      "faces": [
+        7460,
+        7468
+      ],
+      "corners": [
+        30656,
+        30692
+      ],
+      "triangles": 20
+    },
+    {
+      "name": "Rear window mounting gasket.003",
+      "door_group": "fixed",
+      "vertices": [
+        8516,
+        8540
+      ],
+      "faces": [
+        7468,
+        7494
+      ],
+      "corners": [
+        30692,
+        30788
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear window mounting gasket.004",
+      "door_group": "rear",
+      "vertices": [
+        8540,
+        8564
+      ],
+      "faces": [
+        7494,
+        7520
+      ],
+      "corners": [
+        30788,
+        30884
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear window mounting gasket.005",
+      "door_group": "fixed",
+      "vertices": [
+        8564,
+        8588
+      ],
+      "faces": [
+        7520,
+        7546
+      ],
+      "corners": [
+        30884,
+        30980
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear-facing cab mirror pane.002",
+      "door_group": "fixed",
+      "vertices": [
+        8588,
+        8612
+      ],
+      "faces": [
+        7546,
+        7572
+      ],
+      "corners": [
+        30980,
+        31076
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear-facing cab mirror pane.003",
+      "door_group": "fixed",
+      "vertices": [
+        8612,
+        8636
+      ],
+      "faces": [
+        7572,
+        7598
+      ],
+      "corners": [
+        31076,
+        31172
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rim vent.036",
+      "door_group": "fixed",
+      "vertices": [
+        8636,
+        8652
+      ],
+      "faces": [
+        7598,
+        7608
+      ],
+      "corners": [
+        31172,
+        31220
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.037",
+      "door_group": "fixed",
+      "vertices": [
+        8652,
+        8668
+      ],
+      "faces": [
+        7608,
+        7618
+      ],
+      "corners": [
+        31220,
+        31268
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.038",
+      "door_group": "fixed",
+      "vertices": [
+        8668,
+        8684
+      ],
+      "faces": [
+        7618,
+        7628
+      ],
+      "corners": [
+        31268,
+        31316
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.039",
+      "door_group": "fixed",
+      "vertices": [
+        8684,
+        8700
+      ],
+      "faces": [
+        7628,
+        7638
+      ],
+      "corners": [
+        31316,
+        31364
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.040",
+      "door_group": "fixed",
+      "vertices": [
+        8700,
+        8716
+      ],
+      "faces": [
+        7638,
+        7648
+      ],
+      "corners": [
+        31364,
+        31412
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.041",
+      "door_group": "fixed",
+      "vertices": [
+        8716,
+        8732
+      ],
+      "faces": [
+        7648,
+        7658
+      ],
+      "corners": [
+        31412,
+        31460
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.054",
+      "door_group": "fixed",
+      "vertices": [
+        8732,
+        8748
+      ],
+      "faces": [
+        7658,
+        7668
+      ],
+      "corners": [
+        31460,
+        31508
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.055",
+      "door_group": "fixed",
+      "vertices": [
+        8748,
+        8764
+      ],
+      "faces": [
+        7668,
+        7678
+      ],
+      "corners": [
+        31508,
+        31556
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.056",
+      "door_group": "fixed",
+      "vertices": [
+        8764,
+        8780
+      ],
+      "faces": [
+        7678,
+        7688
+      ],
+      "corners": [
+        31556,
+        31604
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.057",
+      "door_group": "fixed",
+      "vertices": [
+        8780,
+        8796
+      ],
+      "faces": [
+        7688,
+        7698
+      ],
+      "corners": [
+        31604,
+        31652
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.058",
+      "door_group": "fixed",
+      "vertices": [
+        8796,
+        8812
+      ],
+      "faces": [
+        7698,
+        7708
+      ],
+      "corners": [
+        31652,
+        31700
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim vent.059",
+      "door_group": "fixed",
+      "vertices": [
+        8812,
+        8828
+      ],
+      "faces": [
+        7708,
+        7718
+      ],
+      "corners": [
+        31700,
+        31748
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rim.006",
+      "door_group": "fixed",
+      "vertices": [
+        8828,
+        8876
+      ],
+      "faces": [
+        7718,
+        7744
+      ],
+      "corners": [
+        31748,
+        31892
+      ],
+      "triangles": 92
+    },
+    {
+      "name": "Rim.009",
+      "door_group": "fixed",
+      "vertices": [
+        8876,
+        8924
+      ],
+      "faces": [
+        7744,
+        7770
+      ],
+      "corners": [
+        31892,
+        32036
+      ],
+      "triangles": 92
+    },
+    {
+      "name": "Roof marker.004",
+      "door_group": "fixed",
+      "vertices": [
+        8924,
+        8948
+      ],
+      "faces": [
+        7770,
+        7796
+      ],
+      "corners": [
+        32036,
+        32132
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Roof marker.005",
+      "door_group": "fixed",
+      "vertices": [
+        8948,
+        8972
+      ],
+      "faces": [
+        7796,
+        7822
+      ],
+      "corners": [
+        32132,
+        32228
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Roof marker.006",
+      "door_group": "fixed",
+      "vertices": [
+        8972,
+        8996
+      ],
+      "faces": [
+        7822,
+        7848
+      ],
+      "corners": [
+        32228,
+        32324
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Roof marker.007",
+      "door_group": "fixed",
+      "vertices": [
+        8996,
+        9020
+      ],
+      "faces": [
+        7848,
+        7874
+      ],
+      "corners": [
+        32324,
+        32420
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Round sealed beam.002",
+      "door_group": "fixed",
+      "vertices": [
+        9020,
+        9060
+      ],
+      "faces": [
+        7874,
+        7896
+      ],
+      "corners": [
+        32420,
+        32540
+      ],
+      "triangles": 76
+    },
+    {
+      "name": "Round sealed beam.003",
+      "door_group": "fixed",
+      "vertices": [
+        9060,
+        9100
+      ],
+      "faces": [
+        7896,
+        7918
+      ],
+      "corners": [
+        32540,
+        32660
+      ],
+      "triangles": 76
+    },
+    {
+      "name": "Seat armrest bracket.004",
+      "door_group": "fixed",
+      "vertices": [
+        9100,
+        9120
+      ],
+      "faces": [
+        7918,
+        7930
+      ],
+      "corners": [
+        32660,
+        32720
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Seat armrest bracket.005",
+      "door_group": "fixed",
+      "vertices": [
+        9120,
+        9140
+      ],
+      "faces": [
+        7930,
+        7942
+      ],
+      "corners": [
+        32720,
+        32780
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Seat armrest bracket.006",
+      "door_group": "fixed",
+      "vertices": [
+        9140,
+        9160
+      ],
+      "faces": [
+        7942,
+        7954
+      ],
+      "corners": [
+        32780,
+        32840
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Seat armrest bracket.007",
+      "door_group": "fixed",
+      "vertices": [
+        9160,
+        9180
+      ],
+      "faces": [
+        7954,
+        7966
+      ],
+      "corners": [
+        32840,
+        32900
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Seat armrest.004",
+      "door_group": "fixed",
+      "vertices": [
+        9180,
+        9236
+      ],
+      "faces": [
+        7966,
+        8020
+      ],
+      "corners": [
+        32900,
+        33116
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Seat armrest.005",
+      "door_group": "fixed",
+      "vertices": [
+        9236,
+        9292
+      ],
+      "faces": [
+        8020,
+        8074
+      ],
+      "corners": [
+        33116,
+        33332
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Seat armrest.006",
+      "door_group": "fixed",
+      "vertices": [
+        9292,
+        9348
+      ],
+      "faces": [
+        8074,
+        8128
+      ],
+      "corners": [
+        33332,
+        33548
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Seat armrest.007",
+      "door_group": "fixed",
+      "vertices": [
+        9348,
+        9404
+      ],
+      "faces": [
+        8128,
+        8182
+      ],
+      "corners": [
+        33548,
+        33764
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Seat back.002",
+      "door_group": "fixed",
+      "vertices": [
+        9404,
+        9500
+      ],
+      "faces": [
+        8182,
+        8280
+      ],
+      "corners": [
+        33764,
+        34148
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Seat back.003",
+      "door_group": "fixed",
+      "vertices": [
+        9500,
+        9596
+      ],
+      "faces": [
+        8280,
+        8378
+      ],
+      "corners": [
+        34148,
+        34532
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Seat base frame.002",
+      "door_group": "fixed",
+      "vertices": [
+        9596,
+        9652
+      ],
+      "faces": [
+        8378,
+        8432
+      ],
+      "corners": [
+        34532,
+        34748
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Seat base frame.003",
+      "door_group": "fixed",
+      "vertices": [
+        9652,
+        9708
+      ],
+      "faces": [
+        8432,
+        8486
+      ],
+      "corners": [
+        34748,
+        34964
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Seat belt buckle.002",
+      "door_group": "fixed",
+      "vertices": [
+        9708,
+        9764
+      ],
+      "faces": [
+        8486,
+        8540
+      ],
+      "corners": [
+        34964,
+        35180
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Seat belt buckle.003",
+      "door_group": "fixed",
+      "vertices": [
+        9764,
+        9820
+      ],
+      "faces": [
+        8540,
+        8594
+      ],
+      "corners": [
+        35180,
+        35396
+      ],
+      "triangles": 108
+    },
+    {
+      "name": "Seat belt release.002",
+      "door_group": "fixed",
+      "vertices": [
+        9820,
+        9828
+      ],
+      "faces": [
+        8594,
+        8600
+      ],
+      "corners": [
+        35396,
+        35420
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Seat belt release.003",
+      "door_group": "fixed",
+      "vertices": [
+        9828,
+        9836
+      ],
+      "faces": [
+        8600,
+        8606
+      ],
+      "corners": [
+        35420,
+        35444
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Seat cushion.002",
+      "door_group": "fixed",
+      "vertices": [
+        9836,
+        9932
+      ],
+      "faces": [
+        8606,
+        8704
+      ],
+      "corners": [
+        35444,
+        35828
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Seat cushion.003",
+      "door_group": "fixed",
+      "vertices": [
+        9932,
+        10028
+      ],
+      "faces": [
+        8704,
+        8802
+      ],
+      "corners": [
+        35828,
+        36212
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Seat headrest.002",
+      "door_group": "fixed",
+      "vertices": [
+        10028,
+        10124
+      ],
+      "faces": [
+        8802,
+        8900
+      ],
+      "corners": [
+        36212,
+        36596
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Seat headrest.003",
+      "door_group": "fixed",
+      "vertices": [
+        10124,
+        10220
+      ],
+      "faces": [
+        8900,
+        8998
+      ],
+      "corners": [
+        36596,
+        36980
+      ],
+      "triangles": 188
+    },
+    {
+      "name": "Seat pedestal.002",
+      "door_group": "fixed",
+      "vertices": [
+        10220,
+        10252
+      ],
+      "faces": [
+        8998,
+        9016
+      ],
+      "corners": [
+        36980,
+        37076
+      ],
+      "triangles": 60
+    },
+    {
+      "name": "Seat pedestal.003",
+      "door_group": "fixed",
+      "vertices": [
+        10252,
+        10284
+      ],
+      "faces": [
+        9016,
+        9034
+      ],
+      "corners": [
+        37076,
+        37172
+      ],
+      "triangles": 60
+    },
+    {
+      "name": "Side utility vent.010",
+      "door_group": "fixed",
+      "vertices": [
+        10284,
+        10292
+      ],
+      "faces": [
+        9034,
+        9040
+      ],
+      "corners": [
+        37172,
+        37196
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.011",
+      "door_group": "fixed",
+      "vertices": [
+        10292,
+        10300
+      ],
+      "faces": [
+        9040,
+        9046
+      ],
+      "corners": [
+        37196,
+        37220
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.012",
+      "door_group": "fixed",
+      "vertices": [
+        10300,
+        10308
+      ],
+      "faces": [
+        9046,
+        9052
+      ],
+      "corners": [
+        37220,
+        37244
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.013",
+      "door_group": "fixed",
+      "vertices": [
+        10308,
+        10316
+      ],
+      "faces": [
+        9052,
+        9058
+      ],
+      "corners": [
+        37244,
+        37268
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.014",
+      "door_group": "fixed",
+      "vertices": [
+        10316,
+        10324
+      ],
+      "faces": [
+        9058,
+        9064
+      ],
+      "corners": [
+        37268,
+        37292
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.015",
+      "door_group": "fixed",
+      "vertices": [
+        10324,
+        10332
+      ],
+      "faces": [
+        9064,
+        9070
+      ],
+      "corners": [
+        37292,
+        37316
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.016",
+      "door_group": "fixed",
+      "vertices": [
+        10332,
+        10340
+      ],
+      "faces": [
+        9070,
+        9076
+      ],
+      "corners": [
+        37316,
+        37340
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.017",
+      "door_group": "fixed",
+      "vertices": [
+        10340,
+        10348
+      ],
+      "faces": [
+        9076,
+        9082
+      ],
+      "corners": [
+        37340,
+        37364
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.018",
+      "door_group": "fixed",
+      "vertices": [
+        10348,
+        10356
+      ],
+      "faces": [
+        9082,
+        9088
+      ],
+      "corners": [
+        37364,
+        37388
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Side utility vent.019",
+      "door_group": "fixed",
+      "vertices": [
+        10356,
+        10364
+      ],
+      "faces": [
+        9088,
+        9094
+      ],
+      "corners": [
+        37388,
+        37412
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Small rooftop AC.001",
+      "door_group": "fixed",
+      "vertices": [
+        10364,
+        10388
+      ],
+      "faces": [
+        9094,
+        9120
+      ],
+      "corners": [
+        37412,
+        37508
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Squared front brow.001",
+      "door_group": "fixed",
+      "vertices": [
+        10388,
+        10412
+      ],
+      "faces": [
+        9120,
+        9146
+      ],
+      "corners": [
+        37508,
+        37604
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Steering column.001",
+      "door_group": "fixed",
+      "vertices": [
+        10412,
+        10444
+      ],
+      "faces": [
+        9146,
+        9164
+      ],
+      "corners": [
+        37604,
+        37700
+      ],
+      "triangles": 60
+    },
+    {
+      "name": "Steering wheel boss.001",
+      "door_group": "fixed",
+      "vertices": [
+        10444,
+        10476
+      ],
+      "faces": [
+        9164,
+        9182
+      ],
+      "corners": [
+        37700,
+        37796
+      ],
+      "triangles": 60
+    },
+    {
+      "name": "Steering wheel rim.001",
+      "door_group": "fixed",
+      "vertices": [
+        10476,
+        10732
+      ],
+      "faces": [
+        9182,
+        9438
+      ],
+      "corners": [
+        37796,
+        38820
+      ],
+      "triangles": 512
+    },
+    {
+      "name": "Steering wheel spoke.003",
+      "door_group": "fixed",
+      "vertices": [
+        10732,
+        10752
+      ],
+      "faces": [
+        9438,
+        9450
+      ],
+      "corners": [
+        38820,
+        38880
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Steering wheel spoke.004",
+      "door_group": "fixed",
+      "vertices": [
+        10752,
+        10772
+      ],
+      "faces": [
+        9450,
+        9462
+      ],
+      "corners": [
+        38880,
+        38940
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Steering wheel spoke.005",
+      "door_group": "fixed",
+      "vertices": [
+        10772,
+        10792
+      ],
+      "faces": [
+        9462,
+        9474
+      ],
+      "corners": [
+        38940,
+        39000
+      ],
+      "triangles": 36
+    },
+    {
+      "name": "Stripe pinline.002",
+      "door_group": "fixed",
+      "vertices": [
+        10792,
+        10808
+      ],
+      "faces": [
+        9474,
+        9486
+      ],
+      "corners": [
+        39000,
+        39048
+      ],
+      "triangles": 24
+    },
+    {
+      "name": "Stripe pinline.003",
+      "door_group": "fixed",
+      "vertices": [
+        10808,
+        10824
+      ],
+      "faces": [
+        9486,
+        9498
+      ],
+      "corners": [
+        39048,
+        39096
+      ],
+      "triangles": 24
+    },
+    {
+      "name": "Tire.006",
+      "door_group": "fixed",
+      "vertices": [
+        10824,
+        10872
+      ],
+      "faces": [
+        9498,
+        9524
+      ],
+      "corners": [
+        39096,
+        39240
+      ],
+      "triangles": 92
+    },
+    {
+      "name": "Tire.009",
+      "door_group": "fixed",
+      "vertices": [
+        10872,
+        10920
+      ],
+      "faces": [
+        9524,
+        9550
+      ],
+      "corners": [
+        39240,
+        39384
+      ],
+      "triangles": 92
+    },
+    {
+      "name": "Tread block.288",
+      "door_group": "fixed",
+      "vertices": [
+        10920,
+        10928
+      ],
+      "faces": [
+        9550,
+        9556
+      ],
+      "corners": [
+        39384,
+        39408
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.289",
+      "door_group": "fixed",
+      "vertices": [
+        10928,
+        10936
+      ],
+      "faces": [
+        9556,
+        9562
+      ],
+      "corners": [
+        39408,
+        39432
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.290",
+      "door_group": "fixed",
+      "vertices": [
+        10936,
+        10944
+      ],
+      "faces": [
+        9562,
+        9568
+      ],
+      "corners": [
+        39432,
+        39456
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.291",
+      "door_group": "fixed",
+      "vertices": [
+        10944,
+        10952
+      ],
+      "faces": [
+        9568,
+        9574
+      ],
+      "corners": [
+        39456,
+        39480
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.292",
+      "door_group": "fixed",
+      "vertices": [
+        10952,
+        10960
+      ],
+      "faces": [
+        9574,
+        9580
+      ],
+      "corners": [
+        39480,
+        39504
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.293",
+      "door_group": "fixed",
+      "vertices": [
+        10960,
+        10968
+      ],
+      "faces": [
+        9580,
+        9586
+      ],
+      "corners": [
+        39504,
+        39528
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.294",
+      "door_group": "fixed",
+      "vertices": [
+        10968,
+        10976
+      ],
+      "faces": [
+        9586,
+        9592
+      ],
+      "corners": [
+        39528,
+        39552
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.295",
+      "door_group": "fixed",
+      "vertices": [
+        10976,
+        10984
+      ],
+      "faces": [
+        9592,
+        9598
+      ],
+      "corners": [
+        39552,
+        39576
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.296",
+      "door_group": "fixed",
+      "vertices": [
+        10984,
+        10992
+      ],
+      "faces": [
+        9598,
+        9604
+      ],
+      "corners": [
+        39576,
+        39600
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.297",
+      "door_group": "fixed",
+      "vertices": [
+        10992,
+        11000
+      ],
+      "faces": [
+        9604,
+        9610
+      ],
+      "corners": [
+        39600,
+        39624
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.298",
+      "door_group": "fixed",
+      "vertices": [
+        11000,
+        11008
+      ],
+      "faces": [
+        9610,
+        9616
+      ],
+      "corners": [
+        39624,
+        39648
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.299",
+      "door_group": "fixed",
+      "vertices": [
+        11008,
+        11016
+      ],
+      "faces": [
+        9616,
+        9622
+      ],
+      "corners": [
+        39648,
+        39672
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.300",
+      "door_group": "fixed",
+      "vertices": [
+        11016,
+        11024
+      ],
+      "faces": [
+        9622,
+        9628
+      ],
+      "corners": [
+        39672,
+        39696
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.301",
+      "door_group": "fixed",
+      "vertices": [
+        11024,
+        11032
+      ],
+      "faces": [
+        9628,
+        9634
+      ],
+      "corners": [
+        39696,
+        39720
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.302",
+      "door_group": "fixed",
+      "vertices": [
+        11032,
+        11040
+      ],
+      "faces": [
+        9634,
+        9640
+      ],
+      "corners": [
+        39720,
+        39744
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.303",
+      "door_group": "fixed",
+      "vertices": [
+        11040,
+        11048
+      ],
+      "faces": [
+        9640,
+        9646
+      ],
+      "corners": [
+        39744,
+        39768
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.304",
+      "door_group": "fixed",
+      "vertices": [
+        11048,
+        11056
+      ],
+      "faces": [
+        9646,
+        9652
+      ],
+      "corners": [
+        39768,
+        39792
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.305",
+      "door_group": "fixed",
+      "vertices": [
+        11056,
+        11064
+      ],
+      "faces": [
+        9652,
+        9658
+      ],
+      "corners": [
+        39792,
+        39816
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.306",
+      "door_group": "fixed",
+      "vertices": [
+        11064,
+        11072
+      ],
+      "faces": [
+        9658,
+        9664
+      ],
+      "corners": [
+        39816,
+        39840
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.307",
+      "door_group": "fixed",
+      "vertices": [
+        11072,
+        11080
+      ],
+      "faces": [
+        9664,
+        9670
+      ],
+      "corners": [
+        39840,
+        39864
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.308",
+      "door_group": "fixed",
+      "vertices": [
+        11080,
+        11088
+      ],
+      "faces": [
+        9670,
+        9676
+      ],
+      "corners": [
+        39864,
+        39888
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.309",
+      "door_group": "fixed",
+      "vertices": [
+        11088,
+        11096
+      ],
+      "faces": [
+        9676,
+        9682
+      ],
+      "corners": [
+        39888,
+        39912
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.310",
+      "door_group": "fixed",
+      "vertices": [
+        11096,
+        11104
+      ],
+      "faces": [
+        9682,
+        9688
+      ],
+      "corners": [
+        39912,
+        39936
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.311",
+      "door_group": "fixed",
+      "vertices": [
+        11104,
+        11112
+      ],
+      "faces": [
+        9688,
+        9694
+      ],
+      "corners": [
+        39936,
+        39960
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.312",
+      "door_group": "fixed",
+      "vertices": [
+        11112,
+        11120
+      ],
+      "faces": [
+        9694,
+        9700
+      ],
+      "corners": [
+        39960,
+        39984
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.313",
+      "door_group": "fixed",
+      "vertices": [
+        11120,
+        11128
+      ],
+      "faces": [
+        9700,
+        9706
+      ],
+      "corners": [
+        39984,
+        40008
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.314",
+      "door_group": "fixed",
+      "vertices": [
+        11128,
+        11136
+      ],
+      "faces": [
+        9706,
+        9712
+      ],
+      "corners": [
+        40008,
+        40032
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.315",
+      "door_group": "fixed",
+      "vertices": [
+        11136,
+        11144
+      ],
+      "faces": [
+        9712,
+        9718
+      ],
+      "corners": [
+        40032,
+        40056
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.316",
+      "door_group": "fixed",
+      "vertices": [
+        11144,
+        11152
+      ],
+      "faces": [
+        9718,
+        9724
+      ],
+      "corners": [
+        40056,
+        40080
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.317",
+      "door_group": "fixed",
+      "vertices": [
+        11152,
+        11160
+      ],
+      "faces": [
+        9724,
+        9730
+      ],
+      "corners": [
+        40080,
+        40104
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.318",
+      "door_group": "fixed",
+      "vertices": [
+        11160,
+        11168
+      ],
+      "faces": [
+        9730,
+        9736
+      ],
+      "corners": [
+        40104,
+        40128
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.319",
+      "door_group": "fixed",
+      "vertices": [
+        11168,
+        11176
+      ],
+      "faces": [
+        9736,
+        9742
+      ],
+      "corners": [
+        40128,
+        40152
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.320",
+      "door_group": "fixed",
+      "vertices": [
+        11176,
+        11184
+      ],
+      "faces": [
+        9742,
+        9748
+      ],
+      "corners": [
+        40152,
+        40176
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.321",
+      "door_group": "fixed",
+      "vertices": [
+        11184,
+        11192
+      ],
+      "faces": [
+        9748,
+        9754
+      ],
+      "corners": [
+        40176,
+        40200
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.322",
+      "door_group": "fixed",
+      "vertices": [
+        11192,
+        11200
+      ],
+      "faces": [
+        9754,
+        9760
+      ],
+      "corners": [
+        40200,
+        40224
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.323",
+      "door_group": "fixed",
+      "vertices": [
+        11200,
+        11208
+      ],
+      "faces": [
+        9760,
+        9766
+      ],
+      "corners": [
+        40224,
+        40248
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.324",
+      "door_group": "fixed",
+      "vertices": [
+        11208,
+        11216
+      ],
+      "faces": [
+        9766,
+        9772
+      ],
+      "corners": [
+        40248,
+        40272
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.325",
+      "door_group": "fixed",
+      "vertices": [
+        11216,
+        11224
+      ],
+      "faces": [
+        9772,
+        9778
+      ],
+      "corners": [
+        40272,
+        40296
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.326",
+      "door_group": "fixed",
+      "vertices": [
+        11224,
+        11232
+      ],
+      "faces": [
+        9778,
+        9784
+      ],
+      "corners": [
+        40296,
+        40320
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.327",
+      "door_group": "fixed",
+      "vertices": [
+        11232,
+        11240
+      ],
+      "faces": [
+        9784,
+        9790
+      ],
+      "corners": [
+        40320,
+        40344
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.328",
+      "door_group": "fixed",
+      "vertices": [
+        11240,
+        11248
+      ],
+      "faces": [
+        9790,
+        9796
+      ],
+      "corners": [
+        40344,
+        40368
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.329",
+      "door_group": "fixed",
+      "vertices": [
+        11248,
+        11256
+      ],
+      "faces": [
+        9796,
+        9802
+      ],
+      "corners": [
+        40368,
+        40392
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.330",
+      "door_group": "fixed",
+      "vertices": [
+        11256,
+        11264
+      ],
+      "faces": [
+        9802,
+        9808
+      ],
+      "corners": [
+        40392,
+        40416
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.331",
+      "door_group": "fixed",
+      "vertices": [
+        11264,
+        11272
+      ],
+      "faces": [
+        9808,
+        9814
+      ],
+      "corners": [
+        40416,
+        40440
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.332",
+      "door_group": "fixed",
+      "vertices": [
+        11272,
+        11280
+      ],
+      "faces": [
+        9814,
+        9820
+      ],
+      "corners": [
+        40440,
+        40464
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.333",
+      "door_group": "fixed",
+      "vertices": [
+        11280,
+        11288
+      ],
+      "faces": [
+        9820,
+        9826
+      ],
+      "corners": [
+        40464,
+        40488
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.334",
+      "door_group": "fixed",
+      "vertices": [
+        11288,
+        11296
+      ],
+      "faces": [
+        9826,
+        9832
+      ],
+      "corners": [
+        40488,
+        40512
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.335",
+      "door_group": "fixed",
+      "vertices": [
+        11296,
+        11304
+      ],
+      "faces": [
+        9832,
+        9838
+      ],
+      "corners": [
+        40512,
+        40536
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.432",
+      "door_group": "fixed",
+      "vertices": [
+        11304,
+        11312
+      ],
+      "faces": [
+        9838,
+        9844
+      ],
+      "corners": [
+        40536,
+        40560
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.433",
+      "door_group": "fixed",
+      "vertices": [
+        11312,
+        11320
+      ],
+      "faces": [
+        9844,
+        9850
+      ],
+      "corners": [
+        40560,
+        40584
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.434",
+      "door_group": "fixed",
+      "vertices": [
+        11320,
+        11328
+      ],
+      "faces": [
+        9850,
+        9856
+      ],
+      "corners": [
+        40584,
+        40608
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.435",
+      "door_group": "fixed",
+      "vertices": [
+        11328,
+        11336
+      ],
+      "faces": [
+        9856,
+        9862
+      ],
+      "corners": [
+        40608,
+        40632
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.436",
+      "door_group": "fixed",
+      "vertices": [
+        11336,
+        11344
+      ],
+      "faces": [
+        9862,
+        9868
+      ],
+      "corners": [
+        40632,
+        40656
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.437",
+      "door_group": "fixed",
+      "vertices": [
+        11344,
+        11352
+      ],
+      "faces": [
+        9868,
+        9874
+      ],
+      "corners": [
+        40656,
+        40680
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.438",
+      "door_group": "fixed",
+      "vertices": [
+        11352,
+        11360
+      ],
+      "faces": [
+        9874,
+        9880
+      ],
+      "corners": [
+        40680,
+        40704
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.439",
+      "door_group": "fixed",
+      "vertices": [
+        11360,
+        11368
+      ],
+      "faces": [
+        9880,
+        9886
+      ],
+      "corners": [
+        40704,
+        40728
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.440",
+      "door_group": "fixed",
+      "vertices": [
+        11368,
+        11376
+      ],
+      "faces": [
+        9886,
+        9892
+      ],
+      "corners": [
+        40728,
+        40752
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.441",
+      "door_group": "fixed",
+      "vertices": [
+        11376,
+        11384
+      ],
+      "faces": [
+        9892,
+        9898
+      ],
+      "corners": [
+        40752,
+        40776
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.442",
+      "door_group": "fixed",
+      "vertices": [
+        11384,
+        11392
+      ],
+      "faces": [
+        9898,
+        9904
+      ],
+      "corners": [
+        40776,
+        40800
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.443",
+      "door_group": "fixed",
+      "vertices": [
+        11392,
+        11400
+      ],
+      "faces": [
+        9904,
+        9910
+      ],
+      "corners": [
+        40800,
+        40824
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.444",
+      "door_group": "fixed",
+      "vertices": [
+        11400,
+        11408
+      ],
+      "faces": [
+        9910,
+        9916
+      ],
+      "corners": [
+        40824,
+        40848
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.445",
+      "door_group": "fixed",
+      "vertices": [
+        11408,
+        11416
+      ],
+      "faces": [
+        9916,
+        9922
+      ],
+      "corners": [
+        40848,
+        40872
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.446",
+      "door_group": "fixed",
+      "vertices": [
+        11416,
+        11424
+      ],
+      "faces": [
+        9922,
+        9928
+      ],
+      "corners": [
+        40872,
+        40896
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.447",
+      "door_group": "fixed",
+      "vertices": [
+        11424,
+        11432
+      ],
+      "faces": [
+        9928,
+        9934
+      ],
+      "corners": [
+        40896,
+        40920
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.448",
+      "door_group": "fixed",
+      "vertices": [
+        11432,
+        11440
+      ],
+      "faces": [
+        9934,
+        9940
+      ],
+      "corners": [
+        40920,
+        40944
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.449",
+      "door_group": "fixed",
+      "vertices": [
+        11440,
+        11448
+      ],
+      "faces": [
+        9940,
+        9946
+      ],
+      "corners": [
+        40944,
+        40968
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.450",
+      "door_group": "fixed",
+      "vertices": [
+        11448,
+        11456
+      ],
+      "faces": [
+        9946,
+        9952
+      ],
+      "corners": [
+        40968,
+        40992
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.451",
+      "door_group": "fixed",
+      "vertices": [
+        11456,
+        11464
+      ],
+      "faces": [
+        9952,
+        9958
+      ],
+      "corners": [
+        40992,
+        41016
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.452",
+      "door_group": "fixed",
+      "vertices": [
+        11464,
+        11472
+      ],
+      "faces": [
+        9958,
+        9964
+      ],
+      "corners": [
+        41016,
+        41040
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.453",
+      "door_group": "fixed",
+      "vertices": [
+        11472,
+        11480
+      ],
+      "faces": [
+        9964,
+        9970
+      ],
+      "corners": [
+        41040,
+        41064
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.454",
+      "door_group": "fixed",
+      "vertices": [
+        11480,
+        11488
+      ],
+      "faces": [
+        9970,
+        9976
+      ],
+      "corners": [
+        41064,
+        41088
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.455",
+      "door_group": "fixed",
+      "vertices": [
+        11488,
+        11496
+      ],
+      "faces": [
+        9976,
+        9982
+      ],
+      "corners": [
+        41088,
+        41112
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.456",
+      "door_group": "fixed",
+      "vertices": [
+        11496,
+        11504
+      ],
+      "faces": [
+        9982,
+        9988
+      ],
+      "corners": [
+        41112,
+        41136
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.457",
+      "door_group": "fixed",
+      "vertices": [
+        11504,
+        11512
+      ],
+      "faces": [
+        9988,
+        9994
+      ],
+      "corners": [
+        41136,
+        41160
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.458",
+      "door_group": "fixed",
+      "vertices": [
+        11512,
+        11520
+      ],
+      "faces": [
+        9994,
+        10000
+      ],
+      "corners": [
+        41160,
+        41184
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.459",
+      "door_group": "fixed",
+      "vertices": [
+        11520,
+        11528
+      ],
+      "faces": [
+        10000,
+        10006
+      ],
+      "corners": [
+        41184,
+        41208
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.460",
+      "door_group": "fixed",
+      "vertices": [
+        11528,
+        11536
+      ],
+      "faces": [
+        10006,
+        10012
+      ],
+      "corners": [
+        41208,
+        41232
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.461",
+      "door_group": "fixed",
+      "vertices": [
+        11536,
+        11544
+      ],
+      "faces": [
+        10012,
+        10018
+      ],
+      "corners": [
+        41232,
+        41256
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.462",
+      "door_group": "fixed",
+      "vertices": [
+        11544,
+        11552
+      ],
+      "faces": [
+        10018,
+        10024
+      ],
+      "corners": [
+        41256,
+        41280
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.463",
+      "door_group": "fixed",
+      "vertices": [
+        11552,
+        11560
+      ],
+      "faces": [
+        10024,
+        10030
+      ],
+      "corners": [
+        41280,
+        41304
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.464",
+      "door_group": "fixed",
+      "vertices": [
+        11560,
+        11568
+      ],
+      "faces": [
+        10030,
+        10036
+      ],
+      "corners": [
+        41304,
+        41328
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.465",
+      "door_group": "fixed",
+      "vertices": [
+        11568,
+        11576
+      ],
+      "faces": [
+        10036,
+        10042
+      ],
+      "corners": [
+        41328,
+        41352
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.466",
+      "door_group": "fixed",
+      "vertices": [
+        11576,
+        11584
+      ],
+      "faces": [
+        10042,
+        10048
+      ],
+      "corners": [
+        41352,
+        41376
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.467",
+      "door_group": "fixed",
+      "vertices": [
+        11584,
+        11592
+      ],
+      "faces": [
+        10048,
+        10054
+      ],
+      "corners": [
+        41376,
+        41400
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.468",
+      "door_group": "fixed",
+      "vertices": [
+        11592,
+        11600
+      ],
+      "faces": [
+        10054,
+        10060
+      ],
+      "corners": [
+        41400,
+        41424
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.469",
+      "door_group": "fixed",
+      "vertices": [
+        11600,
+        11608
+      ],
+      "faces": [
+        10060,
+        10066
+      ],
+      "corners": [
+        41424,
+        41448
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.470",
+      "door_group": "fixed",
+      "vertices": [
+        11608,
+        11616
+      ],
+      "faces": [
+        10066,
+        10072
+      ],
+      "corners": [
+        41448,
+        41472
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.471",
+      "door_group": "fixed",
+      "vertices": [
+        11616,
+        11624
+      ],
+      "faces": [
+        10072,
+        10078
+      ],
+      "corners": [
+        41472,
+        41496
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.472",
+      "door_group": "fixed",
+      "vertices": [
+        11624,
+        11632
+      ],
+      "faces": [
+        10078,
+        10084
+      ],
+      "corners": [
+        41496,
+        41520
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.473",
+      "door_group": "fixed",
+      "vertices": [
+        11632,
+        11640
+      ],
+      "faces": [
+        10084,
+        10090
+      ],
+      "corners": [
+        41520,
+        41544
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.474",
+      "door_group": "fixed",
+      "vertices": [
+        11640,
+        11648
+      ],
+      "faces": [
+        10090,
+        10096
+      ],
+      "corners": [
+        41544,
+        41568
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.475",
+      "door_group": "fixed",
+      "vertices": [
+        11648,
+        11656
+      ],
+      "faces": [
+        10096,
+        10102
+      ],
+      "corners": [
+        41568,
+        41592
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.476",
+      "door_group": "fixed",
+      "vertices": [
+        11656,
+        11664
+      ],
+      "faces": [
+        10102,
+        10108
+      ],
+      "corners": [
+        41592,
+        41616
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.477",
+      "door_group": "fixed",
+      "vertices": [
+        11664,
+        11672
+      ],
+      "faces": [
+        10108,
+        10114
+      ],
+      "corners": [
+        41616,
+        41640
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.478",
+      "door_group": "fixed",
+      "vertices": [
+        11672,
+        11680
+      ],
+      "faces": [
+        10114,
+        10120
+      ],
+      "corners": [
+        41640,
+        41664
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Tread block.479",
+      "door_group": "fixed",
+      "vertices": [
+        11680,
+        11688
+      ],
+      "faces": [
+        10120,
+        10126
+      ],
+      "corners": [
+        41664,
+        41688
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Underbody chassis front.001",
+      "door_group": "fixed",
+      "vertices": [
+        11688,
+        11696
+      ],
+      "faces": [
+        10126,
+        10132
+      ],
+      "corners": [
+        41688,
+        41712
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Underbody chassis middle.001",
+      "door_group": "fixed",
+      "vertices": [
+        11696,
+        11704
+      ],
+      "faces": [
+        10132,
+        10138
+      ],
+      "corners": [
+        41712,
+        41736
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Upper drip rail.002",
+      "door_group": "fixed",
+      "vertices": [
+        11704,
+        11712
+      ],
+      "faces": [
+        10138,
+        10144
+      ],
+      "corners": [
+        41736,
+        41760
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Upper drip rail.003",
+      "door_group": "fixed",
+      "vertices": [
+        11712,
+        11720
+      ],
+      "faces": [
+        10144,
+        10150
+      ],
+      "corners": [
+        41760,
+        41784
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Wheel well backing tandem.002",
+      "door_group": "fixed",
+      "vertices": [
+        11720,
+        11728
+      ],
+      "faces": [
+        10150,
+        10156
+      ],
+      "corners": [
+        41784,
+        41808
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Wheel well backing tandem.003",
+      "door_group": "fixed",
+      "vertices": [
+        11728,
+        11736
+      ],
+      "faces": [
+        10156,
+        10162
+      ],
+      "corners": [
+        41808,
+        41832
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Wheel well backing.002",
+      "door_group": "fixed",
+      "vertices": [
+        11736,
+        11744
+      ],
+      "faces": [
+        10162,
+        10168
+      ],
+      "corners": [
+        41832,
+        41856
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Wheel well backing.003",
+      "door_group": "fixed",
+      "vertices": [
+        11744,
+        11752
+      ],
+      "faces": [
+        10168,
+        10174
+      ],
+      "corners": [
+        41856,
+        41880
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "Windshield lower reveal.001",
+      "door_group": "fixed",
+      "vertices": [
+        11752,
+        11936
+      ],
+      "faces": [
+        10174,
+        10356
+      ],
+      "corners": [
+        41880,
+        42608
+      ],
+      "triangles": 364
+    },
+    {
+      "name": "Windshield perimeter.018",
+      "door_group": "fixed",
+      "vertices": [
+        11936,
+        11952
+      ],
+      "faces": [
+        10356,
+        10366
+      ],
+      "corners": [
+        42608,
+        42656
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.019",
+      "door_group": "fixed",
+      "vertices": [
+        11952,
+        11968
+      ],
+      "faces": [
+        10366,
+        10376
+      ],
+      "corners": [
+        42656,
+        42704
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.020",
+      "door_group": "fixed",
+      "vertices": [
+        11968,
+        11984
+      ],
+      "faces": [
+        10376,
+        10386
+      ],
+      "corners": [
+        42704,
+        42752
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.021",
+      "door_group": "fixed",
+      "vertices": [
+        11984,
+        12000
+      ],
+      "faces": [
+        10386,
+        10396
+      ],
+      "corners": [
+        42752,
+        42800
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.022",
+      "door_group": "fixed",
+      "vertices": [
+        12000,
+        12016
+      ],
+      "faces": [
+        10396,
+        10406
+      ],
+      "corners": [
+        42800,
+        42848
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.023",
+      "door_group": "fixed",
+      "vertices": [
+        12016,
+        12032
+      ],
+      "faces": [
+        10406,
+        10416
+      ],
+      "corners": [
+        42848,
+        42896
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.024",
+      "door_group": "fixed",
+      "vertices": [
+        12032,
+        12048
+      ],
+      "faces": [
+        10416,
+        10426
+      ],
+      "corners": [
+        42896,
+        42944
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.025",
+      "door_group": "fixed",
+      "vertices": [
+        12048,
+        12064
+      ],
+      "faces": [
+        10426,
+        10436
+      ],
+      "corners": [
+        42944,
+        42992
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.026",
+      "door_group": "fixed",
+      "vertices": [
+        12064,
+        12080
+      ],
+      "faces": [
+        10436,
+        10446
+      ],
+      "corners": [
+        42992,
+        43040
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.027",
+      "door_group": "fixed",
+      "vertices": [
+        12080,
+        12096
+      ],
+      "faces": [
+        10446,
+        10456
+      ],
+      "corners": [
+        43040,
+        43088
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.028",
+      "door_group": "fixed",
+      "vertices": [
+        12096,
+        12112
+      ],
+      "faces": [
+        10456,
+        10466
+      ],
+      "corners": [
+        43088,
+        43136
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.029",
+      "door_group": "fixed",
+      "vertices": [
+        12112,
+        12128
+      ],
+      "faces": [
+        10466,
+        10476
+      ],
+      "corners": [
+        43136,
+        43184
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.030",
+      "door_group": "fixed",
+      "vertices": [
+        12128,
+        12144
+      ],
+      "faces": [
+        10476,
+        10486
+      ],
+      "corners": [
+        43184,
+        43232
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.031",
+      "door_group": "fixed",
+      "vertices": [
+        12144,
+        12160
+      ],
+      "faces": [
+        10486,
+        10496
+      ],
+      "corners": [
+        43232,
+        43280
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.032",
+      "door_group": "fixed",
+      "vertices": [
+        12160,
+        12176
+      ],
+      "faces": [
+        10496,
+        10506
+      ],
+      "corners": [
+        43280,
+        43328
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.033",
+      "door_group": "fixed",
+      "vertices": [
+        12176,
+        12192
+      ],
+      "faces": [
+        10506,
+        10516
+      ],
+      "corners": [
+        43328,
+        43376
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.034",
+      "door_group": "fixed",
+      "vertices": [
+        12192,
+        12208
+      ],
+      "faces": [
+        10516,
+        10526
+      ],
+      "corners": [
+        43376,
+        43424
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield perimeter.035",
+      "door_group": "fixed",
+      "vertices": [
+        12208,
+        12224
+      ],
+      "faces": [
+        10526,
+        10536
+      ],
+      "corners": [
+        43424,
+        43472
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Windshield upper reveal.001",
+      "door_group": "fixed",
+      "vertices": [
+        12224,
+        12408
+      ],
+      "faces": [
+        10536,
+        10718
+      ],
+      "corners": [
+        43472,
+        44200
+      ],
+      "triangles": 364
+    },
+    {
+      "name": "Windshield wiper.002",
+      "door_group": "fixed",
+      "vertices": [
+        12408,
+        12432
+      ],
+      "faces": [
+        10718,
+        10732
+      ],
+      "corners": [
+        44200,
+        44272
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Windshield wiper.003",
+      "door_group": "fixed",
+      "vertices": [
+        12432,
+        12456
+      ],
+      "faces": [
+        10732,
+        10746
+      ],
+      "corners": [
+        44272,
+        44344
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Wiper blade link.002",
+      "door_group": "fixed",
+      "vertices": [
+        12456,
+        12472
+      ],
+      "faces": [
+        10746,
+        10756
+      ],
+      "corners": [
+        44344,
+        44392
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Wiper blade link.003",
+      "door_group": "fixed",
+      "vertices": [
+        12472,
+        12488
+      ],
+      "faces": [
+        10756,
+        10766
+      ],
+      "corners": [
+        44392,
+        44440
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Wiper blade.002",
+      "door_group": "fixed",
+      "vertices": [
+        12488,
+        12504
+      ],
+      "faces": [
+        10766,
+        10776
+      ],
+      "corners": [
+        44440,
+        44488
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Wiper blade.003",
+      "door_group": "fixed",
+      "vertices": [
+        12504,
+        12520
+      ],
+      "faces": [
+        10776,
+        10786
+      ],
+      "corners": [
+        44488,
+        44536
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Original living area window.004",
+      "door_group": "fixed",
+      "vertices": [
+        12520,
+        12544
+      ],
+      "faces": [
+        10786,
+        10804
+      ],
+      "corners": [
+        44536,
+        44600
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Original living area window.005",
+      "door_group": "fixed",
+      "vertices": [
+        12544,
+        12568
+      ],
+      "faces": [
+        10804,
+        10822
+      ],
+      "corners": [
+        44600,
+        44664
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Original living area window.006",
+      "door_group": "fixed",
+      "vertices": [
+        12568,
+        12592
+      ],
+      "faces": [
+        10822,
+        10840
+      ],
+      "corners": [
+        44664,
+        44728
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Original living area window.007",
+      "door_group": "fixed",
+      "vertices": [
+        12592,
+        12616
+      ],
+      "faces": [
+        10840,
+        10858
+      ],
+      "corners": [
+        44728,
+        44792
+      ],
+      "triangles": 28
+    },
+    {
+      "name": "Rear window.003",
+      "door_group": "fixed",
+      "vertices": [
+        12616,
+        12640
+      ],
+      "faces": [
+        10858,
+        10884
+      ],
+      "corners": [
+        44792,
+        44888
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear window.004",
+      "door_group": "rear",
+      "vertices": [
+        12640,
+        12664
+      ],
+      "faces": [
+        10884,
+        10910
+      ],
+      "corners": [
+        44888,
+        44984
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Rear window.005",
+      "door_group": "fixed",
+      "vertices": [
+        12664,
+        12688
+      ],
+      "faces": [
+        10910,
+        10936
+      ],
+      "corners": [
+        44984,
+        45080
+      ],
+      "triangles": 44
+    },
+    {
+      "name": "Single continuous wraparound windshield.001",
+      "door_group": "fixed",
+      "vertices": [
+        12688,
+        12728
+      ],
+      "faces": [
+        10936,
+        10974
+      ],
+      "corners": [
+        45080,
+        45232
+      ],
+      "triangles": 76
+    }
+  ]
+}

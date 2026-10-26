@@ -1,0 +1,20 @@
+{
+  "candidate_daytime_ids": [
+    "Base.NWNomadCompactIvory",
+    "Base.NWNomadCompactForest",
+    "Base.NWNomadCompactIvoryArmored",
+    "Base.NWNomadCompactForestArmored",
+    "Base.NWNomadMotorhomeIvory",
+    "Base.NWNomadMotorhomeForest",
+    "Base.NWNomadMotorhomeIvoryArmored",
+    "Base.NWNomadMotorhomeForestArmored"
+  ],
+  "reference_daytime_ids": [],
+  "native_night_headlamp_off_on_ids": [
+    "Base.NWNomadCompactIvory",
+    "Base.NWNomadMotorhomeIvory"
+  ],
+  "settled_scenes": 12,
+  "scope": "native spawn/climate/lamp-state assertions; images record visual observations separately",
+  "performance": "not measured; no FPS or GPU cost acceptance"
+}

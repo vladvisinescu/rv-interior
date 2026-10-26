@@ -551,6 +551,21 @@ preserved. No native payload, enabled-list, game, save or Deck change occurred.
 
 ## Finished models in the native Mac preview
 
+2026-10-27 shell/cab prototype: [revision, source pins and measured native profile](../../docs/motorhome-refinement-20261027.md).
+`refine-finished.py` derives fresh masters from the pinned originals;
+`verify-refinement.py -- BASELINE.blend --negative-controls` checks evaluated
+clearances and protected geometry. Refined sources require an explicit
+`--refinement-native-lod` after the existing export arguments. Keep the full
+authoring master; its unrestricted export exceeds the native vertex guard.
+Before installation run `check-refinement-export.py -- STAGE --negative-controls`
+in background Blender on each corresponding master, then
+`python3 tools/motorhome/check-native-import.py REPORT_DIR COMPACT_STAGE/models LARGER_STAGE/models`.
+The installer requires both reports and carries complete owner spans into
+`tools/motorhome/owners/`. The binary reader checks positions, winding, exact
+corner normals, primary UVs, semantic ownership and unchanged texture bytes.
+Contact UV/baking and native animated doors remain separate. Current user
+instructions restrict subsequent tests and deployments to Mac; do not sync Deck.
+
 The user's subsequent request to see the finished models in game authorizes the
 separate closed-door export described in
 [the native preview record](../../docs/finished-motorhomes-native-2026-10-25.md).

@@ -1,0 +1,26 @@
+[
+  {
+    "path": ".local/motorhome-refinement-20261026/compact-export-v3/models/NW_FinishedCompactForestArmored.fbx",
+    "name": "NW_FinishedCompactForestArmored",
+    "sha256": "d1604f73ad845eb73807958acfcde9a5c66a6f3a9b8616fe073f02ef901f962a",
+    "imported_vertices": 54358
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/compact-export-v3/models/NW_FinishedCompactForestBase.fbx",
+    "name": "NW_FinishedCompactForestBase",
+    "sha256": "d6d93af73a1091cd7c732056f48a007514cb274f474f5e8d68f15b67aa0949cf",
+    "imported_vertices": 40834
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/compact-export-v3/models/NW_FinishedCompactIvoryArmored.fbx",
+    "name": "NW_FinishedCompactIvoryArmored",
+    "sha256": "8dd2c536b6c3989988e75f6403256da0f03723fbc3f1fd4a1fb95af57c30682d",
+    "imported_vertices": 54358
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/compact-export-v3/models/NW_FinishedCompactIvoryBase.fbx",
+    "name": "NW_FinishedCompactIvoryBase",
+    "sha256": "c6c15c87b37e7682d244483e0b97cfd535c3c454c20824120fca8706e2fb0b62",
+    "imported_vertices": 40834
+  }
+]

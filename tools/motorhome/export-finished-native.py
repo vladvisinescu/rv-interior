@@ -17,6 +17,8 @@ sys.path.insert(0,str(HERE))
 from model_geometry import model_matrix,model_points
 from camper_materials import LIGHT_ZONES,light_role_for_object,lit_lens_texel
 from finished_native import SIZE,TILE_W,TILE_H,COLUMNS,MAX_MATERIALS,GLASS_MASK,MIRROR_MASK,surface_role,texel,face_uvs,wheel_role
+sys.path.insert(0,str(HERE.parent/'cortado'))
+from fbx_normals import normalize_native_normals
 
 assert '--accepted-finished-review' in sys.argv, 'Explicitly accept finished models for export'
 OUT=Path(sys.argv[sys.argv.index('--')+1]).resolve()
@@ -80,12 +82,28 @@ for scene_name,suffix in [('01 Ivory Base','IvoryBase'),('02 Forest Base','Fores
             [('texture','',color,False),('mask','_Mask',mask,True),('lights','_Lights',lights,False)]}
     # Opaque triangles precede glazing so the cab is drawn before its windows.
     objects.sort(key=lambda o:(any(surface_role(m.name,o.name)=='glass' for m in o.data.materials),o.name))
-    vertices,faces,uvs,glass_flags=[],[],[],[]
+    vertices,faces,uvs,glass_flags,corner_normals=[],[],[],[],[]
+    owners=[]
     skipped={};evaluated_count=0;lamp_roles=set();glass_faces=0;opaque_faces=0
+    lod=[]
+    if scene.get('motorhome_refinement'):
+        assert '--refinement-native-lod' in sys.argv, 'Explicitly select the measured native refinement profile'
+        # Keep the detailed master intact. At gameplay scale use two segments
+        # on tiny manufactured returns and three on existing cab contours.
+        for source in objects:
+            if not source.get('refinement_profile'):continue
+            for modifier in source.modifiers:
+                if modifier.type!='BEVEL':continue
+                before=modifier.segments
+                modifier.segments=2 if modifier.name=='Refinement manufactured return' else 3
+                lod.append(dict(owner=source.name,modifier=modifier.name,before=before,segments=modifier.segments))
+        assert len(lod)==32
+        bpy.context.view_layer.update()
     depsgraph=bpy.context.evaluated_depsgraph_get()
     for source in objects:
         matrix=model_matrix(source);normal_matrix=matrix.to_3x3().inverted().transposed()
         evaluated=source.evaluated_get(depsgraph);data=evaluated.to_mesh();start=len(vertices)
+        first_face=len(faces);first_corner=len(corner_normals)
         points=[matrix@v.co for v in data.vertices]
         vertices.extend(tuple((p-Vector((0,0,.4)))*10) for p in points)
         for poly in data.polygons:
@@ -99,9 +117,17 @@ for scene_name,suffix in [('01 Ivory Base','IvoryBase'),('02 Forest Base','Fores
             coords=[points[i] for i in poly.vertices]
             faces.append(tuple(start+i for i in poly.vertices))
             uvs.append(face_uvs(coords,(normal_matrix@poly.normal).normalized(),slots[alias]))
+            corner_normals.extend(tuple((normal_matrix@data.corner_normals[i].vector).normalized())
+                                  for i in poly.loop_indices)
             glass_flags.append(surface=='glass')
             if surface=='glass':glass_faces+=1
             else:opaque_faces+=1
+        owner=source
+        while owner is not None and not owner.get('door_group'):owner=owner.parent
+        owners.append(dict(name=source.name,door_group=owner.get('door_group') if owner else 'fixed',
+            vertices=[start,len(vertices)],faces=[first_face,len(faces)],
+            corners=[first_corner,len(corner_normals)],
+            triangles=sum(len(f)-2 for f in faces[first_face:])))
         evaluated.to_mesh_clear()
     removed=sum(skipped.values())
     assert removed<=256 and removed/max(evaluated_count,1)<=.03,(name,'Unexpected degeneracy',skipped)
@@ -110,6 +136,11 @@ for scene_name,suffix in [('01 Ivory Base','IvoryBase'),('02 Forest Base','Fores
     assert glass_flags==sorted(glass_flags),'Opaque/glass draw order changed'
     assert 0<len(vertices)<60000 and 0<len(faces)<50000,(name,len(vertices),len(faces))
     data=bpy.data.meshes.new(name);data.from_pydata(vertices,[],faces);data.update()
+    assert len(corner_normals)==len(data.loops)
+    # Preserve evaluated bevel/weighted corner normals instead of rebuilding a
+    # flat merged body. Native re-encoding below retains these exact vectors.
+    for poly in data.polygons:poly.use_smooth=True
+    data.normals_split_custom_set(corner_normals)
     uv=data.uv_layers.new(name='UVMap');minimum=float('inf')
     for poly,coords in zip(data.polygons,uvs):
         assert len(set(coords))>=2,(name,'Collapsed face UV')
@@ -124,11 +155,20 @@ for scene_name,suffix in [('01 Ivory Base','IvoryBase'),('02 Forest Base','Fores
         bpy.ops.export_scene.fbx(filepath=str(MODELS/(name+'.fbx')),use_selection=True,object_types={'MESH'},
             global_scale=.01,apply_unit_scale=False,apply_scale_options='FBX_SCALE_NONE',bake_space_transform=True,
             axis_forward='-Z',axis_up='Y',add_leaf_bones=False)
+    # Blender's compressed custom-normal storage quantizes curved corners.
+    # Restore the evaluated source vectors in the FBX's baked Y-up axes.
+    exact_native_normals=[value for x,y,z in corner_normals for value in (x,z,-y)]
+    normalize_native_normals(MODELS/(name+'.fbx'),exact_native_normals)
+    ownership_path=OUT/(name+'-owners.json')
+    ownership_path.write_text(json.dumps(dict(source_sha256=digest,name=name,
+        vertices=len(vertices),faces=len(faces),corners=len(corner_normals),owners=owners),indent=2)+'\n')
     records.append(dict(name=name,large=large,factor=factor,vertices=len(vertices),faces=len(faces),
         materials=tiles,glass_faces=glass_faces,opaque_faces=opaque_faces,minimum_uv_inset_px=minimum,
         evaluated_faces=evaluated_count,skipped_zero_area_faces=removed,skipped_by_object=skipped,
         min_m=[min(p[i] for p in vertices)/10 for i in range(3)],max_m=[max(p[i] for p in vertices)/10 for i in range(3)],
         cosmetic_rear_wheels=2 if large else 0,physics_wheels=4,texture_sha256=hashes,
+        triangles=sum(len(f)-2 for f in faces),native_lod=lod,ownership_file=ownership_path.name,
+        ownership_sha256=hashlib.sha256(ownership_path.read_bytes()).hexdigest(),
         fbx_sha256=hashlib.sha256((MODELS/(name+'.fbx')).read_bytes()).hexdigest()))
     print('FINISHED_NATIVE_EXPORTED',name,len(vertices),len(faces),len(aliases),removed,flush=True)
 (OUT/'manifest.json').write_text(json.dumps(dict(source_blend=str(review),source_sha256=digest,

@@ -1,12 +1,17 @@
 -- Development-only, exact disposable Mac world. Never copy into a release.
 if isClient() or isServer() then return end
-local WORLD='RVInteriorRepair_MotorhomeMaterials_20261026_Run42'
+local REFINEMENT=getWorld():getWorld()=='RVInteriorRepair_MotorhomeRefinement_20261027_Run43'
+local WORLD=REFINEMENT and 'RVInteriorRepair_MotorhomeRefinement_20261027_Run43' or 'RVInteriorRepair_MotorhomeMaterials_20261026_Run42'
 local D={index=1,night=false,lights=false}
 local names={'NWNomadCompactIvory','NWNomadCompactForest','NWNomadCompactIvoryArmored','NWNomadCompactForestArmored',
  'NWNomadMotorhomeIvory','NWNomadMotorhomeForest','NWNomadMotorhomeIvoryArmored','NWNomadMotorhomeForestArmored',
  'NWMaterialReferenceCompact','NWMaterialReferenceMotorhome'}
 local positions={{10809,9923},{10813,9923},{10812,9933},{10816,9933},
  {10815,9943},{10819,9943},{10818,9953},{10822,9953},{10808,9933},{10814,9953}}
+if REFINEMENT then
+ table.remove(names,10);table.remove(names,9)
+ table.remove(positions,10);table.remove(positions,9)
+end
 local function log(...) print('NWMATERIAL\t'..table.concat({...},'\t')) end
 local function guard() assert(getWorld():getWorld()==WORLD,'Wrong disposable world') end
 local function console(show)
@@ -43,7 +48,7 @@ function D.keys(key)
  if key==88 then D.index=D.index%#names+1;D.scene()
  elseif key==208 then D.night=not D.night;D.scene()
  elseif key==63 then D.lights=not D.lights;D.scene()
- elseif key==60 then D.index=(D.index<=4 or D.index==9) and 9 or 10;D.scene()
+ elseif key==60 and not REFINEMENT then D.index=(D.index<=4 or D.index==9) and 9 or 10;D.scene()
  elseif key==62 then console(true) end
 end
 Events.OnKeyPressed.Add(D.keys)
@@ -79,4 +84,4 @@ Events.OnGameStart.Add(function()
  Events.OnTick.Add(tick);setGameSpeed(1)
 end)
 NWMotorhomeMaterialTrial=D
-log('CONTROLS','F12 next; Down day/night; F5 lamps; F2 reference; F4 console')
+log('CONTROLS',WORLD,'F12 next; Down day/night; F5 lamps; F2 reference (Run42 only); F4 console')

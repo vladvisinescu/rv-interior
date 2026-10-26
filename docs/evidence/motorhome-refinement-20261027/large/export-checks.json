@@ -1,0 +1,76 @@
+{
+  "source_sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6",
+  "scope": "staged source/FBX agreement; native game acceptance pending",
+  "assets": [
+    {
+      "name": "NW_FinishedMotorhomeIvoryBase",
+      "owners": 503,
+      "vertices": 12728,
+      "faces": 10974,
+      "corners": 45232,
+      "triangles": 23284,
+      "fbx_sha256": "235ce55d0a03489eada260cbe790b39c8336aec157c74d86d782bad72216e88d",
+      "ownership_sha256": "1d1c5b5ec4afbd687baa938f6477a49596a2ae1aca846fff8ad6ee399b050c5b",
+      "maximum_corner_errors": {
+        "p": 9.5367431640625e-07,
+        "n": 0.0,
+        "uv": 2.9802322387695312e-08
+      },
+      "negative_controls": [
+        "p",
+        "n",
+        "uv",
+        "winding",
+        "ownership"
+      ]
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestBase",
+      "owners": 503,
+      "vertices": 12728,
+      "faces": 10974,
+      "corners": 45232,
+      "triangles": 23284,
+      "fbx_sha256": "e8ac8bd53220f8d4c793c9558f74e56646894ca5986e253b3f998de989a46b0e",
+      "ownership_sha256": "a1bf0940bc522da3c6f53c4858f1b5d327ed54ebefc9c0b195027508a4e668dd",
+      "maximum_corner_errors": {
+        "p": 9.5367431640625e-07,
+        "n": 0.0,
+        "uv": 2.9802322387695312e-08
+      },
+      "negative_controls": []
+    },
+    {
+      "name": "NW_FinishedMotorhomeIvoryArmored",
+      "owners": 776,
+      "vertices": 16725,
+      "faces": 14280,
+      "corners": 58756,
+      "triangles": 30196,
+      "fbx_sha256": "3e9bb8862bf985c4a52c45478fab6dfd970840f9adbe3d4812549e5cd1240ad1",
+      "ownership_sha256": "419355df84449c1d5b1e74c6f199e8d7e8d14777e91a65efefd97b48f577529d",
+      "maximum_corner_errors": {
+        "p": 9.5367431640625e-07,
+        "n": 0.0,
+        "uv": 2.9802322387695312e-08
+      },
+      "negative_controls": []
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestArmored",
+      "owners": 776,
+      "vertices": 16725,
+      "faces": 14280,
+      "corners": 58756,
+      "triangles": 30196,
+      "fbx_sha256": "a303e8fa36e8ce9d862202818a53f1fea5c437353fe6a0b76913a5dbcdcfff9e",
+      "ownership_sha256": "1c18ffbf8e6d4e9147748ce962d0c66a84f4717c0f72203f3294495802925ab1",
+      "maximum_corner_errors": {
+        "p": 9.5367431640625e-07,
+        "n": 0.0,
+        "uv": 2.9802322387695312e-08
+      },
+      "negative_controls": []
+    }
+  ]
+}

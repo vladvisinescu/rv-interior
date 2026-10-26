@@ -1,7 +1,11 @@
 {
   "mac": "common/42 checksums match; default remains disabled",
   "Tour": "normal quit; exact pretrial payload/preferences restored",
-  "deck": "reachable; real ProjectZomboid64.exe running at preflight; no transfer, no game control",
+  "deck": "Final requested sync succeeded after game closed; exact common/42 checksums verified; existing enabled state unchanged. User directs Mac-only testing/deployment going forward.",
   "blender": "live scene left untouched; later saved Armour study v1 observed",
-  "jira_images": "direct upload rejected by automatic review; explicit permission pending"
+  "jira_images": "User explicitly approved; both attached to COD-123, caption comment 10670",
+  "jira_attachment_ids": {
+    "compact": 10056,
+    "larger": 10057
+  }
 }

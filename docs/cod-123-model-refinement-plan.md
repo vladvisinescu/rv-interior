@@ -11,6 +11,12 @@ normal-import evidence, applicable rendering fixes and the remaining ownership,
 baking and native acceptance work. The original broad detail matrix remains open;
 the first shader correction does not complete the shell/wheel/cab detail passes.
 
+2026-10-27: [shell/cab prototype and native profile](motorhome-refinement-20261027.md)
+records the corresponding 32-component pilot across all eight motorhome variants,
+preserved source geometry/poses/clearances, owner-to-face correspondence and
+measured native vertex costs. This is a bounded part of the shell/cab rows;
+wheel/equipment detail, contact baking, native leaves and the broad matrix remain open.
+
 2026-10-26: the user authorized a separate fit/attachment correction pass on the
 approved Cortado Nightcap HD preview. [Correction record](cortado-audit-corrections-20261026.md)
 tracks F01–F12, the preserved source, live Blender checks and the user's

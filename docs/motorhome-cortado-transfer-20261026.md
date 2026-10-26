@@ -174,13 +174,16 @@ deployment is separate from this exact restoration of the earlier Tour snapshot.
 
 `./scripts/sync-previews.sh --mac` repeated the full suite and verified exact
 common/42 parity at the standard Mac preview, still disabled. The Deck was
-reachable but its real `ProjectZomboid64.exe` process was running during preflight;
-no Deck file transfer or game control was attempted. Close the game normally
-before the established `--deck` sync. Deployment parity is not physical Deck
-appearance/controller/performance acceptance.
+reachable but its real `ProjectZomboid64.exe` process was running during the first
+preflight, so that attempt made no transfer. After the user closed the game and
+requested a final sync, exact common/42 parity was verified at the established
+Proton destination; its existing enabled state was unchanged. See the
+[final sync log](evidence/motorhome-transfer-20261026/deck-final-sync.txt).
+The user now directs Mac-only testing and deployment, with no further Deck work.
+Deployment parity is not physical Deck appearance/controller/performance acceptance.
 
-The two ordinary armored-pair screenshots are committed with the evidence.
-Direct Jira media upload was rejected by automatic approval review because it
-requires specific authorization to send those images to Atlassian; an explicit
-user request is pending. Jira source/evidence links can still be updated without
-claiming an attachment upload succeeded.
+The two ordinary armored-pair screenshots are committed with the evidence and
+attached to COD-123 as attachments **10056** (compact) and **10057** (larger).
+After the initial automatic review rejection, the user explicitly approved both
+uploads. Both attachment operations succeeded; comment **10670** captions their
+native scope. The image-upload hold is resolved; the broader matrix remains open.

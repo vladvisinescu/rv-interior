@@ -1,0 +1,23 @@
+{
+  "world": "RVInteriorRepair_MotorhomeRefinement_20261027_Run43",
+  "normal_quit": true,
+  "exact_pretrial_payload_restored": {
+    "common": 493,
+    "42": 3
+  },
+  "preferences": {
+    "latestSave.ini": {
+      "temporary_sha256": "08022578424012de590a4087819a51f88e56af38a2d97a81b04999021c1ed1ac",
+      "restored_sha256": "626fe3c92f25e0ad91934d46debf2bda2ac354d55997beeb7173c5e8bb404eb5"
+    },
+    "options.ini": {
+      "temporary_sha256": "a399fb76953fda8955739cea62fca9d121ab8d0bff57343b85a604d6fa73ec30",
+      "restored_sha256": "241aa0b8718585f79f9de2b4b0b3edb26b24f7617605e84967458dcc40ca876d"
+    }
+  },
+  "mod_lists_unchanged": true,
+  "helper_removed": true,
+  "disposable_world_retained": true,
+  "production_saves_touched": false,
+  "deck_access": false
+}

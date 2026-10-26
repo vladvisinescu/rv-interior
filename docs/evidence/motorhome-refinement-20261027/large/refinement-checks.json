@@ -1,0 +1,36 @@
+{
+  "review_sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6",
+  "baseline_sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323",
+  "scope": "evaluated geometry, not native physics",
+  "variants": [
+    {
+      "scene": "01 Ivory Base",
+      "modified_components": 32,
+      "baseline_triangles": 21364,
+      "refined_triangles": 34564,
+      "added_triangles": 13200
+    },
+    {
+      "scene": "02 Forest Base",
+      "modified_components": 32,
+      "baseline_triangles": 21364,
+      "refined_triangles": 34564,
+      "added_triangles": 13200
+    },
+    {
+      "scene": "03 Ivory Armored",
+      "modified_components": 32,
+      "baseline_triangles": 28276,
+      "refined_triangles": 41476,
+      "added_triangles": 13200
+    },
+    {
+      "scene": "04 Forest Armored",
+      "modified_components": 32,
+      "baseline_triangles": 28276,
+      "refined_triangles": 41476,
+      "added_triangles": 13200
+    }
+  ],
+  "negative_controls": "three rejected"
+}

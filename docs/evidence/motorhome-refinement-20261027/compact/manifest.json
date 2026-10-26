@@ -1,0 +1,2252 @@
+{
+  "source_blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-refinement-20261026/compact-v4/Nomad_compact_ShellCab_v1.blend",
+  "source_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
+  "atlas_size": 1024,
+  "tile_size": [
+    128,
+    64
+  ],
+  "native_doors": "closed visual only",
+  "assets": [
+    {
+      "name": "NW_FinishedCompactIvoryBase",
+      "large": false,
+      "factor": 1,
+      "vertices": 11512,
+      "faces": 10138,
+      "materials": [
+        {
+          "alias": "01 Ivory Base belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "01 Ivory Base paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 8,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 9,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 11,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 12,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 17,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 18,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 19,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 20,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 21,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 23,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        }
+      ],
+      "glass_faces": 188,
+      "opaque_faces": 9950,
+      "minimum_uv_inset_px": 2.4999999999999964,
+      "evaluated_faces": 10234,
+      "skipped_zero_area_faces": 96,
+      "skipped_by_object": {
+        "Cab door inner card": 16,
+        "Cab door inner card.001": 16,
+        "Lower service hatch": 8,
+        "Lower service hatch.001": 8,
+        "Lower service hatch.002": 8,
+        "Lower service hatch.003": 8,
+        "Original living area window": 8,
+        "Original living area window.001": 8,
+        "Original living area window.002": 8,
+        "Original living area window.003": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -2.869999885559082,
+        0.07999998331069946
+      ],
+      "max_m": [
+        1.3699999809265138,
+        2.869999885559082,
+        2.569999885559082
+      ],
+      "cosmetic_rear_wheels": 0,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "0ed2badaafbdf7910b0947344c206dc7d830a42d88a86cac89cb7a66046a7cd9",
+        "mask": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e",
+        "lights": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
+      },
+      "triangles": 21308,
+      "native_lod": [
+        {
+          "owner": "Body side shell",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Body side shell.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Cab door inner armrest",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner armrest.001",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner card",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner card.001",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner pocket",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner pocket.001",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door seam",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door seam.001",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab glass end reveal",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Cab glass end reveal.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Dashboard",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Front cab shell",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Glovebox face",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Instrument binnacle",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Living window depth gasket",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear body cap",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door inner card",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door mounting gasket",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Seat back",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat back.001",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat cushion",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat cushion.001",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat headrest",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat headrest.001",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Windshield lower reveal",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Windshield upper reveal",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        }
+      ],
+      "ownership_file": "NW_FinishedCompactIvoryBase-owners.json",
+      "ownership_sha256": "ec1d0a1a4d0b0eadcbbb5fc8f9645bab561ae91eaea8a403c44615c7c3a9e419",
+      "fbx_sha256": "c6c15c87b37e7682d244483e0b97cfd535c3c454c20824120fca8706e2fb0b62"
+    },
+    {
+      "name": "NW_FinishedCompactForestBase",
+      "large": false,
+      "factor": 1,
+      "vertices": 11512,
+      "faces": 10138,
+      "materials": [
+        {
+          "alias": "02 Forest Base belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "02 Forest Base paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 8,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 9,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 11,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 12,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 17,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 18,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 19,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 20,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 21,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 23,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        }
+      ],
+      "glass_faces": 188,
+      "opaque_faces": 9950,
+      "minimum_uv_inset_px": 2.4999999999999964,
+      "evaluated_faces": 10234,
+      "skipped_zero_area_faces": 96,
+      "skipped_by_object": {
+        "Cab door inner card.002": 16,
+        "Cab door inner card.003": 16,
+        "Lower service hatch.004": 8,
+        "Lower service hatch.005": 8,
+        "Lower service hatch.006": 8,
+        "Lower service hatch.007": 8,
+        "Original living area window.004": 8,
+        "Original living area window.005": 8,
+        "Original living area window.006": 8,
+        "Original living area window.007": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -2.869999885559082,
+        0.07999998331069946
+      ],
+      "max_m": [
+        1.3699999809265138,
+        2.869999885559082,
+        2.569999885559082
+      ],
+      "cosmetic_rear_wheels": 0,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "d9500389ba381d14612207fb5e625851ecacbe8ade09e1637d657a7865a8502b",
+        "mask": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e",
+        "lights": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
+      },
+      "triangles": 21308,
+      "native_lod": [
+        {
+          "owner": "Body side shell.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Body side shell.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Cab door inner armrest.002",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner armrest.003",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner card.002",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner card.003",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner pocket.002",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner pocket.003",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door seam.002",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door seam.003",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab glass end reveal.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Cab glass end reveal.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Dashboard.001",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Front cab shell.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Glovebox face.001",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Instrument binnacle.001",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Living window depth gasket.004",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.005",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.006",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.007",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear body cap.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door inner card.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door mounting gasket.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Seat back.002",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat back.003",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat cushion.002",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat cushion.003",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat headrest.002",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat headrest.003",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Windshield lower reveal.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Windshield upper reveal.001",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        }
+      ],
+      "ownership_file": "NW_FinishedCompactForestBase-owners.json",
+      "ownership_sha256": "1fc67f19e14f7638ef10c8a9f1eaed78a07b8823764ace8b75abbd433a199b9d",
+      "fbx_sha256": "d6d93af73a1091cd7c732056f48a007514cb274f474f5e8d68f15b67aa0949cf"
+    },
+    {
+      "name": "NW_FinishedCompactIvoryArmored",
+      "large": false,
+      "factor": 1,
+      "vertices": 15509,
+      "faces": 13444,
+      "materials": [
+        {
+          "alias": "03 Ivory Armored belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "03 Ivory Armored paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Blue photovoltaic cells",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brown travel cases",
+          "tile": 8,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 9,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Graphite steel armor",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 11,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 12,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 17,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 18,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 19,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Olive utility cases",
+          "tile": 20,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Period steel rims",
+          "tile": 21,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 23,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 24,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 25,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 26,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rolled canvas bedding",
+          "tile": 27,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 28,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Securing straps",
+          "tile": 29,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 30,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        },
+        {
+          "alias": "Solar cell grid",
+          "tile": 31,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Tire rubber",
+          "tile": 32,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Zinc fasteners",
+          "tile": 33,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "glass_faces": 68,
+      "opaque_faces": 13376,
+      "minimum_uv_inset_px": 2.4999999999999964,
+      "evaluated_faces": 13540,
+      "skipped_zero_area_faces": 96,
+      "skipped_by_object": {
+        "Cab door inner card.004": 16,
+        "Cab door inner card.005": 16,
+        "Closed living window barricade": 8,
+        "Closed living window barricade.001": 8,
+        "Closed living window barricade.002": 8,
+        "Closed living window barricade.003": 8,
+        "Fitted lower armor": 8,
+        "Fitted lower armor.001": 8,
+        "Fitted lower armor.002": 8,
+        "Fitted lower armor.003": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -2.869999885559082,
+        0.04999998211860657
+      ],
+      "max_m": [
+        1.3699999809265138,
+        2.95,
+        3.0599998474121093
+      ],
+      "cosmetic_rear_wheels": 0,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429",
+        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+      },
+      "triangles": 28220,
+      "native_lod": [
+        {
+          "owner": "Body side shell.004",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Body side shell.005",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Cab door inner armrest.004",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner armrest.005",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner card.004",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner card.005",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner pocket.004",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner pocket.005",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door seam.004",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door seam.005",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab glass end reveal.004",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Cab glass end reveal.005",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Dashboard.002",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Front cab shell.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Glovebox face.002",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Instrument binnacle.002",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Living window depth gasket.008",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.009",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.010",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.011",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear body cap.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door inner card.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door mounting gasket.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Seat back.004",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat back.005",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat cushion.004",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat cushion.005",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat headrest.004",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat headrest.005",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Windshield lower reveal.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Windshield upper reveal.002",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        }
+      ],
+      "ownership_file": "NW_FinishedCompactIvoryArmored-owners.json",
+      "ownership_sha256": "366cc93af013b591f7a1ed4cc7c55b9d9f6503949e3d825ae355658a82554f69",
+      "fbx_sha256": "8dd2c536b6c3989988e75f6403256da0f03723fbc3f1fd4a1fb95af57c30682d"
+    },
+    {
+      "name": "NW_FinishedCompactForestArmored",
+      "large": false,
+      "factor": 1,
+      "vertices": 15509,
+      "faces": 13444,
+      "materials": [
+        {
+          "alias": "04 Forest Armored belt stripe",
+          "tile": 0,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "04 Forest Armored paint",
+          "tile": 1,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses",
+          "tile": 2,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headLeft]",
+          "tile": 3,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [headRight]",
+          "tile": 4,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailLeft]",
+          "tile": 5,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Amber marker lenses [tailRight]",
+          "tile": 6,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Blue photovoltaic cells",
+          "tile": 7,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brown travel cases",
+          "tile": 8,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Brushed dull aluminium",
+          "tile": 9,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Graphite steel armor",
+          "tile": 10,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headLeft]",
+          "tile": 11,
+          "lamp": "headLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.75,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Headlight glass [headRight]",
+          "tile": 12,
+          "lamp": "headRight",
+          "surface": null,
+          "mask_rgb": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "alias": "Ivory roof and AC",
+          "tile": 13,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad cab optical glazing [glass]",
+          "tile": 14,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad cabin rubber floor",
+          "tile": 15,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad interior curtain cloth",
+          "tile": 16,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad living optical glazing [glass]",
+          "tile": 17,
+          "lamp": null,
+          "surface": "glass",
+          "mask_rgb": [
+            0.125,
+            0.5,
+            0.875
+          ]
+        },
+        {
+          "alias": "Nomad warm interior liner",
+          "tile": 18,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Nomad woven cab upholstery",
+          "tile": 19,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Olive utility cases",
+          "tile": 20,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Period steel rims",
+          "tile": 21,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses",
+          "tile": 22,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeLeft]",
+          "tile": 23,
+          "lamp": "brakeLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [brakeRight]",
+          "tile": 24,
+          "lamp": "brakeRight",
+          "surface": null,
+          "mask_rgb": [
+            0.5,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailLeft]",
+          "tile": 25,
+          "lamp": "tailLeft",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rear lamp lenses [tailRight]",
+          "tile": 26,
+          "lamp": "tailRight",
+          "surface": null,
+          "mask_rgb": [
+            0.0,
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "alias": "Rolled canvas bedding",
+          "tile": 27,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Rubber seals",
+          "tile": 28,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Securing straps",
+          "tile": 29,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Smoky panoramic cab glass [mirror]",
+          "tile": 30,
+          "lamp": null,
+          "surface": "mirror",
+          "mask_rgb": [
+            0.875,
+            0.5,
+            0.125
+          ]
+        },
+        {
+          "alias": "Solar cell grid",
+          "tile": 31,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Tire rubber",
+          "tile": 32,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "alias": "Zinc fasteners",
+          "tile": 33,
+          "lamp": null,
+          "surface": null,
+          "mask_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "glass_faces": 68,
+      "opaque_faces": 13376,
+      "minimum_uv_inset_px": 2.4999999999999964,
+      "evaluated_faces": 13540,
+      "skipped_zero_area_faces": 96,
+      "skipped_by_object": {
+        "Cab door inner card.006": 16,
+        "Cab door inner card.007": 16,
+        "Closed living window barricade.004": 8,
+        "Closed living window barricade.005": 8,
+        "Closed living window barricade.006": 8,
+        "Closed living window barricade.007": 8,
+        "Fitted lower armor.004": 8,
+        "Fitted lower armor.005": 8,
+        "Fitted lower armor.006": 8,
+        "Fitted lower armor.007": 8
+      },
+      "min_m": [
+        -1.3699999809265138,
+        -2.869999885559082,
+        0.04999998211860657
+      ],
+      "max_m": [
+        1.3699999809265138,
+        2.95,
+        3.0599998474121093
+      ],
+      "cosmetic_rear_wheels": 0,
+      "physics_wheels": 4,
+      "texture_sha256": {
+        "texture": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f",
+        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+      },
+      "triangles": 28220,
+      "native_lod": [
+        {
+          "owner": "Body side shell.006",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Body side shell.007",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Cab door inner armrest.006",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner armrest.007",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner card.006",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner card.007",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner pocket.006",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door inner pocket.007",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door seam.006",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab door seam.007",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Cab glass end reveal.006",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Cab glass end reveal.007",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Dashboard.003",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Front cab shell.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Glovebox face.003",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Instrument binnacle.003",
+          "modifier": "Manufactured edge",
+          "before": 4,
+          "segments": 3
+        },
+        {
+          "owner": "Living window depth gasket.012",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.013",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.014",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Living window depth gasket.015",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear body cap.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door inner card.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door mounting gasket.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Rear door.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Seat back.006",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat back.007",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat cushion.006",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat cushion.007",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat headrest.006",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Seat headrest.007",
+          "modifier": "Manufactured edge",
+          "before": 6,
+          "segments": 3
+        },
+        {
+          "owner": "Windshield lower reveal.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        },
+        {
+          "owner": "Windshield upper reveal.003",
+          "modifier": "Refinement manufactured return",
+          "before": 3,
+          "segments": 2
+        }
+      ],
+      "ownership_file": "NW_FinishedCompactForestArmored-owners.json",
+      "ownership_sha256": "44afa99999e06df63a8e4a596a9272725b84ac96566f9d65bf207f0c3cc4a923",
+      "fbx_sha256": "d1604f73ad845eb73807958acfcde9a5c66a6f3a9b8616fe073f02ef901f962a"
+    }
+  ]
+}

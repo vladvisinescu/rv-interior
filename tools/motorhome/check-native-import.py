@@ -5,7 +5,9 @@ Logs/classes remain ignored. Historical normals must not be inferred from FBX
 syntax alone: the motorhome's indexed per-corner layer is already supported.
 """
 import hashlib
+import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 
@@ -20,7 +22,9 @@ out.mkdir(parents=True, exist_ok=True)
 subprocess.run([str(JAVA), '-jar', str(COMPILER), '-17', '-cp', str(JAR), '-d', str(out),
                 str(ROOT / 'tools/cortado/CheckNativeNormals.java')], check=True)
 models = ROOT / 'common/media/models_X/vehicles'
-paths = sorted(models.glob('NW_Finished*.fbx')) + [models / ('NW_CamperWheel' + s + '.fbx') for s in ('Left', 'Right')]
+paths = ([p for directory in sys.argv[2:] for p in sorted(Path(directory).glob('NW_Finished*.fbx'))]
+         if len(sys.argv)>2 else sorted(models.glob('NW_Finished*.fbx')))
+paths += [models / ('NW_CamperWheel' + s + '.fbx') for s in ('Left', 'Right')]
 assert len(paths) == 10
 result = subprocess.run([str(JAVA), '--enable-native-access=ALL-UNNAMED', '-cp', str(out) + ':' + str(JAR),
                          'CheckNativeNormals', str(GAME / 'Java/libjassimp.dylib'), *map(str, paths)],
@@ -28,3 +32,15 @@ result = subprocess.run([str(JAVA), '--enable-native-access=ALL-UNNAMED', '-cp',
 (out / 'native-import.txt').write_text(result.stdout + result.stderr)
 print(result.stdout, end='')
 assert result.returncode == 0, result.stderr
+records=[]
+for path in paths:
+    match=re.search(r'^PASS '+re.escape(str(path))+r': (\d+) imported vertices,',result.stdout,re.M)
+    assert match, 'Missing actual import result: '+str(path)
+    records.append(dict(path=str(path),name=path.stem,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+                        imported_vertices=int(match.group(1))))
+(out/'native-import.json').write_text(json.dumps(records,indent=2)+'\n')
+for directory in sys.argv[2:]:
+    stage=Path(directory).parent
+    selected=[r for r in records if Path(r['path']).parent==Path(directory)]
+    assert len(selected)==4
+    (stage/'native-import-checks.json').write_text(json.dumps(selected,indent=2)+'\n')

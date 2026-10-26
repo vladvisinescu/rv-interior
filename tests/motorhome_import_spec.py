@@ -51,11 +51,14 @@ for path in paths:
         if fault == 'missing':
             broken[2].remove(layer)
         else:
+            direct = next(p[0] for n, p, c in layer[2] if n == 'ReferenceInformationType') == b'Direct'
             index = next(i for i, n in enumerate(layer[2]) if n[0] == (
-                'Normals' if fault == 'collapsed' else 'MappingInformationType' if fault == 'unsupported_mapping' else 'NormalsIndex'))
+                'Normals' if fault == 'collapsed' or (fault == 'bad_index' and direct) else
+                'MappingInformationType' if fault == 'unsupported_mapping' else 'NormalsIndex'))
             name, props, children = layer[2][index]
             value = tuple(0.0 for _ in props[0]) if fault == 'collapsed' else (
-                b'ByVertice' if fault == 'unsupported_mapping' else tuple(999999 for _ in props[0]))
+                b'ByVertice' if fault == 'unsupported_mapping' else
+                props[0][:-3] if direct else tuple(999999 for _ in props[0]))
             layer[2][index] = (name, [value], children)
         try:
             normal_vectors(broken)

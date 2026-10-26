@@ -13,7 +13,7 @@ def rendering_record(root):
     """Bind a delivery to actual shader bytes without carrying old acceptance."""
     files = ['common/media/shaders/NW_MotorhomeBody' + suffix
              for suffix in ('.frag', '_static.vert')]
-    return dict(native_acceptance='pending for these shader bytes; historical Run29 is a different build',
+    return dict(native_acceptance='pending for each delivery; consult dated evidence for scoped native results',
                 evidence='docs/motorhome-cortado-transfer-20261026.md',
                 shader_files=[dict(path=p, sha256=hashlib.sha256((root / p).read_bytes()).hexdigest()) for p in files])
 

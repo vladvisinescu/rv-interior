@@ -1,0 +1,48 @@
+{
+  "scope": "authored mesh AABB clearance; native suspension unverified",
+  "blend_sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6",
+  "wheel_center_x_m": 0.84,
+  "steering_rad": [
+    -0.9,
+    0.9
+  ],
+  "compression_m": [
+    0,
+    0.06,
+    0.12
+  ],
+  "variants": [
+    {
+      "scene": "01 Ivory Base",
+      "wheel_configurations": 234,
+      "authored_wheel_count": 6,
+      "minimum_obstacle_clearance_m": 0.034999966621398926,
+      "door_arch_gap_m": 0.14160005493164052,
+      "straight_hub_recess_m": 0.055000019073486284
+    },
+    {
+      "scene": "02 Forest Base",
+      "wheel_configurations": 234,
+      "authored_wheel_count": 6,
+      "minimum_obstacle_clearance_m": 0.034999966621398926,
+      "door_arch_gap_m": 0.14160005493164052,
+      "straight_hub_recess_m": 0.055000019073486284
+    },
+    {
+      "scene": "03 Ivory Armored",
+      "wheel_configurations": 234,
+      "authored_wheel_count": 6,
+      "minimum_obstacle_clearance_m": 0.034999966621398926,
+      "door_arch_gap_m": 0.14160005493164052,
+      "straight_hub_recess_m": 0.055000019073486284
+    },
+    {
+      "scene": "04 Forest Armored",
+      "wheel_configurations": 234,
+      "authored_wheel_count": 6,
+      "minimum_obstacle_clearance_m": 0.034999966621398926,
+      "door_arch_gap_m": 0.14160005493164052,
+      "straight_hub_recess_m": 0.055000019073486284
+    }
+  ]
+}

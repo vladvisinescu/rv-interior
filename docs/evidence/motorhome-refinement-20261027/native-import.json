@@ -1,0 +1,62 @@
+[
+  {
+    "path": ".local/motorhome-refinement-20261026/compact-export-v3/models/NW_FinishedCompactForestArmored.fbx",
+    "name": "NW_FinishedCompactForestArmored",
+    "sha256": "d1604f73ad845eb73807958acfcde9a5c66a6f3a9b8616fe073f02ef901f962a",
+    "imported_vertices": 54358
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/compact-export-v3/models/NW_FinishedCompactForestBase.fbx",
+    "name": "NW_FinishedCompactForestBase",
+    "sha256": "d6d93af73a1091cd7c732056f48a007514cb274f474f5e8d68f15b67aa0949cf",
+    "imported_vertices": 40834
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/compact-export-v3/models/NW_FinishedCompactIvoryArmored.fbx",
+    "name": "NW_FinishedCompactIvoryArmored",
+    "sha256": "8dd2c536b6c3989988e75f6403256da0f03723fbc3f1fd4a1fb95af57c30682d",
+    "imported_vertices": 54358
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/compact-export-v3/models/NW_FinishedCompactIvoryBase.fbx",
+    "name": "NW_FinishedCompactIvoryBase",
+    "sha256": "c6c15c87b37e7682d244483e0b97cfd535c3c454c20824120fca8706e2fb0b62",
+    "imported_vertices": 40834
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/large-export-v3/models/NW_FinishedMotorhomeForestArmored.fbx",
+    "name": "NW_FinishedMotorhomeForestArmored",
+    "sha256": "a303e8fa36e8ce9d862202818a53f1fea5c437353fe6a0b76913a5dbcdcfff9e",
+    "imported_vertices": 57998
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/large-export-v3/models/NW_FinishedMotorhomeForestBase.fbx",
+    "name": "NW_FinishedMotorhomeForestBase",
+    "sha256": "e8ac8bd53220f8d4c793c9558f74e56646894ca5986e253b3f998de989a46b0e",
+    "imported_vertices": 44474
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/large-export-v3/models/NW_FinishedMotorhomeIvoryArmored.fbx",
+    "name": "NW_FinishedMotorhomeIvoryArmored",
+    "sha256": "3e9bb8862bf985c4a52c45478fab6dfd970840f9adbe3d4812549e5cd1240ad1",
+    "imported_vertices": 57998
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/large-export-v3/models/NW_FinishedMotorhomeIvoryBase.fbx",
+    "name": "NW_FinishedMotorhomeIvoryBase",
+    "sha256": "235ce55d0a03489eada260cbe790b39c8336aec157c74d86d782bad72216e88d",
+    "imported_vertices": 44474
+  },
+  {
+    "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/models_X/vehicles/NW_CamperWheelLeft.fbx",
+    "name": "NW_CamperWheelLeft",
+    "sha256": "d1601eb0605448b99d2fa40199044dd988065912fb7ebd383c06be583471b110",
+    "imported_vertices": 1824
+  },
+  {
+    "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/models_X/vehicles/NW_CamperWheelRight.fbx",
+    "name": "NW_CamperWheelRight",
+    "sha256": "8a733d1ca67830f377bffb66fc6ddb7caec466ba1ea01825e7851159b1b3e257",
+    "imported_vertices": 1824
+  }
+]

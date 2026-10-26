@@ -19,7 +19,24 @@ assert len(manifest['assets'])==8
 for asset in manifest['assets']:
     assert asset['physics_wheels']==4
     assert asset['cosmetic_rear_wheels']==(2 if asset['large'] else 0)
-    assert 0<asset['vertices']<16000 and 0<asset['faces']<13000
+    assert 0<asset['vertices']<20000 and 0<asset['faces']<16000
+    if asset.get('native_lod'):
+        assert len(asset['native_lod'])==32
+        assert 0<asset['native_imported_vertices']<65000
+        ownership=(root/asset['ownership_path']).read_bytes()
+        assert hashlib.sha256(ownership).hexdigest()==asset['ownership_sha256']
+        ownership=json.loads(ownership)
+        assert ownership['source_sha256']==asset['source_sha256']
+        assert len({o['name'] for o in ownership['owners']})==len(ownership['owners'])
+        for key in ('vertices','faces','corners'):
+            cursor=0
+            for owner in ownership['owners']:
+                assert owner[key][0]==cursor and owner[key][1]>cursor
+                cursor=owner[key][1]
+            assert cursor==ownership[key]
+        assert ownership['vertices']==asset['vertices'] and ownership['faces']==asset['faces']
+        assert sum(o['triangles'] for o in ownership['owners'])==asset['triangles']
+        assert {o['door_group'] for o in ownership['owners']}=={'fixed','left_cab','right_cab','rear'}
     assert asset['faces']+asset['skipped_zero_area_faces']==asset['evaluated_faces']
     assert asset['skipped_zero_area_faces']<=256
     assert asset['minimum_uv_inset_px']>=2.5-1e-4
