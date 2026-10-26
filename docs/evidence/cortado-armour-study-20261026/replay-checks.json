@@ -1,0 +1,35 @@
+{
+  "added_evaluated_geometry": {
+    "triangles": 36424,
+    "vertices": 18664
+  },
+  "blade_mount_triangle_intersections": {
+    "Armour v1 | Blade mount upright -1": 0,
+    "Armour v1 | Blade mount upright 1": 0,
+    "Armour v1 | Mount pin -1": 0,
+    "Armour v1 | Mount pin 1": 0,
+    "Armour v1 | Pinned mounting lug -1": 0,
+    "Armour v1 | Pinned mounting lug 1": 0
+  },
+  "changed_original_geometry": [],
+  "fine_grid_members_hidden": 230,
+  "headlight_vertical_gap_m": 0.00950002670288086,
+  "mesh_health_issues": {},
+  "moved_source_vertex_negative_control": "rejected and restored",
+  "moving_part_ownership": "passed",
+  "new_objects": 241,
+  "plough_bounds_m": [
+    [
+      -1.3140000104904175,
+      -3.457451343536377,
+      0.2552199065685272
+    ],
+    [
+      1.3140000104904175,
+      -2.157792568206787,
+      0.7904999852180481
+    ]
+  ],
+  "protected_original_objects": 1255,
+  "scope": "Blender authoring checks only; no native collision/door sweep/Deck acceptance"
+}

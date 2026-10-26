@@ -1,0 +1,40 @@
+{
+  "scope": "Blender-only review v1; no native exports or deployments",
+  "files": [
+    {
+      "path": ".local/cortado-pewter-study-20261026/Pewter-v2/Cortado_Pewter_REVIEW_20261026.blend",
+      "bytes": 2181006,
+      "sha256": "94ac543cc7f5a9693779529ae300a674e27521d98c03a4ea210091715c98e864"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v1/Cortado_Pewter_ARMOUR_STUDY_v1.blend",
+      "bytes": 2277200,
+      "sha256": "d305a1ee8ec253b39043b82dffed52026e0c362d1e54bd5a9eba7c74aeeb42b1"
+    },
+    {
+      "path": "tools/cortado/build-armour-study.py",
+      "bytes": 13060,
+      "sha256": "d176c06bdc3b03f08620b74454dcc6a639bdf381e732cb53bfc9792704f7bf1e"
+    },
+    {
+      "path": "tools/cortado/verify-armour-study.py",
+      "bytes": 4539,
+      "sha256": "a5dd12a2586132eeb0e6ff55248b16485133404344b4fb2e217e39985434f941"
+    },
+    {
+      "path": "docs/evidence/cortado-armour-study-20261026/plough-detail.png",
+      "bytes": 1038176,
+      "sha256": "f283a816336406227c420ee2c315b922f8b30b146c1a16ab84643ee9917d13bc"
+    },
+    {
+      "path": "docs/evidence/cortado-armour-study-20261026/front-three-quarter.png",
+      "bytes": 966225,
+      "sha256": "120c3c3fc67fc1eb32e8ec351ad12f811d143aaa2c2e1de8cc3e1e808445f207"
+    },
+    {
+      "path": "docs/evidence/cortado-armour-study-20261026/rear-three-quarter.png",
+      "bytes": 942939,
+      "sha256": "93af4d8321aadd7abf052ebc670aab5fa4deb6719e08dd3342b249b8d5f1820c"
+    }
+  ]
+}
