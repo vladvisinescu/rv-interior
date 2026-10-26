@@ -15,6 +15,7 @@ seen=set();results=[]
 for stage in stages:
     m=json.loads((stage/'manifest.json').read_text());vehicle=m['vehicle']
     assert vehicle in names and vehicle not in seen and len(m['assets'])==1
+    assert m['assets'][0].get('surface_bake'), 'Rebuild with the current contact-surface exporter'
     seen.add(vehicle);key,title=names[vehicle]
     for record in m['files']:
         source=stage/record['path']
@@ -30,7 +31,7 @@ for stage in stages:
     script_path.write_text(script)
     for p in [script_path,*[ROOT/'common/media/shaders'/('CortadoSatin'+kind+ext) for kind in ('Body','Wheel') for ext in ('.frag','_static.vert')]]:
         m['files'].append(dict(path=str(p.relative_to(ROOT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
-    m['shader_revision']='2026-10-26 native ambient/direct only; no skybox dependency'
+    m['shader_revision']='2026-10-26 contact visibility and orthographic local highlights; no skybox dependency'
     m['runtime_status']='Native scene review required after rebuilding assets'
     (ROOT/'tools/cortado'/('assets-'+key.lower()+'.json')).write_text(json.dumps(m,indent=2)+'\n')
     results.append((vehicle,title))

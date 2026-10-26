@@ -401,7 +401,7 @@
       "vertices": 39339,
       "faces": 27873,
       "triangles": 72955,
-      "split_vertices": 40526,
+      "split_vertices": 51899,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -5151,13 +5151,33 @@
           "before_faces": 26,
           "after_faces": 26
         }
-      ]
+      ],
+      "surface_bake": {
+        "texture_size": [
+          2048,
+          2048
+        ],
+        "chart_resolution": [
+          2048,
+          1024
+        ],
+        "distance_m": 0.45,
+        "samples": 32,
+        "receiving_faces": 11303,
+        "excluded_faces": 16570,
+        "mirrored_v": true,
+        "small_fitting_uv": [
+          -1,
+          -1
+        ],
+        "lighting": "ambient only; no baked sun"
+      }
     }
   ],
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew.fbx",
-      "sha256": "c13e450f8a9d8ab4b6ae952e2b5103790b7f6a8612b7deef47b61618e54ed9bd"
+      "sha256": "3a63d4ce7a18874529c11afaf92766a99c06785b60dd565ec506ee57df25f580"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew.png",
@@ -5172,16 +5192,20 @@
       "sha256": "25289f59bb97d24299d8ca6abc1424f708295d8b6ca0d022edb344f8e58c5907"
     },
     {
+      "path": "common/media/textures/Vehicles/Cortado_Sunbrew_Surface.png",
+      "sha256": "48cab1f3846e3781b59048a4ab8428ead498a6b008fac403100579101ad4285d"
+    },
+    {
       "path": "common/media/scripts/vehicles/Cortado65Sunbrew.txt",
-      "sha256": "3f8bed3db2077d71eef9f40cf01a4402b60cf895bb5135332c396b31771ba763"
+      "sha256": "cb88bc159373fc2945d553ab176c29b02e84ad6eb4e71ad80223a9266611aa65"
     },
     {
       "path": "common/media/shaders/CortadoSatinBody.frag",
-      "sha256": "9a7bb01c5c51593914878cada505fe56c2979c61ea76f70332f47433cf60b731"
+      "sha256": "1c05b1f11ba255cec75582b0eebaa360fb52403eba5df439c3f7de80b40f3afa"
     },
     {
       "path": "common/media/shaders/CortadoSatinBody_static.vert",
-      "sha256": "f910a9f077fd4180cce72f8ae6c8c66c64148fc16107de2410b1cad682991c17"
+      "sha256": "c158693ebd58a3bedd708d52514b64c1073acb74121ef0c7e8d7b5c1e269f692"
     },
     {
       "path": "common/media/shaders/CortadoSatinWheel.frag",
@@ -5285,6 +5309,6 @@
     "Cortado_WheelDriver",
     "Cortado_WheelPassenger"
   ],
-  "runtime_status": "Mac SP: corrected body/wheel normals and all three daylight appearances verified; night/lamp evidence in docs/cortado-native-normals-20261026.md; Deck/MP visual acceptance pending",
-  "shader_revision": "2026-10-26 native ambient/direct only; no skybox dependency"
+  "shader_revision": "2026-10-26 contact visibility and orthographic local highlights; no skybox dependency",
+  "runtime_status": "Host/import/offscreen checks passed. Initial Mac contact-shading view observed; final optical refinement and remaining native views pending Mac unlock."
 }

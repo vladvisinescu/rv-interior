@@ -29,7 +29,7 @@ module Base
         template! = StepVan,
         template = PassengerSeat2,
         forcedColor = 0 0 1,
-        textureRust = Vehicles/Cortado_Neutral,
+        textureRust = Vehicles/Cortado_Nightcap_Surface,
         extents = 2.3368 2.25 5.45,
         physicsChassisShape = 2.3368 2.25 5.45,
         centerOfMassOffset = 0.0 1.0 0.0,

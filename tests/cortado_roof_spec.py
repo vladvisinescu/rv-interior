@@ -16,8 +16,13 @@ for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
     material = next(t for t in data['materials'] if t['alias'] == 'Nightcap | Lavender roof')
     tile = material['tile']
     path = ROOT / 'common/media/models_X/vehicles' / ('Cortado_' + edition + '.fbx')
-    arrays = {name: props[0] for name, props, children in walk(nodes(path.read_bytes()))
-              if name in ('Vertices', 'Normals', 'NormalsIndex', 'UV', 'UVIndex', 'PolygonVertexIndex')}
+    tree = nodes(path.read_bytes())
+    arrays = {name: props[0] for name, props, children in walk(tree)
+              if name in ('Vertices', 'Normals', 'NormalsIndex', 'PolygonVertexIndex')}
+    primary_uv = next(children for name, props, children in walk(tree)
+                      if name == 'LayerElementUV' and props == [0])
+    arrays.update({name: props[0] for name, props, children in primary_uv
+                   if name in ('UV', 'UVIndex')})
     vertices, uv = arrays['Vertices'], arrays['UV']
     roof = set()
     roof_all = set()

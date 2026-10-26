@@ -1,0 +1,27 @@
+{
+  "commit": "7318055",
+  "description": "Approved mesh geometry, corrected normals and primary material UVs before contact shading",
+  "arrays": {
+    "Nightcap": {
+      "Vertices": "8c1b9c56d658ecc2a666807edad8a7e64192f8d0596686f8638c5e0900c743b2",
+      "PolygonVertexIndex": "6ef9f79d94a57b41889500815af27e000aef18f713d1bbcb539bafc49a4dd6a6",
+      "Normals": "272f5df0ee6362453744af77eaa400081b57aa6d6d7f46a56951347fa9dfd1e0",
+      "UV": "02da91ee0d09ebf6577eb90100004b2ace8084a7afeede722c8521fa3951b9af",
+      "UVIndex": "63f47a1f7e75e26b42b9b6223b5063c4ee2153621c5ffc1649671fc5f680c27c"
+    },
+    "Sunbrew": {
+      "Vertices": "aa4cd964c48485d3bb77eb18bed4e00d7c8411350ab629a1edc50c16e4c66b79",
+      "PolygonVertexIndex": "fda52572e5fe23bfea68e4eb559f91b134689b1e34a21e05dee5be3df07130e8",
+      "Normals": "9ea32be4a12b4b1c57b0c3e6779ba73e4f9f6f7dd48f16c5e5ef758c48d3c39d",
+      "UV": "4ebe7d6abaab645eed3f326dc3ff6145d329faeb95eeed4f3e41c43a271244d9",
+      "UVIndex": "5cd5f00805315e665b4e8b8e02e87dcd1eb337438807c59c0cdecdf407a1de75"
+    },
+    "CriticalBrew": {
+      "Vertices": "854ead38cffc4282184f9708e1b0e8988e1bfb6f02fcd96d93fe4f24ff94aaa9",
+      "PolygonVertexIndex": "4a76d4a87d8e1a16268f6d6be7362e1ad26959c90a25b2a39dab01a9d395473f",
+      "Normals": "5b372bc2d86d9cac033ded15b2381c51cf911798fd8927711d5bf497313b63a0",
+      "UV": "1167777021468490b0631f7222611fee3fc01673c9d0cc62beed8f5bed7af495",
+      "UVIndex": "0b1911bcf49d1df349aa3596bf240bc47a393434fd3e81b86e3d4cdaf499a634"
+    }
+  }
+}

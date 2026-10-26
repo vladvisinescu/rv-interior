@@ -2,7 +2,7 @@
 import struct
 import zlib
 
-def rgba8_png(blob):
+def rgba8_png(blob, max_size=1024):
     """Decode support atlases without Pillow, checking CRCs and PNG filters."""
     assert blob[:8] == b'\x89PNG\r\n\x1a\n'
     chunks, position = [], 8
@@ -16,7 +16,7 @@ def rgba8_png(blob):
         position += size+12
     assert position == len(blob) and chunks[0][0] == b'IHDR' and chunks[-1][0] == b'IEND'
     width,height,depth,color,compression,filtering,interlace = struct.unpack('>IIBBBBB',chunks[0][1])
-    assert 0 < width <= 1024 and 0 < height <= 1024
+    assert 0 < width <= max_size and 0 < height <= max_size
     assert (depth,color,compression,filtering,interlace) == (8,6,0,0,0)
     scanlines = zlib.decompress(b''.join(data for kind,data in chunks if kind == b'IDAT'))
     stride = width*4

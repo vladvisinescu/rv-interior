@@ -18,6 +18,18 @@ public class CheckNativeNormals {
    for(AiMesh mesh:scene.getMeshes()) {
     if(!mesh.hasNormals()) throw new AssertionError("Bundled Assimp discarded normals: "+args[file]);
     if(mesh.getNumVertices()>=65000) throw new AssertionError("Native vertex ceiling: "+args[file]);
+    if(mesh.getName().startsWith("Cortado_") && !mesh.getName().contains("Wheel")) {
+     if(!mesh.hasTexCoords(1)) throw new AssertionError("Native contact UV channel missing: "+args[file]);
+     int receivers=0;
+     for(int i=0;i<mesh.getNumVertices();i++) {
+      float u=mesh.getTexCoordU(i,1),v=mesh.getTexCoordV(i,1);
+      if(!Float.isFinite(u)||!Float.isFinite(v)) throw new AssertionError("Invalid contact UV: "+args[file]);
+      if(u>=0 && (u>1.0001 || v<0 || v>.5001)) throw new AssertionError("Contact UV outside mirrored half: "+args[file]);
+      if(u<0 && (Math.abs(u+1)>.0001 || Math.abs(v+1)>.0001)) throw new AssertionError("Invalid unbaked contact sentinel: "+args[file]);
+      if(u>=0 && u<=1 && v>=0 && v<=.5001) receivers++;
+     }
+     if(receivers<1000) throw new AssertionError("Contact UV charts collapsed: "+args[file]);
+    }
     float[] lo={1,1,1},hi={-1,-1,-1};
     for(int i=0;i<mesh.getNumVertices();i++) {
      float[] n={mesh.getNormalX(i),mesh.getNormalY(i),mesh.getNormalZ(i)};

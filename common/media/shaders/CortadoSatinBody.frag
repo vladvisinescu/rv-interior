@@ -2,14 +2,16 @@
 // Cortado satin finish: native scene lighting, with no unbound skybox samplers.
 varying vec3 camperNormal;
 varying vec2 camperUV;
+varying vec2 camperSurfaceUV;
+varying vec3 camperView;
 uniform sampler2D Texture0;
 uniform sampler2D TextureMask;
 uniform sampler2D TextureLights;
 uniform mat4 TextureLightsEnables2;
-// B42 identifies vehicle shaders by an active TextureRust uniform. Keep this
-// sample live so the renderer supplies the body transform and vehicle alpha.
+// The existing native rust slot carries our original contact-visibility bake.
+// It remains active for PZ vehicle classification; this family previously used
+// a transparent neutral rust map, so no visible native rust treatment is lost.
 uniform sampler2D TextureRust;
-uniform float TextureRustA;
 uniform vec4 TexturePainColor;
 uniform vec3 TintColour;
 uniform vec3 AmbientColour;
@@ -51,9 +53,29 @@ float lampEnabled(vec3 mask) {
         + lampZone(mask, vec3(0.5, 0.25, 0.0)) * rightBrake
         + lampZone(mask, vec3(0.5, 0.75, 0.0)) * leftBrake, 0.0, 1.0);
 }
+float localHighlight(vec3 n, vec3 view, vec3 direction, float roughness) {
+    vec3 l = direction / max(length(direction), 0.00001);
+    vec3 halfVector = l + view;
+    halfVector /= max(length(halfVector), 0.00001);
+    float exponent = mix(6.0, 96.0, (1.0 - roughness) * (1.0 - roughness));
+    return max(dot(n, l), 0.0) * pow(max(dot(n, halfVector), 0.0), exponent);
+}
 void main() {
     vec3 n = camperNormal / max(length(camperNormal), 0.00001);
-    vec3 light = AmbientColour * ambientExposure(n);
+    vec4 material = texture2D(TextureMask, camperUV);
+    vec3 mask = material.rgb;
+    float roughness = clamp(material.a, 0.12, 1.0);
+    vec4 contact = texture2D(TextureRust, camperSurfaceUV);
+    float receiver = step(0.0, camperSurfaceUV.x) * step(0.0, camperSurfaceUV.y)
+        * step(camperSurfaceUV.x, 1.0) * step(camperSurfaceUV.y, 1.0) * step(0.5, contact.a);
+    // Baked visibility darkens ambient contact/recesses only. Direct native
+    // lights and enabled lamps remain independent; zero scene light stays dark.
+    // Thin optical/cell layers overlap their backing by design; baking those
+    // coplanar layers creates self-occlusion noise rather than useful contact.
+    float optical = lampZone(mask, vec3(0.125, 0.5, 0.875))
+        + lampZone(mask, vec3(0.875, 0.5, 0.125)) + lampZone(mask, vec3(0.375, 0.125, 0.875));
+    float accessibility = mix(1.0, 0.40 + 0.60 * contact.r, receiver * (1.0 - optical));
+    vec3 light = AmbientColour * ambientExposure(n) * accessibility;
     light += Light0Colour * lightAmount(n, Light0Direction);
     light += Light1Colour * lightAmount(n, Light1Direction);
     light += Light2Colour * lightAmount(n, Light2Direction);
@@ -61,29 +83,25 @@ void main() {
     light += Light4Colour * lightAmount(n, Light4Direction);
     vec4 surface = texture2D(Texture0, camperUV);
     vec3 paint = surface.rgb;
-    vec4 rust = texture2D(TextureRust, camperUV);
-    paint = mix(paint, rust.rgb, clamp(TextureRustA * rust.a, 0.0, 1.0));
     vec3 color = paint * clamp(light, 0.0, 1.0) * TintColour;
-    vec4 material = texture2D(TextureMask, camperUV);
-    vec3 mask = material.rgb;
-    float roughness = clamp(material.a, 0.12, 1.0);
     vec4 lamp = texture2D(TextureLights, camperUV);
     // Separate optical masks leave colored dashboard and seatbelt materials opaque.
     float glass = lampZone(mask, vec3(0.125, 0.5, 0.875));
     float mirror = lampZone(mask, vec3(0.875, 0.5, 0.125));
     float metal = lampZone(mask, vec3(0.125, 0.75, 0.875));
-    // B42's OpenGL21/reflections-off path never binds skybox units 8/9.
-    // Its automatic _noreflect fallback covers vanilla shader names only.
-    // Use supplied local lights for a small broad fitting/lens highlight;
-    // neither clip-position Fresnel nor undefined environment texels belong
-    // on aged paint. Legacy Nightcap's unclassified solids stay diffuse.
-    vec3 sheen = Light0Colour * pow(lightAmount(n, Light0Direction), 6.0);
-    sheen += Light1Colour * pow(lightAmount(n, Light1Direction), 6.0);
-    sheen += Light2Colour * pow(lightAmount(n, Light2Direction), 6.0);
-    sheen += Light3Colour * pow(lightAmount(n, Light3Direction), 6.0);
-    sheen += Light4Colour * pow(lightAmount(n, Light4Direction), 6.0);
-    float sheenWeight = metal * 0.035 * (1.0 - 0.65 * roughness)
-        + glass * 0.045 + mirror * 0.10;
+    float painted = lampZone(mask, vec3(0.125, 0.125, 0.125));
+    float solar = lampZone(mask, vec3(0.375, 0.125, 0.875));
+    vec3 view = camperView / max(length(camperView), 0.00001);
+    vec3 sheen = Light0Colour * localHighlight(n, view, Light0Direction, roughness);
+    sheen += Light1Colour * localHighlight(n, view, Light1Direction, roughness);
+    sheen += Light2Colour * localHighlight(n, view, Light2Direction, roughness);
+    sheen += Light3Colour * localHighlight(n, view, Light3Direction, roughness);
+    sheen += Light4Colour * localHighlight(n, view, Light4Direction, roughness);
+    // Distinct local material response, with no unavailable environment sampler.
+    // Rubber/cloth are matte. Worn paint has a small dielectric lobe; metal and
+    // optical fittings are stronger but still gated by actual native lighting.
+    float sheenWeight = painted * 0.018 + metal * 0.075 * (1.0 - 0.65 * roughness)
+        + solar * 0.045 + glass * 0.10 + mirror * 0.18;
     color += min(sheen, vec3(1.0)) * sheenWeight * TintColour;
     // Native bulb/battery state remains authoritative; apply lens light last.
     color = mix(color, lamp.rgb, clamp(lamp.a * lampEnabled(mask), 0.0, 1.0));

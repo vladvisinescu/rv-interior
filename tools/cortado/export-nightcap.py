@@ -21,6 +21,7 @@ from finished_native import GLASS_MASK, MIRROR_MASK
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 from finish_materials import MATERIAL_ZONES, finish_profile
 from fbx_normals import normalize_native_normals
+from surface_bake import bake_contact_surface
 
 args=sys.argv[sys.argv.index('--')+1:]
 OUT=Path(args[0]).resolve()
@@ -103,7 +104,7 @@ for alias in aliases:
     if 'Aged ivory stripe' in mat.name:rgb=[v*.92 for v in rgb]
     zone=LIGHT_ZONES[lamp][1] if lamp else (GLASS_MASK if surface in ('glass','privacy_glass') else MIRROR_MASK if surface=='mirror' else (0,0,0))
     kind,roughness=finish_profile(mat.name,surface)
-    if VARIANT and not lamp and surface not in ('glass','privacy_glass','mirror'):
+    if not lamp and surface not in ('glass','privacy_glass','mirror'):
         zone=MATERIAL_ZONES.get(kind,(0,0,0))
     for y in range(TH):
         for x in range(TW):
@@ -115,10 +116,10 @@ for alias in aliases:
             for yy in (tile//8*TH+y,SIZE-1-tile//8*TH-y):
                 i=(yy*SIZE+tile%8*TW+x)*4
                 pixels['color'][i:i+4]=color
-                pixels['mask'][i:i+4]=[*zone,roughness if VARIANT else 1]
+                pixels['mask'][i:i+4]=[*zone,roughness]
                 pixels['lights'][i:i+4]=lit
     tiles.append(dict(alias=alias,tile=tile,lamp=lamp,surface=surface,mask_rgb=zone,
-        **(dict(material_kind=kind,roughness=roughness) if VARIANT else {})))
+        material_kind=kind,roughness=roughness))
 for kind,suffix in (('color',''),('mask','_Mask'),('lights','_Lights')):
     image=bpy.data.images.new('Cortado atlas '+kind,width=SIZE,height=SIZE,alpha=True,is_data=kind=='mask')
     image.pixels.foreach_set(pixels[kind]);image.filepath_raw=str(OUT/'textures'/(PREFIX+suffix+'.png'))
@@ -144,7 +145,7 @@ stage=bpy.data.scenes.new('Cortado game export')
 assets=[]
 
 def export(name,selected,origin):
-    vertices=[];faces=[];uvs=[];smooth=[];discarded=0;stats=[]
+    vertices=[];faces=[];uvs=[];smooth=[];receivers=[];discarded=0;stats=[]
     for o in sorted(selected,key=lambda o:(any(m and role(o,m)[1]=='glass' for m in o.data.materials),o.name)):
         if o.name in omitted:continue
         e=o.evaluated_get(deps);mesh=e.to_mesh()
@@ -177,6 +178,7 @@ def export(name,selected,origin):
             points.append(Vector((-p.x-origin[0],-p.y-origin[1],p.z-origin[2])))
         vertices.extend(tuple(p*10) for p in points)
         spans=[max(p[i] for p in points)-min(p[i] for p in points) for i in range(3)]
+        receive=o.type=='MESH' and max(spans)>.35 and sorted(spans)[-1]*sorted(spans)[-2]>.008
         dominant=min(range(3),key=lambda i:spans[i])
         axes=(1,2) if dominant==0 else ((0,2) if dominant==1 else (0,1))
         for poly in mesh.polygons:
@@ -186,6 +188,7 @@ def export(name,selected,origin):
             faces.append(tuple(start+i for i in poly.vertices))
             uvs.append(coherent_uvs(coords,axes,slots[alias_for(o,mat)]))
             smooth.append(poly.use_smooth)
+            receivers.append(receive)
         stats.append(dict(object=o.name,before_faces=before,after_faces=len(mesh.polygons),
             **(dict(crown_height_m=crown_height,dissolve_degrees=.5) if crowned_roof else {})))
         e.to_mesh_clear()
@@ -194,12 +197,15 @@ def export(name,selected,origin):
     for poly,coords,sm in zip(data.polygons,uvs,smooth):
         poly.use_smooth=True
         for li,co in zip(poly.loop_indices,coords):uv.data[li].uv=co
-    # Track the native split-vertex ceiling conservatively (unique UV+normal).
+    obj=bpy.data.objects.new(name,data);stage.collection.objects.link(obj)
+    surface_bake=None
+    if name==PREFIX:
+        surface_bake=bake_contact_surface(stage,obj,receivers,OUT/'textures'/(PREFIX+'_Surface.png'))
+    # Track both UV channels in the native split-vertex ceiling.
     data.calc_loop_triangles()
-    split={(l.vertex_index,tuple(round(x,6) for x in uv.data[l.index].uv),tuple(round(x,5) for x in data.corner_normals[l.index].vector)) for l in data.loops}
+    split={(l.vertex_index,tuple(tuple(round(x,6) for x in layer.data[l.index].uv) for layer in data.uv_layers),tuple(round(x,5) for x in data.corner_normals[l.index].vector)) for l in data.loops}
     print('CORTADO_GEOMETRY',name,len(vertices),len(faces),len(split),sorted(stats,key=lambda r:r['after_faces'],reverse=True)[:8],flush=True)
     assert len(split)<65000,(name,'native vertex limit',len(split))
-    obj=bpy.data.objects.new(name,data);stage.collection.objects.link(obj)
     with bpy.context.temp_override(scene=stage,view_layer=stage.view_layers[0],selected_objects=[obj],selected_editable_objects=[obj],active_object=obj,object=obj):
         bpy.ops.export_scene.fbx(filepath=str(OUT/'models'/(name+'.fbx')),use_selection=True,object_types={'MESH'},
             global_scale=.01,apply_unit_scale=False,apply_scale_options='FBX_SCALE_NONE',bake_space_transform=True,
@@ -209,7 +215,8 @@ def export(name,selected,origin):
     normalize_native_normals(OUT/'models'/(name+'.fbx'))
     assets.append(dict(name=name,vertices=len(vertices),faces=len(faces),triangles=len(data.loop_triangles),
         split_vertices=len(split),min_m=[min(p[i] for p in vertices)/10 for i in range(3)],
-        max_m=[max(p[i] for p in vertices)/10 for i in range(3)],discarded_degenerate=discarded,objects=stats))
+        max_m=[max(p[i] for p in vertices)/10 for i in range(3)],discarded_degenerate=discarded,objects=stats,
+        **(dict(surface_bake=surface_bake) if surface_bake else {})))
     print('CORTADO_EXPORTED',name,len(vertices),len(faces),'split',len(split),flush=True)
 
 export(PREFIX,[o for o in objects if not road_wheel(o)],(0,0,.365))

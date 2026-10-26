@@ -46,7 +46,7 @@ int main(int argc,char **argv) {
     require(CGLCreateContext(format,NULL,&context)==kCGLNoError,"offline context");
     CGLDestroyPixelFormat(format);CGLSetCurrentContext(context);
     GLuint p=glCreateProgram();glAttachShader(p,compile(GL_VERTEX_SHADER,argv[1]));glAttachShader(p,compile(GL_FRAGMENT_SHADER,argv[2]));
-    glBindAttribLocation(p,0,"vertex");glBindAttribLocation(p,1,"normal");glBindAttribLocation(p,2,"uv");glLinkProgram(p);
+    glBindAttribLocation(p,0,"vertex");glBindAttribLocation(p,1,"normal");glBindAttribLocation(p,2,"uv");glBindAttribLocation(p,3,"uv2");glLinkProgram(p);
     GLint linked;glGetProgramiv(p,GL_LINK_STATUS,&linked);
     if(!linked){char log[8192];glGetProgramInfoLog(p,sizeof(log),NULL,log);fprintf(stderr,"%s\n",log);return 1;}
     glUseProgram(p);
@@ -69,6 +69,7 @@ int main(int argc,char **argv) {
     glVertexAttribPointer(0,4,GL_FLOAT,GL_FALSE,0,vertices);glEnableVertexAttribArray(0);
     glVertexAttribPointer(1,4,GL_FLOAT,GL_FALSE,0,normals);glEnableVertexAttribArray(1);
     glVertexAttribPointer(2,2,GL_FLOAT,GL_FALSE,0,uvs);glEnableVertexAttribArray(2);
+    glVertexAttrib2f(3,.5,.25);
     int wheel=strstr(argv[2],"Wheel")!=NULL;
     tex(p,0,wheel?"Texture":"Texture0",.3,.32,.34,1);
     if(!wheel){
@@ -105,6 +106,38 @@ int main(int argc,char **argv) {
     glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,identity);
     v3(p,"Light0Colour",0,0,0);v3(p,"AmbientColour",.6,.6,.6);
     if(!wheel){
+        // The unique contact atlas uses native UV2 and affects ambient only.
+        // Unbaked small fittings explicitly retain ordinary illumination.
+        v3(p,"AmbientColour",1,1,1);sample(p,pixel);int openSurface=pixel[0];
+        tex(p,3,"TextureRust",0,0,0,1);sample(p,pixel);
+        require(openSurface>pixel[0]+15,"contact bake must shade ambient recesses");
+        glVertexAttrib2f(3,-1,-1);sample(p,pixel);
+        require(pixel[0]==openSurface,"unbaked UV2 sentinel must not darken fittings");
+        glVertexAttrib2f(3,.5,.25);v3(p,"AmbientColour",0,0,0);
+        v3(p,"Light0Direction",0,0,1);v3(p,"Light0Colour",.65,.65,.65);
+        sample(p,pixel);int litContact=pixel[0];
+        tex(p,3,"TextureRust",1,1,1,1);sample(p,pixel);
+        require(pixel[0]==litContact,"baked contact must not alter native direct light");
+        v3(p,"Light0Colour",0,0,0);v3(p,"AmbientColour",.6,.6,.6);
+        const float opticalMasks[][3]={{.375,.125,.875},{.125,.5,.875},{.875,.5,.125}};
+        for(int i=0;i<3;i++){
+            tex(p,1,"TextureMask",opticalMasks[i][0],opticalMasks[i][1],opticalMasks[i][2],.24);
+            tex(p,3,"TextureRust",1,1,1,1);sample(p,pixel);int cleanOptical=pixel[0];
+            tex(p,3,"TextureRust",0,0,0,1);sample(p,pixel);
+            require(pixel[0]==cleanOptical,"thin optical layers must not acquire baked self-occlusion speckle");
+        }
+        // Orthographic camera orientation must move a real local highlight;
+        // it must not be inferred from projected fragment positions.
+        tex(p,1,"TextureMask",.875,.5,.125,.12);
+        v3(p,"AmbientColour",0,0,0);v3(p,"Light0Colour",.65,.65,.65);
+        sample(p,pixel);int faceOnHighlight=pixel[0];
+        const GLfloat oblique[]={.5,0,-.8660254,0,0,1,0,0,.8660254,0,.5,0,0,0,0,1};
+        glUniformMatrix4fv(glGetUniformLocation(p,"ModelViewProjection"),1,GL_FALSE,oblique);
+        sample(p,pixel);require(faceOnHighlight>pixel[0]+10,"local sheen must follow orthographic view direction");
+        glUniformMatrix4fv(glGetUniformLocation(p,"ModelViewProjection"),1,GL_FALSE,identity);
+        v3(p,"Light0Colour",0,0,0);v3(p,"AmbientColour",.6,.6,.6);
+        tex(p,1,"TextureMask",.125,.125,.125,.6);
+        tex(p,3,"TextureRust",0,0,0,0);
         // Changing the environment must not turn paint into glass.
         tex(p,4,"TextureReflectionA",0,0,0,1);tex(p,5,"TextureReflectionB",0,0,0,1);
         sample(p,pixel);int paintBlack=pixel[0];

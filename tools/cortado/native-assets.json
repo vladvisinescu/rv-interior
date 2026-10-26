@@ -10,10 +10,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
     },
     {
       "alias": "Nightcap | Amber lens",
@@ -24,7 +26,9 @@
         0,
         0,
         0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Amber lens [headLeft]",
@@ -35,7 +39,9 @@
         0.75,
         0.0,
         0.0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Amber lens [headRight]",
@@ -46,7 +52,9 @@
         0.25,
         0.0,
         0.0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Blue photovoltaic cells",
@@ -54,10 +62,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.375,
+        0.125,
+        0.875
+      ],
+      "material_kind": "solar",
+      "roughness": 0.36
     },
     {
       "alias": "Nightcap | Bright worn metal",
@@ -65,10 +75,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
     },
     {
       "alias": "Nightcap | Bright worn metal [mirror]",
@@ -79,7 +91,9 @@
         0.875,
         0.5,
         0.125
-      ]
+      ],
+      "material_kind": "mirror",
+      "roughness": 0.12
     },
     {
       "alias": "Nightcap | Cab upholstery",
@@ -87,10 +101,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.875,
+        0.375,
+        0.125
+      ],
+      "material_kind": "cloth",
+      "roughness": 0.96
     },
     {
       "alias": "Nightcap | Charcoal plum window band",
@@ -98,10 +114,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
     },
     {
       "alias": "Nightcap | Clear neutral glazing [glass]",
@@ -112,7 +130,9 @@
         0.125,
         0.5,
         0.875
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.24
     },
     {
       "alias": "Nightcap | Clear neutral glazing [privacy_glass]",
@@ -123,7 +143,9 @@
         0.125,
         0.5,
         0.875
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.24
     },
     {
       "alias": "Nightcap | Dark plum armor",
@@ -131,10 +153,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
     },
     {
       "alias": "Nightcap | Faded plum paint",
@@ -142,10 +166,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
     },
     {
       "alias": "Nightcap | Faded red fuel can",
@@ -153,10 +179,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
     },
     {
       "alias": "Nightcap | Fluted headlight glass",
@@ -167,7 +195,9 @@
         0,
         0,
         0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Fluted headlight glass [headLeft]",
@@ -178,7 +208,9 @@
         0.75,
         0.0,
         0.0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Fluted headlight glass [headRight]",
@@ -189,7 +221,9 @@
         0.25,
         0.0,
         0.0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Lavender roof",
@@ -197,10 +231,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
     },
     {
       "alias": "Nightcap | Lavender side ribbon",
@@ -208,10 +244,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
     },
     {
       "alias": "Nightcap | Olive storage cases",
@@ -219,10 +257,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
     },
     {
       "alias": "Nightcap | Red tail lens",
@@ -233,7 +273,9 @@
         0,
         0,
         0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Red tail lens [brakeLeft]",
@@ -244,7 +286,9 @@
         0.5,
         0.75,
         0.0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Red tail lens [brakeRight]",
@@ -255,7 +299,9 @@
         0.5,
         0.25,
         0.0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Red tail lens [tailLeft]",
@@ -266,7 +312,9 @@
         0.0,
         0.25,
         0.0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Red tail lens [tailRight]",
@@ -277,7 +325,9 @@
         0.0,
         0.75,
         0.0
-      ]
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
     },
     {
       "alias": "Nightcap | Roof equipment charcoal",
@@ -285,10 +335,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
     },
     {
       "alias": "Nightcap | Roof equipment slate lids",
@@ -296,10 +348,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
     },
     {
       "alias": "Nightcap | Rubber",
@@ -307,10 +361,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.375,
+        0.875,
+        0.125
+      ],
+      "material_kind": "rubber",
+      "roughness": 0.94
     },
     {
       "alias": "Nightcap | Sand canvas",
@@ -318,10 +374,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.875,
+        0.375,
+        0.125
+      ],
+      "material_kind": "cloth",
+      "roughness": 0.96
     },
     {
       "alias": "Nightcap | Satin dark steel",
@@ -329,10 +387,12 @@
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0,
-        0,
-        0
-      ]
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
     }
   ],
   "assets": [
@@ -341,7 +401,7 @@
       "vertices": 39323,
       "faces": 27869,
       "triangles": 72947,
-      "split_vertices": 40510,
+      "split_vertices": 51884,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -5071,7 +5131,27 @@
           "before_faces": 26,
           "after_faces": 26
         }
-      ]
+      ],
+      "surface_bake": {
+        "texture_size": [
+          2048,
+          2048
+        ],
+        "chart_resolution": [
+          2048,
+          1024
+        ],
+        "distance_m": 0.45,
+        "samples": 32,
+        "receiving_faces": 11299,
+        "excluded_faces": 16570,
+        "mirrored_v": true,
+        "small_fitting_uv": [
+          -1,
+          -1
+        ],
+        "lighting": "ambient only; no baked sun"
+      }
     },
     {
       "name": "Cortado_WheelDriver",
@@ -5277,7 +5357,7 @@
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_Nightcap.fbx",
-      "sha256": "f4fcfba02e0c733fb8c9564d829d53b18257a05e271cfd3f95bb3d41eebecf61"
+      "sha256": "69b71e646487ecf20898f148b0200c69b93e1207cb5e409f40b6caf9f6b37b8e"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_WheelDriver.fbx",
@@ -5297,7 +5377,11 @@
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap_Mask.png",
-      "sha256": "232e71c413c25372dcae72d37dd94d72c11be400b0e7006be149eb4c11782047"
+      "sha256": "329ff1851f1c832ca1e7d30da5ad752d0dc98e383c6326c6ccd129ebab131407"
+    },
+    {
+      "path": "common/media/textures/Vehicles/Cortado_Nightcap_Surface.png",
+      "sha256": "7c959f6a69fd7e9f96b0d96624df1bbd83e730510b881d06e0e9fa68b1b9d466"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Neutral.png",
@@ -5305,11 +5389,11 @@
     },
     {
       "path": "common/media/shaders/CortadoBody.frag",
-      "sha256": "9a7bb01c5c51593914878cada505fe56c2979c61ea76f70332f47433cf60b731"
+      "sha256": "1c05b1f11ba255cec75582b0eebaa360fb52403eba5df439c3f7de80b40f3afa"
     },
     {
       "path": "common/media/shaders/CortadoBody_static.vert",
-      "sha256": "f910a9f077fd4180cce72f8ae6c8c66c64148fc16107de2410b1cad682991c17"
+      "sha256": "c158693ebd58a3bedd708d52514b64c1073acb74121ef0c7e8d7b5c1e269f692"
     },
     {
       "path": "common/media/shaders/CortadoWheel.frag",
@@ -5407,6 +5491,6 @@
   "native_front": "+Y",
   "privacy_glazing": "opaque smoked side living and rear door panes",
   "living_area_mesh": "omitted; front cab retained",
-  "shader_revision": "2026-10-26 native ambient/direct only; no skybox dependency",
-  "runtime_status": "Mac SP: corrected body/wheel normals and all three daylight appearances verified; night/lamp evidence in docs/cortado-native-normals-20261026.md; Deck/MP visual acceptance pending"
+  "shader_revision": "2026-10-26 contact visibility and orthographic local highlights; no skybox dependency",
+  "runtime_status": "Host/import/offscreen checks passed. Initial Mac contact-shading view observed; final optical refinement and remaining native views pending Mac unlock."
 }

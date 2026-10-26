@@ -162,3 +162,25 @@ mod dependency. A passing import proves the library receives varied unit normals
 native lighting, appearance and physical Deck results remain separate checks.
 See `docs/cortado-native-normals-20261026.md` for the diagnosed fallback and native
 comparison evidence. Working doors/hinges remain the separate planned follow-up.
+
+## Contact/material realism candidate — 2026-10-26
+
+The current exporter also bakes original contact visibility from the approved
+geometry in background CPU Cycles. It keeps original positions, normals and
+paint UVs, adding separate charts for broad receiving assemblies. A mirrored
+2048-square `_Surface.png` is bound through the family's formerly neutral
+`textureRust` slot. Ambient-only contact shading, consistent material roughness
+and camera-aware local highlights add depth without changing the design or
+introducing a skybox dependency. Shared wheel files/UV slots remain intact.
+`surface_bake.py` refuses to run in live Blender. Its temporary UV/bake mesh is
+separate from the exported mesh and the approved master.
+
+`cortado_surface_spec.py` verifies the approved geometry/primary UV fingerprints
+and samples the actual roof-case contact region. The native importer checker
+also requires a usable secondary UV channel and the 65,000-vertex bound. Full
+host checks and the expanded offscreen shader checks pass. The initial Mac
+contact-shading comparison was observed; the Mac locked before the final optical
+refinement and remaining native checks/cleanup. These remain pending manual
+unlock. Deck delivery remains pending because the user closed the Deck.
+See `docs/cortado-realism-20261026.md` for the read-only KI5 study, exact scope,
+resource cost and verification boundaries.
