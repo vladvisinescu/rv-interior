@@ -107,3 +107,13 @@ Deck deployment was attempted. The staged compatible set retains the driver
 contract but needs fresh native appearance, interaction and performance checks.
 Passenger/rear native behavior requires separate binding and validation under
 COD-114; broader COD-123 variants and native acceptance remain open.
+
+
+## Subsequent isolated game check
+
+The user's requested native follow-up is recorded in
+[cortado-approved-game-check-20261026.md](cortado-approved-game-check-20261026.md).
+All three driver-action sets and Nightcap's normal cold reload pass. Capped
+one/three-vehicle timings remain close, with an isolated hitch and desktop-state
+uncertainty retained. The sandbox was normally closed and fully restored.
+Canonical payload promotion and the remaining native bindings stay separate.

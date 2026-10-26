@@ -1,0 +1,293 @@
+{
+  "interactions": {
+    "passed": true,
+    "editions": {
+      "Nightcap": {
+        "NATIVE_OPEN": 4,
+        "NATIVE_CLOSE": 4,
+        "NATIVE_ENTRY": 1,
+        "NATIVE_EXIT": 1,
+        "LOCKED_OPEN": 1,
+        "WINDOW": 2,
+        "DOOR_ITEM": 2
+      },
+      "Sunbrew": {
+        "NATIVE_OPEN": 2,
+        "NATIVE_CLOSE": 3,
+        "NATIVE_ENTRY": 1,
+        "NATIVE_EXIT": 1,
+        "LOCKED_OPEN": 1,
+        "WINDOW": 2,
+        "DOOR_ITEM": 2
+      },
+      "CriticalBrew": {
+        "NATIVE_OPEN": 2,
+        "NATIVE_CLOSE": 3,
+        "NATIVE_ENTRY": 1,
+        "NATIVE_EXIT": 1,
+        "LOCKED_OPEN": 1,
+        "WINDOW": 2,
+        "DOOR_ITEM": 2
+      }
+    },
+    "initial_occupied_slot_rejected": true,
+    "critical_brew_retried_with_clearance_guard": true
+  },
+  "cold_reload_open_and_normal_close": true,
+  "timing_completed": true,
+  "settings": [
+    "1280",
+    "800",
+    "zoom=2",
+    "warmup_ms=10000",
+    "sample_ms=20000",
+    "speed=1"
+  ],
+  "summary": [
+    {
+      "vehicles": 1,
+      "Reference": {
+        "median_run_mean_ms": 16.666944213155702,
+        "run_p95_ms": [
+          18.0,
+          18.0,
+          18.0
+        ],
+        "run_p99_ms": [
+          19.0,
+          19.0,
+          19.0
+        ],
+        "samples": 3601
+      },
+      "Candidate": {
+        "median_run_mean_ms": 16.667776852622815,
+        "run_p95_ms": [
+          18.0,
+          18.0,
+          18.0
+        ],
+        "run_p99_ms": [
+          19.0,
+          19.0,
+          19.0
+        ],
+        "samples": 3602
+      },
+      "paired_mean_delta_percent": [
+        0.09333316680821824,
+        -0.16652789342214147,
+        -0.004995753609426945
+      ]
+    },
+    {
+      "vehicles": 3,
+      "Reference": {
+        "median_run_mean_ms": 16.680833333333332,
+        "run_p95_ms": [
+          18.0,
+          18.0,
+          18.0
+        ],
+        "run_p99_ms": [
+          20.0,
+          19.0,
+          18.0
+        ],
+        "samples": 3600
+      },
+      "Candidate": {
+        "median_run_mean_ms": 16.6825,
+        "run_p95_ms": [
+          18.0,
+          18.0,
+          18.0
+        ],
+        "run_p99_ms": [
+          19.0,
+          18.0,
+          20.0
+        ],
+        "samples": 3588
+      },
+      "paired_mean_delta_percent": [
+        -0.07834199220700944,
+        -0.08825554065887697,
+        1.1794439764111209
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "vehicles": 1,
+      "rep": 1,
+      "mode": "Reference",
+      "n": 1201.0,
+      "mean_ms": 16.666944213155702,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 19.0,
+      "max": 35.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 1,
+      "rep": 1,
+      "mode": "Candidate",
+      "n": 1200.0,
+      "mean_ms": 16.6825,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 19.0,
+      "max": 39.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 1,
+      "rep": 2,
+      "mode": "Candidate",
+      "n": 1201.0,
+      "mean_ms": 16.667776852622815,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 19.0,
+      "max": 21.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 1,
+      "rep": 2,
+      "mode": "Reference",
+      "n": 1199.0,
+      "mean_ms": 16.69557964970809,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 19.0,
+      "max": 72.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 1,
+      "rep": 3,
+      "mode": "Reference",
+      "n": 1201.0,
+      "mean_ms": 16.666944213155702,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 19.0,
+      "max": 30.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 1,
+      "rep": 3,
+      "mode": "Candidate",
+      "n": 1201.0,
+      "mean_ms": 16.666111573688593,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 19.0,
+      "max": 38.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 3,
+      "rep": 1,
+      "mode": "Reference",
+      "n": 1199.0,
+      "mean_ms": 16.69557964970809,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 20.0,
+      "max": 41.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 3,
+      "rep": 1,
+      "mode": "Candidate",
+      "n": 1200.0,
+      "mean_ms": 16.6825,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 19.0,
+      "max": 48.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 3,
+      "rep": 2,
+      "mode": "Candidate",
+      "n": 1201.0,
+      "mean_ms": 16.666111573688593,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 18.0,
+      "max": 25.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 3,
+      "rep": 2,
+      "mode": "Reference",
+      "n": 1200.0,
+      "mean_ms": 16.680833333333332,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 19.0,
+      "max": 35.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 3,
+      "rep": 3,
+      "mode": "Reference",
+      "n": 1201.0,
+      "mean_ms": 16.666944213155702,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 18.0,
+      "max": 37.0,
+      "duplicates": 0.0
+    },
+    {
+      "vehicles": 3,
+      "rep": 3,
+      "mode": "Candidate",
+      "n": 1187.0,
+      "mean_ms": 16.86352148272957,
+      "p50": 17.0,
+      "p95": 18.0,
+      "p99": 20.0,
+      "max": 245.0,
+      "duplicates": 0.0
+    }
+  ],
+  "scope": "OnRenderTick wall intervals at a 60 FPS cap; matched scene only, no GPU timing or general performance certification",
+  "desktop_state": {
+    "after_PERF_COMPLETE": "Computer Use reported Mac locked when attempting rear view",
+    "timing_hitch_attribution": "unresolved; no synchronized OS lock timestamp",
+    "uninterrupted_unlocked_benchmark_proven": false
+  },
+  "cleanup": {
+    "world": "RVInteriorRepair_CortadoAudit_20261026_Run36",
+    "normal_exit": true,
+    "payload_checksum_parity": {
+      "common": true,
+      "42": true
+    },
+    "temporary_helpers_removed": true,
+    "reference_assets_removed": true,
+    "enabled_lists_unchanged": true,
+    "display_settings_restored": true,
+    "preferences_exact_backup": true,
+    "other_preference_changes": [],
+    "latest_save_exact_backup": true,
+    "deck": "not connected or launched"
+  },
+  "negative_controls": [
+    "incomplete benchmark rejected",
+    "missing reference/candidate pair rejected",
+    "lost saved open door rejected"
+  ]
+}

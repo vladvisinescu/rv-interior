@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "editions": {
+    "Nightcap": {
+      "NATIVE_OPEN": 4,
+      "NATIVE_CLOSE": 4,
+      "NATIVE_ENTRY": 1,
+      "NATIVE_EXIT": 1,
+      "LOCKED_OPEN": 1,
+      "WINDOW": 2,
+      "DOOR_ITEM": 2
+    },
+    "Sunbrew": {
+      "NATIVE_OPEN": 2,
+      "NATIVE_CLOSE": 3,
+      "NATIVE_ENTRY": 1,
+      "NATIVE_EXIT": 1,
+      "LOCKED_OPEN": 1,
+      "WINDOW": 2,
+      "DOOR_ITEM": 2
+    },
+    "CriticalBrew": {
+      "NATIVE_OPEN": 2,
+      "NATIVE_CLOSE": 3,
+      "NATIVE_ENTRY": 1,
+      "NATIVE_EXIT": 1,
+      "LOCKED_OPEN": 1,
+      "WINDOW": 2,
+      "DOOR_ITEM": 2
+    }
+  },
+  "initial_occupied_slot_rejected": true,
+  "critical_brew_retried_with_clearance_guard": true
+}

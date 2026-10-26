@@ -1,0 +1,16 @@
+{
+  "world": "RVInteriorRepair_CortadoAudit_20261026_Run36",
+  "normal_exit": true,
+  "payload_checksum_parity": {
+    "common": true,
+    "42": true
+  },
+  "temporary_helpers_removed": true,
+  "reference_assets_removed": true,
+  "enabled_lists_unchanged": true,
+  "display_settings_restored": true,
+  "preferences_exact_backup": true,
+  "other_preference_changes": [],
+  "latest_save_exact_backup": true,
+  "deck": "not connected or launched"
+}

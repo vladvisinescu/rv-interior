@@ -1,0 +1,119 @@
+# Approved Cortado export — isolated Mac game check
+
+The user requested in-game checks of the approved Nightcap, Sunbrew and Critical
+Brew exports on 2026-10-26. The test uses Build 42.21.0 in the isolated Tour
+under `/Users/visinescu/Applications/PZ Testing/`, with new disposable world
+`RVInteriorRepair_CortadoAudit_20261026_Run36` cloned from disposable Run31.
+Canonical `common/` and `42/`, the normal game, production saves and the Deck
+are unchanged. No enabled-mod list was edited.
+
+The exact candidate files are the three-edition package recorded in
+[cortado-approved-export-20261026.md](cortado-approved-export-20261026.md).
+Before testing, checksum parity confirmed that the Tour mod snapshot matched
+canonical source. Only the two compatible body/driver FBXs and four textures
+per edition were overridden in that snapshot. All 18 candidate hashes were
+checked after each helper change. Old installed assets were retained under
+three test-only reference IDs, with their matching original textures and the
+same scripts, shaders and handed wheels.
+
+## Native interactions and persistence
+
+All three editions pass normal Open/Close, normal driver-seat entry and exit,
+locked-opening rejection, unlocked recovery, window open/close state, and
+removal/restoration of the native driver-door item. These use vanilla timed
+actions for opening/closing and entry/exit. Window/item probes change native
+part state directly and are recorded separately from actor actions.
+
+The first sequence completed Nightcap and Sunbrew, then rejected an occupied
+Critical Brew slot before creation. The proximity guard correctly stopped an
+overlapping fixture. A bounded search over five candidate X positions found a
+clear slot while preserving the outside/free footprint and ten-tile vehicle
+clearance. Critical Brew then completed the action sequence. No asset change
+was required for the fixture problem.
+
+Nightcap's final open state was saved through normal Quit to Desktop and a full
+process restart. The same marked fixture rendered with its driver leaf still
+open. Normal Close succeeded after reload. Fixtures are matched by their
+review-owned marker, script and location; the test does not depend on durable
+session vehicle IDs.
+
+`tools/cortado/review-native-smoke.lua` is a development-only controller guarded
+by the exact disposable world and singleplayer mode. It is never shipped in
+`common/` or `42/`. Generated helper configurations, saves, complete console
+captures, preferences and evidence remain under ignored
+`.local/cortado-review-game-20261026/`.
+
+## Render timing method
+
+The reference/candidate comparison uses the same world, camera, physical slots,
+noon setting, game speed and 1280x800 resolution. Zoom 2 shows the three-vehicle
+fixture; the outer vehicle is partly clipped/occluded in the working view. Each run has ten seconds of warm-up and twenty seconds of
+OnRenderTick wall-interval samples. There are three paired repetitions with
+alternating order for one vehicle, then three vehicles. The one-vehicle case is
+Nightcap; the three-vehicle case contains all three editions. Review-owned
+fixtures are replaced between runs. Existing unrelated world objects remain
+constant. The helper rejects interrupted render intervals over one second.
+
+The 60 FPS cap and VSync-off setting are retained. These are callback intervals,
+not GPU timings, frame-present measurements or independent rendering counters.
+A capped result can establish this small fixture's behavior but cannot quantify
+uncapped GPU headroom or certify large fleets, Deck performance or multiplayer.
+
+All twelve timing runs completed with zero duplicate callbacks. The standard
+actor debug-state overlay remained present for both reference and candidate
+samples. The working screenshot was captured during a reference warm-up.
+
+| Vehicles | Reference median run mean | Candidate median run mean | Run p95, both sets | Paired mean change |
+| --- | ---: | ---: | ---: | ---: |
+| One | 16.6669 ms | 16.6678 ms | 18 ms in all runs | −0.167% to +0.093% |
+| Three | 16.6808 ms | 16.6825 ms | 18 ms in all runs | −0.088% to +1.179% |
+
+The final three-vehicle candidate repetition contains a 245 ms maximum hitch;
+its paired mean is 1.179% slower. The other distributions remain close to the
+60 FPS cap. The Mac was found locked when attempting the rear-view inspection
+immediately after capture. There is no synchronized OS lock timestamp, so the
+hitch cannot be attributed confidently to the assets or the desktop transition.
+These results remain a limited capped observation, with uninterrupted unlocked
+benchmark provenance unproven. They do not establish uncapped performance.
+
+## Visual review and closure
+
+The native views show each edition retaining its paint, opaque cab glass and
+corrected compact roof equipment. Nightcap's driver leaf, mirror and trim move
+with the native door, and the open leaf remains visible after cold reload.
+An opposite-heading Nightcap fixture exposes the rear spare/carrier, rear entry,
+ladder and passenger side. Critical Brew was also viewed from that heading.
+Ordinary working views retain the debug overlay and vegetation/nearby-object
+occlusion; the final Critical Brew rear capture additionally has an inventory
+overlay. These are bounded appearance observations, not inspection of every
+surface or new passenger/rear animation acceptance.
+
+Evidence: [all-edition native actions](evidence/cortado-approved-game-20261026/native-actions.txt),
+[cold reload and timing](evidence/cortado-approved-game-20261026/native-cold-reload-and-timing.txt),
+[computed timing results](evidence/cortado-approved-game-20261026/native-results.json),
+[reloaded Nightcap](evidence/cortado-approved-game-20261026/nightcap-cold-reloaded-open.png),
+[Critical Brew](evidence/cortado-approved-game-20261026/criticalbrew-native-actions.png),
+[Sunbrew](evidence/cortado-approved-game-20261026/sunbrew-final-native.png) and
+[Nightcap rear/passenger view](evidence/cortado-approved-game-20261026/nightcap-rear-native.png).
+`report-native-review.py --negative-controls` rejects incomplete timing,
+a missing paired sample and a lost saved-open state. The report preserves the
+hitch and desktop-state uncertainty. Full project validation passes 20 Lua and
+18 Python host specifications; both development scripts pass syntax checks.
+
+The Tour quit normally after inspection. Exact `common/` and `42/` checksum
+parity is restored; the temporary controller and reference assets are absent.
+Display preferences and latestSave match their original backups byte-for-byte,
+with no intervening preference changes and unchanged enabled-mod lists. See
+[cleanup record](evidence/cortado-approved-game-20261026/cleanup.json).
+The disposable Run36 save is retained as test evidence. No Deck access, game
+launch or deployment occurred outside the isolated Mac sandbox.
+
+The compatible three-edition export now has native driver-action and cold-reload
+evidence. Canonical payload promotion remains separate, as do native
+passenger/rear binding, broader damage/physics/interior checks and an uninterrupted
+uncapped performance comparison. COD-123 remains In Progress for its wider scope.
+
+The local PZ MCP skill was discovered during this work, but no live bridge tools
+were connected to this chat. Testing used the existing native controller and
+Computer Use. [MCP workflow feedback](pz-dev-mcp-cortado-feedback-20261026.md)
+records the capabilities that would reduce manual fixture/capture/lifecycle work.

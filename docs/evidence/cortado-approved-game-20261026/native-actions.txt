@@ -1,0 +1,90 @@
+LOG  : Lua          f:0> CORTADO_REVIEW	CONTROLS_REGISTERED	F3=checks F4=console F5=open F6=close F7=enter F8=exit F9=window F10=item F12=edition
+LOG  : Lua          f:478> CORTADO_REVIEW	READY_Nightcap	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:979> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:1461> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:1461> CORTADO_REVIEW	BEGIN	1	OPEN
+LOG  : Lua          f:1943> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:1943> CORTADO_REVIEW	BEGIN	2	CLOSE
+LOG  : Lua          f:2424> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:2424> CORTADO_REVIEW	BEGIN	3	ENTER
+LOG  : Lua          f:3372> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=true	window=false	at=10840.5712890625,9941.7158203125
+LOG  : Lua          f:3372> CORTADO_REVIEW	BEGIN	4	EXIT
+LOG  : Lua          f:4332> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841.39453125,9941.6875
+LOG  : Lua          f:4332> CORTADO_REVIEW	BEGIN	5	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:4813> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:4813> CORTADO_REVIEW	BEGIN	6	LOCK_REJECTS_OPEN
+LOG  : Lua          f:5294> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65Nightcap	open=false	locked=true	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:5294> CORTADO_REVIEW	BEGIN	7	UNLOCK_OPEN
+LOG  : Lua          f:5775> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:5775> CORTADO_REVIEW	BEGIN	8	WINDOW_OPEN
+LOG  : Lua          f:6136> CORTADO_REVIEW	WINDOW	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=true	at=10841,9941
+LOG  : Lua          f:6136> CORTADO_REVIEW	BEGIN	9	WINDOW_CLOSE
+LOG  : Lua          f:6496> CORTADO_REVIEW	WINDOW	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:6496> CORTADO_REVIEW	BEGIN	10	REMOVE_DOOR
+LOG  : Lua          f:6856> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65Nightcap	open=true	locked=false	item=false	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:6856> CORTADO_REVIEW	BEGIN	11	RESTORE_DOOR
+LOG  : Lua          f:7217> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:7217> CORTADO_REVIEW	BEGIN	12	CLOSE_FINAL
+LOG  : Lua          f:7699> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:7699> CORTADO_REVIEW	BEGIN	13	FIXTURE_Sunbrew
+LOG  : Lua          f:8053> CORTADO_REVIEW	READY_Sunbrew	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:8053> CORTADO_REVIEW	BEGIN	14	OPEN
+LOG  : Lua          f:8534> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:8534> CORTADO_REVIEW	BEGIN	15	CLOSE
+LOG  : Lua          f:9015> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:9015> CORTADO_REVIEW	BEGIN	16	ENTER
+LOG  : Lua          f:9976> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=true	window=false	at=10840.705078125,9954.6650390625
+LOG  : Lua          f:9976> CORTADO_REVIEW	BEGIN	17	EXIT
+LOG  : Lua          f:10936> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10841.5322265625,9954.578125
+LOG  : Lua          f:10936> CORTADO_REVIEW	BEGIN	18	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:11417> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:11417> CORTADO_REVIEW	BEGIN	19	LOCK_REJECTS_OPEN
+LOG  : Lua          f:11897> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65Sunbrew	open=false	locked=true	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:11897> CORTADO_REVIEW	BEGIN	20	UNLOCK_OPEN
+LOG  : Lua          f:12378> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:12378> CORTADO_REVIEW	BEGIN	21	WINDOW_OPEN
+LOG  : Lua          f:12739> CORTADO_REVIEW	WINDOW	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=true	at=10841,9954
+LOG  : Lua          f:12739> CORTADO_REVIEW	BEGIN	22	WINDOW_CLOSE
+LOG  : Lua          f:13100> CORTADO_REVIEW	WINDOW	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:13100> CORTADO_REVIEW	BEGIN	23	REMOVE_DOOR
+LOG  : Lua          f:13461> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65Sunbrew	open=true	locked=false	item=false	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:13461> CORTADO_REVIEW	BEGIN	24	RESTORE_DOOR
+LOG  : Lua          f:13822> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:13822> CORTADO_REVIEW	BEGIN	25	CLOSE_FINAL
+LOG  : Lua          f:14301> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10841,9954
+LOG  : Lua          f:14301> CORTADO_REVIEW	BEGIN	26	FIXTURE_CriticalBrew
+LOG  : Lua          f:14301> CORTADO_REVIEW	AUTO_ERROR	another vehicle inside fixture guard
+LOG  : Lua          f:0> CORTADO_REVIEW	CONTROLS_REGISTERED	F2=performance Up=other-side Down=day/night F3=checks F4=console F5=open F6=close F7=enter F8=exit F9=window F10=item F12=edition
+LOG  : Lua          f:120> CORTADO_REVIEW	PLACEMENT	3	10855	9966
+LOG  : Lua          f:478> CORTADO_REVIEW	READY_CriticalBrew	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:478> CORTADO_REVIEW	BEGIN	1	FIXTURE_CriticalBrew
+LOG  : Lua          f:839> CORTADO_REVIEW	READY_CriticalBrew	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:839> CORTADO_REVIEW	BEGIN	2	OPEN
+LOG  : Lua          f:1320> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:1320> CORTADO_REVIEW	BEGIN	3	CLOSE
+LOG  : Lua          f:1801> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:1801> CORTADO_REVIEW	BEGIN	4	ENTER
+LOG  : Lua          f:2758> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=true	window=false	at=10855.5771484375,9967.7138671875
+LOG  : Lua          f:2758> CORTADO_REVIEW	BEGIN	5	EXIT
+LOG  : Lua          f:3711> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10856.408203125,9967.689453125
+LOG  : Lua          f:3711> CORTADO_REVIEW	BEGIN	6	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:4192> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:4192> CORTADO_REVIEW	BEGIN	7	LOCK_REJECTS_OPEN
+LOG  : Lua          f:4673> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65CriticalBrew	open=false	locked=true	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:4673> CORTADO_REVIEW	BEGIN	8	UNLOCK_OPEN
+LOG  : Lua          f:5152> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:5152> CORTADO_REVIEW	BEGIN	9	WINDOW_OPEN
+LOG  : Lua          f:5513> CORTADO_REVIEW	WINDOW	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=true	at=10856,9967
+LOG  : Lua          f:5513> CORTADO_REVIEW	BEGIN	10	WINDOW_CLOSE
+LOG  : Lua          f:5874> CORTADO_REVIEW	WINDOW	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:5874> CORTADO_REVIEW	BEGIN	11	REMOVE_DOOR
+LOG  : Lua          f:6234> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65CriticalBrew	open=true	locked=false	item=false	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:6234> CORTADO_REVIEW	BEGIN	12	RESTORE_DOOR
+LOG  : Lua          f:6595> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:6595> CORTADO_REVIEW	BEGIN	13	CLOSE_FINAL
+LOG  : Lua          f:7076> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10856,9967
+LOG  : Lua          f:7076> CORTADO_REVIEW	BEGIN	14	RETURN_NIGHTCAP
+LOG  : Lua          f:7428> CORTADO_REVIEW	READY_Nightcap	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:7428> CORTADO_REVIEW	BEGIN	15	SAVE_OPEN
+LOG  : Lua          f:7909> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:7909> CORTADO_REVIEW	AUTO_COMPLETE
