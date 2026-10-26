@@ -1,0 +1,67 @@
+{
+  "aim_down_degrees": 8,
+  "blender_spotlights": 6,
+  "changed_prior_geometry": [],
+  "forward_central_rays_clear_blade": true,
+  "game_deployed": false,
+  "game_exported": false,
+  "lamp_centres_m": [
+    [
+      -0.94,
+      -2.27,
+      2.51
+    ],
+    [
+      -0.564,
+      -2.27,
+      2.51
+    ],
+    [
+      -0.188,
+      -2.27,
+      2.51
+    ],
+    [
+      0.188,
+      -2.27,
+      2.51
+    ],
+    [
+      0.564,
+      -2.27,
+      2.51
+    ],
+    [
+      0.94,
+      -2.27,
+      2.51
+    ]
+  ],
+  "lamp_count": 6,
+  "mesh_health_issues": {},
+  "native_vehicle_light_bindings_implemented": false,
+  "prior_objects_preserved": 1500,
+  "roof_bearings": [
+    {
+      "roof_z_m": 2.2056870460510254,
+      "top_m": 2.32,
+      "x": -0.9
+    },
+    {
+      "roof_z_m": 2.2149338722229004,
+      "top_m": 2.32,
+      "x": -0.3
+    },
+    {
+      "roof_z_m": 2.2149338722229004,
+      "top_m": 2.32,
+      "x": 0.3
+    },
+    {
+      "roof_z_m": 2.205681800842285,
+      "top_m": 2.32,
+      "x": 0.9
+    }
+  ],
+  "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-armour-study-20261026/v2/Cortado_Pewter_TALL_PLOUGH_v2.blend"
+}

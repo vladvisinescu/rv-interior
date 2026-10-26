@@ -1,0 +1,30 @@
+{
+  "scope": "Blender-only six-lamp roof array v3",
+  "files": [
+    {
+      "path": ".local/cortado-armour-study-20261026/v2/Cortado_Pewter_TALL_PLOUGH_v2.blend",
+      "bytes": 2291441,
+      "sha256": "b4d58f597202b19239e52b5c2b5b1cbdba50855de9fd639cafd0e7c151fde2f4"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v3/Cortado_Pewter_ROOF_LIGHTS_v3.blend",
+      "bytes": 2416263,
+      "sha256": "e5eafc3d9282bf41fc1b7dd1e1ab2c2654fe9cdb4f1645ceebc5d9e207344201"
+    },
+    {
+      "path": "tools/cortado/add-roof-spotlights.py",
+      "bytes": 7936,
+      "sha256": "e02ecc60a346e999742775438c228a376c3d4d4a297e024bc41bd14a9238f1b4"
+    },
+    {
+      "path": "docs/evidence/cortado-roof-lights-20261026/front-review-v3.png",
+      "bytes": 966087,
+      "sha256": "0d0d8b902ce6e7e140111313ac4b3b564f7f7b01d38b9f2165eafaf1d8ec11d2"
+    },
+    {
+      "path": "docs/evidence/cortado-roof-lights-20261026/roof-lights-detail-v3.png",
+      "bytes": 1221240,
+      "sha256": "99752f05b3df5756d388f32ba80bb8782ea82e0ce755e6717d5fc01cb7afbffc"
+    }
+  ]
+}
