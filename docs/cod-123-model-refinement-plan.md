@@ -171,3 +171,15 @@ migration or public release is part of this plan.
 First implementation iteration: copy both accepted sources into fresh refinement
 directories, produce the close-up audit and complete cost report, and attach its
 ordinary workflow image to COD-123. Then begin the shell/trim pilot.
+
+### Cortado approved export follow-up — 2026-10-26
+
+The user-approved Nightcap F01–F12 corrections now have staged exports for
+Nightcap, Sunbrew and Critical Brew using one shared geometry source and each
+edition's original paint. Independent assembly/UV/texture checks and the actual
+bundled importer pass, including all nine staged door rigs. See
+[cortado-approved-export-20261026.md](cortado-approved-export-20261026.md) for
+costs and reproducibility. The HD triangle cost requires fresh native performance
+acceptance; compatible body/driver files are staged, optional passenger/rear rigs
+are unbound, and installation remains pending. This does not close the broader
+eight-variant task or native door/gameplay acceptance.

@@ -1,6 +1,6 @@
 /* Development-only FBX contract check using the isolated game's bundled JNI.
  * Compile into ignored .local/ with the pinned ECJ; no Java ships with the mod.
- * Usage: CheckNativeDoor /absolute/libjassimp.dylib [--pivot X Y Z] door.fbx [...]
+ * Usage: CheckNativeDoor /absolute/libjassimp.dylib [--side Driver|Passenger|Rear] [--pivot X Y Z] door.fbx [...]
  * Pivot coordinates use imported FBX units; default is the original prototype.
  * Checks actual imported data, including closed-pose skinning against the bind
  * pose, rather than trusting Blender's export settings or FBX node labels.
@@ -12,8 +12,9 @@ public class CheckNativeDoor {
     private static final AiBuiltInWrapperProvider WRAP = new AiBuiltInWrapperProvider();
     private static final String ROOT = "VehicleSkeleton";
     private static final String BASE = "VehicleRoot";
-    private static final String HINGE = "CortadoDriverHinge";
-    private static final String CLIP = "CortadoDriverClosing";
+    private static String HINGE = "CortadoDriverHinge";
+    private static String CLIP = "CortadoDriverClosing";
+    private static double OPEN_DEGREES = -70;
 
     private static void require(boolean yes, String message) {
         if (!yes) throw new AssertionError(message);
@@ -129,7 +130,7 @@ public class CheckNativeDoor {
         require(Math.abs(delta[1])+Math.abs(delta[4])+Math.abs(delta[6])+Math.abs(delta[9])+Math.abs(delta[5]-1)<.001,
             "Door sweep is not about the exported vertical Y axis");
         double signedAngle=Math.toDegrees(Math.atan2(delta[2],delta[0]));
-        require(Math.abs(signedAngle+70)<.1,"Expected -70-degree outward Y sweep, got "+signedAngle);
+        require(Math.abs(signedAngle-OPEN_DEGREES)<.1,"Unexpected outward Y sweep, got "+signedAngle);
         require(scene.getNumMeshes()==1,"Door FBX must contain only its moving leaf mesh");
         AiMesh mesh=scene.getMeshes().get(0);
         require(mesh.hasNormals(),"Bundled Assimp discarded door normals");
@@ -175,7 +176,7 @@ public class CheckNativeDoor {
     public static void main(final String[] args) throws Exception {
         if(args.length<2)throw new IllegalArgumentException("Expected native library, optional --pivot X Y Z, and door FBX paths");
         double[] pivot={-10.45,5.05,-26.817};
-        List<String> files=new ArrayList<String>();boolean hasPivot=false;
+        List<String> files=new ArrayList<String>();boolean hasPivot=false,hasSide=false;
         for(int i=1;i<args.length;i++) {
             if("--pivot".equals(args[i])) {
                 if(hasPivot||i+3>=args.length)throw new IllegalArgumentException("Use --pivot X Y Z once");
@@ -184,10 +185,19 @@ public class CheckNativeDoor {
                     pivot[axis]=Double.parseDouble(args[++i]);
                     if(!Double.isFinite(pivot[axis]))throw new IllegalArgumentException("Pivot must be finite");
                 }
+            } else if("--side".equals(args[i])) {
+                if(hasSide||i+1>=args.length)throw new IllegalArgumentException("Use --side once");
+                hasSide=true;String side=args[++i];
+                if(!side.equals("Driver")&&!side.equals("Passenger")&&!side.equals("Rear"))
+                    throw new IllegalArgumentException("Unknown door side: "+side);
+                HINGE="Cortado"+side+"Hinge";CLIP="Cortado"+side+"Closing";
+                OPEN_DEGREES=side.equals("Passenger")?70:-70;
             } else if(args[i].startsWith("--"))throw new IllegalArgumentException("Unknown option: "+args[i]);
             else files.add(args[i]);
         }
         if(files.isEmpty())throw new IllegalArgumentException("No door FBX paths");
+        if(!HINGE.equals("CortadoDriverHinge")&&!hasPivot)
+            throw new IllegalArgumentException("Non-driver checks require an explicit --pivot");
         Jassimp.setLibraryLoader(new JassimpLibraryLoader(){public void loadLibrary(){System.load(args[0]);}});
         for(String file:files)check(file,pivot);
     }

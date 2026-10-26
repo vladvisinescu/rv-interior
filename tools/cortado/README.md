@@ -184,3 +184,20 @@ refinement and remaining native checks/cleanup. These remain pending manual
 unlock. Deck delivery remains pending because the user closed the Deck.
 See `docs/cortado-realism-20261026.md` for the read-only KI5 study, exact scope,
 resource cost and verification boundaries.
+
+## Approved audit revision — three-edition staged export
+
+Use `export-approved-review.py` for the user-approved 2026-10-26 corrections.
+It reads the hash-pinned corrected source, derives Nightcap/Sunbrew/Critical Brew
+from the same geometry, retains edition art, and exports from actual authored
+door ownership instead of the legacy face-index splitter. `review_parts.py`
+keeps a compatible body/driver set and optional unbound passenger/rear rigs.
+`review_edition_art.py` reuses the original edition palettes and paint shapes.
+
+Run `check-review-export.py` and `check-review-native.py` on the staged directory
+before considering integration. The latter extends the existing door importer
+check with an explicit side and pivot; its default driver behavior is retained.
+The corrected HD body exceeds the legacy triangle target, so export success is
+not an installation or performance acceptance. See
+[the export record](../../docs/cortado-approved-export-20261026.md) for exact
+commands, measured costs, evidence, and remaining native work.

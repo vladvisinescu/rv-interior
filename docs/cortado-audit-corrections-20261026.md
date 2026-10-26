@@ -120,3 +120,12 @@ established. BVH surface checks, ray samples and one-degree motion samples are
 bounded evidence; they do not prove continuous collision freedom or exact
 engineering tolerances. Existing native/export acceptance tickets remain open.
 
+
+## Subsequent three-edition export
+
+After this authoring approval, the user requested exports for all three Cortado
+editions. The corrected geometry now has verified staged Nightcap, Sunbrew and
+Critical Brew exports with their respective paint schemes. See
+[cortado-approved-export-20261026.md](cortado-approved-export-20261026.md).
+This follow-up establishes export propagation; payload installation and fresh
+in-game acceptance remain pending.
