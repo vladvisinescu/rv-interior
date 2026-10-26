@@ -5,6 +5,12 @@ is the source of scope and acceptance. Repository baseline: `1074c22`.
 This document prepares implementation; no refinement step is complete and all
 eight rows of the ticket's progress matrix remain pending.
 
+2026-10-26: the user authorized a separate fit/attachment correction pass on the
+approved Cortado Nightcap HD preview. [Correction record](cortado-audit-corrections-20261026.md)
+tracks F01–F12, the preserved source, live Blender checks and pending visual
+review. This is a bounded Nightcap source iteration under COD-123; it does not
+mark the eight-family matrix, native exports or native acceptance complete.
+
 ## Scope and protected baseline
 
 Refine the compact and larger vehicle families, each in ivory/orange and forest,
