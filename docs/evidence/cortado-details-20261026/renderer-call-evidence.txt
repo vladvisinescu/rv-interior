@@ -1,0 +1,51 @@
+
+CLASS zombie/iso/IsoCell
+renderTilesInternal (I)V
+(525, 178, 'zombie/iso/IsoCell.VegetationCorpses.Ljava/util/ArrayList;')
+performRenderTiles (Lzombie/iso/IsoCell$PerPlayerRender;IIJ)V
+(132, 178, 'zombie/iso/IsoCell.VegetationCorpses.Ljava/util/ArrayList;')
+(249, 180, 'zombie/iso/IsoCell$s_performance$renderTiles$PerformRenderTilesLayer.renderFloor.Lzombie/core/profiling/PerformanceProfileProbe;')
+(354, 182, 'zombie/iso/IsoGridSquare.renderFloor.(Lzombie/core/opengl/Shader;)I')
+(592, 178, 'zombie/iso/IsoCell.VegetationCorpses.Ljava/util/ArrayList;')
+(984, 180, 'zombie/iso/IsoCell$s_performance$renderTiles$PerformRenderTilesLayer.renderFloorShading.Lzombie/core/profiling/PerformanceProfileProbe;')
+(995, 182, 'zombie/iso/IsoCell.RenderFloorShading.(I)V')
+(1218, 180, 'zombie/debug/options/Terrain$RenderTiles.vegetationCorpses.Lzombie/debug/BooleanDebugOption;')
+(1229, 180, 'zombie/iso/IsoCell$s_performance$renderTiles$PerformRenderTilesLayer.vegetationCorpses.Lzombie/core/profiling/PerformanceProfileProbe;')
+(1242, 178, 'zombie/iso/IsoCell.VegetationCorpses.Ljava/util/ArrayList;')
+(1251, 178, 'zombie/iso/IsoCell.VegetationCorpses.Ljava/util/ArrayList;')
+(1294, 182, 'zombie/iso/IsoGridSquare.renderMinusFloor.(IZZIIIIILzombie/core/opengl/Shader;)Z')
+(1306, 182, 'zombie/iso/IsoGridSquare.renderCharacters.(IZZ)V')
+(1588, 182, 'zombie/iso/IsoGridSquare.renderMinusFloor.(IZZIIIIILzombie/core/opengl/Shader;)Z')
+(1610, 182, 'zombie/iso/IsoGridSquare.renderCharacters.(IZZ)V')
+(1664, 182, 'zombie/iso/IsoGridSquare.renderMinusFloor.(IZZIIIIILzombie/core/opengl/Shader;)Z')
+renderInternal ()V
+(933, 182, 'zombie/iso/IsoCell.renderLast.()V')
+renderLast ()V
+(30, 182, 'zombie/iso/IsoMovingObject.renderlast.()V')
+(64, 182, 'zombie/iso/IsoObject.renderlast.()V')
+
+CLASS zombie/iso/IsoGridSquare
+renderFloor (Lzombie/core/opengl/Shader;)I
+(0, 178, 'zombie/iso/IsoGridSquare$s_performance.renderFloor.Lzombie/core/profiling/PerformanceProfileProbe;')
+(9, 182, 'zombie/iso/IsoGridSquare.renderFloorInternal.(Lzombie/core/opengl/Shader;)I')
+renderFloorInternal (Lzombie/core/opengl/Shader;)I
+(635, 180, 'zombie/iso/sprite/IsoSprite.renderLayer.B')
+(1080, 182, 'zombie/iso/IsoObject.renderFloorTile.(FFFLzombie/core/textures/ColorInfo;ZZLzombie/core/opengl/Shader;Ljava/util/function/Consumer;Ljava/util/function/Consumer;)V')
+renderRainSplash (ILzombie/core/textures/ColorInfo;FZ)V
+(323, 184, 'zombie/IndieGL.glDepthFunc.(I)V')
+(327, 184, 'zombie/IndieGL.glDepthMask.(Z)V')
+renderFishSplash (ILzombie/core/textures/ColorInfo;)V
+(300, 184, 'zombie/IndieGL.glDepthFunc.(I)V')
+(304, 184, 'zombie/IndieGL.glDepthMask.(Z)V')
+RenderMinusFloorFxMask (IZZ)Z
+(129, 180, 'zombie/iso/sprite/IsoSprite.renderLayer.B')
+renderMinusFloor (IZZIIIIILzombie/core/opengl/Shader;)Z
+(12, 180, 'zombie/debug/options/Terrain$RenderTiles$IsoGridSquare.renderMinusFloor.Lzombie/debug/BooleanDebugOption;')
+(686, 180, 'zombie/iso/sprite/IsoSprite.renderLayer.B')
+(1285, 180, 'zombie/iso/fboRenderChunk/ObjectRenderInfo.layer.Lzombie/iso/fboRenderChunk/ObjectRenderLayer;')
+(1292, 178, 'zombie/iso/fboRenderChunk/ObjectRenderLayer.Translucent.Lzombie/iso/fboRenderChunk/ObjectRenderLayer;')
+(1300, 178, 'zombie/iso/fboRenderChunk/ObjectRenderLayer.TranslucentSE.Lzombie/iso/fboRenderChunk/ObjectRenderLayer;')
+
+CLASS zombie/vehicles/BaseVehicle
+render (FFFLzombie/core/textures/ColorInfo;ZZLzombie/core/opengl/Shader;)V
+(280, 182, 'zombie/iso/sprite/IsoSprite.renderVehicle.(Lzombie/iso/sprite/IsoSpriteInstance;Lzombie/iso/IsoObject;FFFFFLzombie/core/textures/ColorInfo;Z)V')

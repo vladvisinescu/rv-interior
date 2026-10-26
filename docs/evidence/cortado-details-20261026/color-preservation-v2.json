@@ -1,0 +1,24 @@
+{
+  "Nightcap": {
+    "allowed_changed_tiles": [
+      17,
+      38
+    ],
+    "rgba_sha256": "24c7bbd110b2ac8cf9faec404ceb3f854e90c0a3ff538b660d73d52ed546bec0",
+    "predecessor_png_sha256": "60a37bbd5f00037d9528280446b9e47ca5c5bddebbf407473f3bf5790bf42805"
+  },
+  "Sunbrew": {
+    "allowed_changed_tiles": [
+      38
+    ],
+    "rgba_sha256": "18b48cf736e106428fdec627c75e431eb034be0b37753435e10600a34a3eac86",
+    "predecessor_png_sha256": "ab1509383142070e4e6182d1d36ac9876bcd2468c33b8619efebed5b9e7a0bae"
+  },
+  "CriticalBrew": {
+    "allowed_changed_tiles": [
+      41
+    ],
+    "rgba_sha256": "1adbd56ae88f030ccb83ef3a19e48f6ccdbaf7a1cbc88e291d87ce22226ef95d",
+    "predecessor_png_sha256": "e23caf1ff1ccbd815f972e076e38ee4fced2fad731c9ce155c5520f06c66903e"
+  }
+}

@@ -1,0 +1,1 @@
+Cortado details: 48 wall-contact rays, connected mounts, floating-mount negatives, three roof palettes and stable atlas/mask/light roles pass

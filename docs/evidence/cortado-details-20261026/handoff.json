@@ -1,0 +1,18 @@
+{
+  "active_disposable_demo": "RVInteriorRepair_CortadoDetails_20261026_Run41",
+  "edition": "Base.Cortado65Nightcap",
+  "paused_at_handoff": true,
+  "native_demo_key": true,
+  "temporary_controller_detached": true,
+  "temporary_helper_removed": true,
+  "payload_checksum_parity": {
+    "common": true,
+    "version42": true
+  },
+  "enabled_lists_unchanged": true,
+  "original_latest_save_restored": true,
+  "original_latest_save": "RVInteriorRepair_CortadoCleanSeam_20261026_Run39",
+  "display_input_options_edited_by_test": false,
+  "user_runtime_options_retained": true,
+  "deck": "not synchronized or launched"
+}

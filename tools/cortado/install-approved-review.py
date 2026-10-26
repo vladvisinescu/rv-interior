@@ -22,7 +22,7 @@ def plan(stage, edition):
     legacy_path = REFERENCE.parent/('legacy-'+filename)
     legacy = json.loads(legacy_path.read_text())
     current = json.loads(path.read_text())
-    assert current == legacy or current.get('revision') in (PREVIOUS_REVISION, REVISION), 'Unreviewed manifest changes'
+    assert current == legacy or current.get('revision') in (PREVIOUS_REVISION, 'fitted-ladder-roof-20261026', REVISION), 'Unreviewed manifest changes'
     assert all(sha(ROOT/f['path']) == f['sha256'] for f in current['files']), 'Intervening payload changes'
     candidate = copy.deepcopy(legacy)
     for obsolete in ('source_full_body', 'driver_door', 'omitted_cab_faces', 'omitted_cab_source_faces'):

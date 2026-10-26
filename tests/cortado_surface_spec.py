@@ -74,7 +74,7 @@ for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
     # at x=.65 m is more exposed. No moving sun is baked into either sample.
     manifest_name = 'native-assets.json' if edition == 'Nightcap' else 'assets-'+edition.lower()+'.json'
     manifest = json.loads((ROOT/'tools/cortado'/manifest_name).read_text())
-    if manifest.get('revision') in ('approved-audit-20261026', 'concealed-cab-20261026', 'clean-seam-cab-20261026'):
+    if manifest.get('revision') in ('approved-audit-20261026', 'concealed-cab-20261026', 'clean-seam-cab-20261026', 'fitted-ladder-roof-20261026', 'fitted-ladder-roof-v2-20261026'):
         # The accepted compact rack moved the generator and tray to the rear.
         # Compare that actual recess with the exposed front crown.
         assert visibility(0, -15) > visibility(3.4, 20.6) + 35, edition + ': contact shading does not reach the rear tray recess'

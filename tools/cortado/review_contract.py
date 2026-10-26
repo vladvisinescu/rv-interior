@@ -12,11 +12,11 @@ import math
 import runpy
 
 ROOT = Path(__file__).resolve().parents[2]
-REVISION = 'clean-seam-cab-20261026'
-SOURCE_SHA = 'a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812'
-REFERENCE = ROOT/'tools/cortado/approved-review-20261026/clean-seam-reference.json'
-REFERENCE_SHA = 'eb2888823b43111b85dbe0cd7316f47de4139eec4b17ccb148664dffdee739ec'
-PREVIOUS_REVISION = 'concealed-cab-20261026'
+REVISION = 'fitted-ladder-roof-v2-20261026'
+SOURCE_SHA = '446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74'
+REFERENCE = ROOT/'tools/cortado/approved-review-20261026/detail-v2-reference.json'
+REFERENCE_SHA = '6d81d536f873a53d0931e25bad24d2b4763662fabdee66a3ff19de1cf9c97faa'
+PREVIOUS_REVISION = 'clean-seam-cab-20261026'
 EDITIONS = ('Nightcap', 'Sunbrew', 'CriticalBrew')
 
 
@@ -30,10 +30,18 @@ def reference(revision=REVISION):
         path = REFERENCE.with_name('accepted-reference.json')
         digest = '842c776eb2ddb282541fa3e4bc0f18507387a763e25e2a33ea6512720983808f'
         source = '5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460'
-    elif revision == PREVIOUS_REVISION:
+    elif revision == 'concealed-cab-20261026':
         path = REFERENCE.with_name('concealed-reference.json')
         digest = 'aef631c147538cab2fef3e603c434eaa659d4fb9d68948981877a7fdaa17c20d'
         source = '9bffede191f7347453862ba6315e1a19e6f33751e57e3fe3ac339e40483a0d37'
+    elif revision == 'fitted-ladder-roof-20261026':
+        path = REFERENCE.with_name('detail-reference.json')
+        digest = '5826cac48aa0cac818a395dd61f3e116b01c033059ba9fdb5315bab3f0ca09a4'
+        source = '327531f3b7ab1187ee8f19820eb0b8a45deddf1c86ace559f8ade5e11c0d2973'
+    elif revision == PREVIOUS_REVISION:
+        path = REFERENCE.with_name('clean-seam-reference.json')
+        digest = 'eb2888823b43111b85dbe0cd7316f47de4139eec4b17ccb148664dffdee739ec'
+        source = 'a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812'
     else:
         assert revision == REVISION
         path, digest, source = REFERENCE, REFERENCE_SHA, SOURCE_SHA
@@ -49,7 +57,7 @@ def assembly():
 
 
 def budget(manifest):
-    if manifest.get('revision') not in (REVISION, PREVIOUS_REVISION, 'approved-audit-20261026'):
+    if manifest.get('revision') not in (REVISION, PREVIOUS_REVISION, 'fitted-ladder-roof-20261026', 'concealed-cab-20261026', 'approved-audit-20261026'):
         return 75000
     assert manifest['source_sha256'] == reference(manifest['revision'])['source_sha256']
     return reference(manifest['revision'])['triangle_limit']
@@ -129,16 +137,16 @@ def check(edition, model_dir=None, texture_dir=None, manifest=None):
         directory = model_dir if rel.startswith('models/') else texture_dir
         assert sha(directory/Path(rel).name) == digest, 'Accepted file changed: '+rel
     a = assembly(); models = {}
-    for name, contract in expected['models'].items():
+    for name, model_contract in expected['models'].items():
         faces, _ = a['geometry'](model_dir/(name+'.fbx'))
-        check_mesh(faces, contract); models[name] = faces
+        check_mesh(faces, model_contract); models[name] = faces
     prefix = 'Cortado_'+edition
     fixed, leaf = models[prefix], models[prefix+'_DriverDoor']
     cab = runpy.run_path(str(ROOT/'tools/cortado/doors/cab_contents.py'))['CAB_CONTENT_OWNERS']
     owners = {o['owner'] for c in expected['models'].values() for o in c['owners']}
     assert not owners & cab and len(cab) == 31
     roof(fixed, expected['models'][prefix])
-    if revision in (REVISION, PREVIOUS_REVISION):
+    if revision in (REVISION, PREVIOUS_REVISION, 'fitted-ladder-roof-20261026', 'concealed-cab-20261026'):
         enclosure(fixed, expected['models'][prefix])
     return dict(protected_fixed=len(fixed), protected_moving=len(leaf),
         omitted_cab_owners=len(cab), aperture_rays=aperture(fixed, leaf, contract.get('driver_pivot_fbx')),

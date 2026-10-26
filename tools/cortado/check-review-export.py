@@ -20,6 +20,8 @@ geometry=runpy.run_path(str(ROOT/'tools/cortado/doors/check-assembly.py'))['geom
 SOURCE_SHA='5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460'
 CONCEALED_SHA='9bffede191f7347453862ba6315e1a19e6f33751e57e3fe3ac339e40483a0d37'
 CLEAN_SHA='a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812'
+DETAIL_V1_SHA='327531f3b7ab1187ee8f19820eb0b8a45deddf1c86ace559f8ade5e11c0d2973'
+DETAIL_SHA='446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74'
 EDITIONS=('Nightcap','Sunbrew','CriticalBrew')
 
 
@@ -60,7 +62,7 @@ def fingerprint(poly):
 def inspect(stage,edition):
     out=stage/edition;prefix='Cortado_'+edition
     m=json.loads((out/'manifest.json').read_text());p=json.loads((out/'partitions.json').read_text())
-    assert m['source_sha256'] in (SOURCE_SHA,CONCEALED_SHA,CLEAN_SHA) and m['edition']==edition and not m['installed']
+    assert m['source_sha256'] in (SOURCE_SHA,CONCEALED_SHA,CLEAN_SHA,DETAIL_V1_SHA,DETAIL_SHA) and m['edition']==edition and not m['installed']
     assert not m['game_runtime_verified'] and len(m['assets'])==5
     for f in m['files']:
         assert hashlib.sha256((out/f['path']).read_bytes()).hexdigest()==f['sha256'], 'Export file hash mismatch'
@@ -71,7 +73,7 @@ def inspect(stage,edition):
     groups=defaultdict(Counter)
     for owner,poly in zip(owners,full):groups[owner][fingerprint(poly)]+=1
     assert all(n not in groups for n in runpy.run_path(str(ROOT/'tools/cortado/doors/cab_contents.py'))['CAB_CONTENT_OWNERS'])
-    hinge_owner=('Cab revision | central floor pan' if m['source_sha256'] in (CONCEALED_SHA,CLEAN_SHA)
+    hinge_owner=('Cab revision | central floor pan' if m['source_sha256'] in (CONCEALED_SHA,CLEAN_SHA,DETAIL_V1_SHA,DETAIL_SHA)
                  else 'Audit fix | Driver hinge 1 formed mounting plinth')
     for owner in ('Crowned roof and rounded shoulders','Audit fix | Rear spare central carrier post',
                   'Audit fix | Rack longitudinal bearer 1','Audit fix | Output loom sealed gland neck',
@@ -124,13 +126,21 @@ def main():
         if args.predecessor:
             _,old,_,_=inspect(args.predecessor,edition)
             removed=set(old)-set(groups);added=set(groups)-set(old)
-            assert all(n.startswith(('Door concept | Driver hinge ','Door concept | Passenger hinge ',
-                'Audit fix | Driver hinge ','Audit fix | Passenger hinge ')) for n in removed), 'Unrelated owner removed'
-            assert all(n.startswith('Cab revision | ') for n in added), 'Unrelated owner added'
+            detail=json.loads((args.stage/edition/'manifest.json').read_text())['source_sha256'] in (DETAIL_V1_SHA,DETAIL_SHA)
+            if detail:
+                assert removed=={'Ladder offset mounting bracket','Ladder offset mounting bracket.001'}, 'Unrelated owner removed'
+                assert len(added)==12 and all(n.startswith('Detail fix | Ladder ') for n in added), 'Unrelated owner added'
+            else:
+                assert all(n.startswith(('Door concept | Driver hinge ','Door concept | Passenger hinge ',
+                    'Audit fix | Driver hinge ','Audit fix | Passenger hinge ')) for n in removed), 'Unrelated owner removed'
+                assert all(n.startswith('Cab revision | ') for n in added), 'Unrelated owner added'
             changed={'Driver separate cab door','Passenger separate cab door',
                      'Door concept | Driver front return','Door concept | Passenger front return'}
             if json.loads((args.stage/edition/'manifest.json').read_text())['source_sha256']==CLEAN_SHA:
                 changed=set()
+            if detail:
+                changed={n for n in old if n.startswith(('Rear ladder rail','Ladder rung'))}
+                assert len(changed)==11
             assert all(old[n]==groups[n] for n in set(old)&set(groups)-changed), 'Unrelated original geometry changed'
             report['unaffected_predecessor_owners']=len(set(old)&set(groups)-changed)
         if baseline is None:baseline=groups

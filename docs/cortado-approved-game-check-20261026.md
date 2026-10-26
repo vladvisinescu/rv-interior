@@ -174,3 +174,23 @@ Evidence: [forty native steps](evidence/cortado-clean-seam-20261026/native-actio
 [open demo](evidence/cortado-clean-seam-20261026/nightcap-demo-open.png),
 [host/Mac sync](evidence/cortado-clean-seam-20261026/host-and-mac-sync.txt) and
 [source/export/import preservation](cortado-concealed-cab-20261026.md).
+
+## Fitted ladder and lighter roofs — Run40/Run41
+
+The user confirmed the Mac reload was available. Run39 exited normally; the
+user's later display/preferences were retained rather than blindly restoring
+its obsolete pre-demo baseline. Run40 verifies the fitted ladder, all three
+housing palettes and focused native Nightcap open/close. A vanilla Step Van at
+the same owned fixture tile also shows foliage over opaque vehicle surfaces;
+vegetation remains a native rendering limitation, not a claimed mesh repair.
+The user's further roof feedback produced a medium dusty-plum Nightcap roof;
+fresh Run41 cold-loads that final color-only follow-up with readable crown and
+shoulder shading. Geometry/support textures and both cream-edition palettes
+match the first detail pass.
+
+The exact coverage, comparison limitations, checksums, exports and clean demo
+handoff are in [the detail-pass record](cortado-details-20261026.md). Nightcap is
+paused and available in disposable Run41 with a real key; temporary controls and
+helper are removed, latest-save selection restored, and both Tour payload roots
+match source. No Deck launch/deployment or new native MP/controller result is
+claimed. Earlier forty-step acceptance remains specific to its dated build.

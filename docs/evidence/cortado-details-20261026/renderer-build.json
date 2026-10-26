@@ -1,0 +1,6 @@
+{
+  "build": "42.21.0",
+  "jar_sha256": "e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33",
+  "evidence": "Read-only classfile method/field call inspection; bytecode offsets in renderer-call-evidence.txt establish separate render passes, not branch execution. In-game vanilla comparison supplies observed overlap evidence.",
+  "production_renderer_changes": false
+}

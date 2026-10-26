@@ -1,6 +1,6 @@
 {
-  "source_sha256": "a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812",
-  "source_name": "Cortado_CLEAN_SEAM_CAB_20261026.blend",
+  "source_sha256": "446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74",
+  "source_name": "Cortado_FITTED_LADDER_ROOF_20261026.blend",
   "vehicle": "Base.Cortado65Sunbrew",
   "atlas_size": 1024,
   "materials": [
@@ -658,11 +658,11 @@
   "assets": [
     {
       "name": "Cortado_Sunbrew",
-      "vertices": 44398,
-      "triangles": 82992,
-      "split_vertices": 58451,
-      "sha256": "473893aa694dce5fa84dcb798ce1f4fe961169a88e1fd5ebec3c35027cce00a8",
-      "faces": 30425,
+      "vertices": 44474,
+      "triangles": 83112,
+      "split_vertices": 58527,
+      "sha256": "a35d240c2efba261494f289e7ce13d23c17312093c99d51492b925f97ecf5a97",
+      "faces": 30483,
       "surface_bake": {
         "texture_size": [
           2048,
@@ -675,7 +675,7 @@
         "distance_m": 0.45,
         "samples": 32,
         "receiving_faces": 13157,
-        "excluded_faces": 19099,
+        "excluded_faces": 19157,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -1048,6 +1048,66 @@
           "object": "Cab revision | rear inner bulkhead",
           "before_faces": 26,
           "after_faces": 26
+        },
+        {
+          "object": "Detail fix | Ladder inner lower fitted body shoe",
+          "before_faces": 16,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder inner lower rail collar",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder inner lower standoff",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder inner upper fitted body shoe",
+          "before_faces": 16,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder inner upper rail collar",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder inner upper standoff",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder outer lower fitted body shoe",
+          "before_faces": 16,
+          "after_faces": 7
+        },
+        {
+          "object": "Detail fix | Ladder outer lower rail collar",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder outer lower standoff",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder outer upper fitted body shoe",
+          "before_faces": 16,
+          "after_faces": 7
+        },
+        {
+          "object": "Detail fix | Ladder outer upper rail collar",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Detail fix | Ladder outer upper standoff",
+          "before_faces": 6,
+          "after_faces": 6
         },
         {
           "object": "Door concept | Driver fixed step pad",
@@ -2380,16 +2440,6 @@
           "object": "Horizontal fairlead roller.001",
           "before_faces": 66,
           "after_faces": 42
-        },
-        {
-          "object": "Ladder offset mounting bracket",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Ladder offset mounting bracket.001",
-          "before_faces": 8,
-          "after_faces": 8
         },
         {
           "object": "Ladder rung",
@@ -6098,7 +6148,7 @@
       "vertices": 2718,
       "triangles": 5268,
       "split_vertices": 4076,
-      "sha256": "9abe9c5d7623ee84da19f1f57c4584920e006eae10dc1a508b202cdb18bf78ad",
+      "sha256": "cf8d4c507cb75f0ca7a07e4e52540b8926b6445c8027e4de2a7ee140d0703435",
       "part": "DoorFrontLeft",
       "clip": "CortadoDriverClosing",
       "hinge": "CortadoDriverHinge",
@@ -6126,7 +6176,7 @@
         "distance_m": 0.45,
         "samples": 32,
         "receiving_faces": 13157,
-        "excluded_faces": 19099,
+        "excluded_faces": 19157,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -6168,15 +6218,15 @@
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew.fbx",
-      "sha256": "473893aa694dce5fa84dcb798ce1f4fe961169a88e1fd5ebec3c35027cce00a8"
+      "sha256": "a35d240c2efba261494f289e7ce13d23c17312093c99d51492b925f97ecf5a97"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew_DriverDoor.fbx",
-      "sha256": "9abe9c5d7623ee84da19f1f57c4584920e006eae10dc1a508b202cdb18bf78ad"
+      "sha256": "cf8d4c507cb75f0ca7a07e4e52540b8926b6445c8027e4de2a7ee140d0703435"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew.png",
-      "sha256": "ab1509383142070e4e6182d1d36ac9876bcd2468c33b8619efebed5b9e7a0bae"
+      "sha256": "ff5a37b6203c7ec73d34c06056eec650c00fcd18534b3673eb4b6f56f52f3c9f"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew_Mask.png",
@@ -6188,7 +6238,7 @@
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew_Surface.png",
-      "sha256": "8c788dacacf8f62fb3df594b8993e57aef54f802145a95eecf75ba420dc50743"
+      "sha256": "e0aa6cd5c538d96f4962e85cd31e5ea2c061246ce1f9eec46991056fc0194777"
     }
   ],
   "omitted_micro_details": [
@@ -6309,10 +6359,10 @@
     "font_curve_resolution": 1,
     "approved_blender_source_modified": false
   },
-  "revision": "clean-seam-cab-20261026",
+  "revision": "fitted-ladder-roof-v2-20261026",
   "geometry_source_shared_across_editions": true,
-  "acceptance_reference": "tools/cortado/approved-review-20261026/clean-seam-reference.json",
-  "acceptance_reference_sha256": "eb2888823b43111b85dbe0cd7316f47de4139eec4b17ccb148664dffdee739ec",
+  "acceptance_reference": "tools/cortado/approved-review-20261026/detail-v2-reference.json",
+  "acceptance_reference_sha256": "6d81d536f873a53d0931e25bad24d2b4763662fabdee66a3ff19de1cf9c97faa",
   "previous_manifest": "tools/cortado/approved-review-20261026/legacy-assets-sunbrew.json",
   "previous_manifest_sha256": "f825ab2ac973122bd53f1d66c5c87271a45bfa18af0be77a5cbc8ccf27753b7a"
 }

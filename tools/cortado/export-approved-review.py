@@ -34,7 +34,11 @@ assert EDITION in ('Nightcap','Sunbrew','CriticalBrew') and not OUT.exists()
 assert bpy.app.background
 SOURCE=Path(bpy.data.filepath)
 source_hash=hashlib.sha256(SOURCE.read_bytes()).hexdigest()
+DETAIL_SHA='327531f3b7ab1187ee8f19820eb0b8a45deddf1c86ace559f8ade5e11c0d2973'
+DETAIL_V2_SHA='446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74'
 SOURCE_REVISIONS={
+    DETAIL_V2_SHA:'fitted-ladder-roof-v2-20261026',
+    DETAIL_SHA:'fitted-ladder-roof-20261026',
     '5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460':'approved-audit-20261026',
     '9bffede191f7347453862ba6315e1a19e6f33751e57e3fe3ac339e40483a0d37':'concealed-cab-20261026',
     'a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812':'clean-seam-cab-20261026',
@@ -54,6 +58,9 @@ def canonical(name):
     if 'Nightcap | ' in name:return name[name.index('Nightcap | '):]
     return name
 if EDITION!='Nightcap':apply_edition(scene,root,EDITION)
+if source_hash in (DETAIL_SHA,DETAIL_V2_SHA):
+    from roof_equipment import apply_housings
+    apply_housings(scene,EDITION,lighten_roof=source_hash==DETAIL_V2_SHA)
 objects=[o for o in root.children_recursive if o.type in ('MESH','CURVE','FONT') and semantic(o) not in CAB_CONTENT_OWNERS]
 PREFIX='Cortado_'+EDITION
 OUT.mkdir(parents=True);(OUT/'models').mkdir();(OUT/'textures').mkdir()
