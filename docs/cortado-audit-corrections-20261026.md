@@ -8,6 +8,19 @@ The broader eight-variant refinement task remains In Progress. This iteration
 covers the approved Nightcap preview only; it does not propagate to other
 paint/size variants or replace shipped native assets.
 
+## User approval — 2026-10-26
+
+The user explicitly approved the corrected Blender revision: “I approve the
+changes.” This closes visual review of F01–F12 for this Nightcap authoring
+iteration. COD-123 and COD-97 retain their broader In Progress scope.
+
+An unchanged byte copy of the reviewed working file is preserved as
+`.local/cortado-audit-fixes-20261026/Cortado_Nightcap_APPROVED_CORRECTIONS_20261026.blend`,
+SHA-256 `5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460`.
+The local `approval.json` records the statement, date, scope and source commit.
+The earlier approved checkpoint remains preserved. Approval does not establish
+native export/integration, deployment, variant propagation or in-game acceptance.
+
 ## Protected source and working revision
 
 Approved source (unchanged):
@@ -100,7 +113,7 @@ or a measured rendering-performance result.
 
 ## Remaining acceptance
 
-The corrected Blender revision is ready for the user's visual review. No native
+The corrected Blender revision was visually approved by the user on 2026-10-26. No native
 integration, damage states, runtime door/wiper animation, vehicle physics,
 manufacturing/strength certification or propagation to other variants is
 established. BVH surface checks, ray samples and one-degree motion samples are

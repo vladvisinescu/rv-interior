@@ -7,8 +7,8 @@ eight rows of the ticket's progress matrix remain pending.
 
 2026-10-26: the user authorized a separate fit/attachment correction pass on the
 approved Cortado Nightcap HD preview. [Correction record](cortado-audit-corrections-20261026.md)
-tracks F01–F12, the preserved source, live Blender checks and pending visual
-review. This is a bounded Nightcap source iteration under COD-123; it does not
+tracks F01–F12, the preserved source, live Blender checks and the user's
+2026-10-26 visual approval. This is a bounded Nightcap source iteration under COD-123; it does not
 mark the eight-family matrix, native exports or native acceptance complete.
 
 ## Scope and protected baseline
