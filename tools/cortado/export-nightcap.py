@@ -25,6 +25,7 @@ from fbx_normals import normalize_native_normals
 from surface_bake import bake_contact_surface
 sys.path.insert(0,str(ROOT/'tools/cortado/doors'))
 from driver_export import export_driver
+from cab_contents import CAB_CONTENT_OWNERS
 
 args=sys.argv[sys.argv.index('--')+1:]
 OUT=Path(args[0]).resolve()
@@ -100,8 +101,9 @@ for alias in aliases:
     mat,lamp,surface=specs[alias];tile=slots[alias]
     bs=next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
     rgb=[srgb(v) for v in bs.inputs['Base Color'].default_value[:3]]
-    if surface=='glass':rgb=[.20,.27,.28]
-    if surface=='privacy_glass':rgb=[.055,.075,.085]
+    # Every exterior window uses opaque smoked tint. Optical masks stay
+    # distinct from mirror and lamp zones; native vehicle fading stays in GLSL.
+    if surface in ('glass','privacy_glass'):rgb=[.055,.075,.085]
     # Readable fittings at game zoom without white pinprick highlights.
     if 'Bright worn metal' in mat.name:rgb=[v*.76 for v in rgb]
     if 'Aged ivory stripe' in mat.name:rgb=[v*.92 for v in rgb]
@@ -113,8 +115,7 @@ for alias in aliases:
         for x in range(TW):
             u,v=(x+.5)/TW,(y+.5)/TH
             color=atlas_texel(mat.name,rgb,True,u,v)
-            if surface=='glass':color[3]=.58
-            if surface=='privacy_glass':color[3]=1.0
+            if surface in ('glass','privacy_glass'):color[3]=1.0
             lit=lit_lens_texel(mat.name,lamp,u,v) if lamp else [0,0,0,0]
             for yy in (tile//8*TH+y,SIZE-1-tile//8*TH-y):
                 i=(yy*SIZE+tile%8*TW+x)*4
@@ -247,7 +248,8 @@ for name in (PREFIX,PREFIX+'_DriverDoor'):
 # original full-bake object reduction and contact-chart evidence separately.
 assets[0]=dict(driver_manifest['geometry']['fixed'],
     surface_bake=full_body_record['surface_bake'],
-    objects=full_body_record['objects'],derived_driver_assembly=True)
+    objects=[o for o in full_body_record['objects'] if o['object'] not in CAB_CONTENT_OWNERS],
+    derived_driver_assembly=True)
 assets.append(dict(driver_manifest['geometry']['moving'],
     derived_driver_assembly=True,rig='VehicleSkeleton',hinge_bone='CortadoDriverHinge',
     clip='CortadoDriverClosing',seconds=1,open_degrees=-70))
@@ -258,6 +260,6 @@ files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).h
     omitted_micro_details=omitted,physics_wheels=4,native_doors='native driver cab door; passenger and rear remain closed visual',
     driver_door=driver_manifest,driver_assembly_directory='driver-assembly',
     source_full_body=dict(reference_path=str(full_body.relative_to(OUT)),fbx_sha256=driver_manifest['source_sha256'],source_master_sha256=source_hash,geometry=full_body_record),source_front='-Y',native_front='+Y',
-    privacy_glazing='opaque smoked side living and rear door panes',living_area_mesh='omitted; front cab retained',
+    privacy_glazing='all exterior windows use opaque smoked tint',living_area_mesh='omitted; modeled cab contents omitted',
     **(dict(shader='CortadoSatinBody',material_mask_alpha='perceptual roughness',
         shared_wheel_meshes=['Cortado_WheelDriver','Cortado_WheelPassenger']) if VARIANT else {})),indent=2)+'\n')

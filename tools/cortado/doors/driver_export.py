@@ -15,6 +15,8 @@ sys.path.insert(0,str(ROOT/'tests'))
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 from fbx_mesh import nodes,walk
 from fbx_normals import normalize_native_normals
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from cab_contents import omit_cab_contents
 
 
 def export_driver(source_fbx, source_face_owners, output, edition='Nightcap',
@@ -263,6 +265,14 @@ def export_driver(source_fbx, source_face_owners, output, edition='Nightcap',
         evaluated.to_mesh_clear()
         assert new_relief,'A relieved closed body requires original jamb caps'
         bpy.data.objects.remove(shell,do_unlink=True);bpy.data.objects.remove(cutter,do_unlink=True)
+    # Omit decorative cab contents only after complete bake/provenance/split.
+    # Original full-source IDs and native triangulation maps remain unchanged.
+    fixed,fixed_owners,fixed_source_faces,kept_indices,cab_omission=omit_cab_contents(
+        fixed,fixed_owners,fixed_source_faces)
+    remap={old:new for new,old in enumerate(kept_indices)}
+    new_relief=[remap[i] for i in new_relief]
+    for owner in cab_omission['omitted_cab_owners']:
+        counts[owner]['omitted']=counts[owner]['fixed'];counts[owner]['fixed']=0
     body=mesh_object(PREFIX,fixed)
     door=mesh_object(PREFIX+'_DriverDoor',moving)
     assert body.name==body.data.name==PREFIX,'Release full-bake mesh/node names before driver export'
@@ -319,6 +329,8 @@ def export_driver(source_fbx, source_face_owners, output, edition='Nightcap',
             max_m=[max(p[i] for p in coordinates)/10 for i in range(3)])
     geometry_records=dict(fixed=geometry_record(body,fixed),moving=geometry_record(door,moving))
     report=dict(geometry=geometry_records,edition=EDITION,source_fbx=str(source),source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),source_master_sha256=accepted_manifest['source_sha256'],source_faces=len(polygons),fixed_faces=len(fixed),moving_faces=len(moving),pivot_source_m=list(PIVOT_SOURCE),pivot_fbx=[-PIVOT_SOURCE[0]*10,(PIVOT_SOURCE[2]-.365)*10,PIVOT_SOURCE[1]*10],replaced_hardware=sorted(replaced_hardware),new_hardware=new_hardware,axis_fbx=[0,1,0],open_degrees=-70,clip='CortadoDriverClosing',seconds=1,rig='VehicleSkeleton',root_bone='VehicleRoot',hinge_bone='CortadoDriverHinge',moving_objects=sorted(moving_names),spanning_objects=sorted(spanning),partitioned_source_faces=partition,relief_source_faces=relief_source_faces,transfer_source_faces=transfer_source_faces,new_relief_faces=new_relief,relief_box_fbx=[RELIEF_LO,RELIEF_HI] if OFFSET else None,objects=counts,uv_channels=2,surface_atlas='unchanged; closed-pose contact AO follows rigid leaf',notes=['Original front-return cowl and outer sill lip transfer preserves the closed exterior; fixed inner step remains.','Original closed-pose contact AO follows the rigid leaf; no texture rebake.','One-degree staged geometry and independent native import/assembly checks are separate from native player, lock, window and reload acceptance.'])
+    report.update(cab_omission)
+    report['notes'].append('Decorative exterior cab seats, dashboard, instruments and steering omitted; structural cab geometry and walkable rooms unchanged.')
     (OUT/'face-owners.json').write_text(json.dumps(dict(fixed=fixed_owners,moving=moving_owners,fixed_source_faces=fixed_source_faces,moving_source_faces=moving_source_faces,source_owners=provenance)))
     (OUT/'manifest.json').write_text(json.dumps(report,indent=2)+'\n')
     print('CORTADO_DRIVER_STAGED',OUT,len(fixed),len(moving),'partitioned',len(partition),flush=True)

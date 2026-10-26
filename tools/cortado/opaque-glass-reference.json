@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "baseline_commit": "e352b9f",
+  "editions": {
+    "Nightcap": {
+      "source_png_sha256": "f2e9f9c31244e8005760d513f45981e27f8568576cc4ec9082389f31a6f68791",
+      "nonwindow_rgba_sha256": "2c93255598644ba228790f1fba8e56a14fdc2cc9fcbf495221d7c0edb6bac493",
+      "window_texels": 32768,
+      "window_tiles": [
+        {
+          "alias": "Nightcap | Clear neutral glazing [glass]",
+          "tile": 9,
+          "surface": "glass"
+        },
+        {
+          "alias": "Nightcap | Clear neutral glazing [privacy_glass]",
+          "tile": 10,
+          "surface": "privacy_glass"
+        }
+      ],
+      "unchanged_support_pngs": {
+        "_Mask": "329ff1851f1c832ca1e7d30da5ad752d0dc98e383c6326c6ccd129ebab131407",
+        "_Lights": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0"
+      }
+    },
+    "Sunbrew": {
+      "source_png_sha256": "c4aec532e4ac0482b986c2208454e8015eedceefb08fab450d689bd015e0721c",
+      "nonwindow_rgba_sha256": "520d1d6aa75c4b86fc958e2c6d5b0f0751f9b248b37f3f88aa69108c9ae0e307",
+      "window_texels": 32768,
+      "window_tiles": [
+        {
+          "alias": "Nightcap | Clear neutral glazing [glass]",
+          "tile": 9,
+          "surface": "glass"
+        },
+        {
+          "alias": "Sunbrew | Opaque smoked privacy glass [privacy_glass]",
+          "tile": 31,
+          "surface": "privacy_glass"
+        }
+      ],
+      "unchanged_support_pngs": {
+        "_Mask": "25289f59bb97d24299d8ca6abc1424f708295d8b6ca0d022edb344f8e58c5907",
+        "_Lights": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0"
+      }
+    },
+    "CriticalBrew": {
+      "source_png_sha256": "dc617751937d5342191377fad6192e894feb1e468d8424598b22cc7d5c63edd3",
+      "nonwindow_rgba_sha256": "2ca383ea84b065b5be6b779e519742f419e1ec87072e848da5495c7c2ba06a83",
+      "window_texels": 32768,
+      "window_tiles": [
+        {
+          "alias": "Critical Brew | Opaque smoked privacy glass [privacy_glass]",
+          "tile": 32,
+          "surface": "privacy_glass"
+        },
+        {
+          "alias": "Nightcap | Clear neutral glazing [glass]",
+          "tile": 9,
+          "surface": "glass"
+        }
+      ],
+      "unchanged_support_pngs": {
+        "_Mask": "8be8d0b2319d165b4e666f4195e05df851a09a461d8784797479015ec254f8cc",
+        "_Lights": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0"
+      }
+    }
+  }
+}

@@ -69,7 +69,7 @@ for t in tiles:
     x=t['tile']%8*128+64;y=t['tile']//8*64+32
     pixel=rows[y][x*4:x*4+4]
     if t['surface']=='privacy_glass':assert pixel[3]==255
-    if t['surface']=='glass':assert 140<=pixel[3]<=155
+    if t['surface']=='glass':assert pixel[3]==255
 assert sum(t['surface']=='privacy_glass' for t in tiles)==1
 assert 'silver bus' in ' '.join(m['omitted_micro_details'])
 assert (root/'tools/cortado/vehicle-script.txt').read_text()==script

@@ -177,14 +177,18 @@ int main(int argc,char **argv) {
         tex(p,1,"TextureMask",.375,.875,.125,.94);sample(p,pixel);rubber=pixel[0];
         tex(p,1,"TextureMask",.125,.75,.875,.64);sample(p,pixel);require(pixel[0]>rubber,"metal must have more local sheen than rubber");
         v3(p,"Light0Colour",0,0,0);
-        tex(p,0,"Texture0",.2,.27,.28,.58);tex(p,1,"TextureMask",.125,.5,.875,.24);sample(p,pixel);
-        require(pixel[3]>=147 && pixel[3]<=149,"cab glass opacity must survive shader");
+        tex(p,0,"Texture0",.055,.075,.085,1);tex(p,1,"TextureMask",.125,.5,.875,.24);sample(p,pixel);
+        require(pixel[3]==255,"opaque smoked window must remain opaque in rendered output");
+        require(pixel[0]<20 && pixel[1]<20 && pixel[2]<20,"smoked windows must retain their dark tint in daylight");
+        glUniform4f(glGetUniformLocation(p,"TexturePainColor"),0,0,1,.25);sample(p,pixel);
+        require(pixel[3]>=63 && pixel[3]<=65,"opaque windows must retain native vehicle fading");
+        glUniform4f(glGetUniformLocation(p,"TexturePainColor"),0,0,1,1);
         if(skinned){
             float uninstall[16]={0};uninstall[2]=1;
             glUniformMatrix4fv(glGetUniformLocation(p,"TextureUninstall1"),1,GL_TRUE,uninstall);
             sample(p,pixel);require(pixel[3]==0,"native missing/smashed/open driver window must remove only its glass");
             tex(p,1,"TextureMask",.125,.125,.125,.6);sample(p,pixel);
-            require(pixel[3]>140,"missing driver glass must preserve the metal door leaf");
+            require(pixel[3]==255,"missing driver glass must preserve the opaque metal door leaf");
             uninstall[2]=0;glUniformMatrix4fv(glGetUniformLocation(p,"TextureUninstall1"),1,GL_TRUE,uninstall);
         }
         v3(p,"AmbientColour",0,0,0);tex(p,0,"Texture0",.2,.27,.28,1);tex(p,1,"TextureMask",.75,0,0,.25);tex(p,2,"TextureLights",1,.87,.64,1);

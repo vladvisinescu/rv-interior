@@ -124,3 +124,52 @@ snapshots to remove all temporary helpers, verify checksum parity and restore
 temporary options/latestSave preferences after checking intervening changes.
 Normal game files, production saves, pinned masters and the live Blender scene
 remain untouched.
+
+## Opaque windows and cab-content follow-up
+
+The user's subsequent request replaces see-through exterior glass with opaque
+smoked windows and removes modeled cab contents in all three editions. This
+changes exterior rendering only; all walkable rooms, saved ownership, cargo,
+seat/access rules and physics settings retain their existing behavior.
+
+Exactly 31 named content objects (522 polygons, 2,504 corners) disappear from each
+fixed body: the two seats and pedestals, dashboard/instruments, steering column,
+wheel/spokes and upholstery piping. Structural floor, sills, wheel tubs, pillars,
+window frames, seals, mirrors, wipers and hinge hardware remain. Each edition loses
+1,460 triangles. All three articulated driver FBXs remain byte-identical to the
+native-verified e352b9f baseline.
+
+All 32,768 declared window texels in each color atlas have alpha 255 and dark
+smoked RGB values. Every non-window color texel and every mask/lamp texel remains
+unchanged. The existing vehicle fade multiplier and native missing/open driver
+window discard are preserved. Future canonical exports reproduce the tint and
+omit the same cab owners after the complete bake and door split.
+
+The original geometry preservation references remain immutable. Small deletion
+overlays, pinned to e352b9f and the original reference hashes, reconstruct only the
+522 explicitly approved missing polygons for the original protected aggregate.
+They are excluded from actual aperture/profile checks. Only five profile rays per
+edition change where the old first hit was an approved cab-content face. All other
+protected positions, normals and both UV channels remain exact. Nine deliberately
+broken asset cases are rejected for every edition.
+
+The revised payload passes 20 Lua and 18 Python host specs, plus all five offscreen
+OpenGL checks, including opaque output, native fading and missing-driver-glass
+handling. The revised assets load in isolated Run35. Native views show opaque windshields
+and cab glazing on all three editions; opening Nightcap's driver door shows the
+removed cab contents and retained structure. Normal Open, Close, entry and exit
+pass again with the revised Nightcap body. See the [native log](evidence/cortado-opaque-cab-20261026/native-checks.txt),
+[closed tint](evidence/cortado-opaque-cab-20261026/nightcap-closed.png),
+[open empty cab](evidence/cortado-opaque-cab-20261026/nightcap-open-empty-cab.png),
+and [other editions](evidence/cortado-opaque-cab-20261026/sunbrew-closed.png).
+The pictured Critical Brew fixture retains its earlier collision/tip from the
+disposable door test; the production physics definitions were not changed.
+
+A fresh full Nightcap canonical export reproduces both installed mesh corner
+digests and all four decoded atlas images exactly. Mask, Lights and Surface are
+also byte-identical; the color PNG differs only in encoding. Mac preview
+common/42 checksums pass with its disabled status preserved. Deck sync remains
+pending at the user's request.
+
+The Mac locked during final test closure. Normal Tour quit and temporary
+settings/helper cleanup await the user's unlock; no lock bypass was attempted.

@@ -42,6 +42,70 @@ HINGE_BOX = ((-12.6, 1.0, -27.1), (-9.4, 9.0, -25.3))
 JAMB_BOX = ((-11.3801, -.2101, -26.5901), (-10.2999, 16.6101, -24.9699))
 SILL_BOX = ((-12.0501, -.1001, -23.4001), (-11.2499, .2501, -20.2999))
 SILL_GROOVES = {'Driver sill groove', 'Driver sill groove.001', 'Driver sill groove.002', 'Driver sill groove.003'}
+# Explicit user-approved deletion of modeled cab contents. Structural floor,
+# door/sill, glass, seals and exterior fittings are deliberately absent here.
+CAB_CONTENTS = {
+    'Cab seat backrest', 'Cab seat backrest.001', 'Cab seat cushion', 'Cab seat cushion.001',
+    'Cab seat pedestal', 'Cab seat pedestal.001', 'Dashboard', 'Steering column', 'Steering wheel rim',
+    'Steering wheel spoke', 'Steering wheel spoke.001', 'Steering wheel spoke.002',
+    *(name+suffix for name in ('Instrument chrome bezel', 'Instrument dark face', 'Instrument needle')
+      for suffix in ('', '.001', '.002')),
+    *('Upholstery piping'+('' if i == 0 else '.'+str(i).zfill(3)) for i in range(10)),
+}
+CAB_CONTENTS_BOX = ((-10.4501, .4999, -24.7671), (10.4501, 9.4939, -14.6241))
+
+
+def cab_deletion(reference):
+    """Immutable deleted polygons reconstruct only the old protected digest.
+
+    They are never inserted into actual profile, aperture or animation checks.
+    A forged deletion polygon cannot reproduce the original aggregate hash.
+    """
+    path = Path(__file__).with_name('cab-deletion-'+reference['edition'].lower()+'.json')
+    if not path.exists():
+        return []
+    overlay = json.loads(path.read_text())
+    require(overlay['version'] == 1 and overlay['baseline_commit'] == 'e352b9f' and
+            overlay['edition'] == reference['edition'], 'Unknown cab-deletion baseline')
+    ref_path = path.with_name('closed-reference-'+reference['edition'].lower()+'.json')
+    require(overlay['preservation_reference_sha256'] == hashlib.sha256(ref_path.read_bytes()).hexdigest(),
+            'Cab deletion lost the immutable door baseline')
+    rows = json.loads(zlib.decompress(base64.b85decode(overlay['removed_polygons_zlib85'])))
+    provenance = json.loads(zlib.decompress(base64.b85decode(reference['output_provenance_zlib85'])))
+    expected = {source: owner for source, owner in
+                zip(provenance['fixed_source_faces'], provenance['fixed']) if owner in CAB_CONTENTS}
+    require(len(rows) == 522 and len({r['source'] for r in rows}) == 522 and
+            {r['owner'] for r in rows} == CAB_CONTENTS, 'Cab deletion changed named faces')
+    require({r['source']: r['owner'] for r in rows} == expected, 'Cab deletion changed immutable source identities')
+    require(sum(len(r['poly']) for r in rows) == 2504, 'Cab deletion changed corner inventory')
+    for row in rows:
+        require(row['group'] == 'fixed' and inside(row['poly'], CAB_CONTENTS_BOX),
+                'Cab deletion escaped its approved interior bounds')
+    return rows
+
+
+def cab_profile_changes(reference, deleted):
+    """Only rays previously stopped by an explicitly deleted cab face differ."""
+    path = Path(__file__).with_name('cab-deletion-'+reference['edition'].lower()+'.json')
+    changes = json.loads(path.read_text()).get('closed_profile_changes', [])
+    result, cached = {}, {}
+    for change in changes:
+        config_index, ray_index = change['config'], change['ray']
+        config = reference['closed_outer_profile'][config_index]
+        axis, u, v = config['axis'], config['u'], config['v']
+        require(0 <= ray_index < u[2]*v[2], 'Invalid cab profile ray')
+        key = (config_index, ray_index)
+        require(key not in result, 'Repeated cab profile exemption')
+        original = config['hits'][ray_index]
+        require(original is not None and original == change['before'], 'Cab profile lost original hit')
+        if axis not in cached:
+            cached[axis] = axis_surfaces([r['poly'] for r in deleted], axis)
+        surfaces, lo, hi = cached[axis]
+        a, b = u[0]+(ray_index//v[2])*u[1], v[0]+(ray_index%v[2])*v[1]
+        hit = first_hit(surfaces, a, b, x_min=lo, x_max=hi)
+        require(hit is not None and abs(hit-original) < .001, 'Profile exemption does not hit approved cab contents')
+        result[key] = change['after']
+    return result
 
 
 def require(ok, message):
@@ -306,9 +370,16 @@ def records(stage, reference=None):
         faces, _ = geometry(model_dir/filename)
         ids = owners.get(group+'_source_faces')
         require(ids is not None, 'Missing original source-face provenance for '+group)
-        require(len(faces) == len(owners[group]) == len(ids), 'Face provenance length mismatch')
+        labels = owners[group]
+        if not owner_path.exists() and len(faces) != len(ids):
+            # Installed meshes use the original reference order with only the
+            # separately approved cab-face IDs removed. No refreshed map/hash.
+            removed = {r['source'] for r in cab_deletion(reference)}
+            pairs = [(owner, source) for owner, source in zip(labels, ids) if source not in removed]
+            labels, ids = [p[0] for p in pairs], [p[1] for p in pairs]
+        require(len(faces) == len(labels) == len(ids), 'Face provenance length mismatch')
         out.extend({'group': group, 'owner': owner, 'source': source, 'poly': poly}
-                   for owner, source, poly in zip(owners[group], ids, faces))
+                   for owner, source, poly in zip(labels, ids, faces))
     return out, owners
 
 
@@ -469,6 +540,14 @@ def check_assembly(actual, reference):
     relief = {int(i): value for i, value in reference['relief'].items()}
     partitions = set(map(int, reference['partitions']))
     exceptions = partitions | replaced | set(relief)
+    deleted = cab_deletion(reference)
+    deleted_ids = {r['source'] for r in deleted}
+    present = {r['source'] for r in actual}
+    removed = deleted_ids-present
+    require(not removed or removed == deleted_ids, 'Partial or unreviewed cab-contents deletion')
+    if removed:
+        require(not any(r['owner'] in CAB_CONTENTS for r in actual), 'A modeled cab-content duplicate remains')
+        require(not removed & exceptions, 'Cab deletion overlaps bounded door engineering')
     require(len(partitions) == (6 if reference['edition'] == 'Nightcap' else 4), 'Reference changed partition exceptions')
     groups, seen, by_source = {'fixed': [], 'moving': []}, Counter(), {}
     outer = []
@@ -506,7 +585,12 @@ def check_assembly(actual, reference):
             require(group == ('moving' if source in moving else 'fixed'), 'A fixed leaf/trim duplicate or unrelated moving body face remains')
             groups[group].append(poly)
     for i in set(range(n))-exceptions:
-        require(seen[i] == 1, 'Protected source face missing or duplicated: '+str(i))
+        require(seen[i] == (0 if i in removed else 1), 'Protected source face missing or duplicated: '+str(i))
+    actual_counts = {group: len(polys) for group, polys in groups.items()}
+    if removed:
+        # Virtual original polygons affect only the unchanged legacy aggregate.
+        # Actual surfaces below remain the exported fixed body + moving leaf.
+        groups['fixed'].extend(r['poly'] for r in deleted)
     for group, polys in groups.items():
         expected = reference['protected'][group]
         require(len(polys) == expected['faces'] and sum(map(len, polys)) == expected['corners'], 'Protected '+group+' topology changed')
@@ -542,7 +626,8 @@ def check_assembly(actual, reference):
         require(length(sub(outside_area(original_surface, box), outside_area(fragments, box))) < .0003,
                 'Relief changed surface coverage outside the cab, source '+str(i))
     cached = {}
-    for config in reference['closed_outer_profile']:
+    profile_changes = cab_profile_changes(reference, deleted) if removed else {}
+    for config_index, config in enumerate(reference['closed_outer_profile']):
         axis, u, v = config['axis'], config['u'], config['v']
         if axis not in cached:
             cached[axis] = axis_surfaces(outer, axis)
@@ -550,7 +635,8 @@ def check_assembly(actual, reference):
         for i in range(u[2]):
             for j in range(v[2]):
                 a, b = u[0]+i*u[1], v[0]+j*v[1]
-                expected = config['hits'][i*v[2]+j]
+                ray_index = i*v[2]+j
+                expected = profile_changes.get((config_index, ray_index), config['hits'][ray_index])
                 hit = first_hit(surfaces, a, b, x_min=lo, x_max=hi)
                 require((hit is None) == (expected is None) and (hit is None or abs(hit-expected) < .001),
                         'Closed outer union changed at axis/coordinates='+str((axis, a, b)))
@@ -575,7 +661,8 @@ def check_assembly(actual, reference):
             require(first_hit(fixed, y, z, x_max=-9) is None, 'Fixed body still blocks the driver entry aperture')
             require(first_hit(leaf, y, z, x_max=-9) is not None, 'Closed leaf no longer covers the entry aperture')
             require(first_hit(open_leaf, y, z, x_max=-9) is None, 'Opened leaf still blocks the driver entry aperture')
-    return {'protected_fixed': len(groups['fixed']), 'protected_moving': len(groups['moving']),
+    return {'protected_fixed': actual_counts['fixed'], 'protected_moving': actual_counts['moving'],
+            'removed_cab_faces': len(removed),
             'partitions': len(partitions), 'relief_sources': len(relief), 'aperture_rays': 9}
 
 
@@ -659,6 +746,10 @@ def mutation_checks(actual, reference, script=None):
     reject('fixed ghost leaf', actual + [dict(leaf, group='fixed')])
     crossing = next(i for i, r in enumerate(actual) if r['source'] in partitions)
     reject('missing seam fragment', actual[:crossing]+actual[crossing+1:])
+    deleted = cab_deletion(reference)
+    if deleted and not any(r['owner'] in CAB_CONTENTS for r in actual):
+        reject('partial cab restoration', actual+[deleted[0]])
+        reject('cab copy without provenance', actual+[dict(deleted[0], source=None)])
     if script:
         require(script_contract(script), 'Native script contract')
     return tested

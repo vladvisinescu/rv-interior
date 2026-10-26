@@ -48,7 +48,7 @@ for key in ('Sunbrew','CriticalBrew'):
         assert abs(q[3]/255-t['roughness'])<1/255
         assert all(abs(q[i]/255-t['mask_rgb'][i])<1/255 for i in range(3))
         if t['surface']=='privacy_glass':assert p[3]==255
-        elif t['surface']=='glass':assert 140<=p[3]<=155
+        elif t['surface']=='glass':assert p[3]==255
         else:assert p[3]==255
     for kind in ('paint','metal','rubber','solar','cloth'):
         assert any(t['material_kind']==kind and tuple(t['mask_rgb'])==MATERIAL_ZONES[kind] for t in m['materials'])

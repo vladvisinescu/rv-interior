@@ -120,3 +120,22 @@ existing window on the active desktop. Rebinding the game then restored coordina
 clicks and console input. This is a tested activation workaround, not a patch to
 the installed control service. Do not launch the normal game, reset permissions,
 or alter the live Blender scene to recover test input.
+
+## Opaque windows and simplified exterior cab
+
+The user-approved v11 revision removes exactly 31 content owners/522 polygons
+from each fixed body. `cab_contents.py` is the export allowlist; the independent
+checker pins its own inventory and deletion overlays to e352b9f. Structural
+floor/sills and every articulated driver leaf remain. `build-closed-cab.py` derives
+a fresh stage from that Git baseline in background Blender, without opening or
+saving an original master. The canonical full exporter applies the same omission
+after the complete bake/split so original UV charts and native source-face IDs stay
+stable. Use `install-derived-driver.py --check` before installing a derived stage.
+
+`../derive-opaque-glass.py` stages or installs only the three color PNGs. Its
+immutable pixel reference requires every declared glass/privacy tile to be dark
+and alpha 255, every other color texel unchanged, and mask/lamp PNGs untouched.
+Install accepted body stages before changing color atlases, then refresh only
+reviewed manifest records. Native vehicle fade and open/missing driver glass keep
+their original shader paths. See the implementation record and evidence under
+`docs/cortado-driver-door-20261026.md` for native checks and deployment state.

@@ -1,0 +1,8 @@
+LOG  : Lua          f:0> CORTADO_DRIVER	CONTROLS_REGISTERED
+LOG  : Lua          f:481> CORTADO_DRIVER	READY_Nightcap	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:977> CORTADO_DRIVER	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:1470> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:2439> CORTADO_DRIVER	NATIVE_ENTRY	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=true	window=false	at=10820.546875,9954.7236328125
+LOG  : Lua          f:3416> CORTADO_DRIVER	NATIVE_EXIT	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821.37890625,9954.7060546875
+LOG  : Lua          f:3786> CORTADO_DRIVER	READY_Sunbrew	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:4161> CORTADO_DRIVER	READY_CriticalBrew	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9969

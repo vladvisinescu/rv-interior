@@ -1,0 +1,44 @@
+{
+  "geometry": {
+    "Cortado_Nightcap": {
+      "faces": 25743,
+      "corner_digest": "3159235e3e4a1081626e36a0a1ebb8fe524f7406c7922767e04ebac2e41752da",
+      "matches_installed": true
+    },
+    "Cortado_Nightcap_DriverDoor": {
+      "faces": 2163,
+      "corner_digest": "3d7126006285fbfebdd99767e58570a4e6f5785d24cfd48340f977f60241c165",
+      "matches_installed": true
+    }
+  },
+  "atlases": {
+    "Cortado_Nightcap.png": {
+      "decoded_rgba_equal": true,
+      "bytes_equal": false,
+      "generated_sha256": "01d12e6a0e3b626430d63d8ad660e6517f52d8bec5a4edc816efe6b79ea9fa5c",
+      "installed_sha256": "d26ffed4b4e714c7a7097af6ed9cf4b37ff296252ba8c09a9fc1a0572db4137e"
+    },
+    "Cortado_Nightcap_Mask.png": {
+      "decoded_rgba_equal": true,
+      "bytes_equal": true,
+      "generated_sha256": "329ff1851f1c832ca1e7d30da5ad752d0dc98e383c6326c6ccd129ebab131407",
+      "installed_sha256": "329ff1851f1c832ca1e7d30da5ad752d0dc98e383c6326c6ccd129ebab131407"
+    },
+    "Cortado_Nightcap_Lights.png": {
+      "decoded_rgba_equal": true,
+      "bytes_equal": true,
+      "generated_sha256": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0",
+      "installed_sha256": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0"
+    },
+    "Cortado_Nightcap_Surface.png": {
+      "decoded_rgba_equal": true,
+      "bytes_equal": true,
+      "generated_sha256": "7c959f6a69fd7e9f96b0d96624df1bbd83e730510b881d06e0e9fa68b1b9d466",
+      "installed_sha256": "7c959f6a69fd7e9f96b0d96624df1bbd83e730510b881d06e0e9fa68b1b9d466"
+    }
+  },
+  "cab_omission": {
+    "owners": 31,
+    "faces": 522
+  }
+}

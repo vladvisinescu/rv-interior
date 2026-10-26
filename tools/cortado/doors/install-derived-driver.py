@@ -11,6 +11,8 @@ import importlib.util
 import json
 import shutil
 
+from cab_contents import CAB_CONTENT_OWNERS,EXPECTED_CAB_FACES
+
 ROOT=Path(__file__).resolve().parents[3]
 spec=importlib.util.spec_from_file_location('cortado_assembly',Path(__file__).with_name('check-assembly.py'))
 assembly=importlib.util.module_from_spec(spec);spec.loader.exec_module(assembly)
@@ -52,6 +54,18 @@ def prepare(stage):
     assert reference['baseline_fbx_sha256']==full['fbx_sha256']
     actual,_=assembly.records(stage,reference)
     checked=assembly.check_assembly(actual,reference)
+    omission=derived.get('omitted_cab_faces',0)
+    if omission:
+        assert omission==EXPECTED_CAB_FACES
+        assert set(derived['omitted_cab_owners'])==CAB_CONTENT_OWNERS
+        assert len(set(derived['omitted_cab_source_faces']))==EXPECTED_CAB_FACES
+        leaf_path=body_path.with_name(prefix+'_DriverDoor.fbx')
+        leaf_record=next(f for f in current['files'] if f['path']==str(leaf_path.relative_to(ROOT)))
+        leaf_sha=sha(leaf_path)
+        assert leaf_sha==leaf_record['sha256']==derived['parent_driver_leaf_sha256']
+        assert sha(stage/'models'/(prefix+'_DriverDoor.fbx'))==leaf_sha,'Cab omission must retain the animated leaf byte-for-byte'
+        parent_static=current.get('driver_door',{}).get('source_static_sha256',body_record['sha256'])
+        assert derived['source_static_sha256']==parent_static,'Cab omission must derive from the approved current driver body'
     # Refuse to absorb any palette or shared-wheel changes into this operation.
     for record in current['files']:
         if record['path'].endswith('.png') or 'Wheel' in Path(record['path']).name and record['path'].endswith('.fbx'):
@@ -59,6 +73,9 @@ def prepare(stage):
     fixed=stats(stage/'models'/(prefix+'.fbx'),prefix)
     fixed.update(surface_bake=full['geometry']['surface_bake'],
         objects=full['geometry']['objects'],derived_driver_assembly=True)
+    if omission:
+        fixed['objects']=[o for o in fixed['objects'] if o['object'] not in CAB_CONTENT_OWNERS]
+        fixed['omitted_cab_owners']=derived['omitted_cab_owners']
     leaf=stats(stage/'models'/(prefix+'_DriverDoor.fbx'),prefix+'_DriverDoor')
     leaf.update(derived_driver_assembly=True,rig=derived['rig'],hinge_bone=derived['hinge_bone'],
         clip=derived['clip'],seconds=derived['seconds'],open_degrees=derived['open_degrees'])
@@ -67,6 +84,8 @@ def prepare(stage):
     candidate['driver_door']=copy.deepcopy(derived)
     candidate['driver_door'].update(preservation_reference=str(reference_path.relative_to(ROOT)),
         preservation_reference_sha256=sha(reference_path),host_assembly=checked)
+    if omission:
+        for key in ('omitted_cab_faces','omitted_cab_owners','omitted_cab_source_faces'):candidate[key]=copy.deepcopy(derived[key])
     candidate['native_doors']='native driver cab door; passenger and rear remain closed visual'
     candidate['runtime_status']='Native driver-door runtime acceptance is recorded separately; host assembly/import checks are not an in-game pass'
     copies=[]
@@ -74,7 +93,7 @@ def prepare(stage):
         source=stage/'models'/(prefix+suffix+'.fbx');target=body_path.with_name(source.name)
         record=dict(path=str(target.relative_to(ROOT)),sha256=sha(source))
         candidate['files']=[r for r in candidate['files'] if r['path']!=record['path']]+[record]
-        copies.append((source,target))
+        if not target.is_file() or sha(target)!=record['sha256']:copies.append((source,target))
     return edition,manifest_path,candidate,copies
 
 def main():
