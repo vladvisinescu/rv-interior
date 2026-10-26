@@ -25,10 +25,13 @@ def run(vertex, fragment, prefix):
     frag = stage / (prefix + '.frag')
     vert.write_text(translated)
     frag.write_text(fragment)
-    return subprocess.run([str(exe), str(vert), str(frag)], capture_output=True, text=True)
+    arguments=[str(exe),str(vert),str(frag)]
+    if '--contact' in sys.argv:arguments.append('--contact')
+    return subprocess.run(arguments, capture_output=True, text=True)
 
 
-base = ROOT / 'common/media/shaders/NW_MotorhomeBody'
+base = (Path(sys.argv[sys.argv.index('--shader-dir')+1]) if '--shader-dir' in sys.argv
+        else ROOT/'common/media/shaders')/'NW_MotorhomeBody'
 result = run(Path(str(base) + '_static.vert').read_text(), base.with_suffix('.frag').read_text(), 'candidate')
 (stage / 'candidate.txt').write_text(result.stdout + result.stderr)
 assert result.returncode == 0, result.stdout + result.stderr
@@ -41,3 +44,10 @@ if '--baseline-negative-control' in sys.argv:
     (stage / 'baseline-negative.txt').write_text(result.stdout + result.stderr)
     assert result.returncode != 0 and 'skybox units' in result.stderr, result.stdout + result.stderr
     print('PASS negative control: previous motorhome shader fails the unavailable-sampler guard')
+if '--contact' in sys.argv:
+    prefix='788c7bc:common/media/shaders/NW_MotorhomeBody'
+    old=[subprocess.check_output(['git','show',prefix+suffix],cwd=ROOT,text=True) for suffix in ('_static.vert','.frag')]
+    result=run(*old,'pre-contact')
+    (stage/'pre-contact-negative.txt').write_text(result.stdout+result.stderr)
+    assert result.returncode!=0 and 'active contact UV2' in result.stderr,result.stdout+result.stderr
+    print('PASS negative control: pre-contact motorhome shader cannot satisfy the new secondary-UV contract')

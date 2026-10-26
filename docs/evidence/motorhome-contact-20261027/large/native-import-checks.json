@@ -1,0 +1,26 @@
+[
+  {
+    "path": ".local/motorhome-contact-20261027/large-v1/models/NW_FinishedMotorhomeForestArmored.fbx",
+    "name": "NW_FinishedMotorhomeForestArmored",
+    "sha256": "fd99858bb5fd943ff63dcdd4febf4b606060a68b1a7a4ee7116be4c57b59ad7a",
+    "imported_vertices": 58706
+  },
+  {
+    "path": ".local/motorhome-contact-20261027/large-v1/models/NW_FinishedMotorhomeForestBase.fbx",
+    "name": "NW_FinishedMotorhomeForestBase",
+    "sha256": "234db44b8bf5896b805050eaee0340fbf408c4727f9b52da993610cba837dc64",
+    "imported_vertices": 45185
+  },
+  {
+    "path": ".local/motorhome-contact-20261027/large-v1/models/NW_FinishedMotorhomeIvoryArmored.fbx",
+    "name": "NW_FinishedMotorhomeIvoryArmored",
+    "sha256": "b096ab6ac8301be1d62ef4e71d834dce33f84f8b50d0f588c5f6695801074738",
+    "imported_vertices": 58706
+  },
+  {
+    "path": ".local/motorhome-contact-20261027/large-v1/models/NW_FinishedMotorhomeIvoryBase.fbx",
+    "name": "NW_FinishedMotorhomeIvoryBase",
+    "sha256": "838bf3b797a687c347cb58ccfe1c2c290d0efe6da70fe108f0238afc423511bd",
+    "imported_vertices": 45185
+  }
+]

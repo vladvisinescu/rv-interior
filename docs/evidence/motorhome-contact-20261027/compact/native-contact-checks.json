@@ -1,0 +1,30 @@
+[
+  {
+    "name": "NW_FinishedCompactForestArmored",
+    "sha256": "db67fea96cc8ca82ac6bda36f21e7b4c1a6fbb59157bbfd51b9fe87fa9d71301",
+    "imported_vertices": 55065,
+    "receivers": 32175,
+    "sentinels": 22890
+  },
+  {
+    "name": "NW_FinishedCompactForestBase",
+    "sha256": "d3af56b1a5f7d538c44d9c6a26ec243826c9bf8b79e6a13550753f2d5e90b0e8",
+    "imported_vertices": 41530,
+    "receivers": 24948,
+    "sentinels": 16582
+  },
+  {
+    "name": "NW_FinishedCompactIvoryArmored",
+    "sha256": "fe8514cbd2ed246da67f09b5039fe1ee7454fb794d2f2c7a5a38366d24b4db18",
+    "imported_vertices": 55065,
+    "receivers": 32175,
+    "sentinels": 22890
+  },
+  {
+    "name": "NW_FinishedCompactIvoryBase",
+    "sha256": "4f0ab0db136002b8513187effe7268d915f0b9c24683765b749629a634dc698a",
+    "imported_vertices": 41530,
+    "receivers": 24948,
+    "sentinels": 16582
+  }
+]

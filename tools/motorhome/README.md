@@ -551,6 +551,17 @@ preserved. No native payload, enabled-list, game, save or Deck change occurred.
 
 ## Finished models in the native Mac preview
 
+2026-10-27 contact pass: [mask-alpha/UV2 design and acceptance](../../docs/motorhome-contact-20261027.md).
+Derive only from the checked shell/cab stage using background factory Blender:
+`--python bake-contact-native.py -- SOURCE_STAGE FRESH_STAGE`.
+Run `check-contact-stage.py STAGE --negative-controls`, both native import
+checkers, and `check-shaders.py --shader-dir STAGED_SHADERS --contact` before
+installing a complete pair of stages. The independent pre-contact reference is
+pinned to commit 788c7bc; do not replace it to make a candidate pass. UV2 samples
+contact from existing mask alpha, leaving mask RGB, color/lights and rust intact.
+This channel is now reserved for contact; it cannot also encode primary-UV
+roughness. Debug grayscale previews are authoring evidence, not shipped textures.
+
 2026-10-27 shell/cab prototype: [revision, source pins and measured native profile](../../docs/motorhome-refinement-20261027.md).
 `refine-finished.py` derives fresh masters from the pinned originals;
 `verify-refinement.py -- BASELINE.blend --negative-controls` checks evaluated

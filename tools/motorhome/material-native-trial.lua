@@ -1,7 +1,9 @@
 -- Development-only, exact disposable Mac world. Never copy into a release.
 if isClient() or isServer() then return end
 local REFINEMENT=getWorld():getWorld()=='RVInteriorRepair_MotorhomeRefinement_20261027_Run43'
-local WORLD=REFINEMENT and 'RVInteriorRepair_MotorhomeRefinement_20261027_Run43' or 'RVInteriorRepair_MotorhomeMaterials_20261026_Run42'
+local CONTACT=getWorld():getWorld()=='RVInteriorRepair_MotorhomeContact_20261027_Run44'
+local WORLD=CONTACT and 'RVInteriorRepair_MotorhomeContact_20261027_Run44' or
+ (REFINEMENT and 'RVInteriorRepair_MotorhomeRefinement_20261027_Run43' or 'RVInteriorRepair_MotorhomeMaterials_20261026_Run42')
 local D={index=1,night=false,lights=false}
 local names={'NWNomadCompactIvory','NWNomadCompactForest','NWNomadCompactIvoryArmored','NWNomadCompactForestArmored',
  'NWNomadMotorhomeIvory','NWNomadMotorhomeForest','NWNomadMotorhomeIvoryArmored','NWNomadMotorhomeForestArmored',
@@ -84,4 +86,4 @@ Events.OnGameStart.Add(function()
  Events.OnTick.Add(tick);setGameSpeed(1)
 end)
 NWMotorhomeMaterialTrial=D
-log('CONTROLS',WORLD,'F12 next; Down day/night; F5 lamps; F2 reference (Run42 only); F4 console')
+log('CONTROLS',WORLD,'F12 next; Down day/night; F5 lamps; F2 reference (Run42/44); F4 console')

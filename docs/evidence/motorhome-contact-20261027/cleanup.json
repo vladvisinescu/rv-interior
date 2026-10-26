@@ -1,0 +1,21 @@
+{
+  "world": "RVInteriorRepair_MotorhomeContact_20261027_Run44",
+  "normal_quit": true,
+  "game_process_closed": true,
+  "restored_payload_file_counts": {
+    "common": 493,
+    "42": 3
+  },
+  "preferences_restored": [
+    "latestSave.ini",
+    "options.ini"
+  ],
+  "enabled_lists_unchanged": true,
+  "temporary_helper_and_reference_assets_removed": true,
+  "exact_staged_candidate_hashes_verified": 18,
+  "disposable_world_retained": true,
+  "production_game_or_saves_touched": false,
+  "deck_access": false,
+  "raw_log": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/runtime/console-run44.txt",
+  "committed_log": "Trailing whitespace normalized only"
+}

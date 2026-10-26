@@ -17,18 +17,30 @@ for directory in map(Path, sys.argv[1:]):
     assert len(manifest['assets']) == 4
     sources.append({key: manifest[key] for key in ('source_sha256', 'atlas_size', 'tile_size', 'native_doors')})
     refinement=any(r.get('native_lod') for r in manifest['assets'])
+    contact=any(r.get('surface') for r in manifest['assets'])
     if refinement:
-        checked=json.loads((directory/'export-checks.json').read_text())
+        checked=json.loads((directory/('surface-checks.json' if contact else 'export-checks.json')).read_text())
         imported=json.loads((directory/'native-import-checks.json').read_text())
         assert checked['source_sha256']==manifest['source_sha256']
         assert {r['name'] for r in checked['assets']}=={r['name'] for r in manifest['assets']}
         assert len(imported)==4
+        if contact:
+            from contact_contract import digest
+            reference=ROOT/'tools/motorhome/contact-reference.json'
+            assert checked['reference_sha256']==digest(reference.read_bytes())
+            imported_contact=json.loads((directory/'native-contact-checks.json').read_text())
+            assert len(imported_contact)==4
     for record in manifest['assets']:
         name = record['name']
         if refinement:
             source_check=next(r for r in checked['assets'] if r['name']==name)
             assert source_check['fbx_sha256']==record['fbx_sha256']
             assert source_check['ownership_sha256']==record['ownership_sha256']
+            if contact:
+                assert source_check['mask_sha256']==record['texture_sha256']['mask']
+                native_contact=next(r for r in imported_contact if r['name']==name)
+                assert native_contact['sha256']==record['fbx_sha256']
+                assert native_contact['imported_vertices']==next(r for r in imported if r['name']==name)['imported_vertices']
             native=next(r for r in imported if r['name']==name)
             assert native['sha256']==record['fbx_sha256'] and 0<native['imported_vertices']<65000
             record['native_imported_vertices']=native['imported_vertices']
@@ -52,6 +64,8 @@ for directory in map(Path, sys.argv[1:]):
         records.append(dict(record, files=files, source_sha256=manifest['source_sha256']))
 assert len(records) == 8 and len({r['name'] for r in records}) == 8
 assert sum(bool(r['large']) for r in records) == 4
+if any(r.get('surface') for r in records):
+    assert all(r.get('surface') for r in records), 'Deliver contact consistently across both families'
 for source, target in pending:
     shutil.copy2(source, target)
 
@@ -110,5 +124,8 @@ delivery={'sources':sources,'assets':records,'rendering':rendering_record(ROOT)}
 if any(r.get('native_lod') for r in records):
     delivery['refinement']=dict(revision='shell-cab-v1',evidence='docs/motorhome-refinement-20261027.md',
         scope='source/export/import checked; full runtime matrix pending for each delivery')
+if any(r.get('surface') for r in records):
+    delivery['surface']=dict(revision='mask-alpha-contact-v1',evidence='docs/motorhome-contact-20261027.md',
+        scope='protected primary data and native contact UV checked; runtime acceptance scoped by dated evidence')
 (ROOT/'tools/motorhome/finished-native-assets.json').write_text(json.dumps(delivery,indent=2)+'\n')
 print('Installed eight finished native exterior previews; no game files changed')

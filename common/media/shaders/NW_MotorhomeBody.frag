@@ -2,6 +2,7 @@
 // Native scene/local lighting. OpenGL21 skips the native skybox bindings.
 varying vec3 camperNormal;
 varying vec2 camperUV;
+varying vec2 camperContactUV;
 varying vec3 camperView;
 uniform sampler2D Texture0;
 uniform sampler2D TextureMask;
@@ -57,7 +58,18 @@ float lampEnabled(vec3 mask) {
 }
 void main() {
     vec3 n = camperNormal / max(length(camperNormal), 0.00001);
-    vec3 light = AmbientColour * ambientExposure(n);
+    vec3 mask = texture2D(TextureMask, camperUV).rgb;
+    float glass = lampZone(mask, vec3(0.125, 0.5, 0.875));
+    float mirror = lampZone(mask, vec3(0.875, 0.5, 0.125));
+    float contact = 1.0;
+    // Independent UV2 reads visibility from the existing mask's unused alpha.
+    // Rust remains in its original sampler/UV0; no texture memory is added.
+    if (camperContactUV.x >= 0.0 && camperContactUV.x <= 1.0
+            && camperContactUV.y >= 0.0 && camperContactUV.y <= 0.5
+            && glass + mirror < 0.5) {
+        contact = 0.58 + 0.42 * clamp(texture2D(TextureMask, camperContactUV).a, 0.0, 1.0);
+    }
+    vec3 light = AmbientColour * ambientExposure(n) * contact;
     light += Light0Colour * lightAmount(n, Light0Direction);
     light += Light1Colour * lightAmount(n, Light1Direction);
     light += Light2Colour * lightAmount(n, Light2Direction);
@@ -68,11 +80,8 @@ void main() {
     vec4 rust = texture2D(TextureRust, camperUV);
     paint = mix(paint, rust.rgb, clamp(TextureRustA * rust.a, 0.0, 1.0));
     vec3 color = paint * clamp(light, 0.0, 1.0) * TintColour;
-    vec3 mask = texture2D(TextureMask, camperUV).rgb;
     vec4 lamp = texture2D(TextureLights, camperUV);
     // Separate optical masks leave colored dashboard and seatbelt materials opaque.
-    float glass = lampZone(mask, vec3(0.125, 0.5, 0.875));
-    float mirror = lampZone(mask, vec3(0.875, 0.5, 0.125));
     vec3 view = camperView / max(length(camperView), 0.00001);
     vec3 sheen = Light0Colour * localHighlight(n, view, Light0Direction);
     sheen += Light1Colour * localHighlight(n, view, Light1Direction);

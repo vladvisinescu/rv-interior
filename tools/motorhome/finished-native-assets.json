@@ -323,7 +323,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "0ed2badaafbdf7910b0947344c206dc7d830a42d88a86cac89cb7a66046a7cd9",
-        "mask": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e",
+        "mask": "ddb329105ac3e399ca8ff1ecb59505dc2904ad498934fe40a87c8c030d47e7e4",
         "lights": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
       },
       "triangles": 21308,
@@ -523,13 +523,41 @@
       ],
       "ownership_file": "NW_FinishedCompactIvoryBase-owners.json",
       "ownership_sha256": "ec1d0a1a4d0b0eadcbbb5fc8f9645bab561ae91eaea8a403c44615c7c3a9e419",
-      "fbx_sha256": "c6c15c87b37e7682d244483e0b97cfd535c3c454c20824120fca8706e2fb0b62",
-      "native_imported_vertices": 40834,
+      "fbx_sha256": "4f0ab0db136002b8513187effe7268d915f0b9c24683765b749629a634dc698a",
+      "surface": {
+        "revision": "mask-alpha-contact-v1",
+        "source_fbx_sha256": "c6c15c87b37e7682d244483e0b97cfd535c3c454c20824120fca8706e2fb0b62",
+        "source_mask_sha256": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e",
+        "channel": "TextureMask alpha via secondary UV",
+        "atlas_size": [
+          1024,
+          1024
+        ],
+        "chart_resolution": [
+          1024,
+          512
+        ],
+        "added_texture_memory_bytes": 0,
+        "distance_m": 0.18,
+        "samples": 32,
+        "receiving_faces": 6284,
+        "excluded_faces": 3854,
+        "opaque_occluder_faces": 9950,
+        "uv2_unbaked": [
+          -1,
+          -1
+        ],
+        "mirrored_v": true,
+        "visibility_min": 0,
+        "visibility_max": 255,
+        "ambient_only": true
+      },
+      "native_imported_vertices": 41530,
       "ownership_path": "tools/motorhome/owners/NW_FinishedCompactIvoryBase-owners.json",
       "files": [
         {
           "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryBase.fbx",
-          "sha256": "c6c15c87b37e7682d244483e0b97cfd535c3c454c20824120fca8706e2fb0b62"
+          "sha256": "4f0ab0db136002b8513187effe7268d915f0b9c24683765b749629a634dc698a"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase.png",
@@ -537,7 +565,7 @@
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase_Mask.png",
-          "sha256": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e"
+          "sha256": "ddb329105ac3e399ca8ff1ecb59505dc2904ad498934fe40a87c8c030d47e7e4"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase_Lights.png",
@@ -850,7 +878,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "d9500389ba381d14612207fb5e625851ecacbe8ade09e1637d657a7865a8502b",
-        "mask": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e",
+        "mask": "66290c2a9940da2fecf9bfde54f55fc4a4f033c4d564e3f0385e0bc9a84ac0cf",
         "lights": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
       },
       "triangles": 21308,
@@ -1050,13 +1078,41 @@
       ],
       "ownership_file": "NW_FinishedCompactForestBase-owners.json",
       "ownership_sha256": "1fc67f19e14f7638ef10c8a9f1eaed78a07b8823764ace8b75abbd433a199b9d",
-      "fbx_sha256": "d6d93af73a1091cd7c732056f48a007514cb274f474f5e8d68f15b67aa0949cf",
-      "native_imported_vertices": 40834,
+      "fbx_sha256": "d3af56b1a5f7d538c44d9c6a26ec243826c9bf8b79e6a13550753f2d5e90b0e8",
+      "surface": {
+        "revision": "mask-alpha-contact-v1",
+        "source_fbx_sha256": "d6d93af73a1091cd7c732056f48a007514cb274f474f5e8d68f15b67aa0949cf",
+        "source_mask_sha256": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e",
+        "channel": "TextureMask alpha via secondary UV",
+        "atlas_size": [
+          1024,
+          1024
+        ],
+        "chart_resolution": [
+          1024,
+          512
+        ],
+        "added_texture_memory_bytes": 0,
+        "distance_m": 0.18,
+        "samples": 32,
+        "receiving_faces": 6284,
+        "excluded_faces": 3854,
+        "opaque_occluder_faces": 9950,
+        "uv2_unbaked": [
+          -1,
+          -1
+        ],
+        "mirrored_v": true,
+        "visibility_min": 0,
+        "visibility_max": 255,
+        "ambient_only": true
+      },
+      "native_imported_vertices": 41530,
       "ownership_path": "tools/motorhome/owners/NW_FinishedCompactForestBase-owners.json",
       "files": [
         {
           "path": "common/media/models_X/vehicles/NW_FinishedCompactForestBase.fbx",
-          "sha256": "d6d93af73a1091cd7c732056f48a007514cb274f474f5e8d68f15b67aa0949cf"
+          "sha256": "d3af56b1a5f7d538c44d9c6a26ec243826c9bf8b79e6a13550753f2d5e90b0e8"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase.png",
@@ -1064,7 +1120,7 @@
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase_Mask.png",
-          "sha256": "92c9ab8713e790f6123220d1e89bb4475a8e3a8ff19623d5ae38b7d4ca16796e"
+          "sha256": "66290c2a9940da2fecf9bfde54f55fc4a4f033c4d564e3f0385e0bc9a84ac0cf"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase_Lights.png",
@@ -1487,7 +1543,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429",
-        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "mask": "d7efd2f8c5e71831242bebd10a91355f851e9b747e698ce6ba1cd0275278b5c1",
         "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
       },
       "triangles": 28220,
@@ -1687,13 +1743,41 @@
       ],
       "ownership_file": "NW_FinishedCompactIvoryArmored-owners.json",
       "ownership_sha256": "366cc93af013b591f7a1ed4cc7c55b9d9f6503949e3d825ae355658a82554f69",
-      "fbx_sha256": "8dd2c536b6c3989988e75f6403256da0f03723fbc3f1fd4a1fb95af57c30682d",
-      "native_imported_vertices": 54358,
+      "fbx_sha256": "fe8514cbd2ed246da67f09b5039fe1ee7454fb794d2f2c7a5a38366d24b4db18",
+      "surface": {
+        "revision": "mask-alpha-contact-v1",
+        "source_fbx_sha256": "8dd2c536b6c3989988e75f6403256da0f03723fbc3f1fd4a1fb95af57c30682d",
+        "source_mask_sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "channel": "TextureMask alpha via secondary UV",
+        "atlas_size": [
+          1024,
+          1024
+        ],
+        "chart_resolution": [
+          1024,
+          512
+        ],
+        "added_texture_memory_bytes": 0,
+        "distance_m": 0.18,
+        "samples": 32,
+        "receiving_faces": 8094,
+        "excluded_faces": 5350,
+        "opaque_occluder_faces": 13376,
+        "uv2_unbaked": [
+          -1,
+          -1
+        ],
+        "mirrored_v": true,
+        "visibility_min": 0,
+        "visibility_max": 255,
+        "ambient_only": true
+      },
+      "native_imported_vertices": 55065,
       "ownership_path": "tools/motorhome/owners/NW_FinishedCompactIvoryArmored-owners.json",
       "files": [
         {
           "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored.fbx",
-          "sha256": "8dd2c536b6c3989988e75f6403256da0f03723fbc3f1fd4a1fb95af57c30682d"
+          "sha256": "fe8514cbd2ed246da67f09b5039fe1ee7454fb794d2f2c7a5a38366d24b4db18"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored.png",
@@ -1701,7 +1785,7 @@
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored_Mask.png",
-          "sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6"
+          "sha256": "d7efd2f8c5e71831242bebd10a91355f851e9b747e698ce6ba1cd0275278b5c1"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored_Lights.png",
@@ -2124,7 +2208,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f",
-        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "mask": "3038ac5eebd5ac2288a9d9484cf5e84dafe656d47a82e49426ef54cce6e34b53",
         "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
       },
       "triangles": 28220,
@@ -2324,13 +2408,41 @@
       ],
       "ownership_file": "NW_FinishedCompactForestArmored-owners.json",
       "ownership_sha256": "44afa99999e06df63a8e4a596a9272725b84ac96566f9d65bf207f0c3cc4a923",
-      "fbx_sha256": "d1604f73ad845eb73807958acfcde9a5c66a6f3a9b8616fe073f02ef901f962a",
-      "native_imported_vertices": 54358,
+      "fbx_sha256": "db67fea96cc8ca82ac6bda36f21e7b4c1a6fbb59157bbfd51b9fe87fa9d71301",
+      "surface": {
+        "revision": "mask-alpha-contact-v1",
+        "source_fbx_sha256": "d1604f73ad845eb73807958acfcde9a5c66a6f3a9b8616fe073f02ef901f962a",
+        "source_mask_sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "channel": "TextureMask alpha via secondary UV",
+        "atlas_size": [
+          1024,
+          1024
+        ],
+        "chart_resolution": [
+          1024,
+          512
+        ],
+        "added_texture_memory_bytes": 0,
+        "distance_m": 0.18,
+        "samples": 32,
+        "receiving_faces": 8094,
+        "excluded_faces": 5350,
+        "opaque_occluder_faces": 13376,
+        "uv2_unbaked": [
+          -1,
+          -1
+        ],
+        "mirrored_v": true,
+        "visibility_min": 0,
+        "visibility_max": 255,
+        "ambient_only": true
+      },
+      "native_imported_vertices": 55065,
       "ownership_path": "tools/motorhome/owners/NW_FinishedCompactForestArmored-owners.json",
       "files": [
         {
           "path": "common/media/models_X/vehicles/NW_FinishedCompactForestArmored.fbx",
-          "sha256": "d1604f73ad845eb73807958acfcde9a5c66a6f3a9b8616fe073f02ef901f962a"
+          "sha256": "db67fea96cc8ca82ac6bda36f21e7b4c1a6fbb59157bbfd51b9fe87fa9d71301"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored.png",
@@ -2338,7 +2450,7 @@
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored_Mask.png",
-          "sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6"
+          "sha256": "3038ac5eebd5ac2288a9d9484cf5e84dafe656d47a82e49426ef54cce6e34b53"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored_Lights.png",
@@ -2673,7 +2785,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "2d1dc09c1abe595345fdc667af0e028858cb41d27084e48f7081c13ff5cf2254",
-        "mask": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f",
+        "mask": "b18b2966283acf9d4be80537baf3d059edf29a872e78b63969f6b32c6522000e",
         "lights": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
       },
       "triangles": 23284,
@@ -2873,13 +2985,41 @@
       ],
       "ownership_file": "NW_FinishedMotorhomeIvoryBase-owners.json",
       "ownership_sha256": "1d1c5b5ec4afbd687baa938f6477a49596a2ae1aca846fff8ad6ee399b050c5b",
-      "fbx_sha256": "235ce55d0a03489eada260cbe790b39c8336aec157c74d86d782bad72216e88d",
-      "native_imported_vertices": 44474,
+      "fbx_sha256": "838bf3b797a687c347cb58ccfe1c2c290d0efe6da70fe108f0238afc423511bd",
+      "surface": {
+        "revision": "mask-alpha-contact-v1",
+        "source_fbx_sha256": "235ce55d0a03489eada260cbe790b39c8336aec157c74d86d782bad72216e88d",
+        "source_mask_sha256": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f",
+        "channel": "TextureMask alpha via secondary UV",
+        "atlas_size": [
+          1024,
+          1024
+        ],
+        "chart_resolution": [
+          1024,
+          512
+        ],
+        "added_texture_memory_bytes": 0,
+        "distance_m": 0.18,
+        "samples": 32,
+        "receiving_faces": 6428,
+        "excluded_faces": 4546,
+        "opaque_occluder_faces": 10786,
+        "uv2_unbaked": [
+          -1,
+          -1
+        ],
+        "mirrored_v": true,
+        "visibility_min": 0,
+        "visibility_max": 255,
+        "ambient_only": true
+      },
+      "native_imported_vertices": 45185,
       "ownership_path": "tools/motorhome/owners/NW_FinishedMotorhomeIvoryBase-owners.json",
       "files": [
         {
           "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase.fbx",
-          "sha256": "235ce55d0a03489eada260cbe790b39c8336aec157c74d86d782bad72216e88d"
+          "sha256": "838bf3b797a687c347cb58ccfe1c2c290d0efe6da70fe108f0238afc423511bd"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase.png",
@@ -2887,7 +3027,7 @@
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase_Mask.png",
-          "sha256": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f"
+          "sha256": "b18b2966283acf9d4be80537baf3d059edf29a872e78b63969f6b32c6522000e"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase_Lights.png",
@@ -3222,7 +3362,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "33f72068169868c6e333929983565a2d11ecf651549513baf36baa377ca34c55",
-        "mask": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f",
+        "mask": "7a9ec5e1393cc3cc20902e58aa1307e4ccc04d46b35cbffcb85e4f1fc06e6275",
         "lights": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
       },
       "triangles": 23284,
@@ -3422,13 +3562,41 @@
       ],
       "ownership_file": "NW_FinishedMotorhomeForestBase-owners.json",
       "ownership_sha256": "a1bf0940bc522da3c6f53c4858f1b5d327ed54ebefc9c0b195027508a4e668dd",
-      "fbx_sha256": "e8ac8bd53220f8d4c793c9558f74e56646894ca5986e253b3f998de989a46b0e",
-      "native_imported_vertices": 44474,
+      "fbx_sha256": "234db44b8bf5896b805050eaee0340fbf408c4727f9b52da993610cba837dc64",
+      "surface": {
+        "revision": "mask-alpha-contact-v1",
+        "source_fbx_sha256": "e8ac8bd53220f8d4c793c9558f74e56646894ca5986e253b3f998de989a46b0e",
+        "source_mask_sha256": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f",
+        "channel": "TextureMask alpha via secondary UV",
+        "atlas_size": [
+          1024,
+          1024
+        ],
+        "chart_resolution": [
+          1024,
+          512
+        ],
+        "added_texture_memory_bytes": 0,
+        "distance_m": 0.18,
+        "samples": 32,
+        "receiving_faces": 6428,
+        "excluded_faces": 4546,
+        "opaque_occluder_faces": 10786,
+        "uv2_unbaked": [
+          -1,
+          -1
+        ],
+        "mirrored_v": true,
+        "visibility_min": 0,
+        "visibility_max": 255,
+        "ambient_only": true
+      },
+      "native_imported_vertices": 45185,
       "ownership_path": "tools/motorhome/owners/NW_FinishedMotorhomeForestBase-owners.json",
       "files": [
         {
           "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase.fbx",
-          "sha256": "e8ac8bd53220f8d4c793c9558f74e56646894ca5986e253b3f998de989a46b0e"
+          "sha256": "234db44b8bf5896b805050eaee0340fbf408c4727f9b52da993610cba837dc64"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase.png",
@@ -3436,7 +3604,7 @@
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase_Mask.png",
-          "sha256": "40fd09945e707b6f369acd9ae602d51fe506b4c14cfd96372fa1eba176f1377f"
+          "sha256": "7a9ec5e1393cc3cc20902e58aa1307e4ccc04d46b35cbffcb85e4f1fc06e6275"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase_Lights.png",
@@ -3859,7 +4027,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429",
-        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "mask": "c06a7e23fff55d75019a64de839c34ec4ccce043213e1ea2903f5384a47264cc",
         "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
       },
       "triangles": 30196,
@@ -4059,13 +4227,41 @@
       ],
       "ownership_file": "NW_FinishedMotorhomeIvoryArmored-owners.json",
       "ownership_sha256": "419355df84449c1d5b1e74c6f199e8d7e8d14777e91a65efefd97b48f577529d",
-      "fbx_sha256": "3e9bb8862bf985c4a52c45478fab6dfd970840f9adbe3d4812549e5cd1240ad1",
-      "native_imported_vertices": 57998,
+      "fbx_sha256": "b096ab6ac8301be1d62ef4e71d834dce33f84f8b50d0f588c5f6695801074738",
+      "surface": {
+        "revision": "mask-alpha-contact-v1",
+        "source_fbx_sha256": "3e9bb8862bf985c4a52c45478fab6dfd970840f9adbe3d4812549e5cd1240ad1",
+        "source_mask_sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "channel": "TextureMask alpha via secondary UV",
+        "atlas_size": [
+          1024,
+          1024
+        ],
+        "chart_resolution": [
+          1024,
+          512
+        ],
+        "added_texture_memory_bytes": 0,
+        "distance_m": 0.18,
+        "samples": 32,
+        "receiving_faces": 8282,
+        "excluded_faces": 5998,
+        "opaque_occluder_faces": 14212,
+        "uv2_unbaked": [
+          -1,
+          -1
+        ],
+        "mirrored_v": true,
+        "visibility_min": 0,
+        "visibility_max": 255,
+        "ambient_only": true
+      },
+      "native_imported_vertices": 58706,
       "ownership_path": "tools/motorhome/owners/NW_FinishedMotorhomeIvoryArmored-owners.json",
       "files": [
         {
           "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored.fbx",
-          "sha256": "3e9bb8862bf985c4a52c45478fab6dfd970840f9adbe3d4812549e5cd1240ad1"
+          "sha256": "b096ab6ac8301be1d62ef4e71d834dce33f84f8b50d0f588c5f6695801074738"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored.png",
@@ -4073,7 +4269,7 @@
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored_Mask.png",
-          "sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6"
+          "sha256": "c06a7e23fff55d75019a64de839c34ec4ccce043213e1ea2903f5384a47264cc"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored_Lights.png",
@@ -4496,7 +4692,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f",
-        "mask": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "mask": "b3ff72572e7f1bc406b308d52881e6c0672d058448143e7d1b4eec63fd8a8d1c",
         "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
       },
       "triangles": 30196,
@@ -4696,13 +4892,41 @@
       ],
       "ownership_file": "NW_FinishedMotorhomeForestArmored-owners.json",
       "ownership_sha256": "1c18ffbf8e6d4e9147748ce962d0c66a84f4717c0f72203f3294495802925ab1",
-      "fbx_sha256": "a303e8fa36e8ce9d862202818a53f1fea5c437353fe6a0b76913a5dbcdcfff9e",
-      "native_imported_vertices": 57998,
+      "fbx_sha256": "fd99858bb5fd943ff63dcdd4febf4b606060a68b1a7a4ee7116be4c57b59ad7a",
+      "surface": {
+        "revision": "mask-alpha-contact-v1",
+        "source_fbx_sha256": "a303e8fa36e8ce9d862202818a53f1fea5c437353fe6a0b76913a5dbcdcfff9e",
+        "source_mask_sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6",
+        "channel": "TextureMask alpha via secondary UV",
+        "atlas_size": [
+          1024,
+          1024
+        ],
+        "chart_resolution": [
+          1024,
+          512
+        ],
+        "added_texture_memory_bytes": 0,
+        "distance_m": 0.18,
+        "samples": 32,
+        "receiving_faces": 8282,
+        "excluded_faces": 5998,
+        "opaque_occluder_faces": 14212,
+        "uv2_unbaked": [
+          -1,
+          -1
+        ],
+        "mirrored_v": true,
+        "visibility_min": 0,
+        "visibility_max": 255,
+        "ambient_only": true
+      },
+      "native_imported_vertices": 58706,
       "ownership_path": "tools/motorhome/owners/NW_FinishedMotorhomeForestArmored-owners.json",
       "files": [
         {
           "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored.fbx",
-          "sha256": "a303e8fa36e8ce9d862202818a53f1fea5c437353fe6a0b76913a5dbcdcfff9e"
+          "sha256": "fd99858bb5fd943ff63dcdd4febf4b606060a68b1a7a4ee7116be4c57b59ad7a"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored.png",
@@ -4710,7 +4934,7 @@
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored_Mask.png",
-          "sha256": "c9f7caa9c8838022275a87b0c0d06d574d2fe34674ccf7a4e9a294a2e83cd3d6"
+          "sha256": "b3ff72572e7f1bc406b308d52881e6c0672d058448143e7d1b4eec63fd8a8d1c"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored_Lights.png",
@@ -4727,11 +4951,11 @@
     "shader_files": [
       {
         "path": "common/media/shaders/NW_MotorhomeBody.frag",
-        "sha256": "62e6589b10d39212d86320c71ee29f2255578ff44fa3851401681e9be26a7c5f"
+        "sha256": "14cbbfcaceb70736af4dd8c4a90c660543684665099310662e741005a81d4ebf"
       },
       {
         "path": "common/media/shaders/NW_MotorhomeBody_static.vert",
-        "sha256": "695213ca20715f6323b21b3bb2fc3009a6eff83bb813e35357fc2a38c077f26b"
+        "sha256": "33498971eed391379fe3f598147df69bc1166d8f95fd5fa701c47d743c2e3b4f"
       }
     ]
   },
@@ -4739,5 +4963,10 @@
     "revision": "shell-cab-v1",
     "evidence": "docs/motorhome-refinement-20261027.md",
     "scope": "source/export/import checked; full runtime matrix pending for each delivery"
+  },
+  "surface": {
+    "revision": "mask-alpha-contact-v1",
+    "evidence": "docs/motorhome-contact-20261027.md",
+    "scope": "protected primary data and native contact UV checked; runtime acceptance scoped by dated evidence"
   }
 }

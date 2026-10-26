@@ -17,6 +17,14 @@ preserved source geometry/poses/clearances, owner-to-face correspondence and
 measured native vertex costs. This is a bounded part of the shell/cab rows;
 wheel/equipment detail, contact baking, native leaves and the broad matrix remain open.
 
+2026-10-27: [contact shading and Run44 evidence](motorhome-contact-20261027.md)
+adds an independently verified UV2/contact pass across all eight compact/larger
+variants. Existing mask alpha carries the bake while primary geometry/normals,
+UV0, optical/lamp RGB and native rust remain protected. Largest native body is
+58,706 vertices; no texture is added. Run44 covers ten daylight candidates/controls
+and midnight lamp off/on on one base paint per size. Native moving leaves,
+damage, performance and the broad detail matrix remain open.
+
 2026-10-26: the user authorized a separate fit/attachment correction pass on the
 approved Cortado Nightcap HD preview. [Correction record](cortado-audit-corrections-20261026.md)
 tracks F01–F12, the preserved source, live Blender checks and the user's

@@ -3,14 +3,17 @@
 layout(location = 0) in vec4 vertex;
 layout(location = 1) in vec4 normal;
 layout(location = 2) in vec2 uv;
+layout(location = 3) in vec2 uv2;
 uniform mat4 ModelViewProjection;
 uniform mat4 transform;
 uniform float targetDepth = 0.5;
 varying vec3 camperNormal;
 varying vec2 camperUV;
+varying vec2 camperContactUV;
 varying vec3 camperView;
 void main() {
     camperUV = uv;
+    camperContactUV = uv2;
     camperNormal = (transform * vec4(normal.xyz, 0.0)).xyz;
     vec4 position = ModelViewProjection * transform * vec4(vertex.xyz, 1.0);
     // PZ uses an orthographic camera. Projected positions are not eye vectors.
