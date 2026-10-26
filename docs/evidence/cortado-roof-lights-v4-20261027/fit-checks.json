@@ -1,0 +1,26 @@
+{
+  "door_sweeps": {
+    "Driver": {
+      "contacts": {},
+      "moving_objects": 43,
+      "sampled_poses": 76
+    },
+    "Passenger": {
+      "contacts": {},
+      "moving_objects": 43,
+      "sampled_poses": 76
+    },
+    "Rear": {
+      "contacts": {},
+      "moving_objects": 55,
+      "sampled_poses": 76
+    }
+  },
+  "fixed_new_objects": 250,
+  "fixed_objects": 989,
+  "original_toe_collision_negative_control_pairs": 26,
+  "poses_restored": true,
+  "roof_pad_max_gap_m": 0.0010001659393310547,
+  "roof_pad_samples": 8,
+  "scope": "Blender new-armour interactions only; 76 sampled poses per door; not native actor/physics acceptance"
+}

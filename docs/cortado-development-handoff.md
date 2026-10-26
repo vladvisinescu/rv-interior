@@ -244,6 +244,10 @@ changes; keep transient window/world state in the dated family record.
 
 ## Cortado checkpoint and choices that stay specific
 
+For the current Blender armour/plough and roof-light work, read the
+[Cortado armour handoff](cortado-armour-handoff.md). Its latest source and
+acceptance scope are separate from the installed six-variant payload below.
+
 The six-variant delivery at `4da7e8a` is the committed baseline documented in
 [six-variant delivery](cortado-six-variants-20261026.md): Pewter, Sunbrew and Critical
 Brew, each equipped/stock. Pewter keeps the internal Nightcap ID. Fitted ladder,

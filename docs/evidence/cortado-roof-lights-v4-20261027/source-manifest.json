@@ -1,0 +1,41 @@
+{
+  "scope": "Blender-only v4 review; approved plough geometry unchanged",
+  "v3_source_unchanged": true,
+  "files": [
+    {
+      "path": ".local/cortado-armour-study-20261026/v3/Cortado_Pewter_ROOF_LIGHTS_v3.blend",
+      "bytes": 2416263,
+      "sha256": "e5eafc3d9282bf41fc1b7dd1e1ab2c2654fe9cdb4f1645ceebc5d9e207344201"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261027/v4/Cortado_Pewter_FIVE_ROOF_LIGHTS_v4.blend",
+      "bytes": 2406434,
+      "sha256": "5e9ad647517f50e301697f46af25db7cb7f26d7173fac6c65436eaa421e3347c"
+    },
+    {
+      "path": "tools/cortado/refine-roof-spotlights-v4.py",
+      "bytes": 5837,
+      "sha256": "16d73bb504870e4322bf924f1f65c5f3ac21b1cd4ec47b0c3786f19ba391f0d8"
+    },
+    {
+      "path": "tools/cortado/check-armour-fit-v4.py",
+      "bytes": 4222,
+      "sha256": "3b3bcfeeabecf02ef49be0ef0d85e9e78e51771a4dffda15364170b972b2adb0"
+    },
+    {
+      "path": "docs/evidence/cortado-roof-lights-v4-20261027/roof-lights-detail-v4.png",
+      "bytes": 1241338,
+      "sha256": "a5c8910863ecda67de9c469a114214fc16dd0d4247a8659e8da6f559e251da0b"
+    },
+    {
+      "path": "docs/evidence/cortado-roof-lights-v4-20261027/front-review-v4.png",
+      "bytes": 963420,
+      "sha256": "f54ac7d26558d8244a8be254d03677178f52a57144bc225ffac21a99849d22db"
+    },
+    {
+      "path": "docs/evidence/cortado-roof-lights-v4-20261027/cab-clearance-v4.png",
+      "bytes": 956732,
+      "sha256": "58727da9121e7a81e49406ad8ba1001f13fef46b9575b34c4ceaac59b04eaefa"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "bar_width_m": 2.06,
+  "cab_plate_and_fastener_relief": [
+    "Armour v1 | Body plate fixing Armor countersunk bolt",
+    "Armour v1 | Body plate fixing Armor countersunk bolt.002",
+    "Armour v1 | Body plate fixing Armor countersunk bolt.004",
+    "Armour v1 | Body plate fixing Armor countersunk bolt.035",
+    "Armour v1 | Body plate fixing Armor countersunk bolt.037",
+    "Armour v1 | Body plate fixing Armor countersunk bolt.039",
+    "Armour v1 | Folded Driver armor panel 1",
+    "Armour v1 | Folded Passenger armor panel 1"
+  ],
+  "cab_plate_minimum_z_m": 0.49,
+  "changed_unrelated_geometry": [],
+  "game_deployed": false,
+  "game_exported": false,
+  "ladder_correction_preserved": true,
+  "lamp_centres_x_m": [
+    -0.86,
+    -0.43,
+    0,
+    0.43,
+    0.86
+  ],
+  "lamp_size_scale": 0.85,
+  "mesh_health_issues": {},
+  "native_light_bindings_implemented": false,
+  "plough_geometry_unchanged": true,
+  "prior_objects_preserved": 1492,
+  "rim_diameter_m": 0.2074,
+  "roof_support_count": 2,
+  "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-armour-study-20261026/v3/Cortado_Pewter_ROOF_LIGHTS_v3.blend",
+  "support_centres_x_m": [
+    -0.9,
+    0.9
+  ],
+  "visible_lamp_count": 5
+}

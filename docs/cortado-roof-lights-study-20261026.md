@@ -1,5 +1,8 @@
 # Cortado roof spotlight Blender study
 
+This v3 checkpoint is preserved. The [current armour handoff](cortado-armour-handoff.md)
+records v4's five smaller lamps, two supports and continued door-clearance work.
+
 Blender review v3 adds the user's requested truck-style roof light array to
 the armoured Cortado, retaining the tall plough and the corrected ladder top.
 Six round auxiliary lamps sit on a common graphite rail above the cab. Each

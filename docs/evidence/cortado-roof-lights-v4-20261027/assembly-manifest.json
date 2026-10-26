@@ -1,0 +1,1179 @@
+{
+  "costs": {
+    "Armour v1 | 01 Snowplough assembly": {
+      "objects": 33,
+      "triangles": 5188,
+      "vertices": 2660
+    },
+    "Armour v1 | 02 Coarse guards and vents": {
+      "objects": 91,
+      "triangles": 17440,
+      "vertices": 8952
+    },
+    "Armour v1 | 03 Folded body armour": {
+      "objects": 117,
+      "triangles": 21236,
+      "vertices": 10852
+    },
+    "Roof light array": {
+      "objects": 47,
+      "triangles": 6728,
+      "vertices": 3460
+    }
+  },
+  "owners": {
+    "Armour v1 | Blade mount upright -1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Blade mount upright 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.001": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.002": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.003": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.004": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.005": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.006": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.007": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.008": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.009": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.010": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.011": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.012": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.013": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.014": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.015": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.016": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.017": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.018": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.019": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.020": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.021": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.022": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.023": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.024": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.025": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.026": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.027": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.028": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.029": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.030": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.031": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.032": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.033": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.034": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.035": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.036": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.037": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.038": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.039": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.040": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.041": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.042": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.043": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.044": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.045": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.046": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.047": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.048": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.049": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.050": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.051": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.052": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.053": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.054": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.055": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.056": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.057": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.058": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.059": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.060": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.061": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.062": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.063": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.064": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.065": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.066": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.067": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.068": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Body plate fixing Armor countersunk bolt.069": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Central spine": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Chassis extension -1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Chassis extension 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent HVAC front cooling louver 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Vehicle roof | Roof rack study"
+    },
+    "Armour v1 | Coarse vent HVAC front cooling louver 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Vehicle roof | Roof rack study"
+    },
+    "Armour v1 | Coarse vent HVAC front cooling louver 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Vehicle roof | Roof rack study"
+    },
+    "Armour v1 | Coarse vent HVAC front cooling louver 3": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Vehicle roof | Roof rack study"
+    },
+    "Armour v1 | Coarse vent HVAC front cooling louver 4": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Vehicle roof | Roof rack study"
+    },
+    "Armour v1 | Coarse vent HVAC front cooling louver 5": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Vehicle roof | Roof rack study"
+    },
+    "Armour v1 | Coarse vent HVAC front cooling louver 6": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Vehicle roof | Roof rack study"
+    },
+    "Armour v1 | Coarse vent Nightcap vent | angled louver 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Nightcap vent | angled louver 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Nightcap vent | angled louver 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Nightcap vent | angled louver 3": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Passenger service louver 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Passenger service louver 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Passenger service louver 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Passenger service louver 3": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Passenger service louver 4": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Coarse vent Passenger service louver 5": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Curved shallow V blade": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Driver armor panel 1": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Folded Driver armor panel 2": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Folded Driver armor panel 3": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Driver armor panel 4": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Driver armor panel 5": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Driver armor panel 6": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Driver armor panel 7": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Passenger armor panel 1": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Folded Passenger armor panel 2": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Folded Passenger armor panel 3": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Passenger armor panel 4": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Passenger armor panel 5": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Passenger armor panel 6": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Folded Passenger armor panel 7": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Headlamp guard crossbar": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Headlamp guard crossbar.001": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Headlamp guard crossbar.002": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Headlamp guard crossbar.003": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Headlamp protective hoop": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Headlamp protective hoop.001": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Left blade end plate": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing -1 0 1.64": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing -1 0 1.96": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing -1 1 1.64": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing -1 1 1.96": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing -1 2 1.64": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing -1 2 1.96": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing 1 0 1.64": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing 1 0 1.96": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing 1 1 1.64": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing 1 1 1.96": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing 1 2 1.64": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living guard fixing 1 2 1.96": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living louvre -1 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living louvre -1 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living louvre -1 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living louvre 1 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living louvre 1 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living louvre 1 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living lower armour -1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living lower armour 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 -0.5 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 -0.5 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 -1.0 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 -1.0 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 0 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 0 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 0.5 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 0.5 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 1.0 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing -1 1.0 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 -0.5 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 -0.5 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 -1.0 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 -1.0 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 0 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 0 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 0.5 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 0.5 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 1.0 1.33": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living plate fixing 1 1.0 1.57": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living shutter outer frame": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living shutter outer frame.001": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living vertical rib -1 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living vertical rib -1 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living vertical rib -1 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living vertical rib 1 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living vertical rib 1 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Living vertical rib 1 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Mount pin -1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Mount pin 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Driver armor panel 1": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Panel bearing Driver armor panel 2": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Panel bearing Driver armor panel 3": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Driver armor panel 4": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Driver armor panel 5": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Driver armor panel 6": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Driver armor panel 7": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Passenger armor panel 1": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Panel bearing Passenger armor panel 2": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Panel bearing Passenger armor panel 3": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Passenger armor panel 4": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Passenger armor panel 5": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Passenger armor panel 6": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel bearing Passenger armor panel 7": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Driver armor panel 1": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Panel upper return Driver armor panel 2": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Driver pivot"
+    },
+    "Armour v1 | Panel upper return Driver armor panel 3": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Driver armor panel 4": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Driver armor panel 5": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Driver armor panel 6": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Driver armor panel 7": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Passenger armor panel 1": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Panel upper return Passenger armor panel 2": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Passenger pivot"
+    },
+    "Armour v1 | Panel upper return Passenger armor panel 3": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Passenger armor panel 4": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Passenger armor panel 5": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Passenger armor panel 6": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Panel upper return Passenger armor panel 7": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Pinned mounting lug -1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Pinned mounting lug 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator coarse vertical 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator coarse vertical 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator coarse vertical 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator coarse vertical 3": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator coarse vertical 4": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator coarse vertical 5": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator coarse vertical 6": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator perimeter 0.52": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Radiator perimeter 0.84": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Rear blade formed rib 0": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Rear blade formed rib 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Rear blade formed rib 2": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Rear blade formed rib 3": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Rear blade formed rib 4": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Rear door plate fixing -0.53 0.49": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear door plate fixing -0.53 0.79": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear door plate fixing 0.07 0.49": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear door plate fixing 0.07 0.79": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear door reinforced lower plate": {
+      "assembly": "Armour v1 | 03 Folded body armour",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear door window guard": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear window centre rib": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear window louvre 0": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear window louvre 1": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Rear window louvre 2": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Door concept | Rear pivot"
+    },
+    "Armour v1 | Replaceable wear edge -1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Replaceable wear edge 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Right blade end plate": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Rolled upper rail -1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Rolled upper rail 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Upper diagonal brace -1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Upper diagonal brace 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener -1 0": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener -1 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener -1 2": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener -1 3": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener -1 4": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener 1 0": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener 1 1": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener 1 2": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener 1 3": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Wear edge fastener 1 4": {
+      "assembly": "Armour v1 | 01 Snowplough assembly",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Windscreen guard frame": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Windscreen guard frame.001": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Windscreen horizontal guard": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Windscreen horizontal guard.001": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Windscreen horizontal guard.002": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Armour v1 | Windscreen horizontal guard.003": {
+      "assembly": "Armour v1 | 02 Coarse guards and vents",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Bar standoff 0": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Bar standoff 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Continuous mounting rail": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp housing 0": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp housing 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp housing 2": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp housing 3": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp housing 4": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp lens 0": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp lens 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp lens 2": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp lens 3": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp lens 4": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp saddle 0": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp saddle 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp saddle 2": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp saddle 3": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp saddle 4": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 0 -1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 0 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 1 -1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 1 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 2 -1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 2 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 3 -1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 3 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 4 -1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lamp yoke 4 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lens guard 0": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lens guard 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lens guard 2": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lens guard 3": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Lens guard 4": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Reflector bowl 0": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Reflector bowl 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Reflector bowl 2": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Reflector bowl 3": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Reflector bowl 4": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Roof bearing pad 0": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Roof bearing pad 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Sealed cable gland": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Silver retaining ring 0": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Silver retaining ring 1": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Silver retaining ring 2": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Silver retaining ring 3": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Silver retaining ring 4": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    },
+    "Roof lamps v4 | Weatherproof feed": {
+      "assembly": "Roof light array",
+      "parent": "Nightcap preview | 65 Cortado Nightcap"
+    }
+  },
+  "scope": "Blender evaluated authoring geometry; not native FBX cost"
+}
