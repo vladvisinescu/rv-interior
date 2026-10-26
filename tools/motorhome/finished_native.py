@@ -1,11 +1,21 @@
 """Pure native atlas/vehicle helpers for the original finished-model preview."""
 from camper_materials import atlas_texel
+import hashlib
 
 SIZE=1024
 TILE_W,TILE_H,COLUMNS=128,64,8
 MAX_MATERIALS=64
 GLASS_MASK=(.125,.5,.875)
 MIRROR_MASK=(.875,.5,.125)
+
+
+def rendering_record(root):
+    """Bind a delivery to actual shader bytes without carrying old acceptance."""
+    files = ['common/media/shaders/NW_MotorhomeBody' + suffix
+             for suffix in ('.frag', '_static.vert')]
+    return dict(native_acceptance='pending for these shader bytes; historical Run29 is a different build',
+                evidence='docs/motorhome-cortado-transfer-20261026.md',
+                shader_files=[dict(path=p, sha256=hashlib.sha256((root / p).read_bytes()).hexdigest()) for p in files])
 
 
 def surface_role(material,object_name):

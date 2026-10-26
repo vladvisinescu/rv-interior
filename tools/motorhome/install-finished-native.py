@@ -5,7 +5,7 @@ import json
 import shutil
 import sys
 
-from finished_native import vehicle_dimensions
+from finished_native import vehicle_dimensions, rendering_record
 
 ROOT = Path(__file__).resolve().parents[2]
 assert len(sys.argv) == 3, 'Provide the compact and larger staging directories'
@@ -86,5 +86,6 @@ for record in records:
 lines += ['}', '']
 (ROOT/'common/media/scripts/vehicles/NW_FinishedMotorhomes.txt').write_text('\n'.join(lines))
 translations_path.write_text(json.dumps(translations, indent=2)+'\n')
-(ROOT/'tools/motorhome/finished-native-assets.json').write_text(json.dumps({'sources':sources,'assets':records},indent=2)+'\n')
+(ROOT/'tools/motorhome/finished-native-assets.json').write_text(json.dumps(
+    {'sources':sources,'assets':records,'rendering':rendering_record(ROOT)},indent=2)+'\n')
 print('Installed eight finished native exterior previews; no game files changed')

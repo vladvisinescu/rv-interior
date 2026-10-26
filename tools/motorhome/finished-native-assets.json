@@ -3128,5 +3128,20 @@
       "source_sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323",
       "vehicle": "Base.NWNomadMotorhomeForestArmored"
     }
-  ]
+  ],
+  "rendering": {
+    "native_acceptance": "Run42 bounded Mac daytime spot checks on all eight; night/headlamps on Compact Ivory and Motorhome Ivory; broader native/Deck/MP acceptance pending",
+    "evidence": "docs/motorhome-cortado-transfer-20261026.md",
+    "shader_files": [
+      {
+        "path": "common/media/shaders/NW_MotorhomeBody.frag",
+        "sha256": "62e6589b10d39212d86320c71ee29f2255578ff44fa3851401681e9be26a7c5f"
+      },
+      {
+        "path": "common/media/shaders/NW_MotorhomeBody_static.vert",
+        "sha256": "695213ca20715f6323b21b3bb2fc3009a6eff83bb813e35357fc2a38c077f26b"
+      }
+    ],
+    "native_results": "docs/evidence/motorhome-transfer-20261026/native-results.json"
+  }
 }

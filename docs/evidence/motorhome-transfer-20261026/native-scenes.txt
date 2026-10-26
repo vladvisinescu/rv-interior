@@ -1,0 +1,27 @@
+LOG  : Lua          f:0> NWMATERIAL	CONTROLS	F12 next; Down day/night; F5 lamps; F2 reference; F4 console
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	1	Base.NWNomadCompactIvory	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	2	Base.NWNomadCompactForest	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	3	Base.NWNomadCompactIvoryArmored	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	4	Base.NWNomadCompactForestArmored	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	5	Base.NWNomadMotorhomeIvory	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	6	Base.NWNomadMotorhomeForest	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	7	Base.NWNomadMotorhomeIvoryArmored	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	8	Base.NWNomadMotorhomeForestArmored	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	9	Base.NWMaterialReferenceCompact	35
+LOG  : Lua          f:146> NWMATERIAL	SPAWN	10	Base.NWMaterialReferenceMotorhome	35
+LOG  : Lua          f:357> NWMATERIAL	SCENE	1	Base.NWNomadCompactIvory	true	0.8407548069953918	0	false
+LOG  : Lua          f:570> NWMATERIAL	SCENE	2	Base.NWNomadCompactForest	true	0.8407548069953918	0	false
+LOG  : Lua          f:781> NWMATERIAL	SCENE	3	Base.NWNomadCompactIvoryArmored	true	0.8407548069953918	0	false
+LOG  : Lua          f:994> NWMATERIAL	SCENE	4	Base.NWNomadCompactForestArmored	true	0.8407548069953918	0	false
+LOG  : Lua          f:1206> NWMATERIAL	SCENE	5	Base.NWNomadMotorhomeIvory	true	0.8407548069953918	0	false
+LOG  : Lua          f:1418> NWMATERIAL	SCENE	6	Base.NWNomadMotorhomeForest	true	0.8407548069953918	0	false
+LOG  : Lua          f:1629> NWMATERIAL	SCENE	7	Base.NWNomadMotorhomeIvoryArmored	true	0.8407548069953918	0	false
+LOG  : Lua          f:1841> NWMATERIAL	SCENE	8	Base.NWNomadMotorhomeForestArmored	true	0.8407548069953918	0	false
+LOG  : Lua          f:2049> NWMATERIAL	SCENE	9	Base.NWMaterialReferenceCompact	true	0.8407548069953918	0	false
+LOG  : Lua          f:2260> NWMATERIAL	SCENE	10	Base.NWMaterialReferenceMotorhome	true	0.8407548069953918	0	false
+LOG  : Lua          f:2447> NWMATERIAL	SCENE	10	Base.NWMaterialReferenceMotorhome	true	0	1	false
+LOG  : Lua          f:2658> NWMATERIAL	SCENE	1	Base.NWNomadCompactIvory	true	0	1	false
+LOG  : Lua          f:2871> NWMATERIAL	SCENE	1	Base.NWNomadCompactIvory	true	0	1	true
+LOG  : Lua          f:3144> NWMATERIAL	SCENE	5	Base.NWNomadMotorhomeIvory	true	0	1	true
+LOG  : Lua          f:3357> NWMATERIAL	SCENE	5	Base.NWNomadMotorhomeIvory	true	0	1	false
+LOG  : General      f:3357> GameThread exited.

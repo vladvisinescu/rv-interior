@@ -1,5 +1,11 @@
 # Motorhome exterior prototypes, 2026-10-25
 
+Current continuation: [2026-10-26 compact/larger audit and Cortado technical transfer](../../docs/motorhome-cortado-transfer-20261026.md).
+It distinguishes supported motorhome normal encoding from Cortado's failed
+encoding and records the first shader correction, protected source/cost audit,
+tool availability and fresh native-check scope. Historical stages below are
+retained; their pending/completed statements describe their dated checkpoints.
+
 Current high-detail follow-up: [COD-123 implementation plan](../../docs/cod-123-model-refinement-plan.md).
 It covers all eight finished variants, protected reference geometry, shared-wheel
 export work, measurement and per-step Jira progress images. Refinement is planned;

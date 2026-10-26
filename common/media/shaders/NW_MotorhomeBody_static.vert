@@ -8,12 +8,15 @@ uniform mat4 transform;
 uniform float targetDepth = 0.5;
 varying vec3 camperNormal;
 varying vec2 camperUV;
-varying vec3 camperEye;
+varying vec3 camperView;
 void main() {
     camperUV = uv;
     camperNormal = (transform * vec4(normal.xyz, 0.0)).xyz;
     vec4 position = ModelViewProjection * transform * vec4(vertex.xyz, 1.0);
-    camperEye = position.xyz - vec3(-0.2, 0.2, 0.2);
+    // PZ uses an orthographic camera. Projected positions are not eye vectors.
+    vec3 right = vec3(ModelViewProjection[0][0], ModelViewProjection[1][0], ModelViewProjection[2][0]);
+    vec3 up = vec3(ModelViewProjection[0][1], ModelViewProjection[1][1], ModelViewProjection[2][1]);
+    camperView = cross(right, up);
     position.z += 2.0 * (targetDepth - 0.5);
     gl_Position = position;
 }

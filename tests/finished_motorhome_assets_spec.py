@@ -13,6 +13,8 @@ sys.path.insert(0,str(root/'tools/motorhome'))
 from finished_native import GLASS_MASK, MIRROR_MASK, face_uvs, texel, wheel_role
 from camper_materials import LIGHT_ZONES
 manifest=json.loads((root/'tools/motorhome/finished-native-assets.json').read_text())
+for record in manifest['rendering']['shader_files']:
+    assert hashlib.sha256((root/record['path']).read_bytes()).hexdigest()==record['sha256']
 assert len(manifest['assets'])==8
 for asset in manifest['assets']:
     assert asset['physics_wheels']==4
