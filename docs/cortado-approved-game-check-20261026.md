@@ -4,8 +4,8 @@ The user requested in-game checks of the approved Nightcap, Sunbrew and Critical
 Brew exports on 2026-10-26. The test uses Build 42.21.0 in the isolated Tour
 under `/Users/visinescu/Applications/PZ Testing/`, with new disposable world
 `RVInteriorRepair_CortadoAudit_20261026_Run36` cloned from disposable Run31.
-Canonical `common/` and `42/`, the normal game, production saves and the Deck
-are unchanged. No enabled-mod list was edited.
+At that initial Run36 stage, canonical `common/` and `42/`, the normal game,
+production saves and the Deck were unchanged. No enabled-mod list was edited.
 
 The exact candidate files are the three-edition package recorded in
 [cortado-approved-export-20261026.md](cortado-approved-export-20261026.md).
@@ -109,7 +109,7 @@ The disposable Run36 save is retained as test evidence. No Deck access, game
 launch or deployment occurred outside the isolated Mac sandbox.
 
 The compatible three-edition export now has native driver-action and cold-reload
-evidence. Canonical payload promotion remains separate, as do native
+evidence. At that checkpoint canonical payload promotion remained separate, as do native
 passenger/rear binding, broader damage/physics/interior checks and an uninterrupted
 uncapped performance comparison. COD-123 remains In Progress for its wider scope.
 
@@ -117,3 +117,60 @@ The local PZ MCP skill was discovered during this work, but no live bridge tools
 were connected to this chat. Testing used the existing native controller and
 Computer Use. [MCP workflow feedback](pz-dev-mcp-cortado-feedback-20261026.md)
 records the capabilities that would reduce manual fixture/capture/lifecycle work.
+
+## Subsequent canonical integration and user review
+
+The exact staged candidate was promoted into canonical source and passed full
+host validation. Fresh disposable Run37 completed all forty native action steps
+for the three editions. The user then identified grass/foliage visible through
+the open cab and requested concealed front hinges. That blocked visual
+acceptance despite the action pass. Run37 was normally closed, its helper
+removed, payload parity restored and both preferences restored byte-for-byte;
+no enabled list or Deck state changed.
+
+The subsequent [cab revision](cortado-concealed-cab-20261026.md) adds the missing
+inner enclosure and recessed front hinge pockets, and re-exports all three
+editions. Fresh disposable Run38 is the canonical native verification and
+requested Nightcap demo. Run36 timings describe the earlier candidate only.
+
+## Final clean-seam build — Run39
+
+The user rejected Run38's open-looking hinge covers. The final build removes
+all visible front hinge hardware/covers and restores the original door skins
+and returns around the hidden inboard pivot. All three canonical variants were
+exported and imported independently, fully host-validated, and synchronized to
+the isolated Mac with checksums. The Deck remains untouched.
+
+Fresh `RVInteriorRepair_CortadoCleanSeam_20261026_Run39` completed all forty
+native steps: normal driver Open/Close, entry/exit, locked rejection and unlocked
+recovery, plus native window/item state probes for all three editions. Nightcap's
+open state survived normal Quit to Desktop and a full process restart. Normal
+Close and Open then succeeded after reload. The second Close also cleared the
+native F6 actor-debug overlay before the final capture.
+
+The closed native view has a continuous painted front corner/seam with no
+projecting covers. The open view shows the opaque inner cab backing/floor over
+the same grass fixture. Foreground plants still occlude parts of the exterior
+in these ordinary game views; this is bounded visual inspection, not exhaustive
+rendering or performance certification. Earlier Run36 timing results do not
+measure this final revision. Passenger/rear binding, wider runtime checks and
+COD-123's broader vehicle scope remain open.
+
+At the user's request Nightcap was left in PZ RV Tour, paused with its driver
+door open and a native key added to the test character. The controller detached
+its key handler; its temporary Lua file was removed and exact canonical
+`common/` and `42/` parity verified, including directory metadata. Default,
+source-world and Run39 mod lists are unchanged. No further game input was sent
+after the handoff. The active demo is deliberately left running; display
+preferences and latestSave backups remain under
+`.local/cortado-clean-seam-game-20261026/preferences/` for restoration after a
+normal user exit using that directory's `cleanup.py`. This is an explicit live
+demo handoff, not a claim that post-exit preference cleanup already happened.
+
+Evidence: [forty native steps](evidence/cortado-clean-seam-20261026/native-actions.txt),
+[cold reload and handoff](evidence/cortado-clean-seam-20261026/cold-reload-and-handoff.txt),
+[native result/scope](evidence/cortado-clean-seam-20261026/native-results.json),
+[closed native seam](evidence/cortado-clean-seam-20261026/nightcap-cold-closed.png),
+[open demo](evidence/cortado-clean-seam-20261026/nightcap-demo-open.png),
+[host/Mac sync](evidence/cortado-clean-seam-20261026/host-and-mac-sync.txt) and
+[source/export/import preservation](cortado-concealed-cab-20261026.md).

@@ -103,7 +103,8 @@ D.keys=function(key)
  if getWorld():getWorld()~=WORLD then return end
  if D.perfSteps then log('PERF_BUSY');return end
  local ok,err=pcall(function()
-  if key==60 then D.performance()
+  if key==207 then D.handoff()
+  elseif key==60 then D.performance()
   elseif key==200 then D.otherSide()
   elseif key==208 then D.night=not D.night;D.scene(D.night and 0 or 12,D.night)
   elseif key==61 then D.runChecks()
@@ -125,6 +126,17 @@ D.keys=function(key)
   elseif key==88 then D.fixture(D.edition%3+1) end
  end)
  if not ok then log('ERROR',tostring(err));setGameSpeed(0) end
+end
+function D.handoff()
+ guard();assert(not pending and not D.automatic,'finish native checks before handing over')
+ local p=getPlayer();local v=assert(D.vehicle)
+ assert(v:getModData().cortadoReviewFixture,'only review-owned fixtures may be handed over')
+ if not v:getModData().cortadoDemoKeyGiven then
+  p:getInventory():AddItem(assert(v:createVehicleKey()))
+  v:getModData().cortadoDemoKeyGiven=true
+ end
+ Events.OnKeyPressed.Remove(D.keys);console(false);setGameSpeed(0)
+ log('DEMO_HANDOFF',v:getScriptName(),'controller_detached=true','key_given=true')
 end
 -- A bounded native-action sequence avoids depending on Mac mouse routing.
 -- Every step verifies native state before advancing; the final open leaf is saved.

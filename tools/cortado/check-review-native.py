@@ -6,6 +6,7 @@ Uses only the existing pinned compiler; never downloads or installs Java.
 """
 from pathlib import Path
 import hashlib
+import json
 import subprocess
 import sys
 
@@ -22,12 +23,14 @@ base=[str(JAVA),'--enable-native-access=ALL-UNNAMED','-cp',str(classes)+':'+str(
 logs=[]
 for edition in ('Nightcap','Sunbrew','CriticalBrew'):
     models=stage/edition/'models';prefix='Cortado_'+edition
+    manifest=json.loads((stage/edition/'manifest.json').read_text())
     names=[prefix,prefix+'_FixedShell','Cortado_WheelDriver','Cortado_WheelPassenger']
     result=subprocess.run(base+['CheckNativeNormals',str(LIB)]+[str(models/(n+'.fbx')) for n in names],
                           check=True,capture_output=True,text=True)
     logs.append(result.stdout)
-    for side,pivot in (('Driver',('-12.25','5.05','-26.817')),('Passenger',('12.25','5.05','-26.817')),
-                       ('Rear',('-1.8','8.35','27.19'))):
+    for side in ('Driver','Passenger','Rear'):
+        asset=next(a for a in manifest['assets'] if a['name']==prefix+'_'+side+'Door')
+        pivot=[str(v) for v in asset['pivot_fbx']]
         result=subprocess.run(base+['CheckNativeDoor',str(LIB),'--side',side,'--pivot',*pivot,
                 str(models/(prefix+'_'+side+'Door.fbx'))],check=True,capture_output=True,text=True)
         logs.append(result.stdout)

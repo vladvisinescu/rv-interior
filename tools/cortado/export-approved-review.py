@@ -34,7 +34,12 @@ assert EDITION in ('Nightcap','Sunbrew','CriticalBrew') and not OUT.exists()
 assert bpy.app.background
 SOURCE=Path(bpy.data.filepath)
 source_hash=hashlib.sha256(SOURCE.read_bytes()).hexdigest()
-assert source_hash=='5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460'
+SOURCE_REVISIONS={
+    '5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460':'approved-audit-20261026',
+    '9bffede191f7347453862ba6315e1a19e6f33751e57e3fe3ac339e40483a0d37':'concealed-cab-20261026',
+    'a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812':'clean-seam-cab-20261026',
+}
+assert source_hash in SOURCE_REVISIONS
 scene=bpy.data.scenes['Nightcap - compact rack vehicle preview'];bpy.context.window.scene=scene;scene.frame_set(1)
 root=scene.objects['Nightcap preview | 65 Cortado Nightcap']
 pivots={side:list(scene.objects['Door concept | '+side+' pivot'].matrix_world.translation) for side in ('Driver','Passenger','Rear')}
@@ -87,7 +92,9 @@ for o in objects:
             selected=mat if mat.name=='Nightcap preview | deepest plum roof' else bpy.data.materials.get(canonical(mat.name),mat)
             specs[alias_for(o,mat)]=(selected,*role(o,mat))
 aliases=sorted(specs);assert len(aliases)<=64
-baseline=json.loads((ROOT/'tools/cortado/native-assets.json').read_text())
+baseline_path=ROOT/'tools/cortado/approved-review-20261026/legacy-native-assets.json'
+assert hashlib.sha256(baseline_path.read_bytes()).hexdigest()=='1c05cf79897f9c8d0e095ff454928be3cc4f8fe15d5419844dba05b3a550569e'
+baseline=json.loads(baseline_path.read_text())
 slots={t['alias']:t['tile'] for t in baseline['materials']}
 for alias in aliases:
     if alias not in slots:slots[alias]=max(slots.values())+1
@@ -286,7 +293,7 @@ for side in ('Driver','Passenger'):
     path=ROOT/'common/media/models_X/vehicles'/('Cortado_Wheel'+side+'.fbx')
     shutil.copy2(path,OUT/'models'/path.name)
 files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for folder in ('models','textures') for p in sorted((OUT/folder).iterdir()) if p.is_file()]
-manifest=dict(revision='approved-audit-20261026',edition=EDITION,vehicle='Base.Cortado65'+EDITION,
+manifest=dict(revision=SOURCE_REVISIONS[source_hash],edition=EDITION,vehicle='Base.Cortado65'+EDITION,
     source_sha256=source_hash,source_name=SOURCE.name,geometry_source_shared_across_editions=True,
     materials=tiles,assets=parts,files=files,physics_wheels=4,shared_road_wheels='unchanged verified shipped FBXs',
     native_compatible_models=[PREFIX,PREFIX+'_DriverDoor','Cortado_WheelDriver','Cortado_WheelPassenger'],

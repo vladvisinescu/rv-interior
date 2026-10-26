@@ -1,0 +1,29 @@
+{
+  "world": "RVInteriorRepair_CortadoCleanSeam_20261026_Run39",
+  "actions_passed": true,
+  "completed_steps": 40,
+  "editions": [
+    "Nightcap",
+    "Sunbrew",
+    "CriticalBrew"
+  ],
+  "cold_reload_saved_open": true,
+  "normal_close_after_reload": true,
+  "normal_open_after_reload": true,
+  "game_left_open_at_user_request": true,
+  "paused_at_handoff": true,
+  "controller_detached": true,
+  "key_given": true,
+  "temporary_helper_removed": true,
+  "payload_checksum_parity": {
+    "common": true,
+    "42": true
+  },
+  "enabled_lists_unchanged": true,
+  "cleanup_pending": [
+    "restore backed-up display preferences/latestSave after the user normally quits"
+  ],
+  "cleanup_script": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-clean-seam-game-20261026/cleanup.py",
+  "deck": "untouched",
+  "scope": "Isolated Mac singleplayer driver actions and bounded appearance; passenger/rear bindings and wider runtime acceptance remain separate"
+}

@@ -1,0 +1,34 @@
+{
+  "world": "RVInteriorRepair_CortadoCleanSeam_20261026_Run39",
+  "source_sha256": "a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812",
+  "revision": "clean-seam-cab-20261026",
+  "mac_only": true,
+  "deck_deployed": false,
+  "enabled_lists_unchanged": true,
+  "installed_files": {
+    "Nightcap": {
+      "models/Cortado_Nightcap.fbx": "5461432fcfd32f2c7e652627923466bd9daacbc12209b19e76409dc5e30c716c",
+      "models/Cortado_Nightcap_DriverDoor.fbx": "bc4e07cf33cf5a873bcf036a83f3737388b775300407590dedad7dfb9ef3bee9",
+      "textures/Cortado_Nightcap.png": "60a37bbd5f00037d9528280446b9e47ca5c5bddebbf407473f3bf5790bf42805",
+      "textures/Cortado_Nightcap_Mask.png": "5d0a698e01f5b8580e8b8a6420f991879de2f5b346506aeb3e01a33fdad580f1",
+      "textures/Cortado_Nightcap_Lights.png": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0",
+      "textures/Cortado_Nightcap_Surface.png": "b018224a6b73f7adc168bfb1a9c70cded10813b0eabaea574f2b1fb4da17c167"
+    },
+    "Sunbrew": {
+      "models/Cortado_Sunbrew.fbx": "473893aa694dce5fa84dcb798ce1f4fe961169a88e1fd5ebec3c35027cce00a8",
+      "models/Cortado_Sunbrew_DriverDoor.fbx": "9abe9c5d7623ee84da19f1f57c4584920e006eae10dc1a508b202cdb18bf78ad",
+      "textures/Cortado_Sunbrew.png": "ab1509383142070e4e6182d1d36ac9876bcd2468c33b8619efebed5b9e7a0bae",
+      "textures/Cortado_Sunbrew_Mask.png": "fe54222765db0473985c8a2980a1a9c9b58d8608b3740cad0bb067db25d34417",
+      "textures/Cortado_Sunbrew_Lights.png": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0",
+      "textures/Cortado_Sunbrew_Surface.png": "8c788dacacf8f62fb3df594b8993e57aef54f802145a95eecf75ba420dc50743"
+    },
+    "CriticalBrew": {
+      "models/Cortado_CriticalBrew.fbx": "4be98b94e54681991273dfe8dd6ebeb049c8d56dab9d42818025043545331ede",
+      "models/Cortado_CriticalBrew_DriverDoor.fbx": "573be5d636294bbdc1046af3c316dac376fae553c5a5b7a22752fb095b5ef19d",
+      "textures/Cortado_CriticalBrew.png": "e23caf1ff1ccbd815f972e076e38ee4fced2fad731c9ce155c5520f06c66903e",
+      "textures/Cortado_CriticalBrew_Mask.png": "ff465e30336abc75714c60373c6ab81cd090e607762766a41d5985e58e445430",
+      "textures/Cortado_CriticalBrew_Lights.png": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0",
+      "textures/Cortado_CriticalBrew_Surface.png": "51ec494111747f906098a61fa62a4280f836789d0bbf8c70c1f7e831fc8d9484"
+    }
+  }
+}

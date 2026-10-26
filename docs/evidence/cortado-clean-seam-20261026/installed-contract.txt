@@ -1,0 +1,4 @@
+Nightcap {'protected_fixed': 30423, 'protected_moving': 1833, 'omitted_cab_owners': 31, 'aperture_rays': 9, 'native_script': 'Nightcap', 'skeletal': {'control_vertices': 2726, 'rigid_clusters': 1, 'clip': 'CortadoDriverClosing'}}
+Sunbrew {'protected_fixed': 30425, 'protected_moving': 1831, 'omitted_cab_owners': 31, 'aperture_rays': 9, 'native_script': 'Sunbrew', 'skeletal': {'control_vertices': 2718, 'rigid_clusters': 1, 'clip': 'CortadoDriverClosing'}}
+CriticalBrew {'protected_fixed': 31193, 'protected_moving': 1831, 'omitted_cab_owners': 31, 'aperture_rays': 9, 'native_script': 'CriticalBrew', 'skeletal': {'control_vertices': 2718, 'rigid_clusters': 1, 'clip': 'CortadoDriverClosing'}}
+Rejected mutations: ['p', 'n', 'uv', 'missing centre floor pan']

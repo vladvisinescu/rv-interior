@@ -757,6 +757,13 @@ def mutation_checks(actual, reference, script=None):
 
 def check_installed(edition):
     """Stable host-test API; immutable provenance replaces no approved hashes."""
+    manifest_path = ROOT/'tools/cortado'/('native-assets.json' if edition == 'Nightcap' else 'assets-'+edition.lower()+'.json')
+    manifest = json.loads(manifest_path.read_text())
+    if manifest.get('revision') in ('approved-audit-20261026', 'concealed-cab-20261026', 'clean-seam-cab-20261026'):
+        import sys
+        sys.path.insert(0, str(ROOT/'tools/cortado'))
+        import review_contract
+        return review_contract.check(edition, manifest=manifest)
     reference = json.loads((ROOT/'tools/cortado/doors'/('closed-reference-'+edition.lower()+'.json')).read_text())
     actual, _ = records(ROOT/'common/media/models_X/vehicles', reference)
     result = check_assembly(actual, reference)

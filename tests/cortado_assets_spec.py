@@ -5,9 +5,13 @@ import json
 import runpy
 import struct
 import zlib
+import sys
 
 root=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(root/'tools/cortado'))
+from review_contract import budget
 m=json.loads((root/'tools/cortado/native-assets.json').read_text())
+triangle_limit=budget(m)
 assert m['vehicle']=='Base.Cortado65Nightcap' and m['physics_wheels']==4
 assets={a['name']:a for a in m['assets']}
 original_assets={'Cortado_Nightcap','Cortado_WheelDriver','Cortado_WheelPassenger'}
@@ -24,9 +28,9 @@ if split:
     assert str(door_path.relative_to(root)) in {f['path'] for f in m['files']}
     for path in (root/'common/media/models_X/vehicles/Cortado_Nightcap.fbx',door_path):
         faces,_=assembly['geometry'](path)
-        assert sum(len(face)-2 for face in faces)<75000,path
+        assert sum(len(face)-2 for face in faces)<triangle_limit,path
 body=assets['Cortado_Nightcap']
-assert 0<body['split_vertices']<65000 and body['triangles']<75000
+assert 0<body['split_vertices']<65000 and body['triangles']<triangle_limit
 assert not any(o['object'].startswith(('Front driver ','Front passenger ','Rear driver ','Rear passenger ')) for o in body['objects'])
 assert any(o['object'].startswith('Rear spare ') for o in body['objects'])
 for name in ('Cortado_WheelDriver','Cortado_WheelPassenger'):

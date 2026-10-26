@@ -18,6 +18,8 @@ sys.path.insert(0,str(ROOT/'tests'))
 from png_rgba import rgba8_png
 geometry=runpy.run_path(str(ROOT/'tools/cortado/doors/check-assembly.py'))['geometry']
 SOURCE_SHA='5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460'
+CONCEALED_SHA='9bffede191f7347453862ba6315e1a19e6f33751e57e3fe3ac339e40483a0d37'
+CLEAN_SHA='a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812'
 EDITIONS=('Nightcap','Sunbrew','CriticalBrew')
 
 
@@ -58,7 +60,7 @@ def fingerprint(poly):
 def inspect(stage,edition):
     out=stage/edition;prefix='Cortado_'+edition
     m=json.loads((out/'manifest.json').read_text());p=json.loads((out/'partitions.json').read_text())
-    assert m['source_sha256']==SOURCE_SHA and m['edition']==edition and not m['installed']
+    assert m['source_sha256'] in (SOURCE_SHA,CONCEALED_SHA,CLEAN_SHA) and m['edition']==edition and not m['installed']
     assert not m['game_runtime_verified'] and len(m['assets'])==5
     for f in m['files']:
         assert hashlib.sha256((out/f['path']).read_bytes()).hexdigest()==f['sha256'], 'Export file hash mismatch'
@@ -69,9 +71,11 @@ def inspect(stage,edition):
     groups=defaultdict(Counter)
     for owner,poly in zip(owners,full):groups[owner][fingerprint(poly)]+=1
     assert all(n not in groups for n in runpy.run_path(str(ROOT/'tools/cortado/doors/cab_contents.py'))['CAB_CONTENT_OWNERS'])
+    hinge_owner=('Cab revision | central floor pan' if m['source_sha256'] in (CONCEALED_SHA,CLEAN_SHA)
+                 else 'Audit fix | Driver hinge 1 formed mounting plinth')
     for owner in ('Crowned roof and rounded shoulders','Audit fix | Rear spare central carrier post',
                   'Audit fix | Rack longitudinal bearer 1','Audit fix | Output loom sealed gland neck',
-                  'Audit fix | Driver hinge 1 formed mounting plinth','Audit fix | Passenger mirror mounting boss'):
+                  hinge_owner,'Audit fix | Passenger mirror mounting boss'):
         assert owner in groups, 'Corrected assembly missing: '+owner
     assert any(n.startswith('Audit fix | ') for n in groups), 'Audit corrections missing'
     crown=[c['p'][1]/10+.365 for owner,poly in zip(owners,full)
@@ -113,9 +117,22 @@ def inspect(stage,edition):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage',type=Path);parser.add_argument('--negative-controls',action='store_true')
+    parser.add_argument('--predecessor',type=Path,help='Verify all unaffected owner geometry against the frozen prior export')
     args=parser.parse_args();reports=[];baseline=None;negative=[]
     for edition in EDITIONS:
         report,groups,p,full=inspect(args.stage,edition);reports.append(report)
+        if args.predecessor:
+            _,old,_,_=inspect(args.predecessor,edition)
+            removed=set(old)-set(groups);added=set(groups)-set(old)
+            assert all(n.startswith(('Door concept | Driver hinge ','Door concept | Passenger hinge ',
+                'Audit fix | Driver hinge ','Audit fix | Passenger hinge ')) for n in removed), 'Unrelated owner removed'
+            assert all(n.startswith('Cab revision | ') for n in added), 'Unrelated owner added'
+            changed={'Driver separate cab door','Passenger separate cab door',
+                     'Door concept | Driver front return','Door concept | Passenger front return'}
+            if json.loads((args.stage/edition/'manifest.json').read_text())['source_sha256']==CLEAN_SHA:
+                changed=set()
+            assert all(old[n]==groups[n] for n in set(old)&set(groups)-changed), 'Unrelated original geometry changed'
+            report['unaffected_predecessor_owners']=len(set(old)&set(groups)-changed)
         if baseline is None:baseline=groups
         else:
             shared=set(baseline)&set(groups)
@@ -134,7 +151,7 @@ def main():
                 except AssertionError:negative.append('altered '+field+' rejected')
                 else:raise AssertionError('Negative geometry control accepted')
     assert len({r['paint_sample'] for r in reports})==3, 'Edition palettes collapsed'
-    result=dict(passed=True,source_sha256=SOURCE_SHA,editions=reports,negative_controls=negative,
+    result=dict(passed=True,source_sha256=json.loads((args.stage/'Nightcap/manifest.json').read_text())['source_sha256'],editions=reports,negative_controls=negative,
                 installed=False,game_runtime_verified=False)
     (args.stage/'verification.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))

@@ -9,6 +9,7 @@ from png_rgba import rgba8_png
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 from finish_materials import MATERIAL_ZONES
+from review_contract import budget, REVISION
 
 baseline=json.loads((ROOT/'tools/cortado/native-assets.json').read_text())
 baseline_slots={t['alias']:t['tile'] for t in baseline['materials']}
@@ -20,7 +21,7 @@ for key in ('Sunbrew','CriticalBrew'):
     assets={a['name']:a for a in m['assets']}
     assert {'Cortado_'+key}<=set(assets)<={'Cortado_'+key,'Cortado_'+key+'_DriverDoor'}
     source_body=assets['Cortado_'+key]
-    assert 0<source_body['split_vertices']<65000 and source_body['triangles']<75000
+    assert 0<source_body['split_vertices']<65000 and source_body['triangles']<budget(m)
     door_path=ROOT/'common/media/models_X/vehicles'/('Cortado_'+key+'_DriverDoor.fbx')
     if door_path.is_file():
         assembly=runpy.run_path(str(ROOT/'tools/cortado/doors/check-assembly.py'))
@@ -28,10 +29,13 @@ for key in ('Sunbrew','CriticalBrew'):
         assert str(door_path.relative_to(ROOT)) in {f['path'] for f in m['files']}
         for path in (door_path,door_path.with_name('Cortado_'+key+'.fbx')):
             faces,_=assembly['geometry'](path)
-            assert sum(len(face)-2 for face in faces)<75000,path
+            assert sum(len(face)-2 for face in faces)<budget(m),path
     else:
         assert set(assets)=={'Cortado_'+key}
-    assert m['source_sha256']!=baseline['source_sha256']
+    if m.get('revision')==REVISION:
+        assert m['source_sha256']==baseline['source_sha256'] and m['geometry_source_shared_across_editions']
+    else:
+        assert m['source_sha256']!=baseline['source_sha256']
     for record in m['files']:
         data=(ROOT/record['path']).read_bytes()
         assert hashlib.sha256(data).hexdigest()==record['sha256'],record['path']

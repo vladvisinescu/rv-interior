@@ -72,7 +72,14 @@ for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
         return rows[int(v * h)][int(u * w) * 4]
     # Authored front equipment case lies over x=0,y=-2.05 m; the adjacent roof
     # at x=.65 m is more exposed. No moving sun is baked into either sample.
-    assert visibility(-6.5, -20.5) > visibility(0, -20.5) + 35, edition + ': contact shading does not reach the case recess'
+    manifest_name = 'native-assets.json' if edition == 'Nightcap' else 'assets-'+edition.lower()+'.json'
+    manifest = json.loads((ROOT/'tools/cortado'/manifest_name).read_text())
+    if manifest.get('revision') in ('approved-audit-20261026', 'concealed-cab-20261026', 'clean-seam-cab-20261026'):
+        # The accepted compact rack moved the generator and tray to the rear.
+        # Compare that actual recess with the exposed front crown.
+        assert visibility(0, -15) > visibility(3.4, 20.6) + 35, edition + ': contact shading does not reach the rear tray recess'
+    else:
+        assert visibility(-6.5, -20.5) > visibility(0, -20.5) + 35, edition + ': contact shading does not reach the case recess'
     script = (ROOT / 'common/media/scripts/vehicles' / ('Cortado65' + edition + '.txt')).read_text()
     assert 'textureRust = Vehicles/' + name + '_Surface,' in script
 print('Cortado surfaces: approved corner data preserved outside bounded driver-door work; independent charts and mirrored contact shading reach the actual roof-case recess')

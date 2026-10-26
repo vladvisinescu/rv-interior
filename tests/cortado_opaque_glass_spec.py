@@ -4,8 +4,11 @@ import hashlib
 import json
 import os
 import runpy
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'tools/cortado'))
+import review_contract
 tools = runpy.run_path(str(ROOT/'tools/cortado/derive-opaque-glass.py'))
 reference = json.loads((ROOT/'tools/cortado/opaque-glass-reference.json').read_text())
 stage = os.environ.get('CORTADO_OPAQUE_GLASS_STAGE')
@@ -13,8 +16,10 @@ for edition in tools['EDITIONS']:
     name = 'Cortado_'+edition
     path = (Path(stage)/(name+'.png') if stage else ROOT/'common/media/textures/Vehicles'/(name+'.png'))
     _, _, rows = tools['rgba8_png'](path.read_bytes())
-    materials = tools['manifest'](edition)['materials']
-    expected = reference['editions'][edition]
+    manifest = tools['manifest'](edition)
+    materials = manifest['materials']
+    expected = (review_contract.reference()['editions'][edition]['optical_reference']
+                if manifest.get('revision') == review_contract.REVISION else reference['editions'][edition])
     allocation = [{k: t[k] for k in ('alias', 'tile', 'surface')} for t in tools['windows'](materials)]
     assert allocation == expected['window_tiles'], edition+': optical material identities changed'
     assert tools['check_atlas'](rows, materials, expected) == 32768

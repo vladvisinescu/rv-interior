@@ -8,12 +8,22 @@ from pathlib import Path
 import json
 import math
 import runpy
+import sys
 from fbx_mesh import nodes, walk
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT/'tools/cortado'))
+import review_contract
 for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
     manifest = 'native-assets.json' if edition == 'Nightcap' else 'assets-' + edition.lower() + '.json'
     data = json.loads((ROOT / 'tools/cortado' / manifest).read_text())
+    if data.get('revision') == review_contract.REVISION:
+        path = ROOT/'common/media/models_X/vehicles'/('Cortado_'+edition+'.fbx')
+        faces, _ = review_contract.assembly()['geometry'](path)
+        expected = review_contract.reference()['editions'][edition]['models']['Cortado_'+edition]
+        review_contract.check_mesh(faces, expected)
+        assert review_contract.roof(faces, expected) == 2.220
+        continue
     material = next(t for t in data['materials'] if t['alias'] == 'Nightcap | Lavender roof')
     tile = material['tile']
     path = ROOT / 'common/media/models_X/vehicles' / ('Cortado_' + edition + '.fbx')

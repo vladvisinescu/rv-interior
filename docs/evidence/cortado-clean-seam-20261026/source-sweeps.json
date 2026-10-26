@@ -1,0 +1,56 @@
+{
+  "Driver": {
+    "pivot": [
+      1.100000023841858,
+      -2.640000104904175,
+      0.8700000047683716
+    ],
+    "moving": 41,
+    "fixed": 1167,
+    "samples": 76,
+    "hits": {
+      "Door concept | Driver metal sill - moving <> Door concept | Driver inner perimeter seal": {
+        "angles": [
+          0
+        ],
+        "max_pairs": 9
+      },
+      "Nightcap preview | Driver separate cab door <> Door concept | Driver inner perimeter seal": {
+        "angles": [
+          0
+        ],
+        "max_pairs": 102
+      }
+    }
+  },
+  "Passenger": {
+    "pivot": [
+      -1.100000023841858,
+      -2.640000104904175,
+      0.8700000047683716
+    ],
+    "moving": 41,
+    "fixed": 1167,
+    "samples": 76,
+    "hits": {
+      "Door concept | Passenger metal sill - moving <> Door concept | Passenger inner perimeter seal": {
+        "angles": [
+          0
+        ],
+        "max_pairs": 9
+      },
+      "Door concept | Passenger metal sill - moving <> Door concept | Passenger metal sill - fixed": {
+        "angles": [
+          0
+        ],
+        "max_pairs": 2
+      },
+      "Nightcap preview | Passenger separate cab door <> Door concept | Passenger inner perimeter seal": {
+        "angles": [
+          0
+        ],
+        "max_pairs": 102
+      }
+    }
+  }
+}

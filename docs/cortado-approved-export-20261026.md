@@ -55,10 +55,10 @@ normal in the export. The authoring source is unchanged.
 | Critical Brew | 63,434 | 88,960 | 6,188 | 122,860 triangles |
 
 Every individual installable model stays below 65,000 native imported vertices.
-The body exceeds the installed legacy 75k triangle target. Staging has a 100k
+The body exceeds the legacy 75k triangle target. This accepted revision has a 100k
 per-model ceiling; this does not relax the importer limit or establish runtime
-performance. A fresh single/multi-vehicle in-game performance comparison is
-required before installing this candidate. Extra optional meshes are alternatives,
+performance. The subsequent single/multi-vehicle comparison and its limits are
+recorded below. Extra optional meshes are alternatives,
 not additional costs to include simultaneously in the compatible assembly.
 
 ## Reproduce and verify
@@ -99,7 +99,7 @@ outward sweeps and closed-pose recovery. A deliberately wrong pivot is rejected.
 Full validation passes upstream verification, 50 Lua files, 15 translations,
 20 Lua and 18 Python host specs.
 
-## Integration still pending
+## State at export completion
 
 The export request is complete for all three editions. No `common/` or `42/`
 payload was changed, no preview was synchronized, no game was launched and no
@@ -116,4 +116,17 @@ The user's requested native follow-up is recorded in
 All three driver-action sets and Nightcap's normal cold reload pass. Capped
 one/three-vehicle timings remain close, with an isolated hitch and desktop-state
 uncertainty retained. The sandbox was normally closed and fully restored.
-Canonical payload promotion and the remaining native bindings stay separate.
+The subsequent canonical promotion uses the exact same eighteen compatible
+payload files. Its separate pinned preservation contract, installation command
+and Mac integration result are recorded in the game-check document. Remaining
+passenger/rear native bindings stay separate.
+
+## Current canonical revision
+
+The user's subsequent Mac review identified open-cab ground visibility and then
+rejected the projecting hinge covers. The final canonical revision removes
+visible front hinges/covers, retains the hidden animation pivot and adds an
+opaque cab enclosure in all three editions. See
+[cab revision and export](cortado-concealed-cab-20261026.md) for the current
+source/archive hashes, preserved prior references and Mac demo record. The
+original approved archive above remains available as its historical checkpoint.
