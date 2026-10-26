@@ -1,0 +1,112 @@
+{
+  "edition": "Pewter",
+  "source_sha256": "446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-pewter-study-20261026/Pewter-v2/Cortado_Pewter_BLENDER_STUDY_20261026.blend",
+  "blend_sha256": "e0401c4b59277723391333edad986b921168c78f53eb8b4a150ec4bff3eb59e7",
+  "palette_linear_rgb": {
+    "Nightcap | Faded plum paint": [
+      0.34,
+      0.34,
+      0.34
+    ],
+    "Nightcap | Charcoal plum window band": [
+      0.28,
+      0.28,
+      0.28
+    ],
+    "Nightcap | Dark plum armor": [
+      0.18,
+      0.18,
+      0.18
+    ],
+    "Nightcap | Lavender roof": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "Nightcap preview | deepest plum roof": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "Nightcap preview | near black plum brow": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "Nightcap | Lavender side ribbon": [
+      0.34,
+      0.34,
+      0.34
+    ],
+    "Nightcap | Aged ivory stripe": [
+      0.34,
+      0.34,
+      0.34
+    ],
+    "Spare study | Nightcap | Aged ivory stripe": [
+      0.38,
+      0.38,
+      0.38
+    ],
+    "Nightcap preview | charcoal roof vent": [
+      0.38,
+      0.38,
+      0.38
+    ],
+    "Pewter study | Graphite quarter panel": [
+      0.16,
+      0.16,
+      0.16
+    ],
+    "Pewter study | Brushed grey flash": [
+      0.63,
+      0.63,
+      0.63
+    ],
+    "Pewter study | Pewter inset flash": [
+      0.38,
+      0.38,
+      0.38
+    ],
+    "Pewter study | Slate lower keyline": [
+      0.24,
+      0.24,
+      0.24
+    ]
+  },
+  "removed_objects": [
+    "Door concept | Tapered side paint ribbon.002 - moving",
+    "Door concept | Tapered side paint ribbon.003 - moving",
+    "Door concept | Tapered side paint ribbon - moving",
+    "Door concept | Tapered side paint ribbon.001 - moving",
+    "Door concept | Tapered side paint ribbon - fixed",
+    "Door concept | Tapered side paint ribbon.001 - fixed",
+    "Door concept | Tapered side paint ribbon.002 - fixed",
+    "Door concept | Tapered side paint ribbon.003 - fixed",
+    "Nightcap preview | Horizontal fairlead roller",
+    "Nightcap preview | Horizontal fairlead roller.001",
+    "Nightcap preview | Vertical fairlead roller",
+    "Nightcap preview | Vertical fairlead roller.001"
+  ],
+  "added_paint_objects": [
+    "Pewter paint | Driver rear graphite sail",
+    "Pewter paint | Driver wide diagonal flash",
+    "Pewter paint | Driver narrow diagonal flash",
+    "Pewter paint | Driver straight shoulder flash",
+    "Pewter paint | Driver lower keyline",
+    "Pewter paint | Driver cab cut shoulder flash",
+    "Pewter paint | Driver cab lower keyline",
+    "Pewter paint | Passenger rear graphite sail",
+    "Pewter paint | Passenger wide diagonal flash",
+    "Pewter paint | Passenger narrow diagonal flash",
+    "Pewter paint | Passenger straight shoulder flash",
+    "Pewter paint | Passenger lower keyline",
+    "Pewter paint | Passenger cab cut shoulder flash",
+    "Pewter paint | Passenger cab lower keyline"
+  ],
+  "unchanged_source_objects": 1241,
+  "front_frame_rollers_removed": 4,
+  "game_exported": false,
+  "game_deployed": false
+}

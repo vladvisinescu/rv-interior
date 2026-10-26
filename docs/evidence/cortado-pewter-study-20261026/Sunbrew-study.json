@@ -1,0 +1,18 @@
+{
+  "edition": "Sunbrew",
+  "source_sha256": "446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-pewter-study-20261026/Sunbrew/Cortado_Sunbrew_BLENDER_STUDY_20261026.blend",
+  "blend_sha256": "28504da6d50a895e9f256eaee2356d1485a9822e60782a948b8ca9ebe6ef2289",
+  "palette_linear_rgb": {},
+  "removed_objects": [
+    "Nightcap preview | Horizontal fairlead roller",
+    "Nightcap preview | Horizontal fairlead roller.001",
+    "Nightcap preview | Vertical fairlead roller",
+    "Nightcap preview | Vertical fairlead roller.001"
+  ],
+  "added_paint_objects": [],
+  "unchanged_source_objects": 1249,
+  "front_frame_rollers_removed": 4,
+  "game_exported": false,
+  "game_deployed": false
+}

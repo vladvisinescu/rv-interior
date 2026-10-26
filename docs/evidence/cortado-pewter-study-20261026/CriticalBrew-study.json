@@ -1,0 +1,18 @@
+{
+  "edition": "CriticalBrew",
+  "source_sha256": "446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-pewter-study-20261026/CriticalBrew/Cortado_CriticalBrew_BLENDER_STUDY_20261026.blend",
+  "blend_sha256": "0b533dd0803bb0a3da6a4d7f23d3bc8c4003309b64ba62ccd556d664d329c1b8",
+  "palette_linear_rgb": {},
+  "removed_objects": [
+    "Nightcap preview | Horizontal fairlead roller",
+    "Nightcap preview | Horizontal fairlead roller.001",
+    "Nightcap preview | Vertical fairlead roller",
+    "Nightcap preview | Vertical fairlead roller.001"
+  ],
+  "added_paint_objects": [],
+  "unchanged_source_objects": 2017,
+  "front_frame_rollers_removed": 4,
+  "game_exported": false,
+  "game_deployed": false
+}
