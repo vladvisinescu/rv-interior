@@ -8,6 +8,7 @@ from pathlib import Path
 import hashlib
 import json
 import math
+import shutil
 import sys
 
 import bpy
@@ -22,6 +23,8 @@ sys.path.insert(0,str(ROOT/'tools/cortado'))
 from finish_materials import MATERIAL_ZONES, finish_profile
 from fbx_normals import normalize_native_normals
 from surface_bake import bake_contact_surface
+sys.path.insert(0,str(ROOT/'tools/cortado/doors'))
+from driver_export import export_driver
 
 args=sys.argv[sys.argv.index('--')+1:]
 OUT=Path(args[0]).resolve()
@@ -145,7 +148,7 @@ stage=bpy.data.scenes.new('Cortado game export')
 assets=[]
 
 def export(name,selected,origin):
-    vertices=[];faces=[];uvs=[];smooth=[];receivers=[];discarded=0;stats=[]
+    vertices=[];faces=[];uvs=[];smooth=[];receivers=[];face_owners=[];discarded=0;stats=[]
     for o in sorted(selected,key=lambda o:(any(m and role(o,m)[1]=='glass' for m in o.data.materials),o.name)):
         if o.name in omitted:continue
         e=o.evaluated_get(deps);mesh=e.to_mesh()
@@ -189,6 +192,7 @@ def export(name,selected,origin):
             uvs.append(coherent_uvs(coords,axes,slots[alias_for(o,mat)]))
             smooth.append(poly.use_smooth)
             receivers.append(receive)
+            face_owners.append(o.name)
         stats.append(dict(object=o.name,before_faces=before,after_faces=len(mesh.polygons),
             **(dict(crown_height_m=crown_height,dissolve_degrees=.5) if crowned_roof else {})))
         e.to_mesh_clear()
@@ -213,20 +217,47 @@ def export(name,selected,origin):
     # PZ's bundled Assimp discards Blender's indexed per-vertex normal layer.
     # Expand the same authored vectors to its supported polygon-corner format.
     normalize_native_normals(OUT/'models'/(name+'.fbx'))
+    if name==PREFIX:
+        # Release exact native mesh/node names for the derived fixed body.
+        obj.name=name+' full bake source';data.name=name+' full bake source'
     assets.append(dict(name=name,vertices=len(vertices),faces=len(faces),triangles=len(data.loop_triangles),
         split_vertices=len(split),min_m=[min(p[i] for p in vertices)/10 for i in range(3)],
         max_m=[max(p[i] for p in vertices)/10 for i in range(3)],discarded_degenerate=discarded,objects=stats,
         **(dict(surface_bake=surface_bake) if surface_bake else {})))
     print('CORTADO_EXPORTED',name,len(vertices),len(faces),'split',len(split),flush=True)
+    return face_owners
 
-export(PREFIX,[o for o in objects if not road_wheel(o)],(0,0,.365))
+body_face_owners=export(PREFIX,[o for o in objects if not road_wheel(o)],(0,0,.365))
 if not VARIANT:
     export('Cortado_WheelDriver',[o for o in objects if road_wheel(o)=='Front driver'],(-.956,1.5867,.365))
     export('Cortado_WheelPassenger',[o for o in objects if road_wheel(o)=='Front passenger'],(.956,1.5867,.365))
-files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(OUT.rglob('*')) if p.is_file()]
+# Contact AO and both original UV channels are complete before articulation.
+# Keep this development reference outside the installable file list; future
+# rebuilds always split the fresh full body, never the already installed shell.
+reference=OUT/'reference';reference.mkdir()
+full_body=reference/(PREFIX+'_FullBody.fbx')
+shutil.copy2(OUT/'models'/(PREFIX+'.fbx'),full_body)
+(reference/'face-owners.json').write_text(json.dumps(body_face_owners)+'\n')
+full_body_record=assets[0]
+driver_manifest=export_driver(full_body,body_face_owners,OUT/'driver-assembly',
+    edition=VARIANT or 'Nightcap',source_master_sha256=source_hash)
+for name in (PREFIX,PREFIX+'_DriverDoor'):
+    shutil.copy2(OUT/'driver-assembly/models'/(name+'.fbx'),OUT/'models'/(name+'.fbx'))
+# Final geometry records describe the two shipped meshes, while retaining the
+# original full-bake object reduction and contact-chart evidence separately.
+assets[0]=dict(driver_manifest['geometry']['fixed'],
+    surface_bake=full_body_record['surface_bake'],
+    objects=full_body_record['objects'],derived_driver_assembly=True)
+assets.append(dict(driver_manifest['geometry']['moving'],
+    derived_driver_assembly=True,rig='VehicleSkeleton',hinge_bone='CortadoDriverHinge',
+    clip='CortadoDriverClosing',seconds=1,open_degrees=-70))
+files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+    for folder in ('models','textures') for p in sorted((OUT/folder).iterdir()) if p.is_file()]
 (OUT/'manifest.json').write_text(json.dumps(dict(source_sha256=source_hash,source_name=SOURCE.name,
     vehicle='Base.Cortado65'+(VARIANT or 'Nightcap'),atlas_size=SIZE,materials=tiles,assets=assets,files=files,
-    omitted_micro_details=omitted,physics_wheels=4,native_doors='closed visual',source_front='-Y',native_front='+Y',
+    omitted_micro_details=omitted,physics_wheels=4,native_doors='native driver cab door; passenger and rear remain closed visual',
+    driver_door=driver_manifest,driver_assembly_directory='driver-assembly',
+    source_full_body=dict(reference_path=str(full_body.relative_to(OUT)),fbx_sha256=driver_manifest['source_sha256'],source_master_sha256=source_hash,geometry=full_body_record),source_front='-Y',native_front='+Y',
     privacy_glazing='opaque smoked side living and rear door panes',living_area_mesh='omitted; front cab retained',
     **(dict(shader='CortadoSatinBody',material_mask_alpha='perceptual roughness',
         shared_wheel_meshes=['Cortado_WheelDriver','Cortado_WheelPassenger']) if VARIANT else {})),indent=2)+'\n')

@@ -1,5 +1,13 @@
 module Base
 {
+    model Cortado_CriticalBrew_DriverDoor
+    {
+        mesh = vehicles/Cortado_CriticalBrew_DriverDoor|Cortado_CriticalBrew_DriverDoor,
+        texture = Vehicles/Cortado_CriticalBrew,
+        shader = CortadoDriverDoor,
+        static = false,
+        scale = 0.1,
+    }
     model Cortado_CriticalBrew
     {
         mesh = vehicles/Cortado_CriticalBrew|Cortado_CriticalBrew,
@@ -83,6 +91,21 @@ module Base
         part TireRearRight
         {
             model InflatedTirePlusWheel { file = Cortado_CriticalBrew_WheelPassenger, }
+        }
+        /* Native driver door: inherited locks, keys, sounds and seat access. */
+        part DoorFrontLeft
+        {
+            setAllModelsVisible = true,
+            model Default
+            {
+                file = Cortado_CriticalBrew_DriverDoor,
+                offset = 0.0 0.0 0.0,
+                rotate = 0.0 0.0 0.0,
+            }
+            anim Close { anim = CortadoDriverClosing, rate = 2.5, }
+            anim Open { anim = CortadoDriverClosing, reverse = true, rate = 2.0, }
+            anim Closed { anim = CortadoDriverClosing, reverse = true, animate = false, }
+            anim Opened { anim = CortadoDriverClosing, animate = false, }
         }
         passenger FrontLeft
         {

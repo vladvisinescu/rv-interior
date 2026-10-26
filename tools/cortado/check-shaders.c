@@ -34,25 +34,31 @@ static void tex(GLuint p,int unit,const char *name,float r,float g,float b,float
     glUniform1i(glGetUniformLocation(p,name),unit);
 }
 static void sample(GLuint p,GLubyte out[4]) {
+    glClearColor(0,0,0,0);glClear(GL_COLOR_BUFFER_BIT);
     glDrawArrays(GL_TRIANGLE_STRIP,0,4);glFinish();glReadPixels(0,0,1,1,GL_RGBA,GL_UNSIGNED_BYTE,out);
     if(glGetError()!=GL_NO_ERROR){fprintf(stderr,"OpenGL draw failed\n");exit(1);}
 }
 static void require(int ok,const char *message) {if(!ok){fprintf(stderr,"FAIL %s\n",message);exit(1);}}
 int main(int argc,char **argv) {
-    if(argc!=3)return 2;
+    if(argc!=3 && argc!=4)return 2;
+    int skinned=argc==4 && strcmp(argv[3],"skinned")==0;
+    int uvAttribute=skinned?4:2, surfaceAttribute=skinned?5:3;
+    const char *poseUniform=skinned?"MatrixPalette[1]":"transform";
+    GLboolean poseTranspose=skinned?GL_TRUE:GL_FALSE;
     CGLPixelFormatAttribute attrs[]={kCGLPFAAccelerated,kCGLPFAAllowOfflineRenderers,(CGLPixelFormatAttribute)0};
     CGLPixelFormatObj format=NULL;GLint count=0;CGLContextObj context=NULL;
     require(CGLChoosePixelFormat(attrs,&format,&count)==kCGLNoError && count>0,"offline pixel format");
     require(CGLCreateContext(format,NULL,&context)==kCGLNoError,"offline context");
     CGLDestroyPixelFormat(format);CGLSetCurrentContext(context);
     GLuint p=glCreateProgram();glAttachShader(p,compile(GL_VERTEX_SHADER,argv[1]));glAttachShader(p,compile(GL_FRAGMENT_SHADER,argv[2]));
-    glBindAttribLocation(p,0,"vertex");glBindAttribLocation(p,1,"normal");glBindAttribLocation(p,2,"uv");glBindAttribLocation(p,3,"uv2");glLinkProgram(p);
+    glBindAttribLocation(p,0,"vertex");glBindAttribLocation(p,1,"normal");glBindAttribLocation(p,uvAttribute,"uv");glBindAttribLocation(p,surfaceAttribute,"uv2");
+    if(skinned){glBindAttribLocation(p,2,"boneWeights");glBindAttribLocation(p,3,"boneIndices");}glLinkProgram(p);
     GLint linked;glGetProgramiv(p,GL_LINK_STATUS,&linked);
     if(!linked){char log[8192];glGetProgramInfoLog(p,sizeof(log),NULL,log);fprintf(stderr,"%s\n",log);return 1;}
     glUseProgram(p);
     const GLfloat identity[]={1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1};
     glUniformMatrix4fv(glGetUniformLocation(p,"ModelViewProjection"),1,GL_FALSE,identity);
-    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,identity);
+    glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,identity);
     glUniform1f(glGetUniformLocation(p,"targetDepth"),.5);
     glUniform4f(glGetUniformLocation(p,"TexturePainColor"),0,0,1,1);
     glUniform1f(glGetUniformLocation(p,"Alpha"),1);
@@ -68,8 +74,12 @@ int main(int argc,char **argv) {
     const GLfloat uvs[]={.65,.03125,.65,.03125,.65,.03125,.65,.03125};
     glVertexAttribPointer(0,4,GL_FLOAT,GL_FALSE,0,vertices);glEnableVertexAttribArray(0);
     glVertexAttribPointer(1,4,GL_FLOAT,GL_FALSE,0,normals);glEnableVertexAttribArray(1);
-    glVertexAttribPointer(2,2,GL_FLOAT,GL_FALSE,0,uvs);glEnableVertexAttribArray(2);
-    glVertexAttrib2f(3,.5,.25);
+    glVertexAttribPointer(uvAttribute,2,GL_FLOAT,GL_FALSE,0,uvs);glEnableVertexAttribArray(uvAttribute);
+    if(skinned){
+        glVertexAttrib4f(2,1,0,0,0);glVertexAttrib4f(3,1,0,0,0);
+        require(glGetUniformLocation(p,"MatrixPalette[0]")>=0,"native bone palette must be active");
+    }
+    glVertexAttrib2f(surfaceAttribute,.5,.25);
     int wheel=strstr(argv[2],"Wheel")!=NULL;
     tex(p,0,wheel?"Texture":"Texture0",.3,.32,.34,1);
     if(!wheel){
@@ -101,9 +111,15 @@ int main(int argc,char **argv) {
     // Native transform must affect normals as well as positions. This rotation
     // leaves the test plane drawable while reversing its Z normal.
     GLfloat turned[]={-1,0,0,0,0,1,0,0,0,0,-1,0,0,0,0,1};
-    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,turned);
+    glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,turned);
     sample(p,pixel);require(pixel[0]>30,"transformed normal must face reversed local light");
-    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,identity);
+    glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,identity);
+    if(skinned){
+        GLfloat moved[16];memcpy(moved,identity,sizeof(moved));moved[3]=4; // Native row-form palette is uploaded with transpose=true.
+        glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,moved);
+        sample(p,pixel);require(pixel[3]==0,"bone pose must move door positions outside the old aperture");
+        glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,identity);
+    }
     v3(p,"Light0Colour",0,0,0);v3(p,"AmbientColour",.6,.6,.6);
     if(!wheel){
         // The unique contact atlas uses native UV2 and affects ambient only.
@@ -111,9 +127,9 @@ int main(int argc,char **argv) {
         v3(p,"AmbientColour",1,1,1);sample(p,pixel);int openSurface=pixel[0];
         tex(p,3,"TextureRust",0,0,0,1);sample(p,pixel);
         require(openSurface>pixel[0]+15,"contact bake must shade ambient recesses");
-        glVertexAttrib2f(3,-1,-1);sample(p,pixel);
+        glVertexAttrib2f(surfaceAttribute,-1,-1);sample(p,pixel);
         require(pixel[0]==openSurface,"unbaked UV2 sentinel must not darken fittings");
-        glVertexAttrib2f(3,.5,.25);v3(p,"AmbientColour",0,0,0);
+        glVertexAttrib2f(surfaceAttribute,.5,.25);v3(p,"AmbientColour",0,0,0);
         v3(p,"Light0Direction",0,0,1);v3(p,"Light0Colour",.65,.65,.65);
         sample(p,pixel);int litContact=pixel[0];
         tex(p,3,"TextureRust",1,1,1,1);sample(p,pixel);
@@ -163,12 +179,20 @@ int main(int argc,char **argv) {
         v3(p,"Light0Colour",0,0,0);
         tex(p,0,"Texture0",.2,.27,.28,.58);tex(p,1,"TextureMask",.125,.5,.875,.24);sample(p,pixel);
         require(pixel[3]>=147 && pixel[3]<=149,"cab glass opacity must survive shader");
+        if(skinned){
+            float uninstall[16]={0};uninstall[2]=1;
+            glUniformMatrix4fv(glGetUniformLocation(p,"TextureUninstall1"),1,GL_TRUE,uninstall);
+            sample(p,pixel);require(pixel[3]==0,"native missing/smashed/open driver window must remove only its glass");
+            tex(p,1,"TextureMask",.125,.125,.125,.6);sample(p,pixel);
+            require(pixel[3]>140,"missing driver glass must preserve the metal door leaf");
+            uninstall[2]=0;glUniformMatrix4fv(glGetUniformLocation(p,"TextureUninstall1"),1,GL_TRUE,uninstall);
+        }
         v3(p,"AmbientColour",0,0,0);tex(p,0,"Texture0",.2,.27,.28,1);tex(p,1,"TextureMask",.75,0,0,.25);tex(p,2,"TextureLights",1,.87,.64,1);
         float bulbs[16]={0};glUniformMatrix4fv(glGetUniformLocation(p,"TextureLightsEnables2"),1,GL_FALSE,bulbs);
         sample(p,pixel);require(pixel[0]==0,"disabled bulb must not emit");bulbs[2]=1;
         glUniformMatrix4fv(glGetUniformLocation(p,"TextureLightsEnables2"),1,GL_FALSE,bulbs);
         sample(p,pixel);require(pixel[0]>240 && pixel[1]>200,"native enabled bulb must illuminate lens at night");
     }
-    printf("PASS %s: compile/link, hemisphere, directed/transformed light and offscreen illumination%s\n",argv[2],wheel?"":"/material/opacity/bulb checks");
+    printf("PASS %s%s: compile/link, hemisphere, directed/transformed light and offscreen illumination%s\n",argv[2],skinned?" (skinned door)":"",wheel?"":"/material/opacity/bulb checks");
     CGLSetCurrentContext(NULL);CGLDestroyContext(context);return 0;
 }

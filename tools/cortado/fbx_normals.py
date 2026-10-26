@@ -6,6 +6,7 @@ all geometry/UV arrays. This runs on fresh exported files only, never masters.
 """
 from pathlib import Path
 import struct
+import math
 import zlib
 
 
@@ -24,8 +25,12 @@ def _string(value):
     return b'S' + struct.pack('<I', len(value)) + value
 
 
-def native_normal_bytes(blob):
-    """Return a compatible single-mesh FBX without changing its surface vectors."""
+def native_normal_bytes(blob, direct_normals=None):
+    """Return native-compatible normals, optionally restoring exact corner vectors.
+
+    direct_normals is used by derived rigid parts after Blender custom-normal
+    storage; all other raw FBX properties remain byte-for-byte unchanged.
+    """
     assert blob.startswith(b'Kaydara FBX Binary  \x00\x1a\x00')
     version = struct.unpack_from('<I', blob, 23)[0]
     header, size = ('<QQQB', 25) if version >= 7500 else ('<IIIB', 13)
@@ -71,19 +76,28 @@ def native_normal_bytes(blob):
     fields = {n['name']: n for n in layer['children']}
     if (fields[b'MappingInformationType']['props'] == _string(b'ByPolygonVertex')
             and fields[b'ReferenceInformationType']['props'] == _string(b'Direct')):
-        return blob
-    assert fields[b'MappingInformationType']['props'] == _string(b'ByVertice')
-    assert fields[b'ReferenceInformationType']['props'] == _string(b'IndexToDirect')
-    vectors = _array(fields[b'Normals']['props'])
-    indices = _array(fields[b'NormalsIndex']['props'])
+        if direct_normals is None:
+            return blob
     polygons = _array(next(n for n in geometry['children']
                           if n['name'] == b'PolygonVertexIndex')['props'])
-    expanded = []
-    for raw in polygons:
-        vertex = raw if raw >= 0 else -raw - 1
-        normal = indices[vertex]
-        expanded.extend(vectors[normal * 3:normal * 3 + 3])
-    assert len(expanded) == len(polygons) * 3
+    if direct_normals is not None:
+        expanded = list(direct_normals)
+        assert len(expanded) == len(polygons) * 3, 'One exact normal per FBX corner'
+        assert all(math.isfinite(x) for x in expanded), 'Finite normal vectors required'
+        assert all(abs(sum(x*x for x in expanded[i:i+3])-1) < .0001
+                   for i in range(0,len(expanded),3)), 'Unit normal vectors required'
+    else:
+        mapping = fields[b'MappingInformationType']['props']
+        assert mapping in (_string(b'ByVertice'), _string(b'ByPolygonVertex'))
+        assert fields[b'ReferenceInformationType']['props'] == _string(b'IndexToDirect')
+        vectors = _array(fields[b'Normals']['props'])
+        indices = _array(fields[b'NormalsIndex']['props'])
+        expanded = []
+        for corner, raw in enumerate(polygons):
+            vertex = raw if raw >= 0 else -raw - 1
+            normal = indices[corner if mapping == _string(b'ByPolygonVertex') else vertex]
+            expanded.extend(vectors[normal * 3:normal * 3 + 3])
+        assert len(expanded) == len(polygons) * 3
     kind = chr(fields[b'Normals']['props'][0])
     packed = zlib.compress(struct.pack('<' + str(len(expanded)) + kind, *expanded))
     fields[b'Normals']['props'] = (kind.encode() +
@@ -112,6 +126,6 @@ def native_normal_bytes(blob):
     return b''.join(output) + footer
 
 
-def normalize_native_normals(path):
+def normalize_native_normals(path, direct_normals=None):
     path = Path(path)
-    path.write_bytes(native_normal_bytes(path.read_bytes()))
+    path.write_bytes(native_normal_bytes(path.read_bytes(), direct_normals))

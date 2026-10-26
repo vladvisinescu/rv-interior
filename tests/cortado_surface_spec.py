@@ -3,6 +3,7 @@ from pathlib import Path
 import hashlib
 import json
 import math
+import runpy
 import struct
 from fbx_mesh import nodes, walk
 from png_rgba import rgba8_png
@@ -18,10 +19,18 @@ for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
     uv_layers = [c for n, p, c in geometry[2] if n == 'LayerElementUV']
     assert len(uv_layers) == 2, edition + ': missing separate contact charts'
     primary = {n: p[0] for n, p, c in uv_layers[0] if n in ('UV', 'UVIndex')}
-    for field, values in dict(arrays, **primary).items():
-        digest = hashlib.sha256(struct.pack('<' + str(len(values)) +
-            ('i' if field.endswith('Index') else 'd'), *values)).hexdigest()
-        assert digest == reference['arrays'][edition][field], edition + ': approved ' + field + ' changed'
+    door = ROOT / 'common/media/models_X/vehicles' / (name + '_DriverDoor.fbx')
+    if door.is_file():
+        # A working aperture legitimately changes the fixed mesh arrays. The
+        # assembly check reconstructs the closed fixed/leaf surface against the
+        # original immutable fingerprints and bounded door-work provenance.
+        assembly = runpy.run_path(str(ROOT / 'tools/cortado/doors/check-assembly.py'))
+        assembly['check_installed'](edition)
+    else:
+        for field, values in dict(arrays, **primary).items():
+            digest = hashlib.sha256(struct.pack('<' + str(len(values)) +
+                ('i' if field.endswith('Index') else 'd'), *values)).hexdigest()
+            assert digest == reference['arrays'][edition][field], edition + ': approved ' + field + ' changed'
     contact = {n: p[0] for n, p, c in uv_layers[1] if n in ('UV', 'UVIndex')}
     charts = list(zip(contact['UV'][::2], contact['UV'][1::2]))
     assert all((u == v == -1) or (0 <= u <= 1 and 0 <= v <= .5) for u, v in charts)
@@ -66,4 +75,4 @@ for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
     assert visibility(-6.5, -20.5) > visibility(0, -20.5) + 35, edition + ': contact shading does not reach the case recess'
     script = (ROOT / 'common/media/scripts/vehicles' / ('Cortado65' + edition + '.txt')).read_text()
     assert 'textureRust = Vehicles/' + name + '_Surface,' in script
-print('Cortado surfaces: approved geometry/normals/paint UVs preserved; independent charts and mirrored contact shading reach the actual roof-case recess')
+print('Cortado surfaces: approved corner data preserved outside bounded driver-door work; independent charts and mirrored contact shading reach the actual roof-case recess')

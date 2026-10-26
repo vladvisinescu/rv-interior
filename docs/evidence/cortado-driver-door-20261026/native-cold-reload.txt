@@ -1,0 +1,3 @@
+LOG  : Lua          f:0> CORTADO_DRIVER	CONTROLS_REGISTERED
+LOG  : Lua          f:481> CORTADO_DRIVER	READY_Nightcap	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:975> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821,9954

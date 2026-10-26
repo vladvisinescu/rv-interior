@@ -7,6 +7,7 @@ The previous eight-degree dissolve lowered that crown to 2.205 m.
 from pathlib import Path
 import json
 import math
+import runpy
 from fbx_mesh import nodes, walk
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -96,4 +97,11 @@ for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
         normals.append(n)
     assert max(n[1] for n in normals) > .98, edition + ': crown normals no longer face up'
     assert min(n[1] for n in normals) < .85, edition + ': shoulder normals lost their curve'
+    door = path.with_name('Cortado_' + edition + '_DriverDoor.fbx')
+    if door.is_file():
+        assembly = runpy.run_path(str(ROOT / 'tools/cortado/doors/check-assembly.py'))
+        leaf, _ = assembly['geometry'](door)
+        assert not any(int(c['uv'][0][0] * 8) == tile % 8 and
+                       int(c['uv'][0][1] * 16) == tile // 8 for p in leaf for c in p), \
+            edition + ': roof material moved onto the driver leaf'
 print('Cortado roofs: shipped FBX retains crown/rounded return/circular brow, two roof assemblies and valid imported-format normals in all three editions')

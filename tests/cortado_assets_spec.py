@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib
 import json
+import runpy
 import struct
 import zlib
 
@@ -9,7 +10,21 @@ root=Path(__file__).resolve().parents[1]
 m=json.loads((root/'tools/cortado/native-assets.json').read_text())
 assert m['vehicle']=='Base.Cortado65Nightcap' and m['physics_wheels']==4
 assets={a['name']:a for a in m['assets']}
-assert set(assets)=={'Cortado_Nightcap','Cortado_WheelDriver','Cortado_WheelPassenger'}
+original_assets={'Cortado_Nightcap','Cortado_WheelDriver','Cortado_WheelPassenger'}
+door_path=root/'common/media/models_X/vehicles/Cortado_Nightcap_DriverDoor.fbx'
+split=door_path.is_file()
+# The original source-object inventory stays available after the derived split.
+# The installed assembly is verified against immutable pre-door corner data,
+# rather than replacing that inventory or blessing a new whole-body hash.
+assert original_assets<=set(assets)<=original_assets|{'Cortado_Nightcap_DriverDoor'}
+assert split or set(assets)==original_assets
+if split:
+    assembly=runpy.run_path(str(root/'tools/cortado/doors/check-assembly.py'))
+    assembly['check_installed']('Nightcap')
+    assert str(door_path.relative_to(root)) in {f['path'] for f in m['files']}
+    for path in (root/'common/media/models_X/vehicles/Cortado_Nightcap.fbx',door_path):
+        faces,_=assembly['geometry'](path)
+        assert sum(len(face)-2 for face in faces)<75000,path
 body=assets['Cortado_Nightcap']
 assert 0<body['split_vertices']<65000 and body['triangles']<75000
 assert not any(o['object'].startswith(('Front driver ','Front passenger ','Rear driver ','Rear passenger ')) for o in body['objects'])

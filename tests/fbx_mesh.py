@@ -14,7 +14,7 @@ def nodes(blob):
     n,encoding,length=struct.unpack_from('<III',blob,pos);pos+=12
     raw=blob[pos:pos+length];pos+=length
     if encoding==1:raw=zlib.decompress(raw)
-    props.append(struct.unpack('<'+str(n)+typ,raw))
+    props.append(struct.unpack('<'+str(n)+('q' if typ=='l' else typ),raw))
    elif typ in 'SR':
     n=struct.unpack_from('<I',blob,pos)[0];pos+=4;props.append(blob[pos:pos+n]);pos+=n
    else:

@@ -1,0 +1,87 @@
+LOG  : Lua          f:0> CORTADO_DRIVER	CONTROLS_REGISTERED
+LOG  : Lua          f:8> CORTADO_DRIVER	LOAD_TIMEOUT
+LOG  : Lua          f:369> CORTADO_DRIVER	READY_Nightcap	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:369> CORTADO_DRIVER	BEGIN	1	OPEN
+LOG  : Lua          f:850> CORTADO_DRIVER	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:850> CORTADO_DRIVER	BEGIN	2	CLOSE
+LOG  : Lua          f:1331> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:1331> CORTADO_DRIVER	BEGIN	3	ENTER
+LOG  : Lua          f:2283> CORTADO_DRIVER	NATIVE_ENTRY	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=true	window=false	at=10820.546875,9954.7236328125
+LOG  : Lua          f:2283> CORTADO_DRIVER	BEGIN	4	EXIT
+LOG  : Lua          f:3242> CORTADO_DRIVER	NATIVE_EXIT	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821.37890625,9954.7060546875
+LOG  : Lua          f:3242> CORTADO_DRIVER	BEGIN	5	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:3723> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:3723> CORTADO_DRIVER	BEGIN	6	LOCK_REJECTS_OPEN
+LOG  : Lua          f:4204> CORTADO_DRIVER	LOCKED_OPEN	Base.Cortado65Nightcap	open=false	locked=true	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:4204> CORTADO_DRIVER	BEGIN	7	UNLOCK_OPEN
+LOG  : Lua          f:4683> CORTADO_DRIVER	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:4683> CORTADO_DRIVER	BEGIN	8	WINDOW_OPEN
+LOG  : Lua          f:5044> CORTADO_DRIVER	WINDOW	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=true	at=10821,9954
+LOG  : Lua          f:5044> CORTADO_DRIVER	BEGIN	9	WINDOW_CLOSE
+LOG  : Lua          f:5405> CORTADO_DRIVER	WINDOW	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:5405> CORTADO_DRIVER	BEGIN	10	REMOVE_DOOR
+LOG  : Lua          f:5766> CORTADO_DRIVER	DOOR_ITEM	Base.Cortado65Nightcap	open=true	locked=false	item=false	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:5766> CORTADO_DRIVER	BEGIN	11	RESTORE_DOOR
+LOG  : Lua          f:6127> CORTADO_DRIVER	DOOR_ITEM	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:6127> CORTADO_DRIVER	BEGIN	12	CLOSE_FINAL
+LOG  : Lua          f:6608> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:6608> CORTADO_DRIVER	BEGIN	13	FIXTURE_Sunbrew
+LOG  : Lua          f:6967> CORTADO_DRIVER	READY_Sunbrew	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:6967> CORTADO_DRIVER	BEGIN	14	OPEN
+LOG  : Lua          f:7446> CORTADO_DRIVER	NATIVE_OPEN	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:7446> CORTADO_DRIVER	BEGIN	15	CLOSE
+LOG  : Lua          f:7927> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:7927> CORTADO_DRIVER	BEGIN	16	ENTER
+LOG  : Lua          f:8886> CORTADO_DRIVER	NATIVE_ENTRY	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=true	window=false	at=10820.6552734375,9963.685546875
+LOG  : Lua          f:8886> CORTADO_DRIVER	BEGIN	17	EXIT
+LOG  : Lua          f:9847> CORTADO_DRIVER	NATIVE_EXIT	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10821.4931640625,9963.6220703125
+LOG  : Lua          f:9847> CORTADO_DRIVER	BEGIN	18	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:10328> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:10328> CORTADO_DRIVER	BEGIN	19	LOCK_REJECTS_OPEN
+LOG  : Lua          f:10809> CORTADO_DRIVER	LOCKED_OPEN	Base.Cortado65Sunbrew	open=false	locked=true	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:10809> CORTADO_DRIVER	BEGIN	20	UNLOCK_OPEN
+LOG  : Lua          f:11290> CORTADO_DRIVER	NATIVE_OPEN	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:11290> CORTADO_DRIVER	BEGIN	21	WINDOW_OPEN
+LOG  : Lua          f:11651> CORTADO_DRIVER	WINDOW	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=true	at=10821,9963
+LOG  : Lua          f:11651> CORTADO_DRIVER	BEGIN	22	WINDOW_CLOSE
+LOG  : Lua          f:12011> CORTADO_DRIVER	WINDOW	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:12011> CORTADO_DRIVER	BEGIN	23	REMOVE_DOOR
+LOG  : Lua          f:12372> CORTADO_DRIVER	DOOR_ITEM	Base.Cortado65Sunbrew	open=true	locked=false	item=false	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:12372> CORTADO_DRIVER	BEGIN	24	RESTORE_DOOR
+LOG  : Lua          f:12732> CORTADO_DRIVER	DOOR_ITEM	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:12732> CORTADO_DRIVER	BEGIN	25	CLOSE_FINAL
+LOG  : Lua          f:13212> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9963
+LOG  : Lua          f:13212> CORTADO_DRIVER	BEGIN	26	FIXTURE_CriticalBrew
+LOG  : Lua          f:13569> CORTADO_DRIVER	READY_CriticalBrew	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9972
+LOG  : Lua          f:13569> CORTADO_DRIVER	BEGIN	27	OPEN
+LOG  : Lua          f:14050> CORTADO_DRIVER	NATIVE_OPEN	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:14050> CORTADO_DRIVER	BEGIN	28	CLOSE
+LOG  : Lua          f:14531> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:14531> CORTADO_DRIVER	BEGIN	29	ENTER
+LOG  : Lua          f:15148> CORTADO_DRIVER	NATIVE_ENTRY	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=true	window=false	at=10820.9599609375,9969.4755859375
+LOG  : Lua          f:15148> CORTADO_DRIVER	BEGIN	30	EXIT
+LOG  : Lua          f:16108> CORTADO_DRIVER	NATIVE_EXIT	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10821.6552734375,9969.314453125
+LOG  : Lua          f:16108> CORTADO_DRIVER	BEGIN	31	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:16589> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:16589> CORTADO_DRIVER	BEGIN	32	LOCK_REJECTS_OPEN
+LOG  : Lua          f:17070> CORTADO_DRIVER	LOCKED_OPEN	Base.Cortado65CriticalBrew	open=false	locked=true	item=true	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:17070> CORTADO_DRIVER	BEGIN	33	UNLOCK_OPEN
+LOG  : Lua          f:17551> CORTADO_DRIVER	NATIVE_OPEN	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:17551> CORTADO_DRIVER	BEGIN	34	WINDOW_OPEN
+LOG  : Lua          f:17910> CORTADO_DRIVER	WINDOW	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=true	at=10821,9969
+LOG  : Lua          f:17910> CORTADO_DRIVER	BEGIN	35	WINDOW_CLOSE
+LOG  : Lua          f:18270> CORTADO_DRIVER	WINDOW	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:18270> CORTADO_DRIVER	BEGIN	36	REMOVE_DOOR
+LOG  : Lua          f:18631> CORTADO_DRIVER	DOOR_ITEM	Base.Cortado65CriticalBrew	open=true	locked=false	item=false	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:18631> CORTADO_DRIVER	BEGIN	37	RESTORE_DOOR
+LOG  : Lua          f:18991> CORTADO_DRIVER	DOOR_ITEM	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:18991> CORTADO_DRIVER	BEGIN	38	CLOSE_FINAL
+LOG  : Lua          f:19472> CORTADO_DRIVER	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10821,9969
+LOG  : Lua          f:19472> CORTADO_DRIVER	BEGIN	39	RETURN_NIGHTCAP
+LOG  : Lua          f:19832> CORTADO_DRIVER	READY_Nightcap	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:19832> CORTADO_DRIVER	BEGIN	40	SAVE_OPEN
+LOG  : Lua          f:20313> CORTADO_DRIVER	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:20313> CORTADO_DRIVER	AUTO_COMPLETE
+LOG  : Lua          f:21600> CORTADO_DRIVER	WINDOW	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=true	at=10821,9954
+LOG  : Lua          f:21981> CORTADO_DRIVER	DOOR_ITEM	Base.Cortado65Nightcap	open=true	locked=false	item=false	seated=false	window=false	at=10821,9954
+LOG  : Lua          f:22359> CORTADO_DRIVER	DOOR_ITEM	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10821,9954

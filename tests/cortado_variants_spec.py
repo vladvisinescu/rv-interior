@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib
 import json
+import runpy
 import sys
 from png_rgba import rgba8_png
 
@@ -16,8 +17,20 @@ for key in ('Sunbrew','CriticalBrew'):
     m=json.loads((ROOT/'tools/cortado'/('assets-'+key.lower()+'.json')).read_text())
     assert m['vehicle']=='Base.Cortado65'+key and m['shader']=='CortadoSatinBody'
     assert m['shared_wheel_meshes']==['Cortado_WheelDriver','Cortado_WheelPassenger']
-    assert len(m['assets'])==1 and m['assets'][0]['name']=='Cortado_'+key
-    assert 0<m['assets'][0]['split_vertices']<65000 and m['assets'][0]['triangles']<75000
+    assets={a['name']:a for a in m['assets']}
+    assert {'Cortado_'+key}<=set(assets)<={'Cortado_'+key,'Cortado_'+key+'_DriverDoor'}
+    source_body=assets['Cortado_'+key]
+    assert 0<source_body['split_vertices']<65000 and source_body['triangles']<75000
+    door_path=ROOT/'common/media/models_X/vehicles'/('Cortado_'+key+'_DriverDoor.fbx')
+    if door_path.is_file():
+        assembly=runpy.run_path(str(ROOT/'tools/cortado/doors/check-assembly.py'))
+        assembly['check_installed'](key)
+        assert str(door_path.relative_to(ROOT)) in {f['path'] for f in m['files']}
+        for path in (door_path,door_path.with_name('Cortado_'+key+'.fbx')):
+            faces,_=assembly['geometry'](path)
+            assert sum(len(face)-2 for face in faces)<75000,path
+    else:
+        assert set(assets)=={'Cortado_'+key}
     assert m['source_sha256']!=baseline['source_sha256']
     for record in m['files']:
         data=(ROOT/record['path']).read_bytes()
@@ -48,7 +61,7 @@ for key in ('Sunbrew','CriticalBrew'):
     for wheel in ('Driver','Passenger'):
         assert 'mesh = vehicles/Cortado_Wheel'+wheel+'|Cortado_Wheel'+wheel in script
         assert 'file = Cortado_'+key+'_Wheel'+wheel+',' in script
-    body=m['assets'][0]['objects']
+    body=source_body['objects']
     if key=='Sunbrew':assert any(o['object'].startswith('Sunbrew broad ivory') for o in body)
     else:
         for name in ('Small hobby-club badge','Small rear constellation','Quiet rear orbital pinline'):
