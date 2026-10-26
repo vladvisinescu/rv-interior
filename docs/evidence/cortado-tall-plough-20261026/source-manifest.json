@@ -1,0 +1,30 @@
+{
+  "scope": "Blender-only tall plough revision v2",
+  "files": [
+    {
+      "path": ".local/cortado-ladder-top-fix-20261026/v1/Cortado_ARMOUR_LADDER_TOP_FIXED.blend",
+      "bytes": 2290274,
+      "sha256": "31ffc8be8a0ae16f2da3477213538a671fa6470b700a8195917de17cab03caed"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v2/Cortado_Pewter_TALL_PLOUGH_v2.blend",
+      "bytes": 2291441,
+      "sha256": "b4d58f597202b19239e52b5c2b5b1cbdba50855de9fd639cafd0e7c151fde2f4"
+    },
+    {
+      "path": "tools/cortado/raise-plough-lip.py",
+      "bytes": 4567,
+      "sha256": "17169cc7e6d0472bf0b208d81eb20824590f3268950b922f2d86775ca256a371"
+    },
+    {
+      "path": "docs/evidence/cortado-tall-plough-20261026/plough-detail-v2.png",
+      "bytes": 1040741,
+      "sha256": "6c919272f62e3ee154f3421dd0788811e65ed68cc865fdd62aabac43f29a8022"
+    },
+    {
+      "path": "docs/evidence/cortado-tall-plough-20261026/front-review-v2.png",
+      "bytes": 952490,
+      "sha256": "10f22f039c3893075a72f17aaf6bde7c146a814b30ff0f4282529ac74ad6d27f"
+    }
+  ]
+}

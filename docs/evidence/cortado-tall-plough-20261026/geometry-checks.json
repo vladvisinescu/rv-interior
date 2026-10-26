@@ -1,0 +1,47 @@
+{
+  "changed_objects": [
+    "Armour v1 | Central spine",
+    "Armour v1 | Curved shallow V blade",
+    "Armour v1 | Left blade end plate",
+    "Armour v1 | Rear blade formed rib 0",
+    "Armour v1 | Rear blade formed rib 1",
+    "Armour v1 | Rear blade formed rib 2",
+    "Armour v1 | Rear blade formed rib 3",
+    "Armour v1 | Rear blade formed rib 4",
+    "Armour v1 | Right blade end plate",
+    "Armour v1 | Rolled upper rail -1",
+    "Armour v1 | Rolled upper rail 1"
+  ],
+  "game_deployed": false,
+  "game_exported": false,
+  "ladder_correction_preserved": true,
+  "lip_raise_m": 0.38747587919235227,
+  "mesh_health_issues": {},
+  "mount_triangle_intersections": {
+    "Armour v1 | Blade mount upright -1": 0,
+    "Armour v1 | Blade mount upright 1": 0,
+    "Armour v1 | Mount pin -1": 0,
+    "Armour v1 | Mount pin 1": 0,
+    "Armour v1 | Pinned mounting lug -1": 0,
+    "Armour v1 | Pinned mounting lug 1": 0
+  },
+  "new_lip_top_m": 1.1779758930206299,
+  "old_lip_top_m": 0.7904999852180481,
+  "profile_bounds_m": [
+    [
+      -1.3140000104904175,
+      -3.4516453742980957,
+      0.26499998569488525
+    ],
+    [
+      1.3140000104904175,
+      -2.960451364517212,
+      1.1779758930206299
+    ]
+  ],
+  "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-ladder-top-fix-20261026/v1/Cortado_ARMOUR_LADDER_TOP_FIXED.blend",
+  "unrelated_geometry_changes": [],
+  "unrelated_objects_preserved": 1489,
+  "vertical_gap_m": 0.029999971389770508,
+  "windshield_trim_bottom_m": 1.2079758644104004
+}
