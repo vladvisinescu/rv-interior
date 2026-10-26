@@ -20,6 +20,7 @@ from camper_materials import atlas_texel, LIGHT_ZONES, lit_lens_texel
 from finished_native import GLASS_MASK, MIRROR_MASK
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 from finish_materials import MATERIAL_ZONES, finish_profile
+from fbx_normals import normalize_native_normals
 
 args=sys.argv[sys.argv.index('--')+1:]
 OUT=Path(args[0]).resolve()
@@ -129,7 +130,10 @@ omitted=[]
 for o in objects:
     for mod in o.modifiers:
         if mod.type=='BEVEL':
-            mod.segments=1
+            # Keep the approved roof's rounded shoulder/lip silhouette. The
+            # general one-segment reduction turns these into visible chamfers.
+            mod.segments={'Crowned roof and rounded shoulders':3,
+                'Projecting front brow':4}.get(o.name,1)
             if 'tire tread' in o.name or max(o.dimensions)<.05:mod.show_viewport=False;mod.show_render=False
     if o.type=='CURVE':o.data.bevel_resolution=0;o.data.resolution_u=2
     if o.type=='FONT':o.data.resolution_u=3;o.data.bevel_resolution=0
@@ -200,6 +204,9 @@ def export(name,selected,origin):
         bpy.ops.export_scene.fbx(filepath=str(OUT/'models'/(name+'.fbx')),use_selection=True,object_types={'MESH'},
             global_scale=.01,apply_unit_scale=False,apply_scale_options='FBX_SCALE_NONE',bake_space_transform=True,
             axis_forward='-Z',axis_up='Y',add_leaf_bones=False)
+    # PZ's bundled Assimp discards Blender's indexed per-vertex normal layer.
+    # Expand the same authored vectors to its supported polygon-corner format.
+    normalize_native_normals(OUT/'models'/(name+'.fbx'))
     assets.append(dict(name=name,vertices=len(vertices),faces=len(faces),triangles=len(data.loop_triangles),
         split_vertices=len(split),min_m=[min(p[i] for p in vertices)/10 for i in range(3)],
         max_m=[max(p[i] for p in vertices)/10 for i in range(3)],discarded_degenerate=discarded,objects=stats))

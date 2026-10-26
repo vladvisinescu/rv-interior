@@ -398,10 +398,10 @@
   "assets": [
     {
       "name": "Cortado_Sunbrew",
-      "vertices": 39003,
-      "faces": 27541,
-      "triangles": 72283,
-      "split_vertices": 40190,
+      "vertices": 39339,
+      "faces": 27873,
+      "triangles": 72955,
+      "split_vertices": 40526,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -1006,8 +1006,8 @@
         },
         {
           "object": "Crowned roof and rounded shoulders",
-          "before_faces": 314,
-          "after_faces": 314,
+          "before_faces": 522,
+          "after_faces": 522,
           "crown_height_m": 2.2200000286102295,
           "dissolve_degrees": 0.5
         },
@@ -2413,8 +2413,8 @@
         },
         {
           "object": "Projecting front brow",
-          "before_faces": 26,
-          "after_faces": 26
+          "before_faces": 150,
+          "after_faces": 150
         },
         {
           "object": "Rack shoe bolt",
@@ -5157,7 +5157,7 @@
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew.fbx",
-      "sha256": "1dba0a6b70a592e73ca2cf1f1cb0d2f7166a3af758d9875bbcf9fd2838c80d46"
+      "sha256": "c13e450f8a9d8ab4b6ae952e2b5103790b7f6a8612b7deef47b61618e54ed9bd"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew.png",
@@ -5285,6 +5285,6 @@
     "Cortado_WheelDriver",
     "Cortado_WheelPassenger"
   ],
-  "runtime_status": "Combined corrected-roof and shader native review pending; four-shader offscreen checks passed",
+  "runtime_status": "Mac SP: corrected body/wheel normals and all three daylight appearances verified; night/lamp evidence in docs/cortado-native-normals-20261026.md; Deck/MP visual acceptance pending",
   "shader_revision": "2026-10-26 native ambient/direct only; no skybox dependency"
 }

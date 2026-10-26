@@ -1,5 +1,8 @@
 # Cortado exterior shader repair — 2026-10-26
 
+> Follow-up: [native normal import repair](cortado-native-normals-20261026.md)
+> identifies the systemic flat shading cause and records the resumed Mac checks.
+
 User feedback: exteriors looked glassy and apparently lit from every angle.
 This pass changes material/light response on all three editions. Approved FBX
 geometry, color/light/mask PNGs, vehicle scripts, physics, cab opacity, opaque

@@ -338,10 +338,10 @@
   "assets": [
     {
       "name": "Cortado_Nightcap",
-      "vertices": 38987,
-      "faces": 27537,
-      "triangles": 72275,
-      "split_vertices": 40174,
+      "vertices": 39323,
+      "faces": 27869,
+      "triangles": 72947,
+      "split_vertices": 40510,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -946,8 +946,8 @@
         },
         {
           "object": "Crowned roof and rounded shoulders",
-          "before_faces": 314,
-          "after_faces": 314,
+          "before_faces": 522,
+          "after_faces": 522,
           "crown_height_m": 2.2200000286102295,
           "dissolve_degrees": 0.5
         },
@@ -2353,8 +2353,8 @@
         },
         {
           "object": "Projecting front brow",
-          "before_faces": 26,
-          "after_faces": 26
+          "before_faces": 150,
+          "after_faces": 150
         },
         {
           "object": "Rack shoe bolt",
@@ -5277,15 +5277,15 @@
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_Nightcap.fbx",
-      "sha256": "d9c04258c8003105b22dab91d27ccf062d0fdd86c72f0d5d1ffc709ff3de12ce"
+      "sha256": "f4fcfba02e0c733fb8c9564d829d53b18257a05e271cfd3f95bb3d41eebecf61"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_WheelDriver.fbx",
-      "sha256": "c4e56fa7a632614f76f1b693060c8d5e2a2c084e70ebe08d9f78ec5d6603afc2"
+      "sha256": "00ccb845c2afc2cdfa3a50c5374ac5c12f6dfa1817ac4e92b72e5b8835a882d0"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_WheelPassenger.fbx",
-      "sha256": "f285935221d90bf02cf6110f2afb795b0396500b5aca255b14eea66ceb733035"
+      "sha256": "b48fed064d44c2e3622c683c6f5a8c6f135f6d63bbdc8bc6fa925eb9ec2235fe"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap.png",
@@ -5408,5 +5408,5 @@
   "privacy_glazing": "opaque smoked side living and rear door panes",
   "living_area_mesh": "omitted; front cab retained",
   "shader_revision": "2026-10-26 native ambient/direct only; no skybox dependency",
-  "runtime_status": "Combined corrected-roof and shader native review pending; four-shader offscreen checks passed"
+  "runtime_status": "Mac SP: corrected body/wheel normals and all three daylight appearances verified; night/lamp evidence in docs/cortado-native-normals-20261026.md; Deck/MP visual acceptance pending"
 }

@@ -117,9 +117,48 @@ Run `python3 tools/cortado/check-shaders.py` for all four shader compile/link an
 framebuffer checks. This replaces the manual staging procedure above and checks
 native binding requirements, directed/transformed light, dark optics, matte
 materials and lamp switches. Only generated files under ignored `.local/` are
-written. Native combined roof/shader review remains pending: the user requested
-the running game be left untouched before that review completed. See
-`docs/cortado-exterior-shaders-20261026.md` for causes, evidence and limits.
+written. Native roof/shader comparisons and the subsequent normal-import repair
+are recorded in `docs/cortado-native-normals-20261026.md`. See
+`docs/cortado-exterior-shaders-20261026.md` for shader causes, evidence and limits.
 
 The requested working-door and hinge implementation is planned separately in
 `docs/cortado-doors-hinges-plan-20261026.md`. No animated doors ship in this pass.
+
+## Native FBX normal import check
+
+`fbx_normals.py` converts fresh Blender exports to `ByPolygonVertex/Direct`
+normals. The isolated game's bundled Assimp silently drops the previous
+`ByVertice/IndexToDirect` channel. `tests/cortado_normals_spec.py` checks all three
+body files and both shared wheels; `CheckNativeNormals.java` additionally imports
+those files through the actual bundled native library, without launching PZ.
+
+From this repository on the isolated arm64 Mac, use the existing cached ECJ
+3.44.0 compiler (the same pinned compiler described in `docs/map-conversion.md`).
+Its SHA-256 must be
+`14c46ddc2e511c46c998da728f6a80f13a689c920f3832402f7ad150f6a6188d`.
+The following uses the already-present cache; it downloads and installs nothing:
+
+```sh
+CORTADO_BUNDLE='/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app'
+CORTADO_JAVA="$CORTADO_BUNDLE/Contents/PlugIns/jre-aarch64/Contents/Home/bin/java"
+CORTADO_JAR="$CORTADO_BUNDLE/Contents/Java/projectzomboid.jar"
+CORTADO_ECJ='.local/bridge-prototype/ecj-3.44.0.jar'
+shasum -a 256 "$CORTADO_ECJ"
+mkdir -p .local/cortado-native-check
+"$CORTADO_JAVA" -jar "$CORTADO_ECJ" -25 -cp "$CORTADO_JAR" \
+  -d .local/cortado-native-check tools/cortado/CheckNativeNormals.java
+"$CORTADO_JAVA" --enable-native-access=ALL-UNNAMED \
+  -cp ".local/cortado-native-check:$CORTADO_JAR" CheckNativeNormals \
+  "$CORTADO_BUNDLE/Contents/Java/libjassimp.dylib" \
+  common/media/models_X/vehicles/Cortado_Nightcap.fbx \
+  common/media/models_X/vehicles/Cortado_Sunbrew.fbx \
+  common/media/models_X/vehicles/Cortado_CriticalBrew.fbx \
+  common/media/models_X/vehicles/Cortado_WheelDriver.fbx \
+  common/media/models_X/vehicles/Cortado_WheelPassenger.fbx
+```
+
+Generated classes stay under ignored `.local/`. No Java or compiler is a runtime
+mod dependency. A passing import proves the library receives varied unit normals;
+native lighting, appearance and physical Deck results remain separate checks.
+See `docs/cortado-native-normals-20261026.md` for the diagnosed fallback and native
+comparison evidence. Working doors/hinges remain the separate planned follow-up.

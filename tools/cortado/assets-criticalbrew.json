@@ -424,10 +424,10 @@
   "assets": [
     {
       "name": "Cortado_CriticalBrew",
-      "vertices": 42075,
-      "faces": 28309,
-      "triangles": 73819,
-      "split_vertices": 43262,
+      "vertices": 42411,
+      "faces": 28641,
+      "triangles": 74491,
+      "split_vertices": 43598,
       "min_m": [
         -1.377500057220459,
         -3.121700096130371,
@@ -2482,8 +2482,8 @@
         },
         {
           "object": "Crowned roof and rounded shoulders",
-          "before_faces": 314,
-          "after_faces": 314,
+          "before_faces": 522,
+          "after_faces": 522,
           "crown_height_m": 2.2200000286102295,
           "dissolve_degrees": 0.5
         },
@@ -4219,8 +4219,8 @@
         },
         {
           "object": "Projecting front brow",
-          "before_faces": 26,
-          "after_faces": 26
+          "before_faces": 150,
+          "after_faces": 150
         },
         {
           "object": "Quiet rear orbital pinline",
@@ -9023,7 +9023,7 @@
   "files": [
     {
       "path": "common/media/models_X/vehicles/Cortado_CriticalBrew.fbx",
-      "sha256": "1f58cb8344526da9f500f3334a522b8f12cc8f8789428ffd4aa3cc215b98baab"
+      "sha256": "ea644d22c5f7798b5c430d35a7ec5f8f1032ed638207e110b4995d421d51190f"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_CriticalBrew.png",
@@ -9151,6 +9151,6 @@
     "Cortado_WheelDriver",
     "Cortado_WheelPassenger"
   ],
-  "runtime_status": "Combined corrected-roof and shader native review pending; four-shader offscreen checks passed",
+  "runtime_status": "Mac SP: corrected body/wheel normals and all three daylight appearances verified; night/lamp evidence in docs/cortado-native-normals-20261026.md; Deck/MP visual acceptance pending",
   "shader_revision": "2026-10-26 native ambient/direct only; no skybox dependency"
 }

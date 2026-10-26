@@ -1,5 +1,8 @@
 # Cortado roof crown export repair — 2026-10-26
 
+> Follow-up: [native normal import repair](cortado-native-normals-20261026.md)
+> identifies the systemic flat shading cause and records the resumed Mac checks.
+
 The user's plum Nightcap photo shows a bright roof with little definition at
 its front curve. Offline inspection separates a real geometry reduction defect
 from the shader/lighting investigation. This repair preserves the approved
