@@ -99,25 +99,50 @@ case, roof fittings and lower recesses. These are visual spot checks, not a
 photorealistic-rendering or performance certification. The comparison vehicles
 settle at slightly different physics angles; captures are not pixel-matched.
 Fine solar-cell patterning is also visible in the old reference. The final
-optical AO exclusion avoids amplifying coplanar-layer artifacts, but that final
-refinement has only offscreen verification so far.
+optical AO exclusion avoids amplifying coplanar-layer artifacts.
 
-The Mac locked during the comparison. Native controls stopped; final-refinement
-review, other editions/heading/night/lamp checks and clean shutdown remain pending
-manual unlock. The isolated Tour is paused in Run34 with its exact-world probe
-and reference files; they are not in the source payload. Preferences before this
-run are backed up under `.local/cortado-realism-v6/preferences/`. After authorized
-resumption, normally save/quit, remove the exact temporary probe/reference files
-by restoring common/ and 42/ snapshots, and restore preferences after checking
-for intervening user changes. Do not close another session or alter the normal
-game to complete this cleanup. The Deck is closed by user instruction; no retry,
-transfer or launch was attempted in this iteration.
+## Final Mac review and cleanup
 
-The final host-validated candidate was checksum-synced with
+After the user unlocked the Mac and loaded Run34 on 2026-10-26, the exact final
+candidate was reviewed in the isolated Tour. All three editions rendered at
+settled noon (day strength about 0.84075, night strength 0). Nightcap was also
+reviewed at all four physical headings. Roof-case contact shade, rounded edges,
+lower recesses, solar surfaces and the transparent cab remained readable;
+rear/privacy glazing stayed opaque. No Cortado shader errors appeared in the
+native console. These are visual spot checks of the final shader, not a
+photorealistic-rendering or performance certification.
+
+Nightcap was observed at native midnight with day/ambient strength 0 and night
+strength 1, with headlights disabled and enabled. The body darkened and retained
+orange illumination from nearby street lighting; this is not an unlit blackout
+scene. Enabled headlight lenses were visibly luminous while the surrounding
+body remained dark. The additional individual-bulb-removal console experiment
+was truncated/rejected before execution and is not counted as a pass. The satin
+editions were checked in daylight; separate native satin-night, bulb-removal,
+multiplayer and physical Deck performance checks remain outside this result.
+Existing offscreen darkness, lamp-channel and optical checks remain passing.
+
+Raw native captures and settled-scene logs are retained under ignored
+`.local/cortado-realism-v6/final-*`. The lamp-on saved capture is obscured by a
+mechanics panel; the unobscured luminous lenses were subsequently inspected in
+the live view. Captures were not generated, retouched or made pixel-matched.
+Intermittent native mouse routing and console-command length limits constrained
+the extra diagnostics; they do not establish shader failures or successful bulb
+removal.
+
+The Tour was closed through its normal application Quit command. The native
+console records world/global-data saving and `GameThread exited`; the exact
+Tour process was then confirmed absent. Cleanup restored only this mod's exact
+common/ and 42/ payload directories, verified checksum parity, and removed the
+world-scoped probe plus all development reference files. `options.ini` and
+`latestSave.ini` were restored byte-for-byte to their pre-Run34 backups, with no
+intervening preference changes. The disposable Run34 save is retained as test
+evidence and is no longer the selected latest save. No production save, normal
+game, Workshop source or enabled-mod list was changed.
+
+The final candidate was previously checksum-synced with
 `./scripts/sync-previews.sh --mac` to the standard isolated Mac preview, which
-remains disabled in its default mod list. This does not overwrite the paused
-Tour comparison session. The running Tour still has the initial candidate and
-reference snapshot; it must load the final optical refinement after a future
-authorized restart/review. No enabled-mod list, normal-game payload or Deck file
-was changed. The source candidate is reviewable while these native checks remain
-pending; it is not a claim of final visual acceptance.
+remains disabled in its default mod list. The cleaned Tour now also matches that
+canonical payload. The Deck remains closed by user instruction; no retry,
+transfer or launch was attempted. The candidate is available for user visual
+review; this record does not claim final user acceptance.
