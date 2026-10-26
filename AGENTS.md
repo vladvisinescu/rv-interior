@@ -41,6 +41,14 @@ checks for meaningful changes.
 - Do not pretend unloaded rooms or vehicles are fully simulated. Bound work,
   gate recurring diagnostics and measure before optimizing.
 
+## Vehicle modeling and native integration
+
+Before new or resumed vehicle modeling, materials, export or native testing,
+read [docs/cortado-development-handoff.md](docs/cortado-development-handoff.md).
+It consolidates verified Cortado lessons, MCP/Mac workflow, reusable checks and
+engine limits. Then read the selected family's current handoff/manifests and
+latest Jira comments; preserve its own approved design and acceptance scope.
+
 ## Interior design preferences
 
 For new or revised interior designs, read [docs/decoration-design-guide.md](docs/decoration-design-guide.md).
