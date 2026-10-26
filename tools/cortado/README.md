@@ -201,3 +201,20 @@ The corrected HD body exceeds the legacy triangle target, so export success is
 not an installation or performance acceptance. See
 [the export record](../../docs/cortado-approved-export-20261026.md) for exact
 commands, measured costs, evidence, and remaining native work.
+
+## Six equipped/stock variants — 2026-10-26
+
+The current delivery replaces Nightcap's appearance/name with approved Pewter
+while retaining its internal ID. Sunbrew and Critical Brew keep their palettes.
+Each has a separate bare stock script. See
+[the six-variant record](../../docs/cortado-six-variants-20261026.md) for identities,
+source pins, omission policy, commands, verification and deployment scope.
+
+On the hash-pinned grey master, background Blender runs
+`prepare-six-sources.py -- FRESH_DIR EDITION`; export each resulting pinned
+source with `export-approved-review.py -- FRESH_DIR EDITION`. Independently run
+`check-review-export.py STAGE_ROOT --negative-controls --predecessor OLD_V2_STAGE`
+and `check-review-native.py STAGE_ROOT`. After both pass,
+`capture-cab-reference.py STAGE_ROOT --six` writes the reference once;
+`install-approved-review.py STAGE_ROOT --check` preflights all six before an
+installation without `--check`. Existing references are never overwritten.

@@ -52,7 +52,7 @@ def sample(rows,tile):
 
 def luminance(rgb):return sum(c*w for c,w in zip(rgb,(.2126,.7152,.0722)))
 
-for edition in rc.EDITIONS:
+for edition in ('Nightcap','Sunbrew','CriticalBrew'):
     name='Cortado_'+edition;expected=rc.reference()['editions'][edition]
     faces,_=rc.assembly()['geometry'](ROOT/'common/media/models_X/vehicles'/(name+'.fbx'))
     owners=expected['models'][name]['owners']
@@ -71,12 +71,17 @@ for edition in rc.EDITIONS:
     roof=sample(rows,tiles['Nightcap | Lavender roof'])
     housing=sample(rows,tiles['Nightcap preview | charcoal roof vent'])
     ratio=luminance(housing)/max(luminance(roof),1)
-    assert (1.35<ratio<2.2 if edition=='Nightcap' else .80<ratio<.97), (edition,roof,housing,ratio)
+    assert .80<ratio<.97, (edition,roof,housing,ratio)
     tile=tiles['Nightcap preview | charcoal roof vent']
     shroud=groups['Loadout study | Vintage A/C shroud']
     assert all((int(c['uv'][0][0]*8),int(c['uv'][0][1]*16))==(tile%8,tile//8) for f in shroud for c in f)
     old=rc.reference(rc.PREVIOUS_REVISION)['editions'][edition]
-    assert expected['materials']==old['materials'], 'Atlas roles or stable slots changed'
-    assert expected['files']['textures/'+name+'_Mask.png']==old['files']['textures/'+name+'_Mask.png']
-    assert expected['files']['textures/'+name+'_Lights.png']==old['files']['textures/'+name+'_Lights.png']
+    # Pewter adds four paint roles; the other two retain their approved atlas.
+    if edition != 'Nightcap':
+        assert expected['materials']==old['materials'], 'Atlas roles or stable slots changed'
+        for suffix in ('_Mask','_Lights'):
+            assert expected['files']['textures/'+name+suffix+'.png']==old['files']['textures/'+name+suffix+'.png']
+    old_slots={m['alias']:m['tile'] for m in old['materials']}
+    for alias in ('Nightcap | Aged ivory stripe','Nightcap | Bright worn metal','Nightcap | Rubber','Nightcap | Satin dark steel'):
+        assert tiles[alias]==old_slots[alias], 'Shared wheel atlas slot moved'
 print('Cortado details: 48 wall-contact rays, connected mounts, floating-mount negatives, three roof palettes and stable atlas/mask/light roles pass')

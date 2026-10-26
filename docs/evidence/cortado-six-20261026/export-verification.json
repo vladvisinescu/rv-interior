@@ -1,0 +1,235 @@
+{
+  "passed": true,
+  "source_sha256": "e0401c4b59277723391333edad986b921168c78f53eb8b4a150ec4bff3eb59e7",
+  "editions": [
+    {
+      "edition": "Nightcap",
+      "models": [
+        {
+          "model": "Cortado_Nightcap",
+          "split_corner_values": 58047,
+          "triangles": 82496,
+          "max_corner_error": 7.724761962890625e-05
+        },
+        {
+          "model": "Cortado_Nightcap_FixedShell",
+          "split_corner_values": 51806,
+          "triangles": 73722,
+          "max_corner_error": 4.8082321882247925e-05
+        },
+        {
+          "model": "Cortado_Nightcap_DriverDoor",
+          "split_corner_values": 4084,
+          "triangles": 5272,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_Nightcap_PassengerDoor",
+          "split_corner_values": 3941,
+          "triangles": 5154,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_Nightcap_RearDoor",
+          "split_corner_values": 2276,
+          "triangles": 3620,
+          "max_corner_error": 0
+        }
+      ],
+      "paint_sample": "a0a0a0",
+      "unaffected_predecessor_owners": 1079
+    },
+    {
+      "edition": "Sunbrew",
+      "models": [
+        {
+          "model": "Cortado_Sunbrew",
+          "split_corner_values": 58031,
+          "triangles": 82488,
+          "max_corner_error": 7.724761962890625e-05
+        },
+        {
+          "model": "Cortado_Sunbrew_FixedShell",
+          "split_corner_values": 51798,
+          "triangles": 73718,
+          "max_corner_error": 4.8082321882247925e-05
+        },
+        {
+          "model": "Cortado_Sunbrew_DriverDoor",
+          "split_corner_values": 4076,
+          "triangles": 5268,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_Sunbrew_PassengerDoor",
+          "split_corner_values": 3933,
+          "triangles": 5150,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_Sunbrew_RearDoor",
+          "split_corner_values": 2276,
+          "triangles": 3620,
+          "max_corner_error": 0
+        }
+      ],
+      "paint_sample": "c4875d",
+      "unaffected_predecessor_owners": 1087
+    },
+    {
+      "edition": "CriticalBrew",
+      "models": [
+        {
+          "model": "Cortado_CriticalBrew",
+          "split_corner_values": 61103,
+          "triangles": 84024,
+          "max_corner_error": 7.724761962890625e-05
+        },
+        {
+          "model": "Cortado_CriticalBrew_FixedShell",
+          "split_corner_values": 54870,
+          "triangles": 75254,
+          "max_corner_error": 4.8082321882247925e-05
+        },
+        {
+          "model": "Cortado_CriticalBrew_DriverDoor",
+          "split_corner_values": 4076,
+          "triangles": 5268,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_CriticalBrew_PassengerDoor",
+          "split_corner_values": 3933,
+          "triangles": 5150,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_CriticalBrew_RearDoor",
+          "split_corner_values": 2276,
+          "triangles": 3620,
+          "max_corner_error": 0
+        }
+      ],
+      "paint_sample": "35696c",
+      "unaffected_predecessor_owners": 1855
+    },
+    {
+      "edition": "NightcapStock",
+      "models": [
+        {
+          "model": "Cortado_NightcapStock",
+          "split_corner_values": 23799,
+          "triangles": 34766,
+          "max_corner_error": 7.724761962890625e-05
+        },
+        {
+          "model": "Cortado_NightcapStock_FixedShell",
+          "split_corner_values": 18758,
+          "triangles": 27532,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_NightcapStock_DriverDoor",
+          "split_corner_values": 3394,
+          "triangles": 4348,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_NightcapStock_PassengerDoor",
+          "split_corner_values": 3228,
+          "triangles": 4240,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_NightcapStock_RearDoor",
+          "split_corner_values": 1789,
+          "triangles": 2994,
+          "max_corner_error": 0
+        }
+      ],
+      "paint_sample": "a0a0a0",
+      "preserved_equipped_owners": 338
+    },
+    {
+      "edition": "SunbrewStock",
+      "models": [
+        {
+          "model": "Cortado_SunbrewStock",
+          "split_corner_values": 23778,
+          "triangles": 34758,
+          "max_corner_error": 7.724761962890625e-05
+        },
+        {
+          "model": "Cortado_SunbrewStock_FixedShell",
+          "split_corner_values": 18745,
+          "triangles": 27528,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_SunbrewStock_DriverDoor",
+          "split_corner_values": 3385,
+          "triangles": 4344,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_SunbrewStock_PassengerDoor",
+          "split_corner_values": 3220,
+          "triangles": 4236,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_SunbrewStock_RearDoor",
+          "split_corner_values": 1789,
+          "triangles": 2994,
+          "max_corner_error": 0
+        }
+      ],
+      "paint_sample": "c4875d",
+      "preserved_equipped_owners": 332
+    },
+    {
+      "edition": "CriticalBrewStock",
+      "models": [
+        {
+          "model": "Cortado_CriticalBrewStock",
+          "split_corner_values": 26850,
+          "triangles": 36294,
+          "max_corner_error": 7.724761962890625e-05
+        },
+        {
+          "model": "Cortado_CriticalBrewStock_FixedShell",
+          "split_corner_values": 21817,
+          "triangles": 29064,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_CriticalBrewStock_DriverDoor",
+          "split_corner_values": 3385,
+          "triangles": 4344,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_CriticalBrewStock_PassengerDoor",
+          "split_corner_values": 3220,
+          "triangles": 4236,
+          "max_corner_error": 0
+        },
+        {
+          "model": "Cortado_CriticalBrewStock_RearDoor",
+          "split_corner_values": 1789,
+          "triangles": 2994,
+          "max_corner_error": 0
+        }
+      ],
+      "paint_sample": "35696c",
+      "preserved_equipped_owners": 1100
+    }
+  ],
+  "negative_controls": [
+    "duplicate fixed-body polygon rejected",
+    "altered p rejected",
+    "altered uv rejected"
+  ],
+  "installed": false,
+  "game_runtime_verified": false
+}

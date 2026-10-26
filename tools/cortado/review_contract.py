@@ -12,12 +12,12 @@ import math
 import runpy
 
 ROOT = Path(__file__).resolve().parents[2]
-REVISION = 'fitted-ladder-roof-v2-20261026'
-SOURCE_SHA = '446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74'
-REFERENCE = ROOT/'tools/cortado/approved-review-20261026/detail-v2-reference.json'
-REFERENCE_SHA = '6d81d536f873a53d0931e25bad24d2b4763662fabdee66a3ff19de1cf9c97faa'
-PREVIOUS_REVISION = 'clean-seam-cab-20261026'
-EDITIONS = ('Nightcap', 'Sunbrew', 'CriticalBrew')
+from six_variants import EDITIONS, REVISION, MASTER_SHA
+SOURCE_PINS = ROOT/'tools/cortado/six-source-manifest.json'
+SOURCE_SHA = MASTER_SHA
+REFERENCE = ROOT/'tools/cortado/approved-review-20261026/six-reference.json'
+REFERENCE_SHA = '4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c'
+PREVIOUS_REVISION = 'fitted-ladder-roof-v2-20261026'
 
 
 def sha(path):
@@ -38,16 +38,25 @@ def reference(revision=REVISION):
         path = REFERENCE.with_name('detail-reference.json')
         digest = '5826cac48aa0cac818a395dd61f3e116b01c033059ba9fdb5315bab3f0ca09a4'
         source = '327531f3b7ab1187ee8f19820eb0b8a45deddf1c86ace559f8ade5e11c0d2973'
-    elif revision == PREVIOUS_REVISION:
+    elif revision == 'clean-seam-cab-20261026':
         path = REFERENCE.with_name('clean-seam-reference.json')
         digest = 'eb2888823b43111b85dbe0cd7316f47de4139eec4b17ccb148664dffdee739ec'
         source = 'a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812'
+    elif revision == PREVIOUS_REVISION:
+        path = REFERENCE.with_name('detail-v2-reference.json')
+        digest = '6d81d536f873a53d0931e25bad24d2b4763662fabdee66a3ff19de1cf9c97faa'
+        source = '446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74'
     else:
         assert revision == REVISION
         path, digest, source = REFERENCE, REFERENCE_SHA, SOURCE_SHA
     assert sha(path) == digest, 'Preservation reference changed'
     value = json.loads(path.read_text())
     assert value['revision'] == revision and value['source_sha256'] == source
+    if revision == REVISION:
+        assert sha(SOURCE_PINS) == value['source_manifest_sha256']
+        pins = json.loads(SOURCE_PINS.read_text())['editions']
+        assert set(value['editions']) == set(EDITIONS)
+        assert all(value['editions'][e]['source_sha256'] == pins[e]['source_sha256'] for e in EDITIONS)
     return value
 
 
@@ -57,9 +66,11 @@ def assembly():
 
 
 def budget(manifest):
-    if manifest.get('revision') not in (REVISION, PREVIOUS_REVISION, 'fitted-ladder-roof-20261026', 'concealed-cab-20261026', 'approved-audit-20261026'):
+    if manifest.get('revision') not in (REVISION, PREVIOUS_REVISION, 'clean-seam-cab-20261026', 'fitted-ladder-roof-20261026', 'concealed-cab-20261026', 'approved-audit-20261026'):
         return 75000
-    assert manifest['source_sha256'] == reference(manifest['revision'])['source_sha256']
+    contract = reference(manifest['revision'])
+    expected = contract['editions'][manifest['edition']]['source_sha256'] if manifest['revision'] == REVISION else contract['source_sha256']
+    assert manifest['source_sha256'] == expected
     return reference(manifest['revision'])['triangle_limit']
 
 
@@ -131,7 +142,8 @@ def check(edition, model_dir=None, texture_dir=None, manifest=None):
     model_dir = model_dir or ROOT/'common/media/models_X/vehicles'
     texture_dir = texture_dir or ROOT/'common/media/textures/Vehicles'
     if manifest is not None:
-        assert manifest['source_sha256'] == contract['source_sha256']
+        assert manifest['source_sha256'] == (expected['source_sha256'] if revision == REVISION else contract['source_sha256'])
+        if revision == REVISION:assert manifest['source_master_sha256'] == SOURCE_SHA
         assert manifest['materials'] == expected['materials']
     for rel, digest in expected['files'].items():
         directory = model_dir if rel.startswith('models/') else texture_dir
@@ -146,7 +158,7 @@ def check(edition, model_dir=None, texture_dir=None, manifest=None):
     owners = {o['owner'] for c in expected['models'].values() for o in c['owners']}
     assert not owners & cab and len(cab) == 31
     roof(fixed, expected['models'][prefix])
-    if revision in (REVISION, PREVIOUS_REVISION, 'fitted-ladder-roof-20261026', 'concealed-cab-20261026'):
+    if revision in (REVISION, PREVIOUS_REVISION, 'clean-seam-cab-20261026', 'fitted-ladder-roof-20261026', 'concealed-cab-20261026'):
         enclosure(fixed, expected['models'][prefix])
     return dict(protected_fixed=len(fixed), protected_moving=len(leaf),
         omitted_cab_owners=len(cab), aperture_rays=aperture(fixed, leaf, contract.get('driver_pivot_fbx')),

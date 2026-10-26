@@ -1,6 +1,6 @@
 {
-  "source_sha256": "446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74",
-  "source_name": "Cortado_FITTED_LADDER_ROOF_20261026.blend",
+  "source_sha256": "fbec659184f24d4df4392a3c23b55052633f955ba50dc8c33f60a161c54d82a5",
+  "source_name": "Cortado_Nightcap_READY.blend",
   "vehicle": "Base.Cortado65Nightcap",
   "atlas_size": 1024,
   "materials": [
@@ -356,19 +356,6 @@
       "roughness": 0.6
     },
     {
-      "alias": "Nightcap | Lavender side ribbon",
-      "tile": 18,
-      "lamp": null,
-      "surface": null,
-      "mask_rgb": [
-        0.125,
-        0.125,
-        0.125
-      ],
-      "material_kind": "paint",
-      "roughness": 0.6
-    },
-    {
       "alias": "Nightcap | Olive storage cases",
       "tile": 19,
       "lamp": null,
@@ -512,8 +499,60 @@
       "roughness": 0.64
     },
     {
-      "alias": "Solar study | LCD glass",
+      "alias": "Pewter study | Brushed grey flash",
       "tile": 40,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
+    },
+    {
+      "alias": "Pewter study | Graphite quarter panel",
+      "tile": 41,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.78
+    },
+    {
+      "alias": "Pewter study | Pewter inset flash",
+      "tile": 42,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.78
+    },
+    {
+      "alias": "Pewter study | Slate lower keyline",
+      "tile": 43,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
+    },
+    {
+      "alias": "Solar study | LCD glass",
+      "tile": 44,
       "lamp": null,
       "surface": null,
       "mask_rgb": [
@@ -526,7 +565,7 @@
     },
     {
       "alias": "Solar study | black cable and gasket",
-      "tile": 41,
+      "tile": 45,
       "lamp": null,
       "surface": null,
       "mask_rgb": [
@@ -539,7 +578,7 @@
     },
     {
       "alias": "Solar study | cast aluminum",
-      "tile": 42,
+      "tile": 46,
       "lamp": null,
       "surface": null,
       "mask_rgb": [
@@ -552,58 +591,6 @@
     },
     {
       "alias": "Solar study | printed markings",
-      "tile": 43,
-      "lamp": null,
-      "surface": null,
-      "mask_rgb": [
-        0.125,
-        0.125,
-        0.125
-      ],
-      "material_kind": "paint",
-      "roughness": 0.78
-    },
-    {
-      "alias": "Solar study | red isolator and positive lead",
-      "tile": 44,
-      "lamp": null,
-      "surface": null,
-      "mask_rgb": [
-        0.125,
-        0.125,
-        0.125
-      ],
-      "material_kind": "paint",
-      "roughness": 0.78
-    },
-    {
-      "alias": "Solar study | sealed charcoal cover",
-      "tile": 45,
-      "lamp": null,
-      "surface": null,
-      "mask_rgb": [
-        0.125,
-        0.75,
-        0.875
-      ],
-      "material_kind": "metal",
-      "roughness": 0.64
-    },
-    {
-      "alias": "Solar study | solar blue faceplate",
-      "tile": 46,
-      "lamp": null,
-      "surface": null,
-      "mask_rgb": [
-        0.125,
-        0.125,
-        0.125
-      ],
-      "material_kind": "paint",
-      "roughness": 0.78
-    },
-    {
-      "alias": "Solar study | status green",
       "tile": 47,
       "lamp": null,
       "surface": null,
@@ -616,20 +603,20 @@
       "roughness": 0.78
     },
     {
-      "alias": "Tiedown study | buckle lever grip",
+      "alias": "Solar study | red isolator and positive lead",
       "tile": 48,
       "lamp": null,
       "surface": null,
       "mask_rgb": [
-        0.375,
-        0.875,
+        0.125,
+        0.125,
         0.125
       ],
-      "material_kind": "rubber",
-      "roughness": 0.94
+      "material_kind": "paint",
+      "roughness": 0.78
     },
     {
-      "alias": "Tiedown study | galvanized buckles and hooks",
+      "alias": "Solar study | sealed charcoal cover",
       "tile": 49,
       "lamp": null,
       "surface": null,
@@ -642,8 +629,60 @@
       "roughness": 0.64
     },
     {
-      "alias": "Tiedown study | ochre woven webbing",
+      "alias": "Solar study | solar blue faceplate",
       "tile": 50,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.78
+    },
+    {
+      "alias": "Solar study | status green",
+      "tile": 51,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.78
+    },
+    {
+      "alias": "Tiedown study | buckle lever grip",
+      "tile": 52,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.375,
+        0.875,
+        0.125
+      ],
+      "material_kind": "rubber",
+      "roughness": 0.94
+    },
+    {
+      "alias": "Tiedown study | galvanized buckles and hooks",
+      "tile": 53,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
+    },
+    {
+      "alias": "Tiedown study | ochre woven webbing",
+      "tile": 54,
       "lamp": null,
       "surface": null,
       "mask_rgb": [
@@ -858,11 +897,11 @@
     },
     {
       "name": "Cortado_Nightcap",
-      "vertices": 44462,
-      "triangles": 83108,
-      "split_vertices": 58519,
-      "sha256": "a30f00ecf7a05ee10ef491eca12ca50835461840473a75050d25f944e8aa35b6",
-      "faces": 30481,
+      "vertices": 44170,
+      "triangles": 82496,
+      "split_vertices": 58047,
+      "sha256": "cf62b8ec26d1cb94e0df365e05b38ac5b6b1a3f59859decbf936394bb1bb5c44",
+      "faces": 30319,
       "surface_bake": {
         "texture_size": [
           2048,
@@ -874,8 +913,8 @@
         ],
         "distance_m": 0.45,
         "samples": 32,
-        "receiving_faces": 13157,
-        "excluded_faces": 19157,
+        "receiving_faces": 13079,
+        "excluded_faces": 19073,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -1855,46 +1894,6 @@
           "after_faces": 26
         },
         {
-          "object": "Door concept | Tapered side paint ribbon - fixed",
-          "before_faces": 1,
-          "after_faces": 1
-        },
-        {
-          "object": "Door concept | Tapered side paint ribbon - moving",
-          "before_faces": 1,
-          "after_faces": 1
-        },
-        {
-          "object": "Door concept | Tapered side paint ribbon.001 - fixed",
-          "before_faces": 1,
-          "after_faces": 1
-        },
-        {
-          "object": "Door concept | Tapered side paint ribbon.001 - moving",
-          "before_faces": 1,
-          "after_faces": 1
-        },
-        {
-          "object": "Door concept | Tapered side paint ribbon.002 - fixed",
-          "before_faces": 1,
-          "after_faces": 1
-        },
-        {
-          "object": "Door concept | Tapered side paint ribbon.002 - moving",
-          "before_faces": 1,
-          "after_faces": 1
-        },
-        {
-          "object": "Door concept | Tapered side paint ribbon.003 - fixed",
-          "before_faces": 1,
-          "after_faces": 1
-        },
-        {
-          "object": "Door concept | Tapered side paint ribbon.003 - moving",
-          "before_faces": 1,
-          "after_faces": 1
-        },
-        {
           "object": "Door concept | Wheel arch rolled protective lip - fixed",
           "before_faces": 140,
           "after_faces": 30
@@ -2670,16 +2669,6 @@
           "object": "Headlight reflector.003",
           "before_faces": 98,
           "after_faces": 32
-        },
-        {
-          "object": "Horizontal fairlead roller",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
-          "object": "Horizontal fairlead roller.001",
-          "before_faces": 66,
-          "after_faces": 42
         },
         {
           "object": "Ladder rung",
@@ -4597,16 +4586,6 @@
           "after_faces": 34
         },
         {
-          "object": "Vertical fairlead roller",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
-          "object": "Vertical fairlead roller.001",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
           "object": "Wheel arch rolled protective lip.001",
           "before_faces": 256,
           "after_faces": 44
@@ -4775,6 +4754,76 @@
           "object": "Nightcap vent | short mounting curb",
           "before_faces": 26,
           "after_faces": 26
+        },
+        {
+          "object": "Pewter paint | Driver cab cut shoulder flash",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Driver cab lower keyline",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Driver lower keyline",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Driver narrow diagonal flash",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Driver rear graphite sail",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Driver straight shoulder flash",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Driver wide diagonal flash",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Passenger cab cut shoulder flash",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Passenger cab lower keyline",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Passenger lower keyline",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Passenger narrow diagonal flash",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Passenger rear graphite sail",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Passenger straight shoulder flash",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Pewter paint | Passenger wide diagonal flash",
+          "before_faces": 1,
+          "after_faces": 1
         },
         {
           "object": "Antenna study | angled pedestal",
@@ -6348,7 +6397,7 @@
       "vertices": 2726,
       "triangles": 5272,
       "split_vertices": 4084,
-      "sha256": "24f0aed0a8704f5e8bd1f18d20918ff9898d35c6bbd81a875e3df78c1c689a2f",
+      "sha256": "579f0b14be4cb6cac92ecb805f0c99a0427b4f0e1d8e6179276068e418ba844d",
       "part": "DoorFrontLeft",
       "clip": "CortadoDriverClosing",
       "hinge": "CortadoDriverHinge",
@@ -6375,8 +6424,8 @@
         ],
         "distance_m": 0.45,
         "samples": 32,
-        "receiving_faces": 13157,
-        "excluded_faces": 19157,
+        "receiving_faces": 13079,
+        "excluded_faces": 19073,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -6430,19 +6479,19 @@
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_Nightcap.fbx",
-      "sha256": "a30f00ecf7a05ee10ef491eca12ca50835461840473a75050d25f944e8aa35b6"
+      "sha256": "cf62b8ec26d1cb94e0df365e05b38ac5b6b1a3f59859decbf936394bb1bb5c44"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_Nightcap_DriverDoor.fbx",
-      "sha256": "24f0aed0a8704f5e8bd1f18d20918ff9898d35c6bbd81a875e3df78c1c689a2f"
+      "sha256": "579f0b14be4cb6cac92ecb805f0c99a0427b4f0e1d8e6179276068e418ba844d"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap.png",
-      "sha256": "86b0acb3526933be9ce93c5ac2dccfcbbf03f2946ebf6a30e02eb5962fbf1f49"
+      "sha256": "370b30ebaba81562726440ad81a464703106615d731d8e86c7ad67f915719038"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap_Mask.png",
-      "sha256": "5d0a698e01f5b8580e8b8a6420f991879de2f5b346506aeb3e01a33fdad580f1"
+      "sha256": "fb7a993a380455aea65ce150d1b4dd60673ad16e512c1eb553aaad22fe7172b4"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap_Lights.png",
@@ -6450,7 +6499,7 @@
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Nightcap_Surface.png",
-      "sha256": "7c91aeecbb3e21238761050afe762d8ee140cb9e6413aaa2061b3cce4af9ebbe"
+      "sha256": "7a9d48e180423873a5aa96ab33285ff9ea28d2c2e69591d06f3633b793baf84e"
     }
   ],
   "omitted_micro_details": [
@@ -6565,10 +6614,13 @@
     "font_curve_resolution": 1,
     "approved_blender_source_modified": false
   },
-  "revision": "fitted-ladder-roof-v2-20261026",
+  "revision": "six-cortado-20261026",
+  "edition": "Nightcap",
+  "source_master_sha256": "e0401c4b59277723391333edad986b921168c78f53eb8b4a150ec4bff3eb59e7",
+  "trim": "equipped",
   "geometry_source_shared_across_editions": true,
-  "acceptance_reference": "tools/cortado/approved-review-20261026/detail-v2-reference.json",
-  "acceptance_reference_sha256": "6d81d536f873a53d0931e25bad24d2b4763662fabdee66a3ff19de1cf9c97faa",
+  "acceptance_reference": "tools/cortado/approved-review-20261026/six-reference.json",
+  "acceptance_reference_sha256": "4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c",
   "previous_manifest": "tools/cortado/approved-review-20261026/legacy-native-assets.json",
   "previous_manifest_sha256": "1c05cf79897f9c8d0e095ff454928be3cc4f8fe15d5419844dba05b3a550569e"
 }

@@ -1,0 +1,6092 @@
+{
+  "source_sha256": "50080baab69fc753a3e5176b8237b43db31b906b1b30b3786f6a6f3755d407ea",
+  "source_name": "Cortado_CriticalBrewStock_READY.blend",
+  "vehicle": "Base.Cortado65CriticalBrewStock",
+  "atlas_size": 1024,
+  "materials": [
+    {
+      "alias": "Critical Brew | Dusty coral paint stripe",
+      "tile": 30,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
+    },
+    {
+      "alias": "Critical Brew | Muted ochre paint stripe",
+      "tile": 31,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
+    },
+    {
+      "alias": "Critical Brew | Weathered hobby paint",
+      "tile": 32,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
+    },
+    {
+      "alias": "Door concept | brushed hinge pin",
+      "tile": 33,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
+    },
+    {
+      "alias": "Door concept | satin graphite hardware",
+      "tile": 34,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
+    },
+    {
+      "alias": "Door concept | soft black seals",
+      "tile": 35,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.375,
+        0.875,
+        0.125
+      ],
+      "material_kind": "rubber",
+      "roughness": 0.94
+    },
+    {
+      "alias": "Nightcap preview | near black plum brow",
+      "tile": 36,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.78
+    },
+    {
+      "alias": "Nightcap | Aged ivory stripe",
+      "tile": 0,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
+    },
+    {
+      "alias": "Nightcap | Amber lens",
+      "tile": 1,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0,
+        0,
+        0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Amber lens [headLeft]",
+      "tile": 2,
+      "lamp": "headLeft",
+      "surface": null,
+      "mask_rgb": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Amber lens [headRight]",
+      "tile": 3,
+      "lamp": "headRight",
+      "surface": null,
+      "mask_rgb": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Bright worn metal",
+      "tile": 5,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
+    },
+    {
+      "alias": "Nightcap | Bright worn metal [mirror]",
+      "tile": 6,
+      "lamp": null,
+      "surface": "mirror",
+      "mask_rgb": [
+        0.875,
+        0.5,
+        0.125
+      ],
+      "material_kind": "mirror",
+      "roughness": 0.12
+    },
+    {
+      "alias": "Nightcap | Charcoal plum window band",
+      "tile": 8,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
+    },
+    {
+      "alias": "Nightcap | Clear neutral glazing [glass]",
+      "tile": 9,
+      "lamp": null,
+      "surface": "glass",
+      "mask_rgb": [
+        0.125,
+        0.5,
+        0.875
+      ],
+      "material_kind": "glass",
+      "roughness": 0.24
+    },
+    {
+      "alias": "Nightcap | Clear neutral glazing [privacy_glass]",
+      "tile": 10,
+      "lamp": null,
+      "surface": "privacy_glass",
+      "mask_rgb": [
+        0.125,
+        0.5,
+        0.875
+      ],
+      "material_kind": "glass",
+      "roughness": 0.24
+    },
+    {
+      "alias": "Nightcap | Faded plum paint",
+      "tile": 12,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
+    },
+    {
+      "alias": "Nightcap | Fluted headlight glass",
+      "tile": 14,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0,
+        0,
+        0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Fluted headlight glass [headLeft]",
+      "tile": 15,
+      "lamp": "headLeft",
+      "surface": null,
+      "mask_rgb": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Fluted headlight glass [headRight]",
+      "tile": 16,
+      "lamp": "headRight",
+      "surface": null,
+      "mask_rgb": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Lavender roof",
+      "tile": 17,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "material_kind": "paint",
+      "roughness": 0.6
+    },
+    {
+      "alias": "Nightcap | Red tail lens",
+      "tile": 20,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0,
+        0,
+        0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Red tail lens [brakeLeft]",
+      "tile": 21,
+      "lamp": "brakeLeft",
+      "surface": null,
+      "mask_rgb": [
+        0.5,
+        0.75,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Red tail lens [brakeRight]",
+      "tile": 22,
+      "lamp": "brakeRight",
+      "surface": null,
+      "mask_rgb": [
+        0.5,
+        0.25,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Red tail lens [tailLeft]",
+      "tile": 23,
+      "lamp": "tailLeft",
+      "surface": null,
+      "mask_rgb": [
+        0.0,
+        0.25,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Red tail lens [tailRight]",
+      "tile": 24,
+      "lamp": "tailRight",
+      "surface": null,
+      "mask_rgb": [
+        0.0,
+        0.75,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Nightcap | Rubber",
+      "tile": 27,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.375,
+        0.875,
+        0.125
+      ],
+      "material_kind": "rubber",
+      "roughness": 0.94
+    },
+    {
+      "alias": "Nightcap | Satin dark steel",
+      "tile": 29,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.64
+    }
+  ],
+  "assets": [
+    {
+      "name": "Cortado_CriticalBrewStock",
+      "vertices": 21197,
+      "triangles": 36294,
+      "split_vertices": 26850,
+      "sha256": "73325c4afdc95c5b48c042b293fbc5aa9a4655815a7199f813dc6f82d448aab8",
+      "faces": 12537,
+      "surface_bake": {
+        "texture_size": [
+          2048,
+          2048
+        ],
+        "chart_resolution": [
+          2048,
+          1024
+        ],
+        "distance_m": 0.45,
+        "samples": 32,
+        "receiving_faces": 6120,
+        "excluded_faces": 7842,
+        "mirrored_v": true,
+        "small_fitting_uv": [
+          -1,
+          -1
+        ],
+        "lighting": "ambient only; no baked sun"
+      },
+      "objects": [
+        {
+          "object": "Audit fix | Clearance lamp 1 roof base",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Clearance lamp 2 roof base",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Clearance lamp 3 roof base",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Clearance lamp 4 roof base",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Driver fixed sill groove 1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Driver fixed sill groove 2",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Driver fixed sill groove 3",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Driver mirror mounting boss",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Passenger fixed sill groove 1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Passenger fixed sill groove 2",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Passenger fixed sill groove 3",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Passenger mirror mounting boss",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Rear hinge 1 body mounting pad",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Rear hinge 1 door mounting pad",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Rear hinge 2 body mounting pad",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Rear hinge 2 door mounting pad",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Rear hinge 3 body mounting pad",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Rear hinge 3 door mounting pad",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Wiper pivot boot -1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Audit fix | Wiper pivot boot 1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Cab revision | Driver inner wheel enclosure",
+          "before_faces": 82,
+          "after_faces": 44
+        },
+        {
+          "object": "Cab revision | Passenger inner wheel enclosure",
+          "before_faces": 82,
+          "after_faces": 44
+        },
+        {
+          "object": "Cab revision | central floor pan",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Cab revision | front footwell overlap",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Cab revision | lower inner firewall",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Cab revision | rear inner bulkhead",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Constellation point",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.006",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.007",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.008",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.009",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.010",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.011",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.012",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.013",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.014",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.015",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.016",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.017",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.018",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.019",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.020",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.021",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.022",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.023",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.024",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.025",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.026",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.027",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.028",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.029",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.030",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.031",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.032",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.033",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.034",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.035",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.036",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.037",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.038",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.039",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.040",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.041",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.042",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.043",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.044",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.045",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.046",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.047",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.048",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.049",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.050",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.051",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.052",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.053",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.054",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.055",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.056",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.057",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.058",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.059",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.060",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.061",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.062",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.063",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.064",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.065",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.066",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.067",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.068",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.069",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.070",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.071",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.072",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.073",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.074",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.075",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.076",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.077",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.078",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.079",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.080",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.081",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.082",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.083",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.084",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.085",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.086",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.087",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.088",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.089",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.090",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.091",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.092",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.093",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.094",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.095",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.096",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.097",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.098",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.099",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.100",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.101",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.102",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.103",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.104",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.105",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.106",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.107",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.108",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.109",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.110",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.111",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.112",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.113",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.114",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.115",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.116",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.117",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.118",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.119",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.120",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.121",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.122",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.123",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.124",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.125",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.126",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.127",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.128",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.129",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.130",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.131",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.132",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.133",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.134",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.135",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.136",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.137",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.138",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.139",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.140",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.141",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.142",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.143",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.144",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.145",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.146",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.147",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.148",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.149",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.150",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.151",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.152",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.153",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.154",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.155",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.156",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.157",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.158",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.159",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.160",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.161",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.162",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.163",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.164",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.165",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.166",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.167",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.168",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.169",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.170",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.171",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.172",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.173",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.174",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.175",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.176",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.177",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.178",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.179",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.180",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.181",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.182",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.183",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.184",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.185",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.186",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.187",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.188",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.189",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.190",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.191",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.192",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.193",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.194",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.195",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.196",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.197",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.198",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.199",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.200",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.201",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.202",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.203",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.204",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.205",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.206",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.207",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.208",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.209",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.210",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.211",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.212",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.213",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.214",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.215",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.216",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.217",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.218",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.219",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.220",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.221",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.222",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.223",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.224",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.225",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.226",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.227",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.228",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.229",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.230",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.231",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.232",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.233",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.234",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.235",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.236",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.237",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.238",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.239",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.240",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.241",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.242",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.243",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.244",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.245",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.246",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.247",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.248",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.249",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.250",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.251",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.252",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.253",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.254",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.255",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.256",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.257",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.258",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.259",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.260",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.261",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.262",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.263",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.264",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.265",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.266",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.267",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.268",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.269",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.270",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.271",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.272",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.273",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.274",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.275",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.276",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.277",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.278",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Constellation point.279",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew coral period stripe",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew coral period stripe.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew ivory period stripe",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew ivory period stripe.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew ochre edge",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew ochre edge.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew ochre edge.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew ochre edge.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew ochre edge.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Critical Brew ochre edge.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Door concept | Driver fixed step pad",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Driver front return",
+          "before_faces": 45,
+          "after_faces": 27
+        },
+        {
+          "object": "Door concept | Driver handle rubber pad",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Driver inner door pocket",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Driver inner grab handle",
+          "before_faces": 12,
+          "after_faces": 12
+        },
+        {
+          "object": "Door concept | Driver inner grab recess",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Driver inner perimeter seal",
+          "before_faces": 116,
+          "after_faces": 58
+        },
+        {
+          "object": "Door concept | Driver integrated lock",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Driver key slot",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Driver metal sill - fixed",
+          "before_faces": 51,
+          "after_faces": 50
+        },
+        {
+          "object": "Door concept | Driver metal sill - moving",
+          "before_faces": 51,
+          "after_faces": 50
+        },
+        {
+          "object": "Door concept | Driver molded inner panel",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Driver recessed escutcheon",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Driver rounded pull",
+          "before_faces": 40,
+          "after_faces": 32
+        },
+        {
+          "object": "Door concept | Passenger fixed step pad",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Passenger front return",
+          "before_faces": 45,
+          "after_faces": 27
+        },
+        {
+          "object": "Door concept | Passenger handle rubber pad",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Passenger inner door pocket",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Passenger inner grab handle",
+          "before_faces": 12,
+          "after_faces": 12
+        },
+        {
+          "object": "Door concept | Passenger inner grab recess",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Passenger inner perimeter seal",
+          "before_faces": 116,
+          "after_faces": 58
+        },
+        {
+          "object": "Door concept | Passenger integrated lock",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Passenger key slot",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Passenger metal sill - fixed",
+          "before_faces": 51,
+          "after_faces": 50
+        },
+        {
+          "object": "Door concept | Passenger metal sill - moving",
+          "before_faces": 51,
+          "after_faces": 50
+        },
+        {
+          "object": "Door concept | Passenger molded inner panel",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Passenger recessed escutcheon",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Passenger rounded pull",
+          "before_faces": 40,
+          "after_faces": 32
+        },
+        {
+          "object": "Door concept | Rear brushed threshold",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Rear continuous jamb seal",
+          "before_faces": 112,
+          "after_faces": 80
+        },
+        {
+          "object": "Door concept | Rear handle rubber pad",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Rear header reveal",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Rear hinge 1 hinge pin",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 interlocking knuckle",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 interlocking knuckle.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 interlocking knuckle.002",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 interlocking knuckle.003",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 interlocking knuckle.004",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf countersunk head",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf countersunk head.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf countersunk head.002",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf countersunk head.003",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf gasket",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf gasket.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf slot",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf slot.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf slot.002",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 1 leaf slot.003",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 1 pin cap",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 pin cap.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 1 rounded leaf",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 1 rounded leaf.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 2 hinge pin",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 interlocking knuckle",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 interlocking knuckle.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 interlocking knuckle.002",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 interlocking knuckle.003",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 interlocking knuckle.004",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf countersunk head",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf countersunk head.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf countersunk head.002",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf countersunk head.003",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf gasket",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf gasket.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf slot",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf slot.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf slot.002",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 2 leaf slot.003",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 2 pin cap",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 pin cap.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 2 rounded leaf",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 2 rounded leaf.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 3 hinge pin",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 interlocking knuckle",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 interlocking knuckle.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 interlocking knuckle.002",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 interlocking knuckle.003",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 interlocking knuckle.004",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf countersunk head",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf countersunk head.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf countersunk head.002",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf countersunk head.003",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf gasket",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf gasket.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf slot",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf slot.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf slot.002",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 3 leaf slot.003",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 3 pin cap",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 pin cap.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear hinge 3 rounded leaf",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear hinge 3 rounded leaf.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear inside grab pull",
+          "before_faces": 12,
+          "after_faces": 12
+        },
+        {
+          "object": "Door concept | Rear integrated lock",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Door concept | Rear key slot",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Door concept | Rear molded inner kick panel",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Rear recessed escutcheon",
+          "before_faces": 26,
+          "after_faces": 18
+        },
+        {
+          "object": "Door concept | Rear rounded pull",
+          "before_faces": 40,
+          "after_faces": 32
+        },
+        {
+          "object": "Door concept | Rear threshold groove",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Rear threshold groove.001",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Rear threshold groove.002",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Door concept | Wheel arch rolled protective lip - fixed",
+          "before_faces": 140,
+          "after_faces": 30
+        },
+        {
+          "object": "Door concept | Wheel arch rolled protective lip - moving",
+          "before_faces": 514,
+          "after_faces": 86
+        },
+        {
+          "object": "Door concept | Wheel arch rolled protective lip.002 - fixed",
+          "before_faces": 140,
+          "after_faces": 29
+        },
+        {
+          "object": "Door concept | Wheel arch rolled protective lip.002 - moving",
+          "before_faces": 514,
+          "after_faces": 84
+        },
+        {
+          "object": "Electronics club mark",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Electronics club mark.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Electronics club mark.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Electronics club mark.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Electronics club mark.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Electronics club mark.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe club mark",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe club mark.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.006",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.007",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.008",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.009",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.010",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.011",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.012",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.013",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.014",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.015",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.016",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.017",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.018",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.019",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.020",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.021",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.022",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.023",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.024",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.025",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.026",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.027",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.028",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.029",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.030",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.031",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.032",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.033",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.034",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.035",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.036",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.037",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.038",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.039",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.040",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.041",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.042",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.043",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.044",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.045",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.046",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.047",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.048",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.049",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.050",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.051",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.052",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.053",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.054",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Globe inner mark.055",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Amber turn lamp bezel",
+          "before_faces": 66,
+          "after_faces": 38
+        },
+        {
+          "object": "Amber turn lamp bezel.001",
+          "before_faces": 66,
+          "after_faces": 38
+        },
+        {
+          "object": "Amber turn lamp lens",
+          "before_faces": 66,
+          "after_faces": 38
+        },
+        {
+          "object": "Amber turn lamp lens.001",
+          "before_faces": 66,
+          "after_faces": 38
+        },
+        {
+          "object": "Axle and brake assembly",
+          "before_faces": 66,
+          "after_faces": 39
+        },
+        {
+          "object": "Axle and brake assembly.001",
+          "before_faces": 66,
+          "after_faces": 39
+        },
+        {
+          "object": "Bumper flange bolt",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Bumper flange bolt.001",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Bumper flange bolt.002",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Bumper flange bolt.003",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Bumper flange bolt.004",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Bumper flange bolt.005",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Bumper flange bolt.006",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Bumper flange bolt.007",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "CORTADO front marque",
+          "before_faces": 208,
+          "after_faces": 95
+        },
+        {
+          "object": "Chassis longitudinal member",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Chassis longitudinal member.001",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Cortado welded body shell",
+          "before_faces": 4341,
+          "after_faces": 2870
+        },
+        {
+          "object": "Crowned roof and rounded shoulders",
+          "before_faces": 522,
+          "after_faces": 522,
+          "crown_height_m": 2.2200000286102295,
+          "dissolve_degrees": 0.5
+        },
+        {
+          "object": "Driver cab door metal trim",
+          "before_faces": 304,
+          "after_faces": 90
+        },
+        {
+          "object": "Driver cab door rubber seal",
+          "before_faces": 304,
+          "after_faces": 82
+        },
+        {
+          "object": "Driver cab window raised reveal",
+          "before_faces": 608,
+          "after_faces": 165
+        },
+        {
+          "object": "Driver living window glass",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Driver living window metal trim",
+          "before_faces": 208,
+          "after_faces": 86
+        },
+        {
+          "object": "Driver living window rubber seal",
+          "before_faces": 208,
+          "after_faces": 84
+        },
+        {
+          "object": "Driver mirror arm",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Driver mirror casing",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Driver mirror surface",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Driver restored front A-pillar",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Driver separate cab door",
+          "before_faces": 670,
+          "after_faces": 311
+        },
+        {
+          "object": "Driver sill groove",
+          "before_faces": 150,
+          "after_faces": 86
+        },
+        {
+          "object": "Driver sill groove.001",
+          "before_faces": 150,
+          "after_faces": 86
+        },
+        {
+          "object": "Driver sill groove.002",
+          "before_faces": 150,
+          "after_faces": 86
+        },
+        {
+          "object": "Driver sill groove.003",
+          "before_faces": 150,
+          "after_faces": 86
+        },
+        {
+          "object": "Floor and cab sill",
+          "before_faces": 150,
+          "after_faces": 34
+        },
+        {
+          "object": "Fuel filler bezel",
+          "before_faces": 66,
+          "after_faces": 34
+        },
+        {
+          "object": "Fuel filler bezel.001",
+          "before_faces": 66,
+          "after_faces": 34
+        },
+        {
+          "object": "Fuel filler cap",
+          "before_faces": 66,
+          "after_faces": 34
+        },
+        {
+          "object": "Fuel filler cap.001",
+          "before_faces": 66,
+          "after_faces": 34
+        },
+        {
+          "object": "Hatch latch",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Hatch latch.001",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Hatch latch.002",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Hatch latch.003",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Headlight glass lens",
+          "before_faces": 98,
+          "after_faces": 33
+        },
+        {
+          "object": "Headlight glass lens.001",
+          "before_faces": 98,
+          "after_faces": 33
+        },
+        {
+          "object": "Headlight glass lens.002",
+          "before_faces": 98,
+          "after_faces": 33
+        },
+        {
+          "object": "Headlight glass lens.003",
+          "before_faces": 98,
+          "after_faces": 33
+        },
+        {
+          "object": "Headlight reflector",
+          "before_faces": 98,
+          "after_faces": 32
+        },
+        {
+          "object": "Headlight reflector.001",
+          "before_faces": 98,
+          "after_faces": 32
+        },
+        {
+          "object": "Headlight reflector.002",
+          "before_faces": 98,
+          "after_faces": 32
+        },
+        {
+          "object": "Headlight reflector.003",
+          "before_faces": 98,
+          "after_faces": 32
+        },
+        {
+          "object": "Living sliding divider",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Living sliding divider.001",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger cab door metal trim",
+          "before_faces": 304,
+          "after_faces": 91
+        },
+        {
+          "object": "Passenger cab door rubber seal",
+          "before_faces": 304,
+          "after_faces": 82
+        },
+        {
+          "object": "Passenger cab window raised reveal",
+          "before_faces": 608,
+          "after_faces": 162
+        },
+        {
+          "object": "Passenger living window glass",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger living window metal trim",
+          "before_faces": 208,
+          "after_faces": 85
+        },
+        {
+          "object": "Passenger living window rubber seal",
+          "before_faces": 208,
+          "after_faces": 84
+        },
+        {
+          "object": "Passenger mirror arm",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Passenger mirror casing",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger mirror surface",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger restored front A-pillar",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger separate cab door",
+          "before_faces": 670,
+          "after_faces": 286
+        },
+        {
+          "object": "Passenger service louver",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.001",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.002",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.003",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.004",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.005",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.006",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.007",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.008",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.009",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.010",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.011",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.012",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger service louver.013",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Passenger sill groove",
+          "before_faces": 150,
+          "after_faces": 86
+        },
+        {
+          "object": "Passenger sill groove.001",
+          "before_faces": 150,
+          "after_faces": 86
+        },
+        {
+          "object": "Passenger sill groove.002",
+          "before_faces": 150,
+          "after_faces": 86
+        },
+        {
+          "object": "Passenger sill groove.003",
+          "before_faces": 150,
+          "after_faces": 86
+        },
+        {
+          "object": "Pressed steel inner wheel tub",
+          "before_faces": 258,
+          "after_faces": 36
+        },
+        {
+          "object": "Pressed steel inner wheel tub.001",
+          "before_faces": 258,
+          "after_faces": 37
+        },
+        {
+          "object": "Pressed steel inner wheel tub.002",
+          "before_faces": 258,
+          "after_faces": 35
+        },
+        {
+          "object": "Pressed steel inner wheel tub.003",
+          "before_faces": 258,
+          "after_faces": 37
+        },
+        {
+          "object": "Projecting front brow",
+          "before_faces": 150,
+          "after_faces": 150
+        },
+        {
+          "object": "Radiator bright surround",
+          "before_faces": 208,
+          "after_faces": 86
+        },
+        {
+          "object": "Radiator horizontal mesh",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.001",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.002",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.003",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.004",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.005",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.006",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.007",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.008",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.009",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.010",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.011",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.012",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.013",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator horizontal mesh.014",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator recess",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Radiator vertical mesh",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.001",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.002",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.003",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.004",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.005",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.006",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.007",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.008",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.009",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.010",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.011",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.012",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.013",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.014",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.015",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.016",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.017",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.018",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.019",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.020",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.021",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.022",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.023",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.024",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.025",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.026",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.027",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.028",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.029",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.030",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.031",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.032",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.033",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.034",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.035",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.036",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.037",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Radiator vertical mesh.038",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Raised marque panel",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Rear door divided glass glass",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Rear door divided glass metal trim",
+          "before_faces": 208,
+          "after_faces": 88
+        },
+        {
+          "object": "Rear door divided glass rubber seal",
+          "before_faces": 208,
+          "after_faces": 88
+        },
+        {
+          "object": "Rear door waist band",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Rear entry door",
+          "before_faces": 172,
+          "after_faces": 172
+        },
+        {
+          "object": "Rear lamp bright bezel",
+          "before_faces": 66,
+          "after_faces": 34
+        },
+        {
+          "object": "Rear lamp bright bezel.001",
+          "before_faces": 66,
+          "after_faces": 34
+        },
+        {
+          "object": "Rear lamp bright bezel.002",
+          "before_faces": 66,
+          "after_faces": 34
+        },
+        {
+          "object": "Rear lamp bright bezel.003",
+          "before_faces": 66,
+          "after_faces": 34
+        },
+        {
+          "object": "Rear lamp lens",
+          "before_faces": 66,
+          "after_faces": 38
+        },
+        {
+          "object": "Rear lamp lens.001",
+          "before_faces": 66,
+          "after_faces": 38
+        },
+        {
+          "object": "Rear lamp lens.002",
+          "before_faces": 66,
+          "after_faces": 38
+        },
+        {
+          "object": "Rear lamp lens.003",
+          "before_faces": 66,
+          "after_faces": 38
+        },
+        {
+          "object": "Rear lower round reflector",
+          "before_faces": 66,
+          "after_faces": 42
+        },
+        {
+          "object": "Rear lower round reflector.001",
+          "before_faces": 66,
+          "after_faces": 42
+        },
+        {
+          "object": "Rear window sliding crossbar",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Reinforced front bumper",
+          "before_faces": 172,
+          "after_faces": 172
+        },
+        {
+          "object": "Roof gutter -1",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Roof gutter 1",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Service hatch gasket",
+          "before_faces": 208,
+          "after_faces": 81
+        },
+        {
+          "object": "Service hatch gasket.001",
+          "before_faces": 208,
+          "after_faces": 84
+        },
+        {
+          "object": "Service hatch gasket.002",
+          "before_faces": 208,
+          "after_faces": 81
+        },
+        {
+          "object": "Service hatch gasket.003",
+          "before_faces": 208,
+          "after_faces": 84
+        },
+        {
+          "object": "Service hatch lid",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Service hatch lid.001",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Service hatch lid.002",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Service hatch lid.003",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Split rear bumper",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Split rear bumper.001",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Split windshield -1 metal trim",
+          "before_faces": 208,
+          "after_faces": 96
+        },
+        {
+          "object": "Split windshield -1 rubber seal",
+          "before_faces": 208,
+          "after_faces": 96
+        },
+        {
+          "object": "Split windshield 1 metal trim",
+          "before_faces": 208,
+          "after_faces": 96
+        },
+        {
+          "object": "Split windshield 1 rubber seal",
+          "before_faces": 208,
+          "after_faces": 96
+        },
+        {
+          "object": "Twin headlamp bright housing",
+          "before_faces": 208,
+          "after_faces": 80
+        },
+        {
+          "object": "Twin headlamp bright housing.001",
+          "before_faces": 208,
+          "after_faces": 80
+        },
+        {
+          "object": "Upper side clearance lamp",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Upper side clearance lamp.001",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Upper side clearance lamp.002",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Upper side clearance lamp.003",
+          "before_faces": 34,
+          "after_faces": 34
+        },
+        {
+          "object": "Wheel arch rolled protective lip.001",
+          "before_faces": 256,
+          "after_faces": 44
+        },
+        {
+          "object": "Wheel arch rolled protective lip.003",
+          "before_faces": 256,
+          "after_faces": 44
+        },
+        {
+          "object": "Wiper articulated arm",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Wiper articulated arm.001",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Wiper rubber blade",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Wiper rubber blade.001",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Orbital club mark",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Orbital club mark.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.006",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.007",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.008",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.009",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.010",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.011",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.012",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.013",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.014",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.015",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.016",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.017",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.018",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.019",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.020",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.021",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.022",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.023",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.024",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.025",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.026",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.027",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.028",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.029",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.030",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.031",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.032",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.033",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.034",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.035",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.036",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.037",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.038",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.039",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.040",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.041",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.042",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.043",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.044",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.045",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.046",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.047",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.048",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.049",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.050",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.051",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.052",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.053",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.054",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.055",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.056",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.057",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.058",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.059",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.060",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.061",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.062",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.063",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.064",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.065",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.066",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.067",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.068",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.069",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.070",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.071",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.072",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.073",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.074",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.075",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.076",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.077",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.078",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.079",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.080",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.081",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.082",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.083",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.084",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.085",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.086",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.087",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.088",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.089",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.090",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.091",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.092",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.093",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.094",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.095",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.096",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.097",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.098",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.099",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.100",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.101",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.102",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.103",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.104",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.105",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.106",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.107",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.108",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.109",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.110",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Quiet rear orbital pinline.111",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Radio club mark",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Radio club mark.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Radio club mark.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Radio club mark.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.006",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.007",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.008",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small geometric pinline.009",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.006",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.007",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.008",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.009",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.010",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.011",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.012",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.013",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.014",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.015",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.016",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.017",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.018",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.019",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.020",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.021",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.022",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.023",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.024",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.025",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.026",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.027",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.028",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.029",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.030",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.031",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.032",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.033",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.034",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.035",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.036",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.037",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.038",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.039",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.040",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.041",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.042",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.043",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.044",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.045",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.046",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.047",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.048",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.049",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.050",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.051",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.052",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.053",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.054",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.055",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.056",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.057",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.058",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.059",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.060",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.061",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.062",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.063",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.064",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.065",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.066",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.067",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.068",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.069",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.070",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.071",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.072",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.073",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.074",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.075",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.076",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.077",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.078",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.079",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.080",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.081",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.082",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.083",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.084",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.085",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.086",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.087",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.088",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.089",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.090",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.091",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.092",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.093",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.094",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.095",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.096",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.097",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.098",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.099",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.100",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.101",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.102",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.103",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.104",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.105",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.106",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.107",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.108",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.109",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.110",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.111",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.112",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.113",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.114",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.115",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.116",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.117",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.118",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.119",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.120",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.121",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.122",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.123",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.124",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.125",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.126",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.127",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.128",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.129",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.130",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.131",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.132",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.133",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.134",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.135",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.136",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.137",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.138",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.139",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.140",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.141",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.142",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.143",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.144",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.145",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.146",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.147",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.148",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.149",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.150",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.151",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.152",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.153",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.154",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.155",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.156",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.157",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.158",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.159",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.160",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.161",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.162",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.163",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.164",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.165",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.166",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.167",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.168",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.169",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.170",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.171",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.172",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.173",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.174",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.175",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.176",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.177",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.178",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.179",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.180",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.181",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.182",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.183",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.184",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.185",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.186",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.187",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.188",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.189",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.190",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.191",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.192",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.193",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.194",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.195",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.196",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.197",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.198",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.199",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.200",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.201",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.202",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.203",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.204",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.205",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.206",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.207",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.208",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.209",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.210",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.211",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.212",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.213",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.214",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.215",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.216",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.217",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.218",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.219",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.220",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.221",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.222",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.223",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.224",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.225",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.226",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.227",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.228",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.229",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.230",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.231",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.232",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.233",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.234",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.235",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.236",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.237",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.238",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.239",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.240",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.241",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.242",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.243",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.244",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.245",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.246",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.247",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.248",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.249",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.250",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.251",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.252",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.253",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.254",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.255",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.256",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.257",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.258",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.259",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.260",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.261",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.262",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.263",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.264",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.265",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.266",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.267",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.268",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.269",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.270",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.271",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.272",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.273",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.274",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.275",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.276",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.277",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.278",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small hobby-club badge.279",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small rear constellation",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small rear constellation.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small rear constellation.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small rear constellation.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small rear constellation.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small rear constellation.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small rear constellation.006",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Small rear constellation.007",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Walking club mark",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Walking club mark.001",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Walking club mark.002",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Walking club mark.003",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Walking club mark.004",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Walking club mark.005",
+          "before_faces": 1,
+          "after_faces": 1
+        },
+        {
+          "object": "Driver cab door glass",
+          "before_faces": 4672,
+          "after_faces": 24
+        },
+        {
+          "object": "Passenger cab door glass",
+          "before_faces": 4672,
+          "after_faces": 24
+        },
+        {
+          "object": "Split windshield -1 glass",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Split windshield 1 glass",
+          "before_faces": 26,
+          "after_faces": 26
+        }
+      ]
+    },
+    {
+      "name": "Cortado_CriticalBrewStock_DriverDoor",
+      "vertices": 2224,
+      "triangles": 4344,
+      "split_vertices": 3385,
+      "sha256": "462cf17d237c29ecbb0b4020b4b399d45ba75384b387f8ed7ea9ad822f3a9b79",
+      "part": "DoorFrontLeft",
+      "clip": "CortadoDriverClosing",
+      "hinge": "CortadoDriverHinge",
+      "open_degrees": -70,
+      "pivot_source_m": [
+        1.100000023841858,
+        -2.640000104904175,
+        0.8700000047683716
+      ],
+      "pivot_fbx": [
+        -11.000000238418579,
+        5.0500000476837155,
+        -26.400001049041748
+      ],
+      "faces": 1425,
+      "surface_bake": {
+        "texture_size": [
+          2048,
+          2048
+        ],
+        "chart_resolution": [
+          2048,
+          1024
+        ],
+        "distance_m": 0.45,
+        "samples": 32,
+        "receiving_faces": 6120,
+        "excluded_faces": 7842,
+        "mirrored_v": true,
+        "small_fitting_uv": [
+          -1,
+          -1
+        ],
+        "lighting": "ambient only; no baked sun"
+      },
+      "objects": []
+    }
+  ],
+  "files": [
+    {
+      "path": "common/media/models_X/vehicles/Cortado_CriticalBrewStock.fbx",
+      "sha256": "73325c4afdc95c5b48c042b293fbc5aa9a4655815a7199f813dc6f82d448aab8"
+    },
+    {
+      "path": "common/media/models_X/vehicles/Cortado_CriticalBrewStock_DriverDoor.fbx",
+      "sha256": "462cf17d237c29ecbb0b4020b4b399d45ba75384b387f8ed7ea9ad822f3a9b79"
+    },
+    {
+      "path": "common/media/textures/Vehicles/Cortado_CriticalBrewStock.png",
+      "sha256": "7e7e32979ddaeb44ecbd867b0340df34c775d1d49b4e486b218c647aceed0ff1"
+    },
+    {
+      "path": "common/media/textures/Vehicles/Cortado_CriticalBrewStock_Mask.png",
+      "sha256": "f14abb73bd0af9209e98f88d050ce3bee14808e56229e9bef144e3a4772e4ad5"
+    },
+    {
+      "path": "common/media/textures/Vehicles/Cortado_CriticalBrewStock_Lights.png",
+      "sha256": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0"
+    },
+    {
+      "path": "common/media/textures/Vehicles/Cortado_CriticalBrewStock_Surface.png",
+      "sha256": "c4e003097573bbb8a23429ccb6b0fa3384b3d751c1a7a27aa25fb7c87a7e2912"
+    }
+  ],
+  "omitted_micro_details": [
+    "Nightcap preview | Lens optical flute",
+    "Nightcap preview | Lens optical flute.001",
+    "Nightcap preview | Lens optical flute.002",
+    "Nightcap preview | Lens optical flute.003",
+    "Nightcap preview | Lens optical flute.004",
+    "Nightcap preview | Lens optical flute.005",
+    "Nightcap preview | Lens optical flute.006",
+    "Nightcap preview | Lens optical flute.007",
+    "Nightcap preview | Lens optical flute.008",
+    "Nightcap preview | Lens optical flute.009",
+    "Nightcap preview | Lens optical flute.010",
+    "Nightcap preview | Lens optical flute.011",
+    "Nightcap preview | Lens optical flute.012",
+    "Nightcap preview | Lens optical flute.013",
+    "Nightcap preview | Lens optical flute.014",
+    "Nightcap preview | Lens optical flute.015",
+    "Nightcap preview | Lens optical flute.016",
+    "Nightcap preview | Lens optical flute.017",
+    "Nightcap preview | Lens optical flute.018",
+    "Nightcap preview | Lens optical flute.019",
+    "Nightcap preview | Lens optical flute.020",
+    "Nightcap preview | Lens optical flute.021",
+    "Nightcap preview | Lens optical flute.022",
+    "Nightcap preview | Lens optical flute.023",
+    "Nightcap preview | Lens optical flute.024",
+    "Nightcap preview | Lens optical flute.025",
+    "Nightcap preview | Lens optical flute.026",
+    "Nightcap preview | Lens optical flute.027",
+    "Nightcap preview | Lens optical flute.028",
+    "Nightcap preview | Lens optical flute.029",
+    "Nightcap preview | Lens optical flute.030",
+    "Nightcap preview | Lens optical flute.031",
+    "Nightcap preview | Lens optical flute.032",
+    "Nightcap preview | Lens optical flute.033",
+    "Nightcap preview | Lens optical flute.034",
+    "Nightcap preview | Lens optical flute.035",
+    "Nightcap preview | Lens optical flute.036",
+    "Nightcap preview | Lens optical flute.037",
+    "Nightcap preview | Lens optical flute.038",
+    "Nightcap preview | Lens optical flute.039",
+    "Nightcap preview | Lens optical flute.040",
+    "Nightcap preview | Lens optical flute.041",
+    "Nightcap preview | Lens optical flute.042",
+    "Nightcap preview | Lens optical flute.043",
+    "Nightcap preview | Lens optical flute.044",
+    "Nightcap preview | Lens optical flute.045",
+    "Nightcap preview | Lens optical flute.046",
+    "Nightcap preview | Lens optical flute.047",
+    "Nightcap preview | Lens optical flute.048",
+    "Nightcap preview | Lens optical flute.049",
+    "Nightcap preview | Lens optical flute.050",
+    "Nightcap preview | Lens optical flute.051"
+  ],
+  "physics_wheels": 4,
+  "native_doors": "Existing driver contract retained; passenger/rear separate rigs are staged only, not bound or game-tested",
+  "source_front": "-Y",
+  "native_front": "+Y",
+  "privacy_glazing": "all exterior window panes use opaque smoked tint; native driver-window visibility preserved",
+  "living_area_mesh": "modeled cab contents omitted; structural cab floor and sills retained; walkable interior rooms unchanged",
+  "shader": "CortadoSatinBody",
+  "material_mask_alpha": "perceptual roughness",
+  "shared_wheel_meshes": [
+    "Cortado_WheelDriver",
+    "Cortado_WheelPassenger"
+  ],
+  "shader_revision": "2026-10-26 native rigid driver door; approved contact/material response retained",
+  "runtime_status": "See docs/cortado-approved-game-check-20261026.md for exact native acceptance scope; source/host checks alone are not a game result",
+  "omitted_cab_owners": [
+    "Cab seat backrest",
+    "Cab seat backrest.001",
+    "Cab seat cushion",
+    "Cab seat cushion.001",
+    "Cab seat pedestal",
+    "Cab seat pedestal.001",
+    "Dashboard",
+    "Instrument chrome bezel",
+    "Instrument chrome bezel.001",
+    "Instrument chrome bezel.002",
+    "Instrument dark face",
+    "Instrument dark face.001",
+    "Instrument dark face.002",
+    "Instrument needle",
+    "Instrument needle.001",
+    "Instrument needle.002",
+    "Steering column",
+    "Steering wheel rim",
+    "Steering wheel spoke",
+    "Steering wheel spoke.001",
+    "Steering wheel spoke.002",
+    "Upholstery piping",
+    "Upholstery piping.001",
+    "Upholstery piping.002",
+    "Upholstery piping.003",
+    "Upholstery piping.004",
+    "Upholstery piping.005",
+    "Upholstery piping.006",
+    "Upholstery piping.007",
+    "Upholstery piping.008",
+    "Upholstery piping.009"
+  ],
+  "native_lod": {
+    "spare_tread_blocks": "72 of 216 evenly spaced blocks on each accessory spare",
+    "tiny_fitting_bevels": "omitted below 120 mm maximum part dimension",
+    "font_curve_resolution": 1,
+    "approved_blender_source_modified": false
+  },
+  "revision": "six-cortado-20261026",
+  "edition": "CriticalBrewStock",
+  "source_master_sha256": "e0401c4b59277723391333edad986b921168c78f53eb8b4a150ec4bff3eb59e7",
+  "trim": "stock",
+  "geometry_source_shared_across_editions": true,
+  "acceptance_reference": "tools/cortado/approved-review-20261026/six-reference.json",
+  "acceptance_reference_sha256": "4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c",
+  "previous_manifest": "tools/cortado/approved-review-20261026/legacy-assets-criticalbrew.json",
+  "previous_manifest_sha256": "560c2177104901ce9b9ed59d66d6bd8233b4569f366dbcf67a269e036794ac65",
+  "wheel_shader": "CortadoSatinWheel"
+}

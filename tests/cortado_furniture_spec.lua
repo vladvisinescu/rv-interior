@@ -51,7 +51,7 @@ assert(RVInterior.finishCortadoRoom(room,data))
 assert(#objects==1 and objects[1]:getSpriteName()=='appliances_refrigeration_01_24')
 assert(#source.items==0 and #dest.items==2 and dest.items[1]==a and dest.items[2]==b)
 assert(a.owner==dest and b.owner==dest and dest.explored)
-for _,name in ipairs({'Base.Cortado65Sunbrew','Base.Cortado65CriticalBrew'}) do
+for _,name in ipairs({'Base.Cortado65Sunbrew','Base.Cortado65CriticalBrew','Base.Cortado65NightcapStock','Base.Cortado65SunbrewStock','Base.Cortado65CriticalBrewStock'}) do
     source=container('shelves',{a,b});shelf=object('furniture_shelving_01_45',source);objects={shelf}
     assert(RVInterior.finishCortadoRoom(room,{vehicleScript=name}))
     assert(#source.items==0 and dest.items[1]==a and dest.items[2]==b and a.owner==dest and b.owner==dest)

@@ -18,14 +18,14 @@ for slot=1,25 do
     local owner=RVInterior.calculatePlayerInteriorInstance({getX=function()return a.x+.5 end,getY=function()return a.y+.5 end})
     assert(owner.vehicleName=='Base.Trailercamperscamp' and owner.interiorInstance==slot)
 end
-for _,name in ipairs({'Base.Cortado65Sunbrew','Base.Cortado65CriticalBrew'}) do
+for _,name in ipairs({'Base.Cortado65Sunbrew','Base.Cortado65CriticalBrew','Base.Cortado65NightcapStock','Base.Cortado65SunbrewStock','Base.Cortado65CriticalBrewStock'}) do
     assert(RVInterior.getVehicleName(name)=='Base.Trailercamperscamp')
     assert(RVInterior.canEnterFromBackList[name] and #RVInterior.getInteriorAllocationSlots(name)==8)
     local at=RVInterior.getInteriorCoordinates(name,21)
     assert(at.x==22501 and at.y==12244)
 end
 assert(not RVInterior.hasInteriorParameters('Base.Cortado65Unknown'))
-print('All three Cortado paint editions share furnished rooms with exact rear-entry registration')
+print('All six Cortado editions share furnished rooms with exact rear-entry registration')
 
 local slots=RVInterior.getInteriorAllocationSlots(name)
 assert(#slots==8)

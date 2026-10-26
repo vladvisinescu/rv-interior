@@ -1,0 +1,46 @@
+{
+  "revision": "six-cortado-20261026",
+  "host": {
+    "upstream_hashes_verified": true,
+    "lua_files_parsed": 50,
+    "translation_dictionaries": 15,
+    "lua_specs": 20,
+    "python_specs": 20
+  },
+  "native": {
+    "static_model_imports": 24,
+    "staged_door_rigs": 18,
+    "incorrect_pivot_rejected": true,
+    "vehicle_script_syntax_and_model_ids": 6,
+    "fresh_in_game_six_variant_test": false
+  },
+  "deployment": {
+    "mac": {
+      "common_checksum_parity": true,
+      "42_checksum_parity": true,
+      "default_preview_enabled": false,
+      "default_options_latest_save_unchanged": true
+    },
+    "deck": {
+      "host": "steamdeck",
+      "path": "/home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/mods/RVInteriorRepair",
+      "common_checksum_parity": true,
+      "42_checksum_parity": true,
+      "default_preview_enabled": true,
+      "default_mod_list_unchanged": true,
+      "game_process_absent_before_and_after": true
+    },
+    "launched_game": false,
+    "active_mac_tour_payload_changed": false
+  },
+  "source_manifest_sha256": "8483358abb28a394db12a5c01ddb0293045d511dbd69bf33d43ff026a2bdd8a8",
+  "reference_sha256": "4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c",
+  "evidence_sha256": {
+    "criticalbrew-stock-blender.png": "4ea57f1e56e1c2bb13a8d491ea65568361c15225573e484f08410cd4c77204c9",
+    "deployment.txt": "3fa909e6844940c9651d64a6c3420301ef62f49aadf4fb18596e7c7fb0343de8",
+    "export-verification.json": "f010d3957809a31967c5a3dc535e74c091bfff711ed8c4749652bdb07d23408f",
+    "host-validation.txt": "26931eca06454176522ea73440d56b9ddf9474c248f646457033dc6d15f36c8b",
+    "native-import-and-parser.txt": "a8237b0c3c92d809bc3475a0ac20b28e8df9c3e888789f4d2c50f82803b8fc4a",
+    "pewter-stock-blender.png": "1b5d3d38f3df399492ab91b2dca8d804f6689a80ccfa9246c4501e369d5ee1bb"
+  }
+}

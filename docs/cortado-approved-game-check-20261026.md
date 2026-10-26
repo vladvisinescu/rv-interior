@@ -194,3 +194,11 @@ paused and available in disposable Run41 with a real key; temporary controls and
 helper are removed, latest-save selection restored, and both Tour payload roots
 match source. No Deck launch/deployment or new native MP/controller result is
 claimed. Earlier forty-step acceptance remains specific to its dated build.
+
+## Subsequent six-variant delivery
+
+The approved Pewter repaint and three new stock bodies are tracked in
+[the six-variant record](cortado-six-variants-20261026.md). Existing native
+Run39–41 results remain specific to those builds. The new delivery records
+fresh export/import/host checks and requested Mac/Deck checksum synchronization
+separately; it does not claim a new six-vehicle gameplay or Deck runtime pass.

@@ -1,6 +1,6 @@
 {
-  "source_sha256": "446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74",
-  "source_name": "Cortado_FITTED_LADDER_ROOF_20261026.blend",
+  "source_sha256": "9a78c08d7204dc51b01127890d78263b84b047da39063caeb65286300e458e86",
+  "source_name": "Cortado_CriticalBrew_READY.blend",
   "vehicle": "Base.Cortado65CriticalBrew",
   "atlas_size": 1024,
   "materials": [
@@ -684,11 +684,11 @@
   "assets": [
     {
       "name": "Cortado_CriticalBrew",
-      "vertices": 47546,
-      "triangles": 84648,
-      "split_vertices": 61599,
-      "sha256": "f33dcf17c282481aa49ff1fb5b7cb92bfa8be7f0e2f4ccad2a9e477b1cb0dd6b",
-      "faces": 31251,
+      "vertices": 47226,
+      "triangles": 84024,
+      "split_vertices": 61103,
+      "sha256": "e6b06a2ade9cd155f745e63a485883cce914faa40017c63ce5674d803655fdb3",
+      "faces": 31083,
       "surface_bake": {
         "texture_size": [
           2048,
@@ -700,8 +700,8 @@
         ],
         "distance_m": 0.45,
         "samples": 32,
-        "receiving_faces": 13163,
-        "excluded_faces": 19919,
+        "receiving_faces": 13079,
+        "excluded_faces": 19835,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -4228,16 +4228,6 @@
           "after_faces": 32
         },
         {
-          "object": "Horizontal fairlead roller",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
-          "object": "Horizontal fairlead roller.001",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
           "object": "Ladder rung",
           "before_faces": 26,
           "after_faces": 26
@@ -6151,16 +6141,6 @@
           "object": "Upper side clearance lamp.003",
           "before_faces": 34,
           "after_faces": 34
-        },
-        {
-          "object": "Vertical fairlead roller",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
-          "object": "Vertical fairlead roller.001",
-          "before_faces": 66,
-          "after_faces": 42
         },
         {
           "object": "Wheel arch rolled protective lip.001",
@@ -10014,7 +9994,7 @@
       "vertices": 2718,
       "triangles": 5268,
       "split_vertices": 4076,
-      "sha256": "75cf30f893835da75f2f52c81fc2c711ab6540bb7be1020b7a75925b9a23d2b9",
+      "sha256": "26724c9751c48df82dbab68fb8745fad79ba7527932d3da7693af82ccca62417",
       "part": "DoorFrontLeft",
       "clip": "CortadoDriverClosing",
       "hinge": "CortadoDriverHinge",
@@ -10041,8 +10021,8 @@
         ],
         "distance_m": 0.45,
         "samples": 32,
-        "receiving_faces": 13163,
-        "excluded_faces": 19919,
+        "receiving_faces": 13079,
+        "excluded_faces": 19835,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -10084,11 +10064,11 @@
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_CriticalBrew.fbx",
-      "sha256": "f33dcf17c282481aa49ff1fb5b7cb92bfa8be7f0e2f4ccad2a9e477b1cb0dd6b"
+      "sha256": "e6b06a2ade9cd155f745e63a485883cce914faa40017c63ce5674d803655fdb3"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_CriticalBrew_DriverDoor.fbx",
-      "sha256": "75cf30f893835da75f2f52c81fc2c711ab6540bb7be1020b7a75925b9a23d2b9"
+      "sha256": "26724c9751c48df82dbab68fb8745fad79ba7527932d3da7693af82ccca62417"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_CriticalBrew.png",
@@ -10104,7 +10084,7 @@
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_CriticalBrew_Surface.png",
-      "sha256": "c2eaead9576d4eafcbc89307478cc024a26360e5b0f57b207b3722edc4f1d239"
+      "sha256": "8e23c6532afbf6b11e70795d948209f8c7de7556a61da68eaf77de2d887a5b31"
     }
   ],
   "omitted_micro_details": [
@@ -10225,10 +10205,13 @@
     "font_curve_resolution": 1,
     "approved_blender_source_modified": false
   },
-  "revision": "fitted-ladder-roof-v2-20261026",
+  "revision": "six-cortado-20261026",
+  "edition": "CriticalBrew",
+  "source_master_sha256": "e0401c4b59277723391333edad986b921168c78f53eb8b4a150ec4bff3eb59e7",
+  "trim": "equipped",
   "geometry_source_shared_across_editions": true,
-  "acceptance_reference": "tools/cortado/approved-review-20261026/detail-v2-reference.json",
-  "acceptance_reference_sha256": "6d81d536f873a53d0931e25bad24d2b4763662fabdee66a3ff19de1cf9c97faa",
+  "acceptance_reference": "tools/cortado/approved-review-20261026/six-reference.json",
+  "acceptance_reference_sha256": "4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c",
   "previous_manifest": "tools/cortado/approved-review-20261026/legacy-assets-criticalbrew.json",
   "previous_manifest_sha256": "560c2177104901ce9b9ed59d66d6bd8233b4569f366dbcf67a269e036794ac65"
 }

@@ -30,7 +30,9 @@ from cab_contents import CAB_CONTENT_OWNERS
 
 args=sys.argv[sys.argv.index('--')+1:]
 OUT=Path(args[0]).resolve();EDITION=args[1]
-assert EDITION in ('Nightcap','Sunbrew','CriticalBrew') and not OUT.exists()
+from six_variants import EDITIONS as SIX_EDITIONS, REVISION as SIX_REVISION, MASTER_SHA
+source_pins=json.loads((ROOT/'tools/cortado/six-source-manifest.json').read_text())
+assert EDITION in SIX_EDITIONS and not OUT.exists()
 assert bpy.app.background
 SOURCE=Path(bpy.data.filepath)
 source_hash=hashlib.sha256(SOURCE.read_bytes()).hexdigest()
@@ -43,6 +45,8 @@ SOURCE_REVISIONS={
     '9bffede191f7347453862ba6315e1a19e6f33751e57e3fe3ac339e40483a0d37':'concealed-cab-20261026',
     'a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812':'clean-seam-cab-20261026',
 }
+prepared=source_hash==source_pins['editions'][EDITION]['source_sha256']
+if prepared:SOURCE_REVISIONS[source_hash]=SIX_REVISION
 assert source_hash in SOURCE_REVISIONS
 scene=bpy.data.scenes['Nightcap - compact rack vehicle preview'];bpy.context.window.scene=scene;scene.frame_set(1)
 root=scene.objects['Nightcap preview | 65 Cortado Nightcap']
@@ -57,7 +61,9 @@ def canonical(name):
     if name=='Nightcap preview | deepest plum roof':return 'Nightcap | Lavender roof'
     if 'Nightcap | ' in name:return name[name.index('Nightcap | '):]
     return name
-if EDITION!='Nightcap':apply_edition(scene,root,EDITION)
+if prepared:
+    assert scene['cortado_edition']==EDITION and scene['cortado_master_sha256']==MASTER_SHA
+elif EDITION!='Nightcap':apply_edition(scene,root,EDITION)
 if source_hash in (DETAIL_SHA,DETAIL_V2_SHA):
     from roof_equipment import apply_housings
     apply_housings(scene,EDITION,lighten_roof=source_hash==DETAIL_V2_SHA)
@@ -302,6 +308,7 @@ for side in ('Driver','Passenger'):
 files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for folder in ('models','textures') for p in sorted((OUT/folder).iterdir()) if p.is_file()]
 manifest=dict(revision=SOURCE_REVISIONS[source_hash],edition=EDITION,vehicle='Base.Cortado65'+EDITION,
     source_sha256=source_hash,source_name=SOURCE.name,geometry_source_shared_across_editions=True,
+    **(dict(source_master_sha256=MASTER_SHA,trim='stock' if EDITION.endswith('Stock') else 'equipped') if prepared else {}),
     materials=tiles,assets=parts,files=files,physics_wheels=4,shared_road_wheels='unchanged verified shipped FBXs',
     native_compatible_models=[PREFIX,PREFIX+'_DriverDoor','Cortado_WheelDriver','Cortado_WheelPassenger'],
     optional_unbound_models=[PREFIX+'_FixedShell',PREFIX+'_PassengerDoor',PREFIX+'_RearDoor'],

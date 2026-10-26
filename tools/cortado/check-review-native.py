@@ -18,10 +18,12 @@ COMPILER=ROOT/'.local/bridge-prototype/ecj-3.44.0.jar'
 assert hashlib.sha256(COMPILER.read_bytes()).hexdigest()=='14c46ddc2e511c46c998da728f6a80f13a689c920f3832402f7ad150f6a6188d'
 stage=Path(sys.argv[1]).resolve();classes=stage/'native';classes.mkdir(exist_ok=True)
 subprocess.run([str(JAVA),'-jar',str(COMPILER),'-17','-cp',str(JAR),'-d',str(classes),
-    str(ROOT/'tools/cortado/doors/CheckNativeDoor.java'),str(ROOT/'tools/cortado/CheckNativeNormals.java')],check=True)
+    str(ROOT/'tools/cortado/doors/CheckNativeDoor.java'),str(ROOT/'tools/cortado/CheckNativeNormals.java'),str(ROOT/'tools/cortado/CheckNativeScripts.java')],check=True)
 base=[str(JAVA),'--enable-native-access=ALL-UNNAMED','-cp',str(classes)+':'+str(JAR)]
 logs=[]
-for edition in ('Nightcap','Sunbrew','CriticalBrew'):
+sys.path.insert(0,str(ROOT/'tools/cortado'))
+from six_variants import EDITIONS
+for edition in EDITIONS if (stage/'NightcapStock').exists() else ('Nightcap','Sunbrew','CriticalBrew'):
     models=stage/edition/'models';prefix='Cortado_'+edition
     manifest=json.loads((stage/edition/'manifest.json').read_text())
     names=[prefix,prefix+'_FixedShell','Cortado_WheelDriver','Cortado_WheelPassenger']
@@ -39,5 +41,9 @@ negative=subprocess.run(base+['CheckNativeDoor',str(LIB),'--pivot','0','0','0',
     str(stage/'Nightcap/models/Cortado_Nightcap_DriverDoor.fbx')],capture_output=True,text=True)
 assert negative.returncode!=0 and 'Unexpected hinge pivot' in negative.stderr, 'Wrong pivot accepted'
 logs.append('PASS negative control: incorrect native hinge pivot rejected\n')
+editions=EDITIONS if (stage/'NightcapStock').exists() else ('Nightcap','Sunbrew','CriticalBrew')
+result=subprocess.run(base+['CheckNativeScripts']+[str(ROOT/'common/media/scripts/vehicles'/('Cortado65'+e+'.txt')) for e in editions],capture_output=True,text=True)
+assert result.returncode == 0, result.stderr
+logs.append(result.stdout)
 (stage/'native-verification.log').write_text(''.join(logs))
 print(''.join(logs))

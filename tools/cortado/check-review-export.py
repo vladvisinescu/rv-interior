@@ -23,6 +23,8 @@ CLEAN_SHA='a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812'
 DETAIL_V1_SHA='327531f3b7ab1187ee8f19820eb0b8a45deddf1c86ace559f8ade5e11c0d2973'
 DETAIL_SHA='446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74'
 EDITIONS=('Nightcap','Sunbrew','CriticalBrew')
+from six_variants import EDITIONS as SIX_EDITIONS, REVISION as SIX_REVISION, MASTER_SHA, semantic
+PINS=json.loads((ROOT/'tools/cortado/six-source-manifest.json').read_text())['editions']
 
 
 def partition_check(p,edition):
@@ -62,7 +64,9 @@ def fingerprint(poly):
 def inspect(stage,edition):
     out=stage/edition;prefix='Cortado_'+edition
     m=json.loads((out/'manifest.json').read_text());p=json.loads((out/'partitions.json').read_text())
-    assert m['source_sha256'] in (SOURCE_SHA,CONCEALED_SHA,CLEAN_SHA,DETAIL_V1_SHA,DETAIL_SHA) and m['edition']==edition and not m['installed']
+    six=m['revision']==SIX_REVISION
+    assert m['source_sha256'] == PINS[edition]['source_sha256'] if six else m['source_sha256'] in (SOURCE_SHA,CONCEALED_SHA,CLEAN_SHA,DETAIL_V1_SHA,DETAIL_SHA)
+    assert m['edition']==edition and not m['installed']
     assert not m['game_runtime_verified'] and len(m['assets'])==5
     for f in m['files']:
         assert hashlib.sha256((out/f['path']).read_bytes()).hexdigest()==f['sha256'], 'Export file hash mismatch'
@@ -73,11 +77,11 @@ def inspect(stage,edition):
     groups=defaultdict(Counter)
     for owner,poly in zip(owners,full):groups[owner][fingerprint(poly)]+=1
     assert all(n not in groups for n in runpy.run_path(str(ROOT/'tools/cortado/doors/cab_contents.py'))['CAB_CONTENT_OWNERS'])
-    hinge_owner=('Cab revision | central floor pan' if m['source_sha256'] in (CONCEALED_SHA,CLEAN_SHA,DETAIL_V1_SHA,DETAIL_SHA)
+    hinge_owner=('Cab revision | central floor pan' if six or m['source_sha256'] in (CONCEALED_SHA,CLEAN_SHA,DETAIL_V1_SHA,DETAIL_SHA)
                  else 'Audit fix | Driver hinge 1 formed mounting plinth')
-    for owner in ('Crowned roof and rounded shoulders','Audit fix | Rear spare central carrier post',
-                  'Audit fix | Rack longitudinal bearer 1','Audit fix | Output loom sealed gland neck',
-                  hinge_owner,'Audit fix | Passenger mirror mounting boss'):
+    required=['Crowned roof and rounded shoulders',hinge_owner,'Audit fix | Passenger mirror mounting boss']
+    if not edition.endswith('Stock'):required+=['Audit fix | Rear spare central carrier post','Audit fix | Rack longitudinal bearer 1','Audit fix | Output loom sealed gland neck']
+    for owner in required:
         assert owner in groups, 'Corrected assembly missing: '+owner
     assert any(n.startswith('Audit fix | ') for n in groups), 'Audit corrections missing'
     crown=[c['p'][1]/10+.365 for owner,poly in zip(owners,full)
@@ -105,9 +109,10 @@ def inspect(stage,edition):
         assert rows==list(reversed(rows)), 'Texture lost mirrored V compatibility'
         if kind=='':colors=(w,h,rows)
     w,h,rows=colors
-    tile=next(t['tile'] for t in m['materials'] if 'PZ generator native texture' in t['alias'])
-    x,y=tile%8*128,tile//8*64
-    assert len({rows[yy][xx*4:xx*4+3] for yy in range(y+3,y+61) for xx in range(x+3,x+125)})>64, 'Generator artwork flattened'
+    if not edition.endswith('Stock'):
+        tile=next(t['tile'] for t in m['materials'] if 'PZ generator native texture' in t['alias'])
+        x,y=tile%8*128,tile//8*64
+        assert len({rows[yy][xx*4:xx*4+3] for yy in range(y+3,y+61) for xx in range(x+3,x+125)})>64, 'Generator artwork flattened'
     for side in ('Driver','Passenger'):
         filename='Cortado_Wheel'+side+'.fbx'
         assert (out/'models'/filename).read_bytes()==(ROOT/'common/media/models_X/vehicles'/filename).read_bytes(), 'Shared road wheel changed'
@@ -120,10 +125,31 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage',type=Path);parser.add_argument('--negative-controls',action='store_true')
     parser.add_argument('--predecessor',type=Path,help='Verify all unaffected owner geometry against the frozen prior export')
-    args=parser.parse_args();reports=[];baseline=None;negative=[]
-    for edition in EDITIONS:
+    args=parser.parse_args();reports=[];baseline={};negative=[];colored={}
+    six=json.loads((args.stage/'Nightcap/manifest.json').read_text())['revision']==SIX_REVISION
+    editions=SIX_EDITIONS if six else EDITIONS
+    for edition in editions:
         report,groups,p,full=inspect(args.stage,edition);reports.append(report)
-        if args.predecessor:
+        if six:
+            assert not any('fairlead roller' in n for n in groups)
+            if edition.endswith('Stock'):
+                base=colored[edition.removesuffix('Stock')]
+                removed={semantic(n) for n in PINS[edition]['removed_stock_owners']}
+                assert set(groups)==set(base)-removed, 'Stock removed unrelated bodywork or retained accessories'
+                assert all(groups[n]==base[n] for n in groups), 'Stock body geometry changed'
+                report['preserved_equipped_owners']=len(groups)
+            else:
+                colored[edition]=groups
+                if args.predecessor:
+                    _,old,_,_=inspect(args.predecessor,edition)
+                    removed=set(old)-set(groups);added=set(groups)-set(old)
+                    assert all('fairlead roller' in n or edition=='Nightcap' and 'Tapered side paint ribbon' in n for n in removed)
+                    assert all(edition=='Nightcap' and n.startswith('Pewter paint | ') for n in added)
+                    assert len(removed)==(12 if edition=='Nightcap' else 4)
+                    assert len(added)==(14 if edition=='Nightcap' else 0)
+                    assert all(old[n]==groups[n] for n in set(old)&set(groups)), 'Unrelated previous geometry changed'
+                    report['unaffected_predecessor_owners']=len(set(old)&set(groups))
+        elif args.predecessor:
             _,old,_,_=inspect(args.predecessor,edition)
             removed=set(old)-set(groups);added=set(groups)-set(old)
             detail=json.loads((args.stage/edition/'manifest.json').read_text())['source_sha256'] in (DETAIL_V1_SHA,DETAIL_SHA)
@@ -143,11 +169,12 @@ def main():
                 assert len(changed)==11
             assert all(old[n]==groups[n] for n in set(old)&set(groups)-changed), 'Unrelated original geometry changed'
             report['unaffected_predecessor_owners']=len(set(old)&set(groups)-changed)
-        if baseline is None:baseline=groups
+        trim='Stock' if edition.endswith('Stock') else 'Equipped'
+        if trim not in baseline:baseline[trim]=groups
         else:
-            shared=set(baseline)&set(groups)
-            assert len(shared)>1000, 'Edition lost the common assemblies'
-            assert all(baseline[name]==groups[name] for name in shared), 'Geometry differs between editions'
+            shared=set(baseline[trim])&set(groups)
+            assert len(shared)>(200 if trim=='Stock' else 1000), 'Edition lost shared bodywork'
+            assert all(baseline[trim][name]==groups[name] for name in shared), 'Common geometry differs between colors'
         if args.negative_controls and edition=='Nightcap':
             bad=copy.deepcopy(p);bad['parts']['Cortado_Nightcap'].append(bad['parts']['Cortado_Nightcap'][0])
             try:partition_check(bad,edition)
@@ -161,7 +188,7 @@ def main():
                 except AssertionError:negative.append('altered '+field+' rejected')
                 else:raise AssertionError('Negative geometry control accepted')
     assert len({r['paint_sample'] for r in reports})==3, 'Edition palettes collapsed'
-    result=dict(passed=True,source_sha256=json.loads((args.stage/'Nightcap/manifest.json').read_text())['source_sha256'],editions=reports,negative_controls=negative,
+    result=dict(passed=True,source_sha256=MASTER_SHA if six else json.loads((args.stage/'Nightcap/manifest.json').read_text())['source_sha256'],editions=reports,negative_controls=negative,
                 installed=False,game_runtime_verified=False)
     (args.stage/'verification.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))

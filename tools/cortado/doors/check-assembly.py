@@ -693,8 +693,9 @@ def script_contract(path):
     def truth(data, key, default):
         return data.get(key, str(default)).lower() == 'true'
 
-    edition = next((e for e in ('Nightcap', 'Sunbrew', 'CriticalBrew') if 'vehicle Cortado65'+e in text), None)
-    require(edition is not None, 'Original durable Cortado vehicle ID changed')
+    ids = re.findall(r'\bvehicle\s+Cortado65(Nightcap(?:Stock)?|Sunbrew(?:Stock)?|CriticalBrew(?:Stock)?)\s*\{', text)
+    require(len(ids) == 1, 'Expected one exact durable Cortado vehicle ID')
+    edition = ids[0]
     vehicle = only('vehicle', 'Cortado65'+edition)
     require(re.search(r'template!\s*=\s*StepVan\s*,', vehicle), 'Native StepVan parts/locks were replaced')
     name = 'Cortado_'+edition+'_DriverDoor'
@@ -759,7 +760,7 @@ def check_installed(edition):
     """Stable host-test API; immutable provenance replaces no approved hashes."""
     manifest_path = ROOT/'tools/cortado'/('native-assets.json' if edition == 'Nightcap' else 'assets-'+edition.lower()+'.json')
     manifest = json.loads(manifest_path.read_text())
-    if manifest.get('revision') in ('approved-audit-20261026', 'concealed-cab-20261026', 'clean-seam-cab-20261026', 'fitted-ladder-roof-20261026', 'fitted-ladder-roof-v2-20261026'):
+    if manifest.get('revision') in ('approved-audit-20261026', 'concealed-cab-20261026', 'clean-seam-cab-20261026', 'fitted-ladder-roof-20261026', 'fitted-ladder-roof-v2-20261026', 'six-cortado-20261026'):
         import sys
         sys.path.insert(0, str(ROOT/'tools/cortado'))
         import review_contract

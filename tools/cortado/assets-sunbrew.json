@@ -1,6 +1,6 @@
 {
-  "source_sha256": "446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74",
-  "source_name": "Cortado_FITTED_LADDER_ROOF_20261026.blend",
+  "source_sha256": "75628559f0be7735b3a702540e02918c52f5fa2f8bbc195ae1a5cd843bf84953",
+  "source_name": "Cortado_Sunbrew_READY.blend",
   "vehicle": "Base.Cortado65Sunbrew",
   "atlas_size": 1024,
   "materials": [
@@ -658,11 +658,11 @@
   "assets": [
     {
       "name": "Cortado_Sunbrew",
-      "vertices": 44474,
-      "triangles": 83112,
-      "split_vertices": 58527,
-      "sha256": "a35d240c2efba261494f289e7ce13d23c17312093c99d51492b925f97ecf5a97",
-      "faces": 30483,
+      "vertices": 44154,
+      "triangles": 82488,
+      "split_vertices": 58031,
+      "sha256": "a0f51391697a1c861b8215a90f4795a40e8ff1d65370c0fb0d2a32d6b287ee78",
+      "faces": 30315,
       "surface_bake": {
         "texture_size": [
           2048,
@@ -674,8 +674,8 @@
         ],
         "distance_m": 0.45,
         "samples": 32,
-        "receiving_faces": 13157,
-        "excluded_faces": 19157,
+        "receiving_faces": 13073,
+        "excluded_faces": 19073,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -2430,16 +2430,6 @@
           "object": "Headlight reflector.003",
           "before_faces": 98,
           "after_faces": 32
-        },
-        {
-          "object": "Horizontal fairlead roller",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
-          "object": "Horizontal fairlead roller.001",
-          "before_faces": 66,
-          "after_faces": 42
         },
         {
           "object": "Ladder rung",
@@ -4357,16 +4347,6 @@
           "after_faces": 34
         },
         {
-          "object": "Vertical fairlead roller",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
-          "object": "Vertical fairlead roller.001",
-          "before_faces": 66,
-          "after_faces": 42
-        },
-        {
           "object": "Wheel arch rolled protective lip.001",
           "before_faces": 256,
           "after_faces": 44
@@ -6148,7 +6128,7 @@
       "vertices": 2718,
       "triangles": 5268,
       "split_vertices": 4076,
-      "sha256": "cf8d4c507cb75f0ca7a07e4e52540b8926b6445c8027e4de2a7ee140d0703435",
+      "sha256": "1a88d6f746988201b5b2ed1981fbbaec1edc413d74b927c1540f5251e39a2ba5",
       "part": "DoorFrontLeft",
       "clip": "CortadoDriverClosing",
       "hinge": "CortadoDriverHinge",
@@ -6175,8 +6155,8 @@
         ],
         "distance_m": 0.45,
         "samples": 32,
-        "receiving_faces": 13157,
-        "excluded_faces": 19157,
+        "receiving_faces": 13073,
+        "excluded_faces": 19073,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -6218,11 +6198,11 @@
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew.fbx",
-      "sha256": "a35d240c2efba261494f289e7ce13d23c17312093c99d51492b925f97ecf5a97"
+      "sha256": "a0f51391697a1c861b8215a90f4795a40e8ff1d65370c0fb0d2a32d6b287ee78"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew_DriverDoor.fbx",
-      "sha256": "cf8d4c507cb75f0ca7a07e4e52540b8926b6445c8027e4de2a7ee140d0703435"
+      "sha256": "1a88d6f746988201b5b2ed1981fbbaec1edc413d74b927c1540f5251e39a2ba5"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew.png",
@@ -6238,7 +6218,7 @@
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew_Surface.png",
-      "sha256": "e0aa6cd5c538d96f4962e85cd31e5ea2c061246ce1f9eec46991056fc0194777"
+      "sha256": "ea8bbc4403316bd242449883851db430054ae61c6e14dd373aad3f816d760aec"
     }
   ],
   "omitted_micro_details": [
@@ -6359,10 +6339,13 @@
     "font_curve_resolution": 1,
     "approved_blender_source_modified": false
   },
-  "revision": "fitted-ladder-roof-v2-20261026",
+  "revision": "six-cortado-20261026",
+  "edition": "Sunbrew",
+  "source_master_sha256": "e0401c4b59277723391333edad986b921168c78f53eb8b4a150ec4bff3eb59e7",
+  "trim": "equipped",
   "geometry_source_shared_across_editions": true,
-  "acceptance_reference": "tools/cortado/approved-review-20261026/detail-v2-reference.json",
-  "acceptance_reference_sha256": "6d81d536f873a53d0931e25bad24d2b4763662fabdee66a3ff19de1cf9c97faa",
+  "acceptance_reference": "tools/cortado/approved-review-20261026/six-reference.json",
+  "acceptance_reference_sha256": "4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c",
   "previous_manifest": "tools/cortado/approved-review-20261026/legacy-assets-sunbrew.json",
   "previous_manifest_sha256": "f825ab2ac973122bd53f1d66c5c87271a45bfa18af0be77a5cbc8ccf27753b7a"
 }

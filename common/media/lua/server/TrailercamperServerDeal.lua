@@ -28,7 +28,7 @@ Events.OnServerStarted.Add(migrateTrailerCampersCamp)
 RVInterior.shareInterior("Base.Trailer87Scamp13", vehicleName)
 RVInterior.shareInterior("Base.Trailer87Scamp16", vehicleName)
 
--- All three paint editions use the furnished pool; ownership stays per vehicle.
+-- All equipped/stock editions use the furnished pool; ownership stays per vehicle.
 require 'rvInteriorCortadoFamily'
 for scriptName in pairs(RVInteriorCortadoFamily) do
     RVInterior.shareInterior(scriptName, vehicleName)
