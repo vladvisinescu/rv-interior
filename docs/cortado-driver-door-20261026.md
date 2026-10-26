@@ -118,10 +118,10 @@ was attempted. Independent-client multiplayer remains unverified. Passenger
 and rear door visuals remain static and need their own later implementation.
 
 The user requested an opaque-window/cab-content revision after these checks.
-That follow-up continues in the isolated Tour; temporary test cleanup is deferred
-until it finishes. After testing, normally quit the Tour, restore exact common/42
-snapshots to remove all temporary helpers, verify checksum parity and restore
-temporary options/latestSave preferences after checking intervening changes.
+That follow-up and its isolated Tour cleanup are complete. The Tour was normally
+quit, exact common/42 snapshots were restored with checksum parity, temporary
+helpers were removed, and options/latestSave were restored from their backups
+after checking for intervening changes.
 Normal game files, production saves, pinned masters and the live Blender scene
 remain untouched.
 
@@ -171,5 +171,9 @@ also byte-identical; the color PNG differs only in encoding. Mac preview
 common/42 checksums pass with its disabled status preserved. Deck sync remains
 pending at the user's request.
 
-The Mac locked during final test closure. Normal Tour quit and temporary
-settings/helper cleanup await the user's unlock; no lock bypass was attempted.
+The Mac locked during final test closure; the user then unlocked it. The Tour
+quit normally and saved the disposable world. Exact common/42 checksums pass,
+both temporary driver-test helper files are absent, and options/latestSave match
+their original backups byte-for-byte. Only the temporary width/height values
+differed before restoration. Enabled-mod lists are unchanged and Deck sync is
+still pending. See the [cleanup record](evidence/cortado-opaque-cab-20261026/cleanup.json).

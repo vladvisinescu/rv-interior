@@ -1,0 +1,15 @@
+{
+  "world": "RVInteriorRepair_CortadoDriver_20261026_Run35",
+  "normal_exit": true,
+  "payload_checksum_parity": {
+    "common": true,
+    "42": true
+  },
+  "temporary_helpers_removed": true,
+  "preferences_restored": {
+    "options.ini": "30c336ebf9e13eeafee5b6a69bae2a481318526a40ad82cd17ece45d80a1f89b",
+    "latestSave.ini": "79d425cd5c031e2e02f76d330e6a624d7e01edc64eaf166daa3431413c486513"
+  },
+  "enabled_lists_unchanged": true,
+  "deck": "left pending; no connection or launch"
+}
