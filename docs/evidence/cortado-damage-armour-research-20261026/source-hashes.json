@@ -1,0 +1,140 @@
+{
+  "scope": "Read-only research references; no copied source payload",
+  "files": [
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/scripts/vehicles/Cortado65Nightcap.txt",
+      "bytes": 4919,
+      "sha256": "4b04c50c8a08994efd6ad6b5c52cf91f95c6615fd0655e0d4e4964c68f8e301b"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/scripts/vehicles/Cortado65CriticalBrew.txt",
+      "bytes": 5080,
+      "sha256": "590f8ec282421288a8553794e2d594831190e3a96ddd6b2d22a6bfcbcdf76c96"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/scripts/vehicles/Cortado65Sunbrew.txt",
+      "bytes": 4965,
+      "sha256": "769884555617288c72b51ffcdbcaf1324895692567c57fe8eb244d0cdfd18256"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/scripts/vehicles/Cortado65SunbrewStock.txt",
+      "bytes": 5080,
+      "sha256": "8853f48b4c5b95ade1dff581dbcab720e6fd57ad958928bfd9244d0a08684d49"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/scripts/vehicles/Cortado65NightcapStock.txt",
+      "bytes": 5103,
+      "sha256": "ff84d00c9f08d94660b69bd8eab87961386dbb281ed5ee69cc4d8f6d0f7de2f2"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/scripts/vehicles/Cortado65CriticalBrewStock.txt",
+      "bytes": 5195,
+      "sha256": "3b7cb7b89e6f83c5542175430a5b92e02094df0c32e0c6a6e7104da43205beeb"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoBody.frag",
+      "bytes": 6194,
+      "sha256": "1c05b1f11ba255cec75582b0eebaa360fb52403eba5df439c3f7de80b40f3afa"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoSatinBody.frag",
+      "bytes": 6194,
+      "sha256": "1c05b1f11ba255cec75582b0eebaa360fb52403eba5df439c3f7de80b40f3afa"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoDriverDoor.frag",
+      "bytes": 6374,
+      "sha256": "2f7149f25ddb195816a3d275d3491245c10d93ce0f2e596e271aab6342c60088"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoBody_static.vert",
+      "bytes": 1203,
+      "sha256": "c158693ebd58a3bedd708d52514b64c1073acb74121ef0c7e8d7b5c1e269f692"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/85chevyStepVan.txt",
+      "bytes": 9075,
+      "sha256": "1e1fbc9d3d74acb1202521ea9f552cbce0fd2eb1e2004baebf9becfe7995b132"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/template_STP85_windshields.txt",
+      "bytes": 3945,
+      "sha256": "e88a0ed565bc2dfef1a70f631138c94eda5d0b731fd2978e0af38ee0433be024"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/template_STP85_windows.txt",
+      "bytes": 2375,
+      "sha256": "dee0ce3dd38544794909bb7606d16fc4f4be2b86ecb616420eb3965cad549ee7"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/template_STP85_armor.txt",
+      "bytes": 9538,
+      "sha256": "7d4c866366503257feec4cdb012103a2eb4c6168b2a6f420a74756c7978be544"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/85chevyStepVan_vehiclesitems.txt",
+      "bytes": 11593,
+      "sha256": "20ba14019be48ca024ba5609704cacffdfd211704426ec379476d135267bea30"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/85chevyStepVan_recipes.txt",
+      "bytes": 13228,
+      "sha256": "88b1e374ea434cd43fb3594aceeface0d1066733c29e684f2ab3213d0ff4049c"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/lua/server/85chevyStepVan_server.lua",
+      "bytes": 4011,
+      "sha256": "750354184287fa4bd7f83cdfcb6dfc85873fd936a9819ec7cb420a684c101dc9"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/lua/client/85chevyStepVan_armor.lua",
+      "bytes": 5723,
+      "sha256": "eac6db45cb2f7a0737721dde592df65a26208d079ed21eab2f2a0f112d9c0d4e"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/lua/server/Items/85chevyStepVan_itemDistro.lua",
+      "bytes": 953,
+      "sha256": "325f6e4290cfada8224f260f4bc0bdeccb05011871d846c790bf2c2e6e1cf79a"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3171167894_damnlib/common/media/shaders/damn_vehicle_shader.frag",
+      "bytes": 8216,
+      "sha256": "a7b682cc061cf3c5cf368ee26eb758b420e5e9c6a1b91f8f3c6a8ba819ec216e"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3171167894_damnlib/42.20/media/lua/shared/DAMN_Parts.lua",
+      "bytes": 13193,
+      "sha256": "cf8ae5cdf8c89cfaf7249fed3e0cba461b7bd3f6e0fa47a65c57fc0b2b62acff"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3171167894_damnlib/42.20/media/lua/shared/DAMN_Armor_Shared.lua",
+      "bytes": 1449,
+      "sha256": "3e1604af81f05da17aef7e21051b345e1390b5a717bd581ef02f9575158a8cab"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/shaders/vehicle.frag",
+      "bytes": 9196,
+      "sha256": "cf0c9bc62247b79e2db9ade670bcc237e479cc7fad5bd5c2dfd9f6ef95d24975"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/scripts/generated/items/literature.txt",
+      "bytes": 239948,
+      "sha256": "01f9950ecfa984eb1c874de0eeaee283b8ba265cd249cf34111df9f30268e293"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/scripts/generated/vehicles/vehicle_stepvan_template.txt",
+      "bytes": 7297,
+      "sha256": "f7a8f53c654f798d7abd8503b49fcc5e1c7df8a14e9e4cbbe2ee662d00261cae"
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/scripts/generated/vehicles/template_stepvan_collision.txt",
+      "bytes": 585,
+      "sha256": "e43dcc6ba52b5e5fb9f51a2ce3c9d950948c2ce348789ea1df07aec7c6d57d49"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-pewter-study-20261026/Pewter-v2/Cortado_Pewter_REVIEW_20261026.blend",
+      "bytes": 2181006,
+      "sha256": "94ac543cc7f5a9693779529ae300a674e27521d98c03a4ea210091715c98e864"
+    }
+  ]
+}
