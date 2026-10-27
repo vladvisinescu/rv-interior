@@ -1,0 +1,1 @@
+[RVInteriorRepair] Upstream hashes verified; 50 Lua files parsed; 15 translation tables parsed; 20 Lua and 26 Python host specs passed. Native checks remain separate.

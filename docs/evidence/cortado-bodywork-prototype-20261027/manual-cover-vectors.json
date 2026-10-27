@@ -1,0 +1,721 @@
+{
+  "size": [
+    512,
+    768
+  ],
+  "background": "#e5dfce",
+  "commands": [
+    {
+      "kind": "rect",
+      "box": [
+        18,
+        18,
+        493,
+        749
+      ],
+      "fill": null,
+      "outline": "#20292c",
+      "width": 3
+    },
+    {
+      "kind": "text",
+      "x": 37,
+      "y": 36,
+      "text": "1965 / FIELD WORKSHOP SERIES",
+      "size": 17,
+      "fill": "#20292c",
+      "bold": true
+    },
+    {
+      "kind": "rect",
+      "box": [
+        32,
+        76,
+        479,
+        153
+      ],
+      "fill": "#20292c",
+      "outline": null,
+      "width": 1
+    },
+    {
+      "kind": "text",
+      "x": 43,
+      "y": 77,
+      "text": "CORTADO",
+      "size": 66,
+      "fill": "#f3efe3",
+      "bold": true
+    },
+    {
+      "kind": "text",
+      "x": 37,
+      "y": 174,
+      "text": "BODYWORK",
+      "size": 43,
+      "fill": "#20292c",
+      "bold": true
+    },
+    {
+      "kind": "text",
+      "x": 37,
+      "y": 222,
+      "text": "& ARMOUR",
+      "size": 43,
+      "fill": "#20292c",
+      "bold": true
+    },
+    {
+      "kind": "text",
+      "x": 39,
+      "y": 281,
+      "text": "FABRICATION  /  FITTING  /  REPAIR",
+      "size": 17,
+      "fill": "#814b36",
+      "bold": true
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          38,
+          318
+        ],
+        [
+          474,
+          318
+        ]
+      ],
+      "fill": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "polygon",
+      "points": [
+        [
+          63,
+          501
+        ],
+        [
+          63,
+          405
+        ],
+        [
+          80,
+          387
+        ],
+        [
+          132,
+          381
+        ],
+        [
+          166,
+          389
+        ],
+        [
+          392,
+          389
+        ],
+        [
+          417,
+          402
+        ],
+        [
+          423,
+          512
+        ],
+        [
+          402,
+          526
+        ],
+        [
+          82,
+          526
+        ]
+      ],
+      "fill": "#707a7d",
+      "outline": "#20292c"
+    },
+    {
+      "kind": "polygon",
+      "points": [
+        [
+          69,
+          419
+        ],
+        [
+          79,
+          398
+        ],
+        [
+          126,
+          394
+        ],
+        [
+          128,
+          443
+        ],
+        [
+          69,
+          443
+        ]
+      ],
+      "fill": "#354348",
+      "outline": "#20292c"
+    },
+    {
+      "kind": "polygon",
+      "points": [
+        [
+          136,
+          398
+        ],
+        [
+          163,
+          402
+        ],
+        [
+          163,
+          444
+        ],
+        [
+          136,
+          444
+        ]
+      ],
+      "fill": "#354348",
+      "outline": "#20292c"
+    },
+    {
+      "kind": "rect",
+      "box": [
+        187,
+        408,
+        278,
+        446
+      ],
+      "fill": "#354348",
+      "outline": "#20292c",
+      "width": 3
+    },
+    {
+      "kind": "rect",
+      "box": [
+        294,
+        408,
+        383,
+        446
+      ],
+      "fill": "#354348",
+      "outline": "#20292c",
+      "width": 3
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          198,
+          410
+        ],
+        [
+          198,
+          444
+        ]
+      ],
+      "fill": "#e5dfce",
+      "width": 4
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          218,
+          410
+        ],
+        [
+          218,
+          444
+        ]
+      ],
+      "fill": "#e5dfce",
+      "width": 4
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          238,
+          410
+        ],
+        [
+          238,
+          444
+        ]
+      ],
+      "fill": "#e5dfce",
+      "width": 4
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          258,
+          410
+        ],
+        [
+          258,
+          444
+        ]
+      ],
+      "fill": "#e5dfce",
+      "width": 4
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          306,
+          410
+        ],
+        [
+          306,
+          444
+        ]
+      ],
+      "fill": "#e5dfce",
+      "width": 4
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          326,
+          410
+        ],
+        [
+          326,
+          444
+        ]
+      ],
+      "fill": "#e5dfce",
+      "width": 4
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          346,
+          410
+        ],
+        [
+          346,
+          444
+        ]
+      ],
+      "fill": "#e5dfce",
+      "width": 4
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          366,
+          410
+        ],
+        [
+          366,
+          444
+        ]
+      ],
+      "fill": "#e5dfce",
+      "width": 4
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          65,
+          455
+        ],
+        [
+          420,
+          455
+        ]
+      ],
+      "fill": "#f3efe3",
+      "width": 8
+    },
+    {
+      "kind": "rect",
+      "box": [
+        187,
+        475,
+        229,
+        500
+      ],
+      "fill": "#707a7d",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "rect",
+      "box": [
+        239,
+        475,
+        281,
+        500
+      ],
+      "fill": "#707a7d",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "rect",
+      "box": [
+        296,
+        473,
+        329,
+        504
+      ],
+      "fill": "#707a7d",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          169,
+          398
+        ],
+        [
+          169,
+          515
+        ]
+      ],
+      "fill": "#20292c",
+      "width": 3
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          389,
+          402
+        ],
+        [
+          389,
+          514
+        ]
+      ],
+      "fill": "#20292c",
+      "width": 3
+    },
+    {
+      "kind": "rect",
+      "box": [
+        137,
+        466,
+        148,
+        469
+      ],
+      "fill": "#20292c",
+      "outline": null,
+      "width": 1
+    },
+    {
+      "kind": "rect",
+      "box": [
+        391,
+        466,
+        402,
+        469
+      ],
+      "fill": "#20292c",
+      "outline": null,
+      "width": 1
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        91,
+        497,
+        147,
+        553
+      ],
+      "fill": "#20292c",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        105,
+        511,
+        133,
+        539
+      ],
+      "fill": "#e5dfce",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        114,
+        520,
+        124,
+        530
+      ],
+      "fill": "#707a7d",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        326,
+        497,
+        382,
+        553
+      ],
+      "fill": "#20292c",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        340,
+        511,
+        368,
+        539
+      ],
+      "fill": "#e5dfce",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        349,
+        520,
+        359,
+        530
+      ],
+      "fill": "#707a7d",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          85,
+          382
+        ],
+        [
+          155,
+          382
+        ]
+      ],
+      "fill": "#20292c",
+      "width": 5
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        86,
+        365,
+        96,
+        375
+      ],
+      "fill": "#e5dfce",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        100,
+        365,
+        110,
+        375
+      ],
+      "fill": "#e5dfce",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        114,
+        365,
+        124,
+        375
+      ],
+      "fill": "#e5dfce",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        128,
+        365,
+        138,
+        375
+      ],
+      "fill": "#e5dfce",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        142,
+        365,
+        152,
+        375
+      ],
+      "fill": "#e5dfce",
+      "outline": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          91,
+          380
+        ],
+        [
+          91,
+          389
+        ]
+      ],
+      "fill": "#20292c",
+      "width": 3
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          147,
+          380
+        ],
+        [
+          147,
+          389
+        ]
+      ],
+      "fill": "#20292c",
+      "width": 3
+    },
+    {
+      "kind": "polygon",
+      "points": [
+        [
+          43,
+          456
+        ],
+        [
+          58,
+          449
+        ],
+        [
+          65,
+          508
+        ],
+        [
+          55,
+          532
+        ],
+        [
+          34,
+          532
+        ]
+      ],
+      "fill": "#435055",
+      "outline": "#20292c"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          35,
+          533
+        ],
+        [
+          62,
+          533
+        ]
+      ],
+      "fill": "#20292c",
+      "width": 5
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          39,
+          573
+        ],
+        [
+          473,
+          573
+        ]
+      ],
+      "fill": "#20292c",
+      "width": 2
+    },
+    {
+      "kind": "text",
+      "x": 39,
+      "y": 588,
+      "text": "ONE FAMILY. THREE FINISHES.",
+      "size": 20,
+      "fill": "#20292c",
+      "bold": true
+    },
+    {
+      "kind": "text",
+      "x": 39,
+      "y": 621,
+      "text": "Pewter  /  Sunbrew  /  Critical Brew",
+      "size": 19,
+      "fill": "#20292c",
+      "bold": false
+    },
+    {
+      "kind": "text",
+      "x": 39,
+      "y": 654,
+      "text": "Doors, glazing, panels, bumpers,",
+      "size": 18,
+      "fill": "#20292c",
+      "bold": false
+    },
+    {
+      "kind": "text",
+      "x": 39,
+      "y": 679,
+      "text": "snowplough and heavy guard kits.",
+      "size": 18,
+      "fill": "#20292c",
+      "bold": false
+    },
+    {
+      "kind": "rect",
+      "box": [
+        38,
+        716,
+        473,
+        733
+      ],
+      "fill": "#814b36",
+      "outline": null,
+      "width": 1
+    }
+  ]
+}

@@ -88,5 +88,8 @@ Further work includes mechanical/service part integration and native acceptance
 of the other equipped colours. Damage and broken/removable glass remain
 [COD-116](https://piurel.atlassian.net/browse/COD-116); the complete manual,
 recipe/item/part chain remains [COD-175](https://piurel.atlassian.net/browse/COD-175).
+The [unreleased bodywork prototype](cortado-bodywork-prototype-20261027.md) now
+contains concrete damage/manual candidates and offline evidence. Its Mac launch
+was blocked by the locked screen; do not treat it as installed or game-tested.
 Preserve all six script identities, room ownership and inventory through later
 native work. Blender sweeps do not certify native actor access or physics.

@@ -1,0 +1,83 @@
+{
+  "editions": [
+    {
+      "edition": "Nightcap",
+      "owners": {
+        "Driver living window glass": 24,
+        "Passenger living window glass": 24,
+        "Rear door divided glass glass": 24,
+        "Passenger cab door glass": 40,
+        "Split windshield -1 glass": 24,
+        "Split windshield 1 glass": 24,
+        "Driver cab door glass": 40
+      },
+      "classified_corners": 728
+    },
+    {
+      "edition": "Sunbrew",
+      "owners": {
+        "Driver living window glass": 24,
+        "Passenger living window glass": 24,
+        "Rear door divided glass glass": 24,
+        "Passenger cab door glass": 40,
+        "Split windshield -1 glass": 24,
+        "Split windshield 1 glass": 24,
+        "Driver cab door glass": 40
+      },
+      "classified_corners": 728
+    },
+    {
+      "edition": "CriticalBrew",
+      "owners": {
+        "Driver living window glass": 24,
+        "Passenger living window glass": 24,
+        "Rear door divided glass glass": 24,
+        "Passenger cab door glass": 40,
+        "Split windshield -1 glass": 24,
+        "Split windshield 1 glass": 24,
+        "Driver cab door glass": 40
+      },
+      "classified_corners": 728
+    },
+    {
+      "edition": "NightcapStock",
+      "owners": {
+        "Driver living window glass": 24,
+        "Passenger living window glass": 24,
+        "Rear door divided glass glass": 24,
+        "Passenger cab door glass": 40,
+        "Split windshield -1 glass": 24,
+        "Split windshield 1 glass": 24,
+        "Driver cab door glass": 40
+      },
+      "classified_corners": 728
+    },
+    {
+      "edition": "SunbrewStock",
+      "owners": {
+        "Driver living window glass": 24,
+        "Passenger living window glass": 24,
+        "Rear door divided glass glass": 24,
+        "Passenger cab door glass": 40,
+        "Split windshield -1 glass": 24,
+        "Split windshield 1 glass": 24,
+        "Driver cab door glass": 40
+      },
+      "classified_corners": 728
+    },
+    {
+      "edition": "CriticalBrewStock",
+      "owners": {
+        "Driver living window glass": 24,
+        "Passenger living window glass": 24,
+        "Rear door divided glass glass": 24,
+        "Passenger cab door glass": 40,
+        "Split windshield -1 glass": 24,
+        "Split windshield 1 glass": 24,
+        "Driver cab door glass": 40
+      },
+      "classified_corners": 728
+    }
+  ],
+  "native_import_verified": false
+}

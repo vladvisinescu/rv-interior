@@ -1,0 +1,18 @@
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoBody.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoSatinBody.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoDriverDoor.frag (skinned door): compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoPassengerDoor.frag (skinned door): compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoRearDoor.frag (skinned door): compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoFrontAssembly.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoRearBumper.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoServicePanels.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS six independent glazing selectors, 36 removal-isolation cases, cracks/darkness, wrong-cell negative, body wear 112/119 samples
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/cortado-bodywork-20261027/shaders-v4/CortadoBodyArmour.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks

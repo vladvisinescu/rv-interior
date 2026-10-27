@@ -1,0 +1,58 @@
+/* Syntax/reference checks with the installed B42 parser, not template/gameplay
+ * acceptance. Compile/run under ignored staging with the pinned dev compiler. */
+import java.nio.file.*;
+import java.util.*;
+import zombie.scripting.ScriptParser;
+public class CheckBodyworkScripts {
+ static String value(ScriptParser.Block b,String key){var v=b.getValue(key);return v==null?"":v.getValue().trim();}
+ public static void main(String[] args)throws Exception{
+  Map<String,ScriptParser.Block> items=new HashMap<>(),recipes=new HashMap<>(),models=new HashMap<>();
+  List<ScriptParser.Block> vehicles=new ArrayList<>();Set<String> ids=new HashSet<>();int repairs=0;
+  try(var files=Files.list(Path.of(args[0]))){for(Path path:files.filter(p->p.toString().endsWith(".txt")).sorted().toList()){
+   var parsed=ScriptParser.parse(ScriptParser.stripComments(Files.readString(path)));if(parsed.children.size()!=1)throw new AssertionError(path);
+   var module=parsed.children.get(0);if(!"module".equals(module.type)||!"Base".equals(module.id))throw new AssertionError("Module");
+   for(var b:module.children){
+    switch(b.type){
+     case "item":if(items.put(b.id,b)!=null)throw new AssertionError("Duplicate item");break;
+     case "craftRecipe":if(recipes.put(b.id,b)!=null)throw new AssertionError("Duplicate recipe");break;
+     case "model":if(models.put(b.id,b)!=null)throw new AssertionError("Duplicate model");break;
+     case "vehicle":if(!ids.add(b.id))throw new AssertionError("Duplicate vehicle");vehicles.add(b);break;
+     case "fixing":repairs++;break;
+     default:throw new AssertionError("Unexpected declaration "+b.type);
+    }
+   }
+  }}
+  if(items.size()!=12||recipes.size()!=11||vehicles.size()!=6||repairs!=7)throw new AssertionError("Incomplete catalogue");
+  if(!ids.equals(Set.of("Cortado65Nightcap","Cortado65Sunbrew","Cortado65CriticalBrew","Cortado65NightcapStock","Cortado65SunbrewStock","Cortado65CriticalBrewStock")))throw new AssertionError("Durable vehicle identities changed");
+  var magazine=items.get("CortadoBodyworkManual");
+  var learned=new HashSet<>(Arrays.asList(value(magazine,"LearnedRecipes").split(";")));
+  if(!learned.equals(recipes.keySet()))throw new AssertionError("Unlearnable/orphan recipe");
+  Set<String> outputs=new HashSet<>(),usable=new HashSet<>();
+  for(var recipe:recipes.values()){
+   if(!value(recipe,"NeedToBeLearn").equalsIgnoreCase("true"))throw new AssertionError("Unlearned fabrication");
+   var output=recipe.getBlock("outputs",null);if(output==null||output.values.size()!=1)throw new AssertionError("Output");
+   String raw=output.values.get(0).string.trim();var match=java.util.regex.Pattern.compile("item\\s+1\\s+Base\\.(Cortado\\w+)").matcher(raw);
+   if(!match.find()||!items.containsKey(match.group(1)))throw new AssertionError("Unknown output "+raw);
+   if(!outputs.add(match.group(1)))throw new AssertionError("Repeated fabricated part");
+  }
+  for(var vehicle:vehicles){
+   String edition=vehicle.id.substring("Cortado65".length()),prefix="Cortado_"+edition;
+   if(!value(vehicle,"template!").equals("StepVan"))throw new AssertionError("Original part template lost");
+   for(var part:vehicle.children){if(!"part".equals(part.type))continue;
+    if(part.id.startsWith("DoorFront") && !value(part,"itemType").contains("Base.CortadoFrontDoor"))throw new AssertionError("Missing parsed front item "+vehicle.id+" "+part.id+" "+value(part,"itemType"));
+    for(String item:value(part,"itemType").split(";"))if(item.startsWith("Base.Cortado")){
+     if(!items.containsKey(item.substring(5)))throw new AssertionError("Unregistered native item "+item);
+     usable.add(item.substring(5));
+     if(!value(part,"specificItem").equals("false"))throw new AssertionError("Unexpected mechanic suffix");
+    }
+    for(var m:part.children)if("model".equals(m.type)){
+     String file=value(m,"file");if(!models.containsKey(file))throw new AssertionError("Unregistered part model "+file);
+    }
+   }
+   var rear=vehicle.getBlock("part","DoorRear");if(!value(rear,"itemType").contains("Base.RearCarDoorDouble2"))throw new AssertionError("Existing heavy rear item rejected");
+   for(String side:List.of("Driver","Passenger","Rear"))if(!models.containsKey(prefix+"_"+side+"Door"))throw new AssertionError("Missing door");
+  }
+  if(!usable.equals(outputs))throw new AssertionError("Fabricated item lacks a native part slot: "+outputs+" / "+usable);
+  System.out.println("PASS installed B42 ScriptParser: six stable vehicles, eleven learned/usable outputs, original heavy rear items, registered native models, seven repair definitions; runtime resolution pending");
+ }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "edition": "Nightcap",
+    "parts": 8,
+    "faces": 35043
+  },
+  {
+    "edition": "Sunbrew",
+    "parts": 8,
+    "faces": 35037
+  },
+  {
+    "edition": "CriticalBrew",
+    "parts": 8,
+    "faces": 35151
+  },
+  {
+    "edition": "NightcapStock",
+    "parts": 7,
+    "faces": 13200
+  },
+  {
+    "edition": "SunbrewStock",
+    "parts": 7,
+    "faces": 13194
+  },
+  {
+    "edition": "CriticalBrewStock",
+    "parts": 7,
+    "faces": 13962
+  }
+]
