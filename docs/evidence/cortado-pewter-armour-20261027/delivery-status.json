@@ -1,0 +1,36 @@
+{
+  "appearance_revision": "pewter-armour-v4-20261027",
+  "grey_equipped_ready": true,
+  "host": {
+    "lua_files": 50,
+    "translation_tables": 15,
+    "lua_specs": 20,
+    "python_specs": 24,
+    "upstream_unchanged": true
+  },
+  "native": {
+    "singleplayer": true,
+    "power_cases": 6,
+    "driver_action_steps": 14,
+    "ordinary_headlight_key_and_ground_beam": true,
+    "short_move_brake": true,
+    "cold_reload": true,
+    "broad_driving_collision_performance_controller_mp": false
+  },
+  "mac": {
+    "six_grey_files_checksum_verified": true,
+    "preview_enabled": false,
+    "tour_cleanup": true
+  },
+  "deck": {
+    "deployed": false,
+    "first_preflight": "PZ running",
+    "later_preflight": "SSH timeout; may be off/asleep/disconnected",
+    "files_changed": 0
+  },
+  "next": [
+    "Deck awake and PZ closed, then grey-only sync",
+    "Damage/glass and manual deferred per user choice",
+    "Other equipped colours later"
+  ]
+}

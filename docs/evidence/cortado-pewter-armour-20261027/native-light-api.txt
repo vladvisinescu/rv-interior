@@ -1,0 +1,58 @@
+zombie.vehicles.VehicleLight
+public boolean zombie.vehicles.VehicleLight.getActive()
+public void zombie.vehicles.VehicleLight.setActive(boolean)
+public boolean zombie.vehicles.VehicleLight.active
+public final org.joml.Vector3f zombie.vehicles.VehicleLight.offset
+public float zombie.vehicles.VehicleLight.dist
+public float zombie.vehicles.VehicleLight.intensity
+public float zombie.vehicles.VehicleLight.dot
+public int zombie.vehicles.VehicleLight.focusing
+public float zombie.vehicles.VehicleLight.r
+public float zombie.vehicles.VehicleLight.g
+public float zombie.vehicles.VehicleLight.b
+zombie.vehicles.VehiclePart
+public void zombie.vehicles.VehiclePart.createSpotLightColor(float,float,float,float,float,int,float,float,float)
+public void zombie.vehicles.VehiclePart.createSpotLight(float,float,float,float,float,int)
+public zombie.vehicles.VehicleLight zombie.vehicles.VehiclePart.getLight()
+public float zombie.vehicles.VehiclePart.getLightDistance()
+public float zombie.vehicles.VehiclePart.getLightIntensity()
+public float zombie.vehicles.VehiclePart.getLightFocusing()
+public void zombie.vehicles.VehiclePart.setLightActive(boolean)
+zombie.scripting.objects.VehicleScript
+public org.joml.Vector3f zombie.scripting.objects.VehicleScript.getExtents()
+public zombie.scripting.objects.VehicleScript$LightBar zombie.scripting.objects.VehicleScript.getLightbar()
+public org.joml.Vector2f zombie.scripting.objects.VehicleScript.getShadowExtents()
+public boolean zombie.scripting.objects.VehicleScript.hasLighter()
+private zombie.scripting.objects.VehicleScript$PhysicsShape zombie.scripting.objects.VehicleScript.LoadPhysicsShape(zombie.scripting.ScriptParser$Block)
+public boolean zombie.scripting.objects.VehicleScript.useChassisPhysicsCollision()
+public boolean zombie.scripting.objects.VehicleScript.hasPhysicsChassisShape()
+public int zombie.scripting.objects.VehicleScript.getPhysicsShapeCount()
+public org.joml.Vector3f zombie.scripting.objects.VehicleScript.getPhysicsChassisShape()
+public int zombie.scripting.objects.VehicleScript.getHeadlightConfigLevel()
+public void zombie.scripting.objects.VehicleScript.copyPhysicsFrom(zombie.scripting.objects.VehicleScript,java.lang.String)
+public zombie.scripting.objects.VehicleScript$PhysicsShape zombie.scripting.objects.VehicleScript.getPhysicsShape(int)
+public org.joml.Vector2f zombie.scripting.objects.VehicleScript.getExtentsOffset()
+public zombie.scripting.objects.VehicleScript$PhysicsShape zombie.scripting.objects.VehicleScript.addPhysicsShape(java.lang.String)
+public zombie.scripting.objects.VehicleScript$PhysicsShape zombie.scripting.objects.VehicleScript.removePhysicsShape(int)
+public final java.util.ArrayList zombie.scripting.objects.VehicleScript.attachments
+public float zombie.scripting.objects.VehicleScript.maxSpeed
+public float zombie.scripting.objects.VehicleScript.maxSpeedReverse
+public boolean zombie.scripting.objects.VehicleScript.isSmallVehicle
+public zombie.core.ImmutableColor zombie.scripting.objects.VehicleScript.leftSirenCol
+public zombie.core.ImmutableColor zombie.scripting.objects.VehicleScript.rightSirenCol
+public int zombie.scripting.objects.VehicleScript.gearRatioCount
+public final float[] zombie.scripting.objects.VehicleScript.gearRatio
+public boolean zombie.scripting.objects.VehicleScript.textureMaskEnable
+public static final int zombie.scripting.objects.VehicleScript.PHYSICS_SHAPE_BOX
+public static final int zombie.scripting.objects.VehicleScript.PHYSICS_SHAPE_SPHERE
+public static final int zombie.scripting.objects.VehicleScript.PHYSICS_SHAPE_MESH
+zombie.scripting.objects.VehicleScript$PhysicsShape
+public org.joml.Vector3f zombie.scripting.objects.VehicleScript$PhysicsShape.getExtents()
+public java.lang.String zombie.scripting.objects.VehicleScript$PhysicsShape.getPhysicsShapeScript()
+public void zombie.scripting.objects.VehicleScript$PhysicsShape.setPhysicsShapeScript(java.lang.String)
+public int zombie.scripting.objects.VehicleScript$PhysicsShape.type
+public final org.joml.Vector3f zombie.scripting.objects.VehicleScript$PhysicsShape.offset
+public final org.joml.Vector3f zombie.scripting.objects.VehicleScript$PhysicsShape.rotate
+public final org.joml.Vector3f zombie.scripting.objects.VehicleScript$PhysicsShape.extents
+public float zombie.scripting.objects.VehicleScript$PhysicsShape.radius
+public java.lang.String zombie.scripting.objects.VehicleScript$PhysicsShape.physicsShapeScript

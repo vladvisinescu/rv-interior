@@ -30,12 +30,15 @@ from cab_contents import CAB_CONTENT_OWNERS
 
 args=sys.argv[sys.argv.index('--')+1:]
 OUT=Path(args[0]).resolve();EDITION=args[1]
+armour='--pewter-armour' in args[2:]
+armour_pin=json.loads((ROOT/'tools/cortado/pewter-armour-delivery-source.json').read_text()) if armour else None
 from six_variants import EDITIONS as SIX_EDITIONS, REVISION as SIX_REVISION, MASTER_SHA
 source_pins=json.loads((ROOT/'tools/cortado/six-source-manifest.json').read_text())
 assert EDITION in SIX_EDITIONS and not OUT.exists()
 assert bpy.app.background
 SOURCE=Path(bpy.data.filepath)
 source_hash=hashlib.sha256(SOURCE.read_bytes()).hexdigest()
+if armour:assert EDITION=='Nightcap' and source_hash==armour_pin['source_sha256']
 DETAIL_SHA='327531f3b7ab1187ee8f19820eb0b8a45deddf1c86ace559f8ade5e11c0d2973'
 DETAIL_V2_SHA='446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74'
 SOURCE_REVISIONS={
@@ -47,8 +50,9 @@ SOURCE_REVISIONS={
 }
 prepared=source_hash==source_pins['editions'][EDITION]['source_sha256']
 if prepared:SOURCE_REVISIONS[source_hash]=SIX_REVISION
+if armour:SOURCE_REVISIONS[source_hash]=SIX_REVISION
 assert source_hash in SOURCE_REVISIONS
-scene=bpy.data.scenes['Nightcap - compact rack vehicle preview'];bpy.context.window.scene=scene;scene.frame_set(1)
+scene=bpy.data.scenes[armour_pin['source_scene'] if armour else 'Nightcap - compact rack vehicle preview'];bpy.context.window.scene=scene;scene.frame_set(1)
 root=scene.objects['Nightcap preview | 65 Cortado Nightcap']
 pivots={side:list(scene.objects['Door concept | '+side+' pivot'].matrix_world.translation) for side in ('Driver','Passenger','Rear')}
 component_by_object={o:side for side in pivots for o in scene.objects['Door concept | '+side+' pivot'].children_recursive}
@@ -68,6 +72,7 @@ if source_hash in (DETAIL_SHA,DETAIL_V2_SHA):
     from roof_equipment import apply_housings
     apply_housings(scene,EDITION,lighten_roof=source_hash==DETAIL_V2_SHA)
 objects=[o for o in root.children_recursive if o.type in ('MESH','CURVE','FONT') and semantic(o) not in CAB_CONTENT_OWNERS]
+if armour:objects=[o for o in objects if not o.hide_get() and not o.hide_render]
 PREFIX='Cortado_'+EDITION
 OUT.mkdir(parents=True);(OUT/'models').mkdir();(OUT/'textures').mkdir()
 FULL_OBJECT=None;COMPONENTS=[]
@@ -81,6 +86,9 @@ def role(o,mat):
     # Authored primitive locations are unreliable for world-space mesh objects;
     # the lamp primitives retain their locations and the names isolate lenses.
     side='Left' if center.x>0 else 'Right'
+    if armour and name.startswith('Roof lamps v4 | Lamp lens '):
+        index=int(name.rsplit(' ',1)[1])
+        return next(bank for bank,indices in armour_pin['lamp_banks'].items() if index in indices),None
     if name.startswith(('Headlight glass lens','Lens optical flute')):return 'head'+side,None
     if name.startswith('Rear lamp lens') and 'Red tail lens' in material:return 'brake'+side,None
     if name.startswith('Upper side clearance lamp'):
@@ -109,8 +117,15 @@ baseline_path=ROOT/'tools/cortado/approved-review-20261026/legacy-native-assets.
 assert hashlib.sha256(baseline_path.read_bytes()).hexdigest()=='1c05cf79897f9c8d0e095ff454928be3cc4f8fe15d5419844dba05b3a550569e'
 baseline=json.loads(baseline_path.read_text())
 slots={t['alias']:t['tile'] for t in baseline['materials']}
+if armour:
+    # Keep every current shared-wheel/material slot. Only unused upholstery /
+    # old side-ribbon slots and the unused atlas tail can receive new aliases.
+    predecessor=ROOT/'tools/cortado/approved-review-20261026/six-reference.json'
+    assert hashlib.sha256(predecessor.read_bytes()).hexdigest()=='4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c'
+    slots={t['alias']:t['tile'] for t in json.loads(predecessor.read_text())['editions']['Nightcap']['materials']}
+    free=iter(sorted(set(range(64))-set(slots.values())))
 for alias in aliases:
-    if alias not in slots:slots[alias]=max(slots.values())+1
+    if alias not in slots:slots[alias]=next(free) if armour else max(slots.values())+1
 assert max(slots.values())<64,('Atlas capacity',len(aliases),max(slots.values()))
 native_image=bpy.data.images['PZ Generator native texture - packed study copy']
 native_pixels=list(native_image.pixels[:]);native_width,native_height=native_image.size[:]
@@ -136,6 +151,9 @@ for alias in aliases:
     if 'Aged ivory stripe' in mat.name:rgb=[v*.92 for v in rgb]
     zone=LIGHT_ZONES[lamp][1] if lamp else (GLASS_MASK if surface in ('glass','privacy_glass') else MIRROR_MASK if surface=='mirror' else (0,0,0))
     kind,roughness=finish_profile(alias,surface)
+    if armour and alias.startswith(('Armour v1 | ','Roof lamps v3 | ')) and not lamp:
+        kind='rubber' if 'Seals and cable' in alias else 'metal'
+        roughness=float(bs.inputs['Roughness'].default_value)
     if any(w in alias.lower() for w in ('webbing','woven','canvas')):kind,roughness='cloth',.96
     elif any(w in alias.lower() for w in ('gasket','soft black seals','black cable','lever grip')):kind,roughness='rubber',.94
     elif any(w in alias.lower() for w in ('brushed','cast aluminum','galvanized','hinge pin','mounting hardware','graphite hardware')):kind,roughness='metal',.64
@@ -308,7 +326,7 @@ for side in ('Driver','Passenger'):
 files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for folder in ('models','textures') for p in sorted((OUT/folder).iterdir()) if p.is_file()]
 manifest=dict(revision=SOURCE_REVISIONS[source_hash],edition=EDITION,vehicle='Base.Cortado65'+EDITION,
     source_sha256=source_hash,source_name=SOURCE.name,geometry_source_shared_across_editions=True,
-    **(dict(source_master_sha256=MASTER_SHA,trim='stock' if EDITION.endswith('Stock') else 'equipped') if prepared else {}),
+    **(dict(source_master_sha256=MASTER_SHA,trim='stock' if EDITION.endswith('Stock') else 'equipped') if prepared or armour else {}),
     materials=tiles,assets=parts,files=files,physics_wheels=4,shared_road_wheels='unchanged verified shipped FBXs',
     native_compatible_models=[PREFIX,PREFIX+'_DriverDoor','Cortado_WheelDriver','Cortado_WheelPassenger'],
     optional_unbound_models=[PREFIX+'_FixedShell',PREFIX+'_PassengerDoor',PREFIX+'_RearDoor'],
@@ -319,5 +337,9 @@ manifest=dict(revision=SOURCE_REVISIONS[source_hash],edition=EDITION,vehicle='Ba
 manifest['native_lod']={'spare_tread_blocks':'72 of 216 evenly spaced blocks on each accessory spare',
     'tiny_fitting_bevels':'omitted below 120 mm maximum part dimension','font_curve_resolution':1,
     'approved_blender_source_modified':False}
+if armour:
+    manifest['appearance_revision']=armour_pin['appearance_revision']
+    manifest['roof_lamp_banks']=armour_pin['lamp_banks']
+    manifest['source_visibility_filtered']=True
 (OUT/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print('APPROVED_REVIEW_EXPORTED',EDITION,OUT,flush=True)

@@ -1,0 +1,5 @@
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoBody.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoWheel.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoSatinBody.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoSatinWheel.frag: compile/link, hemisphere, directed/transformed light and offscreen illumination
+PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/shaders/CortadoDriverDoor.frag (skinned door): compile/link, hemisphere, directed/transformed light and offscreen illumination/material/opacity/bulb checks

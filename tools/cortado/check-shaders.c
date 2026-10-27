@@ -196,6 +196,13 @@ int main(int argc,char **argv) {
         sample(p,pixel);require(pixel[0]==0,"disabled bulb must not emit");bulbs[2]=1;
         glUniformMatrix4fv(glGetUniformLocation(p,"TextureLightsEnables2"),1,GL_FALSE,bulbs);
         sample(p,pixel);require(pixel[0]>240 && pixel[1]>200,"native enabled bulb must illuminate lens at night");
+        tex(p,1,"TextureMask",.25,0,0,.25);sample(p,pixel);
+        require(pixel[0]==0,"left bulb must not enable the right roof-light bank");
+        bulbs[2]=0;bulbs[1]=1;
+        glUniformMatrix4fv(glGetUniformLocation(p,"TextureLightsEnables2"),1,GL_FALSE,bulbs);
+        sample(p,pixel);require(pixel[0]>240 && pixel[1]>200,"right native bulb must illuminate its roof-light bank");
+        tex(p,1,"TextureMask",.75,0,0,.25);sample(p,pixel);
+        require(pixel[0]==0,"right bulb must not enable the left roof-light bank");
     }
     printf("PASS %s%s: compile/link, hemisphere, directed/transformed light and offscreen illumination%s\n",argv[2],skinned?" (skinned door)":"",wheel?"":"/material/opacity/bulb checks");
     CGLSetCurrentContext(NULL);CGLDestroyContext(context);return 0;

@@ -1,7 +1,7 @@
 """Import staged review models with isolated PZ's bundled Assimp; no game launch.
 
 Read /Users/visinescu/Applications/PZ Testing/AGENTS.md before use.
-Usage: python3 tools/cortado/check-review-native.py STAGE_ROOT
+Usage: python3 tools/cortado/check-review-native.py STAGE_ROOT [EDITION ...]
 Uses only the existing pinned compiler; never downloads or installs Java.
 """
 from pathlib import Path
@@ -23,7 +23,9 @@ base=[str(JAVA),'--enable-native-access=ALL-UNNAMED','-cp',str(classes)+':'+str(
 logs=[]
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 from six_variants import EDITIONS
-for edition in EDITIONS if (stage/'NightcapStock').exists() else ('Nightcap','Sunbrew','CriticalBrew'):
+editions=tuple(sys.argv[2:]) or (EDITIONS if (stage/'NightcapStock').exists() else ('Nightcap','Sunbrew','CriticalBrew'))
+assert editions and set(editions)<=set(EDITIONS)
+for edition in editions:
     models=stage/edition/'models';prefix='Cortado_'+edition
     manifest=json.loads((stage/edition/'manifest.json').read_text())
     names=[prefix,prefix+'_FixedShell','Cortado_WheelDriver','Cortado_WheelPassenger']
@@ -38,10 +40,9 @@ for edition in EDITIONS if (stage/'NightcapStock').exists() else ('Nightcap','Su
         logs.append(result.stdout)
 # Deliberately wrong source pivot must fail the same native skinning check.
 negative=subprocess.run(base+['CheckNativeDoor',str(LIB),'--pivot','0','0','0',
-    str(stage/'Nightcap/models/Cortado_Nightcap_DriverDoor.fbx')],capture_output=True,text=True)
+    str(stage/editions[0]/'models'/('Cortado_'+editions[0]+'_DriverDoor.fbx'))],capture_output=True,text=True)
 assert negative.returncode!=0 and 'Unexpected hinge pivot' in negative.stderr, 'Wrong pivot accepted'
 logs.append('PASS negative control: incorrect native hinge pivot rejected\n')
-editions=EDITIONS if (stage/'NightcapStock').exists() else ('Nightcap','Sunbrew','CriticalBrew')
 result=subprocess.run(base+['CheckNativeScripts']+[str(ROOT/'common/media/scripts/vehicles'/('Cortado65'+e+'.txt')) for e in editions],capture_output=True,text=True)
 assert result.returncode == 0, result.stderr
 logs.append(result.stdout)

@@ -1,0 +1,16 @@
+{
+  "cold_reload": true,
+  "existing_owned_fixture_reused": true,
+  "saved_open_door_preserved": true,
+  "partial_charge_after_reload": 0.9835699796676636,
+  "roof_lamps_on_off": true,
+  "passed": true,
+  "console_sha256": "e367c1f955af12d271d88e7fdf5e4b8c4eb12595446c39cf1ab88ae61aafa116",
+  "world": "RVInteriorRepair_CortadoArmour_20261027_Grey01",
+  "singleplayer": true,
+  "negative_controls": [
+    "missing cold fixture state rejected",
+    "native failure rejected"
+  ],
+  "scope": "Cold fixture/door/partial-charge/lamp checks only; driving, controller and MP acceptance remain separate"
+}

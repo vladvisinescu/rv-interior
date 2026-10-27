@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "source_sha256": "5e9ad647517f50e301697f46af25db7cb7f26d7173fac6c65436eaa421e3347c",
+  "appearance_revision": "pewter-armour-v4-20261027",
+  "export": {
+    "edition": "Nightcap",
+    "models": [
+      {
+        "model": "Cortado_Nightcap",
+        "split_corner_values": 62569,
+        "triangles": 89586,
+        "max_corner_error": 7.724761962890625e-05
+      },
+      {
+        "model": "Cortado_Nightcap_FixedShell",
+        "split_corner_values": 56169,
+        "triangles": 80612,
+        "max_corner_error": 4.8082321882247925e-05
+      },
+      {
+        "model": "Cortado_Nightcap_DriverDoor",
+        "split_corner_values": 4202,
+        "triangles": 5414,
+        "max_corner_error": 0
+      },
+      {
+        "model": "Cortado_Nightcap_PassengerDoor",
+        "split_corner_values": 4051,
+        "triangles": 5306,
+        "max_corner_error": 0
+      },
+      {
+        "model": "Cortado_Nightcap_RearDoor",
+        "split_corner_values": 2325,
+        "triangles": 3668,
+        "max_corner_error": 0
+      }
+    ],
+    "paint_sample": "a0a0a0"
+  },
+  "retained_owners": 711,
+  "replaced_owners": 382,
+  "new_owners": 292,
+  "maximum_retained_corner_error": 0,
+  "roof_lamps": 5,
+  "shared_wheel_tiles": [
+    0,
+    5,
+    27,
+    29
+  ],
+  "negative_controls": [
+    "moved retained bodywork rejected",
+    "wrong roof lamp bank rejected"
+  ],
+  "native_game_acceptance": false
+}

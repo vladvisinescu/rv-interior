@@ -61,11 +61,15 @@ def fingerprint(poly):
     return min(tuple(values[i:]+values[:i]) for i in range(len(values)))
 
 
-def inspect(stage,edition):
+def inspect(stage,edition,appearance_pin=None):
     out=stage/edition;prefix='Cortado_'+edition
     m=json.loads((out/'manifest.json').read_text());p=json.loads((out/'partitions.json').read_text())
     six=m['revision']==SIX_REVISION
-    assert m['source_sha256'] == PINS[edition]['source_sha256'] if six else m['source_sha256'] in (SOURCE_SHA,CONCEALED_SHA,CLEAN_SHA,DETAIL_V1_SHA,DETAIL_SHA)
+    if appearance_pin:
+        assert edition==appearance_pin['edition'] and m['appearance_revision']==appearance_pin['appearance_revision']
+        assert m['source_sha256']==appearance_pin['source_sha256'] and m['source_visibility_filtered']
+    else:
+        assert m['source_sha256'] == PINS[edition]['source_sha256'] if six else m['source_sha256'] in (SOURCE_SHA,CONCEALED_SHA,CLEAN_SHA,DETAIL_V1_SHA,DETAIL_SHA)
     assert m['edition']==edition and not m['installed']
     assert not m['game_runtime_verified'] and len(m['assets'])==5
     for f in m['files']:

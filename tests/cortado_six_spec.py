@@ -30,7 +30,10 @@ for edition in EDITIONS:
     if edition.endswith('Stock'):
         sun=(ROOT/'common/media/scripts/vehicles/Cortado65Sunbrew.txt').read_text()
         assert script.replace(edition,'Sunbrew')==sun
-        equipped=contract['editions'][edition.removesuffix('Stock')]
+        # Stock retains its original factory vents/bodywork while grey equipped
+        # gains the reviewed coarse guards and folded armour. Compare stock's
+        # exact original omission policy to the immutable six-variant master.
+        equipped=rc.reference(appearance=False)['editions'][edition.removesuffix('Stock')]
         original={o['owner']:o for v in equipped['models'].values() for o in v['owners']}
         removed={semantic(n) for n in pins[edition]['removed_stock_owners']}
         assert set(owners)==set(original)-removed

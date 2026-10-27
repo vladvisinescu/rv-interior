@@ -1,0 +1,20 @@
+{
+  "appearance_revision": "pewter-armour-v4-20261027",
+  "edition": "Nightcap",
+  "source_path": ".local/cortado-armour-study-20261027/v4/Cortado_Pewter_FIVE_ROOF_LIGHTS_v4.blend",
+  "source_sha256": "5e9ad647517f50e301697f46af25db7cb7f26d7173fac6c65436eaa421e3347c",
+  "source_scene": "Cortado | Five smaller roof lamps v4",
+  "lamp_banks": {
+    "headRight": [
+      0,
+      1
+    ],
+    "headLeft": [
+      2,
+      3,
+      4
+    ]
+  },
+  "scope": "Grey equipped first; stock and other colours preserved; native acceptance pending",
+  "hidden_owners_sha256": "aca09a01c6020cb50b638dedb8cd193eb29ea9ab2750ec0d260946cdf8fa14fc"
+}

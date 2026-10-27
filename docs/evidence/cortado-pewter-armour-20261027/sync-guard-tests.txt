@@ -1,0 +1,1 @@
+Grey sync: exact six files/checksum pass, no unrelated vehicle/deletion, corrupt source and failed Deck preflight rejected

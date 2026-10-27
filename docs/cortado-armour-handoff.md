@@ -6,6 +6,12 @@ plough and requested exactly five slightly smaller roof lamps on two supports.
 The light array and continued armour fit work are implemented in the separate
 v4 study. The plough's geometry is unchanged.
 
+The user subsequently selected **grey equipped armour/plough/working lamps
+first**, with damage/glass/manual deferred. Native export and host checks now
+pass in the [grey delivery record](cortado-pewter-armour-delivery-20261027.md).
+That record supersedes the Blender-only deployment scope below; game and Deck
+acceptance remain explicitly recorded there. Other five trims stay unchanged.
+
 ## Current design and source
 
 The five lamp rims are approximately 207 mm across, 15 percent smaller than
@@ -68,15 +74,15 @@ Rebuild/check in memory without saving over the current study:
 
 ## Remaining scope
 
-This remains Blender authoring. The plough direction is accepted; that is not
-native collision, driving or functional armour acceptance. No payload, export,
-deployment, mod-list or gameplay-save change belongs to this checkpoint.
+The original v4 authoring checkpoint was Blender-only. The subsequent grey
+delivery now has native exports, light switch/beam/bulb/power checks, driver
+actions, a short move/brake and cold-load evidence in the linked delivery record.
+The standard Mac preview is synced and disabled; Deck copy is pending while
+unreachable. Other five trims retain their original payloads. No protective
+armour or plough-specific collision mechanics are claimed.
 
-Before fitting: complete the remaining mechanical/service review, preserve
-part ownership through native reduction/export and propagate the reviewed
-shared armour to the other equipped colours without altering bare stock.
-Native roof light control, beam/visibility, bulbs and power need verification
-against the target game. Damage and broken/removable glass remain
+Further work includes mechanical/service part integration and propagation to
+the other equipped colours while preserving stock. Damage and broken/removable glass remain
 [COD-116](https://piurel.atlassian.net/browse/COD-116); the complete manual,
 recipe/item/part chain remains [COD-175](https://piurel.atlassian.net/browse/COD-175).
 Preserve all six script identities, room ownership and inventory through later

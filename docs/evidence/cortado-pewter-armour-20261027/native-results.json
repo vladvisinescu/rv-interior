@@ -1,0 +1,39 @@
+{
+  "native_light_cases": [
+    "BOTH_ON",
+    "SWITCH_OFF",
+    "LEFT_BULB_REMOVED",
+    "RIGHT_BULB_REMOVED",
+    "BATTERY_EMPTY",
+    "RESTORED"
+  ],
+  "native_action_steps": [
+    "OPEN",
+    "CLOSE",
+    "ENTER",
+    "EXIT",
+    "CLOSE_BEFORE_LOCK",
+    "LOCK_REJECTS_OPEN",
+    "UNLOCK_OPEN",
+    "WINDOW_OPEN",
+    "WINDOW_CLOSE",
+    "REMOVE_DOOR",
+    "RESTORE_DOOR",
+    "CLOSE_FINAL",
+    "RETURN_NIGHTCAP",
+    "SAVE_OPEN"
+  ],
+  "resolved_physics": {
+    "shape_count": 0,
+    "chassis_collision": true
+  },
+  "passed": true,
+  "console_sha256": "fecaa8506f182846cdf13ef793864826e1a9439bc53189c0e19617c525f8604f",
+  "world": "RVInteriorRepair_CortadoArmour_20261027_Grey01",
+  "singleplayer": true,
+  "negative_controls": [
+    "missing battery case rejected",
+    "native failure rejected"
+  ],
+  "scope": "Native lens/bulb/battery and driver actions only; driving/beam, cold reload, controller and MP evidence are separate"
+}
