@@ -1,0 +1,30 @@
+{
+  "assets": [
+    {
+      "name": "NW_FinishedCompactIvoryArmored",
+      "owners": 42,
+      "extreme_points": 252,
+      "sha256": "7c6106d94dce63b9c17d255a739de1ef422732cf8527a948ddb7e093be4eb62d"
+    },
+    {
+      "name": "NW_FinishedCompactForestArmored",
+      "owners": 42,
+      "extreme_points": 252,
+      "sha256": "e0475687e0c6323ceed7ef7d3171ac63b54a8a8c19a585b905ef6ba9da7cd700"
+    },
+    {
+      "name": "NW_FinishedMotorhomeIvoryArmored",
+      "owners": 42,
+      "extreme_points": 252,
+      "sha256": "27a7c51b961eb1c81ec4b360db34809061484e1854cf89386b330bca22a41291"
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestArmored",
+      "owners": 42,
+      "extreme_points": 252,
+      "sha256": "7021e01117c689293e529a3faa96cf5cf4dad3e2d4cc2b3158ea7531cfa0b5b3"
+    }
+  ],
+  "omitted_handedness_rejected": true,
+  "scope": "Every guard owner sampled at XYZ extrema; source corner signature separately covers every face/normal/UV"
+}

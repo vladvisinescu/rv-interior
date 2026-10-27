@@ -40,6 +40,12 @@ def helper_code():
         config.append(f'{family}={{length={layout["size"][1]},room={json.dumps(layout["room_name"])},objects={{'+','.join(rows)+'}}')
     code=(HERE/'native-trial.lua').read_text().replace('-- INSERT_LAYOUTS', 'local layouts={'+','.join(config)+'}')
     code=code.replace('RVInteriorRepair_NomadLiving_20261027_Run51',WORLD)
+    if '--bodywork-inspection' in sys.argv:
+        # Reuse the already accepted ordinary mechanics/action implementation,
+        # without its historical fixture repair, cargo injection or cold proof.
+        body=(HERE.parent/'bodywork-native-trial.lua').read_text().split('Events.OnKeyPressed.Add(function(key)')[0]
+        body=body.replace('RVInteriorRepair_NomadBodywork_20261027_Run48',WORLD)
+        code+='\n'+body+'\n'+(HERE/'integrated-inspection.lua').read_text()
     assert code.count('local layouts=')==1 and WORLD in code
     subprocess.run(['/opt/homebrew/bin/luac','-p','-'],input=code,text=True,check=True)
     return code

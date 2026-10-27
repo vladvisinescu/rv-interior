@@ -29,7 +29,8 @@ if map_manifest_path.is_file():
     converted = json.loads(map_manifest_path.read_text())
     map_root = ROOT / 'common/media/maps/vehicle_interior'
     authored = [('docs/ford-workshop-map.json', 'scripts/build-ford-interior.py'),
-                ('docs/stepvan-survival-map.json', 'scripts/build-stepvan-interior.py')]
+                ('docs/stepvan-survival-map.json', 'scripts/build-stepvan-interior.py'),
+                ('docs/nomad-interiors-map.json', 'tools/motorhome/interiors/build-maps.py')]
     extra = [row for manifest_name, _ in authored
              if (ROOT / manifest_name).is_file()
              for row in json.loads((ROOT / manifest_name).read_text())['files']]

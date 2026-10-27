@@ -3,13 +3,19 @@
 Usage: python3 THIS FRESH_STAGE. Never writes to installed maps or old rooms.
 """
 from pathlib import Path
-import hashlib,importlib.util,json,sys
+import hashlib,importlib.util,json,sys,tempfile,subprocess
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[2]
 spec=importlib.util.spec_from_file_location('nomad_native_encoder',ROOT/'scripts/build-ford-interior.py')
 encoder=importlib.util.module_from_spec(spec);spec.loader.exec_module(encoder)
-out=Path(sys.argv[1]).resolve();assert not out.exists();out.mkdir(parents=True)
+checking='--check' in sys.argv
+temporary=tempfile.TemporaryDirectory(prefix='nomad-map-check-') if checking else None
+out=Path(temporary.name)/'stage' if checking else Path(sys.argv[1]).resolve()
+assert not out.exists();out.mkdir(parents=True)
 mapdir=out/'common/media/maps/vehicle_interior';mapdir.mkdir(parents=True)
 existing={p.name for p in (ROOT/'common/media/maps/vehicle_interior').iterdir() if p.is_file()};allassets={};records=[]
+if checking:
+    installed=json.loads((ROOT/'docs/nomad-interiors-map.json').read_text())
+    existing-=set(r['path'] for r in installed['files'])
 for family in ('compact','large'):
     p=HERE/(family+'-layout.json');layout=json.loads(p.read_text());width,length=layout['size'];ox,oy=layout['origin']
     assert width==3 and length==(5 if family=='compact' else 8) and layout['grid']==5 and layout['stride']==60
@@ -64,4 +70,14 @@ script=out/'common/media/lua/shared/rvInteriorNomadLiving.lua';script.parent.mkd
 manifest=dict(scope='new staged rooms only; exact native interactions/light/ownership/save tests pending',pools=records,
     files={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in out.rglob('*') if p.is_file()})
 (out/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+if checking:
+    assert set(manifest['files'])==set(installed['payload_files'])
+    for relative,digest in manifest['files'].items():
+        assert digest==installed['payload_files'][relative]
+        assert hashlib.sha256((ROOT/relative).read_bytes()).hexdigest()==digest,'Installed Nomad map/registration differs from deterministic source: '+relative
+    subprocess.run([sys.executable,str(HERE/'check-maps.py'),str(out)],check=True,stdout=subprocess.DEVNULL)
+    subprocess.run(['/opt/homebrew/bin/lua',str(HERE/'check-registration.lua'),str(ROOT)],cwd=ROOT,check=True)
+    temporary.cleanup()
+    print('PASS deterministic installed Nomad maps/registration, native footprints, roofs and preserved pool contracts')
+    raise SystemExit
 print('STAGED two new 25-room pools,',len(allassets),'native map files; no installed or saved room changed')

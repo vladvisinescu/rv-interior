@@ -10,9 +10,8 @@ from door_fit_contract import ROOT,check_stage
 BASE=ROOT/'.local/motorhome-door-fit-20261027';shaders=Path(sys.argv[1]).resolve();out=Path(sys.argv[2]).resolve()
 assert not out.exists();out.mkdir(parents=True)
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-source_script=ROOT/'common/media/scripts/vehicles/NW_FinishedMotorhomes.txt'
-assert source_script.read_bytes()==subprocess.check_output(['git','show','7f1816e:common/media/scripts/vehicles/NW_FinishedMotorhomes.txt'],cwd=ROOT)
-text=source_script.read_text();definitions=[];bindings={};assets=[]
+text=subprocess.check_output(['git','show','7f1816e:common/media/scripts/vehicles/NW_FinishedMotorhomes.txt'],cwd=ROOT,text=True)
+definitions=[];bindings={};assets=[]
 def copy(source,relative):
     dest=out/'common/media'/relative;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(source,dest)
 def work(kind):

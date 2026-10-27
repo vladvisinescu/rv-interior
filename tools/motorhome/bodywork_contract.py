@@ -26,7 +26,7 @@ def same_face(actual,expected):
         return all(abs(x-y)<1e-12 for key in ('p','n') for x,y in zip(a[key],b[key])) and a['uv']==b['uv']
     return any(all(same(a,expected[(i+shift)%len(actual)]) for i,a in enumerate(actual)) for shift in range(len(actual)))
 
-def check_assembly(payload,asset):
+def check_assembly(payload,asset,guard=None):
     payload=Path(payload);name=asset['name'];family='large' if asset['large'] else 'compact'
     baseline=json.loads(committed('7f1816e','tools/motorhome/finished-native-assets.json'))
     previous=next(a for a in baseline['assets'] if a['name']==name)
@@ -43,12 +43,18 @@ def check_assembly(payload,asset):
     counts={};fixed=None;selection=None
     for part in accepted['parts']:
         path=payload/'common/media/models_X/vehicles'/(part['name']+'.fbx');blob=path.read_bytes()
-        assert digest(blob)==part['sha256'],'Accepted native rig changed'
+        extended=part['group']=='fixed' and guard is not None
+        if not extended:assert digest(blob)==part['sha256'],'Accepted native rig changed'
         current,fields=faces(blob);selected=[i for i,g in enumerate(groups) if g==part['group']]
-        assert len(current)==len(selected)==part['faces'] and len(fields['PolygonVertexIndex'])<65000
-        assert all(same_face(a,source[fi]) for a,fi in zip(current,selected)),'Source face/normal/UV was lost, moved or duplicated'
-        counts[part['group']]=len(current)
-        if part['group']=='fixed':fixed=current;selection=selected
+        assert len(selected)==part['faces'] and len(fields['PolygonVertexIndex'])<65000
+        assert len(current)==len(selected)+(guard['faces'] if extended else 0)
+        assert all(same_face(a,source[fi]) for a,fi in zip(current[:len(selected)],selected)),'Source face/normal/UV was lost, moved or duplicated'
+        if extended:
+            extra=current[len(selected):]
+            assert corner_signature(extra)==guard['corner_signature'],'Guard geometry/normal/UV differs from pinned source export'
+            assert all(c['uv'][1]==(-1.0,-1.0) for f in extra for c in f),'New guards must not read unrelated contact charts'
+        counts[part['group']]=len(selected)
+        if part['group']=='fixed':fixed=current[:len(selected)];selection=selected
     assert sum(counts.values())==len(original)==asset['faces']
     mask=payload/'common/media/textures/Vehicles'/(name+'_Mask.png');width,height,rows=rgba8_png(mask.read_bytes())
     old_mask=committed('7f1816e','common/media/textures/Vehicles/'+name+'_Mask.png')
@@ -67,3 +73,7 @@ def check_assembly(payload,asset):
     roof=sample_roof(rows,contact_faces,remapped)
     return dict(name=name,complete_closed_faces=sum(counts.values()),rigid_group_faces=counts,
         original_corner_attributes=True,bounded_fit_only=True,**roof)
+
+def corner_signature(polygons):
+    # Ignore FBX control-point numbering; bind actual ordered corner attributes.
+    return digest(json.dumps([[[list(map(float,c['p'])),list(map(float,c['n'])),[list(map(float,u)) for u in c['uv']]] for c in f] for f in polygons],separators=(',',':')).encode())

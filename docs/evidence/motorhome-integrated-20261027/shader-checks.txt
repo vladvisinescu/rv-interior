@@ -1,0 +1,36 @@
+NW_MotorhomeBody
+pane=0 changed=70
+pane=1 changed=116
+pane=2 changed=116
+pane=4 changed=161
+pane=5 changed=161
+panels changed=146 progressed=158
+PASS Nomad damage: 9 window selectors, 144 independent removal cells, 624 crack samples, 146/158 progressive panel samples
+PASS motorhome: compile/link; no skybox dependency; ambient/direct/transformed lighting; optical view/darkness; cab/living alpha/fade; legacy rust; all six lamp roles; bounded mask-alpha contact, sentinel and optical exclusion
+NW_MotorhomeLargeBody
+pane=0 changed=70
+pane=1 changed=116
+pane=2 changed=116
+pane=4 changed=161
+pane=5 changed=161
+panels changed=146 progressed=158
+PASS Nomad damage: 9 window selectors, 144 independent removal cells, 624 crack samples, 146/158 progressive panel samples
+PASS motorhome: compile/link; no skybox dependency; ambient/direct/transformed lighting; optical view/darkness; cab/living alpha/fade; legacy rust; all six lamp roles; bounded mask-alpha contact, sentinel and optical exclusion
+NW_MotorhomeDriverDoor
+panels changed=146 progressed=158
+PASS Nomad damage: 0 window selectors, 0 independent removal cells, 0 crack samples, 146/158 progressive panel samples
+PASS motorhome: compile/link; no skybox dependency; ambient/direct/transformed lighting; optical view/darkness; cab/living alpha/fade; legacy rust; all six lamp roles; bounded mask-alpha contact, sentinel and optical exclusion
+NW_MotorhomePassengerDoor
+panels changed=146 progressed=158
+PASS Nomad damage: 0 window selectors, 0 independent removal cells, 0 crack samples, 146/158 progressive panel samples
+PASS motorhome: compile/link; no skybox dependency; ambient/direct/transformed lighting; optical view/darkness; cab/living alpha/fade; legacy rust; all six lamp roles; bounded mask-alpha contact, sentinel and optical exclusion
+NW_MotorhomeRearDoor
+pane=3 changed=203
+panels changed=146 progressed=158
+PASS Nomad damage: 1 window selectors, 16 independent removal cells, 203 crack samples, 146/158 progressive panel samples
+PASS motorhome: compile/link; no skybox dependency; ambient/direct/transformed lighting; optical view/darkness; cab/living alpha/fade; legacy rust; all six lamp roles; bounded mask-alpha contact, sentinel and optical exclusion
+PASS negative control NW_MotorhomeBody: window removal isolation
+PASS negative control NW_MotorhomeBody: window removal isolation
+PASS negative control NW_MotorhomeDriverDoor: native panel condition progressive scuffs
+PASS negative control: omitted native handedness correction rejected
+

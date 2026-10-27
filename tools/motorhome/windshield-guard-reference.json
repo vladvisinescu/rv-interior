@@ -1,0 +1,53 @@
+{
+  "scope": "Immutable source-derived additive guard corners from approved review-v3, prior to native promotion",
+  "assets": {
+    "NW_FinishedCompactIvoryArmored": {
+      "name": "NW_FinishedCompactIvoryArmored",
+      "file": "NW_FinishedCompactIvoryArmored.json",
+      "sha256": "8fef0da0e11317cc335b70c510933fb4b7d244a0d1018f5b52a493415f2050f7",
+      "faces": 2556,
+      "corners": 10288,
+      "triangles": 5176,
+      "corner_signature": "d2fb0b60ac2168c63da322742ea946e5e951c894ff6d5765a14ac48d274c841d",
+      "source_gallery_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+      "fixed_owner": true,
+      "contact_excluded": true
+    },
+    "NW_FinishedCompactForestArmored": {
+      "name": "NW_FinishedCompactForestArmored",
+      "file": "NW_FinishedCompactForestArmored.json",
+      "sha256": "0eff6d78f4ca1b8536c11d77ea9a42ff51b6fae434b9ab9147f1f7f6743f5a3c",
+      "faces": 2556,
+      "corners": 10288,
+      "triangles": 5176,
+      "corner_signature": "d2fb0b60ac2168c63da322742ea946e5e951c894ff6d5765a14ac48d274c841d",
+      "source_gallery_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+      "fixed_owner": true,
+      "contact_excluded": true
+    },
+    "NW_FinishedMotorhomeIvoryArmored": {
+      "name": "NW_FinishedMotorhomeIvoryArmored",
+      "file": "NW_FinishedMotorhomeIvoryArmored.json",
+      "sha256": "db2a75451884e1564ab17f23ef6daf94bd9f0a2d5a963ba50cc4dcd25a6f32c6",
+      "faces": 2556,
+      "corners": 10288,
+      "triangles": 5176,
+      "corner_signature": "05d0681c46dc3df349600526dd5aa79e3e3d316037e720f5bf237899a84e8045",
+      "source_gallery_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+      "fixed_owner": true,
+      "contact_excluded": true
+    },
+    "NW_FinishedMotorhomeForestArmored": {
+      "name": "NW_FinishedMotorhomeForestArmored",
+      "file": "NW_FinishedMotorhomeForestArmored.json",
+      "sha256": "8b594d53eb5e17942f23b4fe265fed219ef2bb236059fad1c34ccd793925808f",
+      "faces": 2556,
+      "corners": 10288,
+      "triangles": 5176,
+      "corner_signature": "05d0681c46dc3df349600526dd5aa79e3e3d316037e720f5bf237899a84e8045",
+      "source_gallery_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+      "fixed_owner": true,
+      "contact_excluded": true
+    }
+  }
+}

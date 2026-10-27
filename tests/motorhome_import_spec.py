@@ -41,7 +41,7 @@ def normal_vectors(geometry):
 
 paths = sorted((ROOT / 'common/media/models_X/vehicles').glob('NW_Finished*.fbx'))
 paths += [ROOT / 'common/media/models_X/vehicles' / ('NW_CamperWheel' + side + '.fbx') for side in ('Left', 'Right')]
-assert len(paths) == 10
+assert len(paths) == (34 if __import__('json').loads((ROOT/'tools/motorhome/finished-native-assets.json').read_text()).get('assembly') else 10)
 for path in paths:
     geometry = next(n for n in walk(nodes(path.read_bytes())) if n[0] == 'Geometry')
     normal_vectors(geometry)
@@ -66,4 +66,4 @@ for path in paths:
             pass
         else:
             raise AssertionError(path.name + ': accepted ' + fault)
-print('Motorhome import contract: ten complete varied unit-normal channels; forty corrupt/missing/mapping/index controls rejected')
+print('Motorhome import contract:',len(paths),'complete varied unit-normal channels;',4*len(paths),'corrupt/missing/mapping/index controls rejected')
