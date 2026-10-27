@@ -62,3 +62,13 @@ Optional run numbers, for example `prepare ROOM_STAGE BODY_STAGE 52` and
 `cleanup 52`, retain earlier pilots and use independent fresh backups/worlds.
 Run51's partial pilot and current ownership are documented in
 [`docs/motorhome-interiors-native-20261027.md`](../../../docs/motorhome-interiors-native-20261027.md).
+
+`check-runtime.py SESSION HELPER_USED WARM_CONSOLE COLD_CONSOLE OUTPUT_RECEIPT`
+checks the actual frozen native logs after both normal quits. It requires all
+eight distinct owners, every normal native action, all seven compact and sixteen
+larger storage roles (92 round trips per phase), native lamp RGB/height, normal
+returns, cold exterior proof and unchanged room/key identities. The helper itself
+asserts saved room/exterior item identity, contents and unrelated allocation
+preservation before emitting completion. The checker rejects failed/incomplete
+pilots and a warm transcript reused as cold evidence. Its negative check rejects
+the actual incomplete Run51 pilot; positive native acceptance remains pending.
