@@ -50,8 +50,15 @@ records are compared, and their actual baseline count is logged so an empty
 baseline cannot be presented as saved-world migration acceptance. MP and
 physical-controller checks remain separate. Lamp height/color assertions and
 native Rest may expose prototype defects; no pass is assumed in advance.
+The native mattress Rest fallback sits on the ground with the selected bed
+bound; the checker accepts that actual engine path as well as furniture Rest.
+It does not claim a Sleep test.
 
 Run `prepare-runtime.py cleanup` only after normal quit. It refuses intervening
 payload or enabled-list changes, retains raw evidence and the disposable world,
 and restores the exact fresh Tour snapshot/preferences. It never launches the
 game or accesses the normal installation or Deck.
+Optional run numbers, for example `prepare ROOM_STAGE BODY_STAGE 52` and
+`cleanup 52`, retain earlier pilots and use independent fresh backups/worlds.
+Run51's partial pilot and current ownership are documented in
+[`docs/motorhome-interiors-native-20261027.md`](../../../docs/motorhome-interiors-native-20261027.md).

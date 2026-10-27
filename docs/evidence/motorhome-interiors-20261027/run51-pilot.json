@@ -1,0 +1,25 @@
+{
+  "scope": "partial Run51 pilot; normal return/cold/cleanup not yet performed",
+  "world": "RVInteriorRepair_NomadLiving_20261027_Run51",
+  "compact_instance": 24,
+  "native_containers": 7,
+  "native_bed_tiles": 2,
+  "lamp_y_offset": -2,
+  "lamp_rgb": [
+    181,
+    45,
+    70
+  ],
+  "lamp_active": true,
+  "full_aisle": true,
+  "container_round_trips": 7,
+  "rest_harness_timeout": true,
+  "actual_rest": "native ground fallback with carpentry_02_78 selected; source check correction prepared offline",
+  "ui_block": "Mac locked; manual unlock requested; game paused, Tour reservation retained",
+  "files": {
+    "nomad-lines.txt": "66cafa6a6f5945f8a8e37d5fad06711da75da2ff33284a38b16224ca1446f1af",
+    "session.json": "df087b3f15f60efa998d2f4656222c893a3cc0140bd4ff970654f4bd69acffe9",
+    "console.txt": "9ee018d4ff39a9c14a7143016d20447064c30434ea09e96e478c3b7c6f8b3cac",
+    "helper-used.lua": "b65ca4937d44ae31d0e094ec6ec989831983f9383e11df82dd232548944d9fac"
+  }
+}

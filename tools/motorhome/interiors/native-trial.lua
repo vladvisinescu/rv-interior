@@ -107,7 +107,7 @@ local function object(x,y,sprite)
 end
 local function walk(square,done,label)
  local p=guard();local action=ISWalkToTimedAction:new(p,square)
- if p:isSittingOnFurniture() then ISTimedActionQueue.addGetUpAndThen(p,action) else ISTimedActionQueue.add(action) end
+ if p:isSittingOnFurniture() or p:isSitOnGround() then ISTimedActionQueue.addGetUpAndThen(p,action) else ISTimedActionQueue.add(action) end
  wait(label or 'WALK',35,function()return idle()end,function()
   assert(math.abs(p:getX()-square:getX()-.5)<.8 and math.abs(p:getY()-square:getY()-.5)<.8,'Native walk did not arrive')
   done()
@@ -214,7 +214,18 @@ function N.runRoom(done)
  local function rest()
   local sprite=N.index<=4 and 'carpentry_02_78' or 'furniture_bedding_01_76';local bx=N.index<=4 and x or x+2
   ISWorldObjectContextMenu.onRest(object(bx,y+layout.length-1,sprite),p:getPlayerNum())
-  wait('NATIVE_BED_REST',40,function()return p:isSittingOnFurniture()end,function()
+  wait('NATIVE_BED_REST',40,function()
+   -- Native onRestPathFailed deliberately uses ISSitOnGround with this bed
+   -- when the mattress has no furniture seat data. Do not require a chair pose.
+   local bed=p:isSittingOnFurniture() and p:getSitOnFurnitureObject() or p:isSitOnGround() and p:getBed()
+   if not bed or not bed:getProperties():has(IsoFlagType.bed) then return false end
+   local square=bed:getSquare()
+   if not square or square:getX()~=bx or square:getY()<y+layout.length-2 or square:getY()>y+layout.length-1 or square:getZ()~=0 then return false end
+   local name=bed:getSpriteName()
+   return N.index<=4 and (name=='carpentry_02_78' or name=='carpentry_02_79')
+    or N.index>4 and (name=='furniture_bedding_01_76' or name=='furniture_bedding_01_77')
+  end,function()
+   log('REST_NATIVE_MODE',N.index,p:isSitOnGround() and 'ground_beside_selected_bed' or 'furniture')
    walk(getSquare(x+1,y,0),appliances,'GET_UP_AND_RETURN_AISLE')
   end)
  end

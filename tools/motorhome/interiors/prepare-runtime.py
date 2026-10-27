@@ -1,6 +1,6 @@
 """Own a fresh disposable Mac Nomad room trial after the shared Tour handoff.
 
-prepare ROOM_STAGE BODY_STAGE: snapshot the current Tour, clone Run48, install
+prepare ROOM_STAGE BODY_STAGE [RUN]: snapshot the current Tour, clone Run48, install
 only this mod's two payload directories. cleanup: require normal quit and exact
 owned inventories, retain evidence, restore the fresh snapshot/preferences.
 Never launches a game, changes enabled lists, or accesses the Deck.
@@ -9,10 +9,13 @@ from pathlib import Path
 import hashlib,json,shutil,subprocess,sys
 
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[2]
-BASE=ROOT/'.local/motorhome-interiors-20261027';RUNTIME=BASE/'runtime'
+mode=sys.argv[1];assert mode in ('prepare','cleanup')
+run=int(sys.argv[4]) if mode=='prepare' and len(sys.argv)>4 else int(sys.argv[2]) if mode=='cleanup' and len(sys.argv)>2 else 51
+assert 51<=run<=200,'Named disposable Nomad runs only'
+BASE=ROOT/'.local/motorhome-interiors-20261027';RUNTIME=BASE/('runtime' if run==51 else 'runtime-run'+str(run))
 DATA=Path('/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData')
 MOD=DATA/'mods/RVInteriorRepair'
-WORLD='RVInteriorRepair_NomadLiving_20261027_Run51'
+WORLD='RVInteriorRepair_NomadLiving_20261027_Run'+str(run)
 SOURCE=DATA/'Saves/Sandbox/RVInteriorRepair_NomadBodywork_20261027_Run48'
 HELPER=MOD/'common/media/lua/client/NWNomadLivingTrial.lua'
 
@@ -36,11 +39,12 @@ def helper_code():
         rows=['{'+','.join((str(r['x']),str(r['y']),json.dumps(r['sprite'])))+'}' for r in layout['furniture']+layout['floor_overlays']]
         config.append(f'{family}={{length={layout["size"][1]},room={json.dumps(layout["room_name"])},objects={{'+','.join(rows)+'}}')
     code=(HERE/'native-trial.lua').read_text().replace('-- INSERT_LAYOUTS', 'local layouts={'+','.join(config)+'}')
+    code=code.replace('RVInteriorRepair_NomadLiving_20261027_Run51',WORLD)
     assert code.count('local layouts=')==1 and WORLD in code
     subprocess.run(['/opt/homebrew/bin/luac','-p','-'],input=code,text=True,check=True)
     return code
 
-closed();mode=sys.argv[1]
+closed()
 if mode=='prepare':
     assert not RUNTIME.exists(),'Preserve the existing trial and fresh backups'
     rooms,rm=stage(sys.argv[2]);body,bm=stage(sys.argv[3])
@@ -101,4 +105,4 @@ elif mode=='cleanup':
     write(RUNTIME/'cleanup.json',dict(normal_quit=started,restored=restored,exact_preferences=True,enabled_lists_unchanged=True,
         helper_removed=not HELPER.exists(),source_save_unchanged=True,disposable_world_retained=True,normal_game_or_deck_access=False))
     print('Fresh Tour snapshot/preferences restored exactly; evidence/world retained')
-else:raise SystemExit('Use prepare ROOM_STAGE BODY_STAGE or cleanup')
+else:raise SystemExit('Use prepare ROOM_STAGE BODY_STAGE [RUN] or cleanup [RUN]')

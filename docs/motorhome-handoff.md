@@ -7,15 +7,18 @@ families, substantial reviewable chunks, and Mac-only testing/deployment.
 Latest work: [native bodywork/glazing and new room prototypes](motorhome-bodywork-prototype-20261027.md).
 Run48 passes ordinary part/lock/replacement/cold workflows for eight 37-part
 Nomads. Native individual removal exposed and then verified a B42 import-Z
-correction; cab fracture contrast remains open. No canonical promotion. Tour
-has been restored exactly and handed to the Cortado chat for Run50; coordinate
-before reusing the game. New room maps remain offline stages only.
-The world-guarded Run51 interior harness is ready under
-`tools/motorhome/interiors/`: normal rear entry/return, native walking/storage,
-bed Rest, lamp/oven actions, eight distinct assignments and a cold restart.
-It has not run yet. Its installer takes a fresh Tour snapshot only after the
-other chat's explicit cleanup handoff; it preserves that snapshot rather than
-copying unrelated current checkout changes into the shared session.
+correction; cab fracture contrast remains open. No canonical promotion.
+Latest: [Run51 compact interior pilot](motorhome-interiors-native-20261027.md)
+passed normal rear entry, native red light/tabletop height, full aisle and seven
+storage round trips. The mattress uses PZ's ground Rest fallback; a furniture-
+only harness assertion was corrected offline and needs rerunning. After the
+other chat's Run50 cleanup handoff, this chat took a fresh Tour snapshot and
+exclusive reservation. The Mac then locked: Run51 is paused, manual unlock was
+requested, and normal return/quit/cleanup are pending. Do not reuse Tour until
+this chat explicitly releases it. New room maps remain temporary trial assets.
+The world-guarded harness is under `tools/motorhome/interiors/`; all-eight/cold,
+larger-room, lamp/oven and return comparisons remain pending. No unrelated
+current checkout changes were copied into the shared session.
 
 Earlier tested prototype: [door fit, self-contact and native Run45](motorhome-door-fit-20261027.md).
 It remains separate from the installed payload. Installed rendering checkpoint:
