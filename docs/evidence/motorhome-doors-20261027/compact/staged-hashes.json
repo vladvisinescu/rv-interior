@@ -1,0 +1,267 @@
+{
+  "source_commit": "7f1816e",
+  "source_master_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
+  "scope": "staged original ownership/rig prototype; no game/payload installation; cross-part contact and native bindings pending",
+  "assets": [
+    {
+      "name": "NW_FinishedCompactIvoryBase",
+      "source_sha256": "4f0ab0db136002b8513187effe7268d915f0b9c24683765b749629a634dc698a",
+      "source_commit": "7f1816e",
+      "source_master_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
+      "source_ownership_sha256": "ec1d0a1a4d0b0eadcbbb5fc8f9645bab561ae91eaea8a403c44615c7c3a9e419",
+      "source_faces": 10138,
+      "parts": [
+        {
+          "name": "NW_FinishedCompactIvoryBase",
+          "group": "fixed",
+          "sha256": "6ea383fd729072417949da3a7b99c760315602a5dc79eed74834d07ed4e372d3",
+          "faces": 8350,
+          "source_face_count": 8350
+        },
+        {
+          "name": "NW_FinishedCompactIvoryBase_DriverDoor",
+          "group": "left_cab",
+          "sha256": "e8a4bada870c5d20667a10846e4aa8fed60e3e66f4c33794ae526c0a1f8d084e",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "source_face_count": 626
+        },
+        {
+          "name": "NW_FinishedCompactIvoryBase_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "653c111df47eb3091358999af264dce169962b98a980792dc1e7eaf642ba4baa",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadPassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "source_face_count": 626
+        },
+        {
+          "name": "NW_FinishedCompactIvoryBase_RearDoor",
+          "group": "rear",
+          "sha256": "650b72ada349983324db3c2dbd3fbf5ed62201a2a4866504498f751adffc8c5d",
+          "faces": 536,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            27.42000102996826
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "source_face_count": 536
+        }
+      ]
+    },
+    {
+      "name": "NW_FinishedCompactForestBase",
+      "source_sha256": "d3af56b1a5f7d538c44d9c6a26ec243826c9bf8b79e6a13550753f2d5e90b0e8",
+      "source_commit": "7f1816e",
+      "source_master_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
+      "source_ownership_sha256": "1fc67f19e14f7638ef10c8a9f1eaed78a07b8823764ace8b75abbd433a199b9d",
+      "source_faces": 10138,
+      "parts": [
+        {
+          "name": "NW_FinishedCompactForestBase",
+          "group": "fixed",
+          "sha256": "cf8cde9df721081e1d7e24443a099b9bbe46465cdcd5ba6893ac68464696a110",
+          "faces": 8350,
+          "source_face_count": 8350
+        },
+        {
+          "name": "NW_FinishedCompactForestBase_DriverDoor",
+          "group": "left_cab",
+          "sha256": "dd9f60025c3399bd41516989fc484d30e20ff1cae50e4596b266dc4d0fd732a0",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "source_face_count": 626
+        },
+        {
+          "name": "NW_FinishedCompactForestBase_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "54b10ba5386d584ab73384854f98a3c4779691ed41e8955f755c1bded75b4231",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadPassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "source_face_count": 626
+        },
+        {
+          "name": "NW_FinishedCompactForestBase_RearDoor",
+          "group": "rear",
+          "sha256": "efe48f2a03ad22749b657e120a3bace344aae4ddbcb53f557d6d39b2445cc4f8",
+          "faces": 536,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            27.42000102996826
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "source_face_count": 536
+        }
+      ]
+    },
+    {
+      "name": "NW_FinishedCompactIvoryArmored",
+      "source_sha256": "fe8514cbd2ed246da67f09b5039fe1ee7454fb794d2f2c7a5a38366d24b4db18",
+      "source_commit": "7f1816e",
+      "source_master_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
+      "source_ownership_sha256": "366cc93af013b591f7a1ed4cc7c55b9d9f6503949e3d825ae355658a82554f69",
+      "source_faces": 13444,
+      "parts": [
+        {
+          "name": "NW_FinishedCompactIvoryArmored",
+          "group": "fixed",
+          "sha256": "31f70ddd76e520836ccc1423d1e6ef7d68d1b37030c3e3f2a9288aa526287387",
+          "faces": 11638,
+          "source_face_count": 11638
+        },
+        {
+          "name": "NW_FinishedCompactIvoryArmored_DriverDoor",
+          "group": "left_cab",
+          "sha256": "c2fd03766e87cf471a543266389a974c88445eca2fbf7b3e96f2c094883c33e4",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "source_face_count": 626
+        },
+        {
+          "name": "NW_FinishedCompactIvoryArmored_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "e72ab318968486df96a8e7f4ae47e5b4c33178a6010a918c000599c5f2655667",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadPassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "source_face_count": 626
+        },
+        {
+          "name": "NW_FinishedCompactIvoryArmored_RearDoor",
+          "group": "rear",
+          "sha256": "6276485dd2fd942e9e8044efe0529a61890761005a4de0716213d4708baf6182",
+          "faces": 554,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            27.42000102996826
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "source_face_count": 554
+        }
+      ]
+    },
+    {
+      "name": "NW_FinishedCompactForestArmored",
+      "source_sha256": "db67fea96cc8ca82ac6bda36f21e7b4c1a6fbb59157bbfd51b9fe87fa9d71301",
+      "source_commit": "7f1816e",
+      "source_master_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
+      "source_ownership_sha256": "44afa99999e06df63a8e4a596a9272725b84ac96566f9d65bf207f0c3cc4a923",
+      "source_faces": 13444,
+      "parts": [
+        {
+          "name": "NW_FinishedCompactForestArmored",
+          "group": "fixed",
+          "sha256": "09e84da534c8cfc5144564c974cf7800e4bc7025a676db6cbf62a37c733f6aec",
+          "faces": 11638,
+          "source_face_count": 11638
+        },
+        {
+          "name": "NW_FinishedCompactForestArmored_DriverDoor",
+          "group": "left_cab",
+          "sha256": "c23beaae28e40ca29de0522e935ae9ca59fa02509402ce74866e4b5c523b9709",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "source_face_count": 626
+        },
+        {
+          "name": "NW_FinishedCompactForestArmored_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "2af8356419284eb11682d565b2d189fc8ed0fefc00f3eae9c866629d69c84064",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadPassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "source_face_count": 626
+        },
+        {
+          "name": "NW_FinishedCompactForestArmored_RearDoor",
+          "group": "rear",
+          "sha256": "26a5470a356d1f70a56c899d237146afb2a77c4e3a98d8bb1b51fe32a26f42c0",
+          "faces": 554,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            27.42000102996826
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "source_face_count": 554
+        }
+      ]
+    }
+  ]
+}

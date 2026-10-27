@@ -72,8 +72,15 @@ its existing enabled state was preserved. User explicitly directs no further
 Deck access. Jira native images 10056/10057 and caption 10670 belong to Run42;
 new Run43/44 evidence has its own dated record. No publishing is authorized.
 
-Next: native animated-leaf integration and its cross-part occlusion policy;
-the current bake belongs to fused closed visual doors. Keep the current 35 mm wheel
+Next: [native leaf prototype and measured fit findings](motorhome-door-prototype-20261027.md).
+All eight fixed/three-leaf assemblies preserve every source corner attribute;
+24 rigid rigs and 32 native imports pass, with six source and three native
+corruption controls per family. Stages are
+`.local/motorhome-doors-20261027/{compact,large}-v1/`. They are not installed.
+Every-degree sweeps find internal step/threshold contacts and armored rear-bumper
+contacts; hinge/trim/seal contacts remain explicitly reported. Resolve bounded
+source-fit issues and per-part occlusion before native bindings/runtime.
+The installed bake belongs to fused closed visual doors. Keep the current 35 mm wheel
 gap, 55 mm recess, door/arch, cargo and spare clearances as baselines. Wheel
 refinement needs a separate finished-wheel stage/binding to preserve legacy
 NWBlockCamper. Native animated leaves need each family's owner partitions,

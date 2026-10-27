@@ -1,0 +1,62 @@
+[
+  {
+    "name": "NW_FinishedCompactIvoryBase_DriverDoor",
+    "sha256": "e8a4bada870c5d20667a10846e4aa8fed60e3e66f4c33794ae526c0a1f8d084e",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactIvoryBase_DriverDoor.fbx: NW_FinishedCompactIvoryBase_DriverDoor, vertices=2464, rigid weights=2464, contact receivers=1097, clip=NWNomadDriverClosing 1.000s -75.000deg Y, pivot=[-11.170000076293945, 10.099997532365318, -10.769998436596927], pivot drift=0.00000, closure error=3.99961e-06, max travel=7.90527"
+  },
+  {
+    "name": "NW_FinishedCompactIvoryBase_PassengerDoor",
+    "sha256": "653c111df47eb3091358999af264dce169962b98a980792dc1e7eaf642ba4baa",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactIvoryBase_PassengerDoor.fbx: NW_FinishedCompactIvoryBase_PassengerDoor, vertices=2464, rigid weights=2464, contact receivers=1097, clip=NWNomadPassengerClosing 1.000s 75.000deg Y, pivot=[11.170000076293945, 10.099997532365318, -10.769998436596927], pivot drift=0.00000, closure error=3.99961e-06, max travel=7.90527"
+  },
+  {
+    "name": "NW_FinishedCompactIvoryBase_RearDoor",
+    "sha256": "650b72ada349983324db3c2dbd3fbf5ed62201a2a4866504498f751adffc8c5d",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactIvoryBase_RearDoor.fbx: NW_FinishedCompactIvoryBase_RearDoor, vertices=2144, rigid weights=2144, contact receivers=1616, clip=NWNomadRearClosing 1.000s -80.000deg Y, pivot=[-3.3299999237060547, 10.599998392206276, 27.419996837830713], pivot drift=0.00000, closure error=6.33951e-06, max travel=8.53392"
+  },
+  {
+    "name": "NW_FinishedCompactForestBase_DriverDoor",
+    "sha256": "dd9f60025c3399bd41516989fc484d30e20ff1cae50e4596b266dc4d0fd732a0",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactForestBase_DriverDoor.fbx: NW_FinishedCompactForestBase_DriverDoor, vertices=2464, rigid weights=2464, contact receivers=1097, clip=NWNomadDriverClosing 1.000s -75.000deg Y, pivot=[-11.170000076293945, 10.099997532365318, -10.769998436596927], pivot drift=0.00000, closure error=3.99961e-06, max travel=7.90527"
+  },
+  {
+    "name": "NW_FinishedCompactForestBase_PassengerDoor",
+    "sha256": "54b10ba5386d584ab73384854f98a3c4779691ed41e8955f755c1bded75b4231",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactForestBase_PassengerDoor.fbx: NW_FinishedCompactForestBase_PassengerDoor, vertices=2464, rigid weights=2464, contact receivers=1097, clip=NWNomadPassengerClosing 1.000s 75.000deg Y, pivot=[11.170000076293945, 10.099997532365318, -10.769998436596927], pivot drift=0.00000, closure error=3.99961e-06, max travel=7.90527"
+  },
+  {
+    "name": "NW_FinishedCompactForestBase_RearDoor",
+    "sha256": "efe48f2a03ad22749b657e120a3bace344aae4ddbcb53f557d6d39b2445cc4f8",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactForestBase_RearDoor.fbx: NW_FinishedCompactForestBase_RearDoor, vertices=2144, rigid weights=2144, contact receivers=1616, clip=NWNomadRearClosing 1.000s -80.000deg Y, pivot=[-3.3299999237060547, 10.599998392206276, 27.419996837830713], pivot drift=0.00000, closure error=6.33951e-06, max travel=8.53392"
+  },
+  {
+    "name": "NW_FinishedCompactIvoryArmored_DriverDoor",
+    "sha256": "c2fd03766e87cf471a543266389a974c88445eca2fbf7b3e96f2c094883c33e4",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactIvoryArmored_DriverDoor.fbx: NW_FinishedCompactIvoryArmored_DriverDoor, vertices=2468, rigid weights=2468, contact receivers=1101, clip=NWNomadDriverClosing 1.000s -75.000deg Y, pivot=[-11.170000076293945, 10.099997532365318, -10.769998436596927], pivot drift=0.00000, closure error=3.99961e-06, max travel=7.90527"
+  },
+  {
+    "name": "NW_FinishedCompactIvoryArmored_PassengerDoor",
+    "sha256": "e72ab318968486df96a8e7f4ae47e5b4c33178a6010a918c000599c5f2655667",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactIvoryArmored_PassengerDoor.fbx: NW_FinishedCompactIvoryArmored_PassengerDoor, vertices=2468, rigid weights=2468, contact receivers=1101, clip=NWNomadPassengerClosing 1.000s 75.000deg Y, pivot=[11.170000076293945, 10.099997532365318, -10.769998436596927], pivot drift=0.00000, closure error=3.99961e-06, max travel=7.90527"
+  },
+  {
+    "name": "NW_FinishedCompactIvoryArmored_RearDoor",
+    "sha256": "6276485dd2fd942e9e8044efe0529a61890761005a4de0716213d4708baf6182",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactIvoryArmored_RearDoor.fbx: NW_FinishedCompactIvoryArmored_RearDoor, vertices=2216, rigid weights=2216, contact receivers=1712, clip=NWNomadRearClosing 1.000s -80.000deg Y, pivot=[-3.3299999237060547, 10.599998392206276, 27.419996837830713], pivot drift=0.00000, closure error=6.33951e-06, max travel=8.53392"
+  },
+  {
+    "name": "NW_FinishedCompactForestArmored_DriverDoor",
+    "sha256": "c23beaae28e40ca29de0522e935ae9ca59fa02509402ce74866e4b5c523b9709",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactForestArmored_DriverDoor.fbx: NW_FinishedCompactForestArmored_DriverDoor, vertices=2468, rigid weights=2468, contact receivers=1101, clip=NWNomadDriverClosing 1.000s -75.000deg Y, pivot=[-11.170000076293945, 10.099997532365318, -10.769998436596927], pivot drift=0.00000, closure error=3.99961e-06, max travel=7.90527"
+  },
+  {
+    "name": "NW_FinishedCompactForestArmored_PassengerDoor",
+    "sha256": "2af8356419284eb11682d565b2d189fc8ed0fefc00f3eae9c866629d69c84064",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactForestArmored_PassengerDoor.fbx: NW_FinishedCompactForestArmored_PassengerDoor, vertices=2468, rigid weights=2468, contact receivers=1101, clip=NWNomadPassengerClosing 1.000s 75.000deg Y, pivot=[11.170000076293945, 10.099997532365318, -10.769998436596927], pivot drift=0.00000, closure error=3.99961e-06, max travel=7.90527"
+  },
+  {
+    "name": "NW_FinishedCompactForestArmored_RearDoor",
+    "sha256": "26a5470a356d1f70a56c899d237146afb2a77c4e3a98d8bb1b51fe32a26f42c0",
+    "result": "PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1/models/NW_FinishedCompactForestArmored_RearDoor.fbx: NW_FinishedCompactForestArmored_RearDoor, vertices=2216, rigid weights=2216, contact receivers=1712, clip=NWNomadRearClosing 1.000s -80.000deg Y, pivot=[-3.3299999237060547, 10.599998392206276, 27.419996837830713], pivot drift=0.00000, closure error=6.33951e-06, max travel=8.53392"
+  }
+]

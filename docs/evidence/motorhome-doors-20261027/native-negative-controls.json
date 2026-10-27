@@ -1,0 +1,44 @@
+[
+  {
+    "stage": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/compact-v1",
+    "model": "NW_FinishedCompactIvoryBase_DriverDoor",
+    "controls": [
+      {
+        "fault": "wrong family pivot",
+        "rejected": true,
+        "reason": "Unexpected hinge pivot"
+      },
+      {
+        "fault": "wrong hinge identity",
+        "rejected": true,
+        "reason": "Expected VehicleSkeleton"
+      },
+      {
+        "fault": "static mesh in leaf slot",
+        "rejected": true,
+        "reason": "Native vehicle skeleton marker missing"
+      }
+    ]
+  },
+  {
+    "stage": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-doors-20261027/large-v1",
+    "model": "NW_FinishedMotorhomeIvoryBase_DriverDoor",
+    "controls": [
+      {
+        "fault": "wrong family pivot",
+        "rejected": true,
+        "reason": "Unexpected hinge pivot"
+      },
+      {
+        "fault": "wrong hinge identity",
+        "rejected": true,
+        "reason": "Expected VehicleSkeleton"
+      },
+      {
+        "fault": "static mesh in leaf slot",
+        "rejected": true,
+        "reason": "Native vehicle skeleton marker missing"
+      }
+    ]
+  }
+]

@@ -603,3 +603,18 @@ prior `NWBlockCamper*` IDs and assets remain unchanged. Glass opacity was revise
 after the first native review and the user accepted the corrected windshields.
 Closed visual doors, four physics wheels plus the larger cosmetic rear pair,
 visual-only equipment, and absent new mapped interiors remain explicit limits.
+
+## Staged native door research
+
+`stage-native-doors.py` reads an unchanged family master in background Blender
+and partitions all four variants by original fixed/left/right/rear ownership.
+`check-door-stage.py STAGE --negative-controls` independently checks exact closed
+recovery against commit `7f1816e`; `measure-door-stage.py` measures every degree
+in background factory Blender. `check-native-doors.py REPORT_DIRECTORY
+COMPACT_STAGE LARGER_STAGE` checks real bundled imports, rigid weights, clips,
+original pivots and negative controls. No tool installs a payload.
+
+The [dated prototype and fit findings](../../docs/motorhome-door-prototype-20261027.md)
+record current gates. Source step/threshold contacts, moving-part contact baking
+and native part/window/runtime acceptance remain pending. Do not treat a valid
+staged take as installed native animation.
