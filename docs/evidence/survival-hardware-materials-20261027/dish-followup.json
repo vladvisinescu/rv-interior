@@ -1,0 +1,128 @@
+{
+  "study_date": "2026-10-27",
+  "scope": "Public source pages, creator metadata and previews only. No model archives acquired, native fitting or installation.",
+  "sources": [
+    {
+      "key": "karabas",
+      "name": "satellite dish",
+      "creator": "Karabas Studio",
+      "creator_url": "https://sketchfab.com/Alexei777",
+      "model_url": "https://sketchfab.com/3d-models/satellite-dish-8f62a86c721946fda9a439b03b28a6f9",
+      "metadata_url": "https://api.sketchfab.com/v3/models/8f62a86c721946fda9a439b03b28a6f9",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 5594,
+      "description": "Satellite dish. Unity textures 2K. Separate objects. Can rotate on 2 axes.",
+      "preview_url": "https://media.sketchfab.com/models/8f62a86c721946fda9a439b03b28a6f9/thumbnails/0c7f7cf1e18a43578a59a1b13adaca0e/2e611d873bf243299c40ffd02f4a56c3.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "922545d1df95761eec6edd789318d0d560c8e148891c5fe4ce8f22eb91a1c6fd"
+    },
+    {
+      "key": "old_scifi",
+      "name": "Old Scifi satellite dish",
+      "creator": "CGKnuenz",
+      "creator_url": "https://sketchfab.com/Knuenzj",
+      "model_url": "https://sketchfab.com/3d-models/old-scifi-satellite-dish-f01a91e9773e4622b25c4d27903e85c6",
+      "metadata_url": "https://api.sketchfab.com/v3/models/f01a91e9773e4622b25c4d27903e85c6",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 5538,
+      "description": "This Antenna was made for a VR Game. It was modeled within Maya and textured with substance painter. It comes with 1 Material and it's UVs layed out between 0-1 space. It is low poly and ready to use in a game engine. The mesh is triangulated and therefore it is for free.",
+      "preview_url": "https://media.sketchfab.com/models/f01a91e9773e4622b25c4d27903e85c6/thumbnails/bd8d5f053c6644308a7ea626ef8f29d0/e7b7c0a0cc5042188e51c2e51e5f5ef8.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "d9d4fc0909e143e28bed2040435c18a4ff8a0603a5341b8f853ef7bf679dcfde"
+    },
+    {
+      "key": "mme",
+      "name": "MME - Parabolic Reflector / Satellite Dish",
+      "creator": "StackingFreuloid",
+      "creator_url": "https://sketchfab.com/StackingFreuloid",
+      "model_url": "https://sketchfab.com/3d-models/mme-parabolic-reflector-satellite-dish-6a0d0429f00e4d00b68065a58dc8bca4",
+      "metadata_url": "https://api.sketchfab.com/v3/models/6a0d0429f00e4d00b68065a58dc8bca4",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 30356,
+      "description": "4-8-2015 Lights, Camera, Action\n\nCurve of dish interpolated from discrete points of a parabolic slice: {x^2/90-0.1>=y>=x^2/90}\n\nScale is cm, and model is based off of an interpretation of a ground-based satellite dish. Diameter: 60 cm, Depth: 10 cm with a thickness of 1 mm. Receiver placed at the focus 22.5 cm from the vertex.",
+      "preview_url": "https://media.sketchfab.com/models/6a0d0429f00e4d00b68065a58dc8bca4/thumbnails/5ec6f391d1ea488985658333f53182f2/b35632431053413ab309d800b644e977.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "9f592ccdf00e59af5e831e93385dc054355b11b70b59d2b6611850dd262e85eb"
+    },
+    {
+      "key": "home_tv",
+      "name": "Home TV Satellite Dish",
+      "creator": "Lane Wallace",
+      "creator_url": "https://sketchfab.com/lanewallace2623",
+      "model_url": "https://sketchfab.com/3d-models/home-tv-satellite-dish-65437bb826e1494d83e0e396fe798877",
+      "metadata_url": "https://api.sketchfab.com/v3/models/65437bb826e1494d83e0e396fe798877",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 142914,
+      "description": "A home tv satellite dish made in Blender.\nGood topology.\nReady to render.\nTextured.\nRigged with emptys.",
+      "preview_url": "https://media.sketchfab.com/models/65437bb826e1494d83e0e396fe798877/thumbnails/0458c43a3495406586c502906ae57415/44547b9958e84885a4925b21a23ccc85.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "6ac2e02e389d7e7ee8b3c79b33a024d88135b51a88fb425de59bfa1115867d1b"
+    },
+    {
+      "key": "realistic",
+      "name": "Realistic 3D Satellite Dish",
+      "creator": "foxb56239",
+      "creator_url": "https://sketchfab.com/foxb56239",
+      "model_url": "https://sketchfab.com/3d-models/realistic-3d-satellite-dish-f27854825eab4e9ca72a4d928c622770",
+      "metadata_url": "https://api.sketchfab.com/v3/models/f27854825eab4e9ca72a4d928c622770",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 9232,
+      "description": "This is a highly detailed 3D model of a satellite dish, perfect for use in space communication projects, sci-fi environments, architectural visualization, simulations, and games. Designed with realistic proportions and clean geometry, the model captures the technical look of a parabolic antenna used for signal transmission, broadcasting, and data reception.",
+      "preview_url": "https://media.sketchfab.com/models/f27854825eab4e9ca72a4d928c622770/thumbnails/299e4ccf4d6a4b99b3a117f66a850ebe/8e6c61a2e8e44862b2cb055d23d2fed5.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "8d33f6e9a0797cd8fd1f2e3ce8244274812adec8232920eaa693eeddc0e18e61"
+    },
+    {
+      "key": "parabol_blendswap",
+      "name": "Parabol Antenna / Satellitedish",
+      "creator": "atoaudiovisual",
+      "model_url": "https://blendswap.com/blend/11613",
+      "license": "CC0 as stated in creator description and page license field",
+      "listed_triangles": null,
+      "listed_texture_size": "Mostly 1024 by 1024 for large surfaces, per creator description",
+      "preview_url": "https://img.blendswap.com/archive/images/2014/01/image72323/big_a2a52d897f6cd7b9812c98b0fb1db3f8.jpg",
+      "preview_inspected": true,
+      "preview_sha256": "f403c54748e2d3116ec29cfd53ae4ed69caf1cc29fbcacf1ee6ae04863c4371d"
+    }
+  ]
+}
