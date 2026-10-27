@@ -1,6 +1,6 @@
 """Add coarse wraparound steel windshield guards to four armored review models.
 
-Blender --background GALLERY.blend --python THIS -- FRESH_DIRECTORY
+Blender --background GALLERY.blend --python THIS -- FRESH_DIRECTORY [--horizontal-bars 3]
 Preserves the source gallery/masters and all existing objects. Blender review
 only: no native asset export, registration, protection rules or deployment.
 """
@@ -12,7 +12,10 @@ from mathutils.bvhtree import BVHTree
 
 assert bpy.app.background
 source=Path(bpy.data.filepath);source_sha=hashlib.sha256(source.read_bytes()).hexdigest()
-out=Path(sys.argv[sys.argv.index('--')+1]).resolve();assert not out.exists();out.mkdir(parents=True)
+args=sys.argv[sys.argv.index('--')+1:]
+horizontal=int(args[args.index('--horizontal-bars')+1]) if '--horizontal-bars' in args else 0
+assert 0<=horizontal<=3
+out=Path(args[0]).resolve();assert not out.exists();out.mkdir(parents=True)
 scene=bpy.context.scene;assert scene.name=='Nomad | All Eight Variants'
 collections=[c for c in scene.collection.children if ' | ' in c.name]
 assert len(collections)==8 and sum('Armored' in c.name for c in collections)==4
@@ -59,13 +62,13 @@ def offset_path(path,distance):
         result.append(p+n*(distance/divisor))
     return result
 
-def rail(z):
-    outer=offset_path(path,.105+.019);inner=offset_path(path,.105-.019);verts=[]
-    for a,b in zip(outer,inner):verts += [(a.x,a.y,z-.018),(b.x,b.y,z-.018),(b.x,b.y,z+.018),(a.x,a.y,z+.018)]
+def rail(z,half_width=.019,half_height=.018,offset=.105,name='continuous bent steel rail'):
+    outer=offset_path(path,offset+half_width);inner=offset_path(path,offset-half_width);verts=[]
+    for a,b in zip(outer,inner):verts += [(a.x,a.y,z-half_height),(b.x,b.y,z-half_height),(b.x,b.y,z+half_height),(a.x,a.y,z+half_height)]
     faces=[(0,3,2,1),tuple(range(len(verts)-4,len(verts)))]
     for i in range(len(path)-1):
         for j in range(4):faces.append((i*4+j,i*4+(j+1)%4,(i+1)*4+(j+1)%4,(i+1)*4+j))
-    return mesh('Windshield guard | continuous bent steel rail',verts,faces,steel,.002)
+    return mesh('Windshield guard | '+name,verts,faces,steel,.002)
 
 def bolt(center,axis,mat):
     c=Vector(center);n=Vector(axis).normalized();u=n.cross(Vector((0,0,1))).normalized();v=n.cross(u);verts=[]
@@ -84,6 +87,10 @@ for col in collections:
     assembly=bpy.data.objects.new('Windshield guard | '+col.name,None);col.objects.link(assembly);assembly.parent=root
     assembly['nomad_windshield_guard']=True;assembly['review_only']=True
     added=[];rail(low);rail(high)
+    for i in range(1,horizontal+1):
+        # Crossbars sit slightly forward of the uprights as welded lap joints;
+        # avoid coplanar surfaces at their intersections.
+        rail(low+(high-low)*i/(horizontal+1),.0175,.012,.115,'intermediate horizontal steel bar')
     for x in (-.72,-.36,0,.36,.72):box('Windshield guard | front steel bar',(x,front+.105,(low+high)/2),(.028,.035,high-low-.036))
     for side in (-1,1):
         for f in (0,.36,.72):
@@ -106,7 +113,8 @@ for col in collections:
     for ob in added:
         guard=BVHTree.FromPolygons([v.co for v in ob.data.vertices],[list(p.vertices) for p in ob.data.polygons],all_triangles=False)
         assert not guard.overlap(glass),(col.name,ob.name,'glass intersection')
-    records.append(dict(collection=col.name,root=root.name,steel_posts=13,continuous_rails=2,frame_mounts=8,
+    records.append(dict(collection=col.name,root=root.name,steel_posts=13,continuous_rails=2,horizontal_bars=horizontal,
+        horizontal_clear_gap_m=(high-low)/(horizontal+1)-.024 if horizontal else None,frame_mounts=8,
         added_meshes=len(added),added_raw_triangles=sum(sum(len(p.vertices)-2 for p in o.data.polygons) for o in added),
         front_y=front,stand_off_m=.105,front_bar_width_m=.028,front_clear_gap_m=.332,glass_intersections=0))
 

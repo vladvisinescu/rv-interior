@@ -4,7 +4,7 @@ User-requested Blender review on 27 October: steel bars over the windshields of
 the compact/larger Ivory/Forest armored variants in the eight-vehicle gallery.
 
 Saved and left open in Blender:
-`.local/motorhome-windshield-bars-20261027/review-v2/Nomad_All_Eight_Windshield_Bars.blend`.
+`.local/motorhome-windshield-bars-20261027/review-v3/Nomad_All_Eight_Windshield_Bars.blend`.
 The overview still contains all eight vehicles. Additional cameras are
 `Windshield bars | Compact close` and `Windshield bars | Larger close`.
 The earlier gallery and both DoorFit masters are preserved; the live gallery
@@ -17,7 +17,15 @@ with stand-offs/bolts. Front bars are 28 mm wide with 332 mm clear gaps; the
 guard stands 105 mm from the glass contour. A new weathered-steel material
 preserves all existing paint, glass, materials, source geometry and door poses.
 The four base variants receive no changes. Raw added geometry is 724 triangles
-per armored variant, before authoring bevel evaluation.
+per armored variant in the retained vertical-only review-v2, before authoring
+bevel evaluation.
+
+The user's follow-up adds three intermediate horizontal bars per armored guard,
+wrapping continuously around the same cab contour. They are 24 mm high and
+35 mm deep, with approximately 201 mm clear vertical gaps. Their contour offset
+is 115 mm, slightly ahead of the uprights for a welded lap joint without coplanar
+surface overlap. Latest review-v3 adds 228 raw triangles per armored variant,
+for 952 total guard triangles. The earlier revision is retained.
 
 Background Blender checks confirm all original 6,527 objects retain their raw
 geometry/topology, material slots, parent links and local poses. Evaluated guard
@@ -42,11 +50,18 @@ LOD/export, authored mask/UV/normal integration, part/removal ownership and
 protection behavior require separate implementation and native verification.
 No game, Deck deployment or publishing was performed for this change.
 
+Review-v3 repeats the evaluated glass/wiper checks and all 608 door poses, with
+no intersections. Its [manifest and measurements](evidence/motorhome-windshield-bars-20261027/horizontal-v3/manifest.json)
+and full host validation are retained separately under `horizontal-v3/`.
+The live scene confirms twelve new horizontal bars across four armored variants,
+all eight vehicles present, and a saved clean file. Game/desktop focus has been
+released; native testing will follow a settled design in a separate pass.
+
 Rebuild against the preserved gallery in a fresh folder:
 
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender --background \
   .local/motorhome-gallery-20261027/review-v2/Nomad_All_Eight_Variants.blend \
   --python-exit-code 1 --python tools/motorhome/add-windshield-bars.py -- \
-  .local/motorhome-windshield-bars-fresh
+  .local/motorhome-windshield-bars-fresh --horizontal-bars 3
 ```

@@ -25,9 +25,10 @@ full validation and checksum deployment, preserving the enabled state. No Deck
 game was launched. The Mac awake assertion expires at 02:00 Madrid on 28 October.
 
 User review owns live Blender: [windshield bars on all four armored Nomads](motorhome-windshield-bars-20261027.md).
-Open file: `.local/motorhome-windshield-bars-20261027/review-v2/Nomad_All_Eight_Windshield_Bars.blend`.
+Open file: `.local/motorhome-windshield-bars-20261027/review-v3/Nomad_All_Eight_Windshield_Bars.blend`.
 All eight remain together: compacts in front, larger Nomads behind. New coarse
-wraparound steel guards are additive on the four armored variants; the four
+wraparound steel guards, now with three additional horizontal bars each, are
+additive on the four armored variants; the four
 base models and all original geometry/materials/poses stay unchanged. Evaluated
 glass/wipers and 608 cab-door poses clear the guards. The source gallery and
 both DoorFit masters remain preserved. This is a Blender-only visual candidate;
