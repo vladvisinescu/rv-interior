@@ -63,11 +63,13 @@ else:
     assert not (WORK/'cleanup.json').exists(),'Already cleaned; never restore over a later owner'
     record=json.loads((WORK/'session.json').read_text());assert record['world']==WORLD
     console=(DATA/'console.txt').read_text()
-    assert WORLD in console and 'GameThread exited.' in console,'Normal owned quit required'
+    started=(DATA/'console.txt').stat().st_mtime>(WORK/'session.json').stat().st_mtime
+    if started:assert WORLD in console and 'GameThread exited.' in console,'Normal owned quit required'
     assert inventory(Path(record['source_save']))==record['source_inventory'],'Source world changed'
     for p,digest in record['mod_lists'].items():assert rc.sha(p)==digest,'Enabled list changed'
     for name,files in record['candidate_inventory'].items():assert inventory(MOD/name)==files,'Intervening payload edit'
-    shutil.copy2(DATA/'console.txt',WORK/'native-console.txt');shutil.copy2(HELPER,WORK/'helper-used.lua')
+    if started:shutil.copy2(DATA/'console.txt',WORK/'native-console.txt')
+    shutil.copy2(HELPER,WORK/'helper-used.lua')
     for name in ('common','42'):
         dest=MOD/name;assert dest.parent==MOD and not dest.is_symlink()
         shutil.rmtree(dest);shutil.copytree(WORK/'payload-before'/name,dest)
@@ -76,6 +78,7 @@ else:
         saved=WORK/'preferences'/name;assert rc.sha(saved)==digest
         shutil.copy2(saved,DATA/name);assert rc.sha(DATA/name)==digest
     assert not HELPER.exists()
-    write(WORK/'cleanup.json',dict(normal_quit=True,exact_payload_restored=True,exact_preferences_restored=True,
+    write(WORK/'cleanup.json',dict(normal_quit=started,native_console_changed_after_prepare=started,
+        exact_payload_restored=True,exact_preferences_restored=True,
         enabled_lists_unchanged=True,source_save_unchanged=True,helper_removed=True,deck_access=False))
     print('Owned glazing trial cleaned; exact fresh snapshot restored')

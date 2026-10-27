@@ -59,6 +59,16 @@ changed Blender. A later coordinated handoff is required before using
 the exact fresh payload/preferences snapshot and preserves enabled lists/source
 save. The staged shaders have not been promoted, synced or sent to the Deck.
 
+After review, archive the owned console and observed screenshots under that
+attempt and record their hashes in `acceptance.json`. The narrow
+`install-glazing-correction.py --check` promotion guard requires both grey
+equipped/stock programs to have all six panes individually at 50 and 0 while
+the other five remain at 100, observed image hashes, exact candidate sources and
+unchanged predecessor/manifested assets. Its installer updates only the eighteen
+shader sources and six asset manifests. It performs no runtime or preview access.
+Cleanup also supports a prepared attempt that never launched, without attributing
+the previous owner's console to Cortado.
+
 Run47's existing crafting, learning, fitting, repair, save/reload, electrical,
 door/access and model-preservation evidence retains its recorded scope. Its old
 source-space shader/raw-import checks do not certify this handedness fix. Keep
