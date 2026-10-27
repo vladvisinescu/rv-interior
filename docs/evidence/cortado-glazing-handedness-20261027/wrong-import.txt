@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.AssertionError: B42 handedness/source corner mismatch: /Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/models_X/vehicles/Cortado_Nightcap_PassengerDoor.fbx [11.685532569885254, 15.520999908447266, -23.21791648864746, 9.0] error=35.5510092151887
+	at CheckNativeCoordinates.main(CheckNativeCoordinates.java:32)

@@ -48,7 +48,11 @@ for name,(base,sector) in programs.items():
     suffix='.vert' if base=='CortadoDriverDoor' else '_static.vert'
     vertex=source_file('shaders/'+base+suffix).read_text()
     vertex=vertex.replace('varying vec3 camperView;','varying vec3 camperView;\nvarying vec3 camperLocal;')
-    vertex=vertex.replace('    camperUV = uv;','    camperLocal = vertex.xyz;\n    camperUV = uv;')
+    # FileTask_LoadMesh.loadFBX includes MAKE_LEFT_HANDED. Recover authored
+    # coordinates only for procedural damage; never alter render positions,
+    # normals, bone palettes or model transforms to compensate for this.
+    vertex=vertex.replace('    camperUV = uv;',
+        '    camperLocal = vec3(vertex.x, vertex.y, -vertex.z);\n    camperUV = uv;')
     for filename,content in ((name+'.frag',fragment),(name+suffix,vertex)):
         (out/filename).write_text(content);files[filename]=hashlib.sha256(content.encode()).hexdigest()
 (out/'manifest.json').write_text(json.dumps(dict(files=files,native_game_verified=False),indent=2)+'\n')

@@ -1,0 +1,138 @@
+{
+  "importer": "B42 FileTask_LoadMesh.loadFBX default flags",
+  "native_xyz": "source X,Y,-Z",
+  "native_game_verified": false,
+  "assets": [
+    {
+      "model": "Cortado_Nightcap_PassengerDoor",
+      "sha256": "dd9b419cc4247052b417e539508cbb06bdd9e19ba61f765b9aba2f63b653cfa9",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_Nightcap_DriverDoor",
+      "sha256": "c97abf4324c4151d11d87a12af47b75bffa27053e1db00a24aeff12d9dc385a6",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_Nightcap",
+      "sha256": "1c6a578a38598c380ad502d405f81029404e56b30d5365f72954ac69fd26cb46",
+      "unique_glass_corners": 96
+    },
+    {
+      "model": "Cortado_Nightcap_RearDoor",
+      "sha256": "12617251f018dd7d1046b833cc1166b1fe0fc03cfd40c079e41daa8da76977e3",
+      "unique_glass_corners": 24
+    },
+    {
+      "model": "Cortado_Sunbrew_PassengerDoor",
+      "sha256": "b191a6f4897df64dfe6f2240c7a06f2656c1ea923bbc5b32ce3748f8e94beb1f",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_Sunbrew_DriverDoor",
+      "sha256": "f6303554a6e49f27065669cef36dc9293b28a5326275780b81cefdd8e2c442d4",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_Sunbrew",
+      "sha256": "946a167378b56afcdfc921aae56acd5a1155249c7ec0d02d2a714895616268f5",
+      "unique_glass_corners": 96
+    },
+    {
+      "model": "Cortado_Sunbrew_RearDoor",
+      "sha256": "cab8fe5c74eb029f1840787e950370e030877f2b59de1e8cdf560eaf852f183e",
+      "unique_glass_corners": 24
+    },
+    {
+      "model": "Cortado_CriticalBrew_PassengerDoor",
+      "sha256": "21190500e100645664f6039264cf4dc4f991b1da9065d6218baa8cfdbc27a567",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_CriticalBrew_DriverDoor",
+      "sha256": "cec89ab15f550c169e27becb29b00d7b8399e1cf58a5729340a396ea6b204ec2",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_CriticalBrew",
+      "sha256": "28ee63ea0cddab06447e3846dcb4f6faf5ddff9cdc7ecd9ff6e4862163981db8",
+      "unique_glass_corners": 96
+    },
+    {
+      "model": "Cortado_CriticalBrew_RearDoor",
+      "sha256": "b2d4982c9f35aa1e04378709a83d2fce16d0aaf07b7922a95f796d141981d8f4",
+      "unique_glass_corners": 24
+    },
+    {
+      "model": "Cortado_NightcapStock",
+      "sha256": "c707b6da003017513d47b8b063186be539b1f4babd40aae2ac510c8c129cbc9a",
+      "unique_glass_corners": 96
+    },
+    {
+      "model": "Cortado_NightcapStock_DriverDoor",
+      "sha256": "e17a0fa148e0ecb9570edc7514395a744812d84d67f4e7fa70bbf91a757d4ba3",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_NightcapStock_PassengerDoor",
+      "sha256": "0fce3f558524583463d3370e12ff0fbd1fc203ce01475913a48eae369be84d9c",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_NightcapStock_RearDoor",
+      "sha256": "30841ab1fb76d8bfca2c14bda3bb4b318746bbd250db695300b48a9a5da98006",
+      "unique_glass_corners": 24
+    },
+    {
+      "model": "Cortado_SunbrewStock",
+      "sha256": "194f656695809081f1750e61488cc118e2e752e39af9bad9a57d56a264c8d6c6",
+      "unique_glass_corners": 96
+    },
+    {
+      "model": "Cortado_SunbrewStock_DriverDoor",
+      "sha256": "e6c993724e943f63e951f11af22c53fcee2347ad53ab187dcb14b6e74e2df85f",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_SunbrewStock_PassengerDoor",
+      "sha256": "fbb3e0c47caa5953d664baaa30e3fcc7a7af84839c21341bdf7d885b428ab039",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_SunbrewStock_RearDoor",
+      "sha256": "a38189d451aabe279fe759f4f32c962768136221f7be87fe81d3a6cb80a90753",
+      "unique_glass_corners": 24
+    },
+    {
+      "model": "Cortado_CriticalBrewStock",
+      "sha256": "4ab5a7e7ab85d2abec0cd95ae15d163f9cd240ace60da289075acd16a05143d2",
+      "unique_glass_corners": 96
+    },
+    {
+      "model": "Cortado_CriticalBrewStock_DriverDoor",
+      "sha256": "462cf17d237c29ecbb0b4020b4b399d45ba75384b387f8ed7ea9ad822f3a9b79",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_CriticalBrewStock_PassengerDoor",
+      "sha256": "2757f18b49cedb17645df115afc6b9d3f57b59c4e2f66526e4b1f588ccfb0f1e",
+      "unique_glass_corners": 40
+    },
+    {
+      "model": "Cortado_CriticalBrewStock_RearDoor",
+      "sha256": "64a1ed5f31a1a87a7aa05382bb8942a1d2db58733bbd96896892e29367d8b179",
+      "unique_glass_corners": 24
+    }
+  ],
+  "owners": {
+    "Nightcap": 7,
+    "Sunbrew": 7,
+    "CriticalBrew": 7,
+    "NightcapStock": 7,
+    "SunbrewStock": 7,
+    "CriticalBrewStock": 7
+  },
+  "source_points_sha256": "dea8f18f5ee95a2a86aff7e017c3f9275d8dfa6d87107a1d1f38b6638a41732c",
+  "native_points_sha256": "3bec468d3e6df5ec66469f563ff130708bd848a7433266b84a7b4e754637038a",
+  "omitted_handedness_rejected": true
+}

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "CortadoBody.frag": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767",
+    "CortadoBody_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoSatinBody.frag": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767",
+    "CortadoSatinBody_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoDriverDoor.frag": "4ef116dfcdc2e68d1b8d30590e56b1db40ff2b2f2af13d92c2e9f168715f2f55",
+    "CortadoDriverDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoPassengerDoor.frag": "2d0da9c6a39d51ce92e63427156fe80160ca629cefe83dafe0a6cc3d1ae73961",
+    "CortadoPassengerDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoRearDoor.frag": "830d394b7ac538c859f45127681bdd378155b739d3c28675df965fab8617c56f",
+    "CortadoRearDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoFrontAssembly.frag": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418",
+    "CortadoFrontAssembly_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoRearBumper.frag": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f",
+    "CortadoRearBumper_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoServicePanels.frag": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418",
+    "CortadoServicePanels_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoBodyArmour.frag": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f",
+    "CortadoBodyArmour_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
+  },
+  "native_game_verified": false
+}

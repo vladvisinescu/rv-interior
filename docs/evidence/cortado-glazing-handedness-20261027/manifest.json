@@ -1,0 +1,16 @@
+{
+  "scope": "staged offline regression; native individual-pane check and promotion pending",
+  "files": {
+    "README.md": "d18e7cb16aac6480b15e37a7d2f7adf8a9ce71422cf4a4be454767c0ee136a7d",
+    "candidate-diff.json": "a2b91b22e5f4b623788b4b60a4712f13241a4fafdcb3031432ed96f801889580",
+    "host-validation.txt": "ea9e76b076d0c7aac10d954fd7bf3a946bfb901a0ca79b79531a809d2ad0f1d4",
+    "importer-contract.json": "0232bfa2af1454dcbdcfad2dac2c6ff61cdb55ef65147e923223e6fdbfefc000",
+    "native-checks.json": "a0639d7956c698964d1fd3954cd504e1edad2bd25315fbcd6a373457e63406d4",
+    "native-import.txt": "8633f1fa62176818a8acc0e107ac5ef6f2b4a5f39aea7a9fe93ec158a15466de",
+    "opengl.txt": "cfee5b48f668c2d5556fd0462c380a744ab41e7e8e0116ca4dd7aea84b0d50df",
+    "shader-manifest.json": "ed380a85f607eaa027821d70319841b0d81290de49492ddaba703c3bb00af1db",
+    "wrong-handed-gpu.txt": "b569e62c577350bf4cda732cf7f9365b80614fb625c7b8b703eafcf12811a83d",
+    "wrong-import.txt": "54d3b29ba32f1c8c98eb50077cd3c5077382f7a3adff96171fb58b6532dd9e06",
+    "wrong-upload-gpu.txt": "b569e62c577350bf4cda732cf7f9365b80614fb625c7b8b703eafcf12811a83d"
+  }
+}

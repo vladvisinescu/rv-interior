@@ -1,6 +1,6 @@
 // Original Cortado damage response. Native matrices own condition/uninstall
-// state. Coordinates are closed model-space units (10 units/metre), so opening
-// a skinned door cannot change which window or panel owns its damage.
+// state. Coordinates recover closed SOURCE space (10 units/metre) from B42's
+// MAKE_LEFT_HANDED import. Opening a skinned door cannot change its owner.
 uniform mat4 TextureDamage1Enables1;
 uniform mat4 TextureDamage1Enables2;
 uniform mat4 TextureDamage2Enables1;

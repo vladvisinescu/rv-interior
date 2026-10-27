@@ -1,0 +1,20 @@
+{
+  "game": "isolated Mac B42.21.0",
+  "jar_sha256": "e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33",
+  "class_sha256": {
+    "zombie/core/skinnedmodel/model/FileTask_LoadMesh": "5f2a1c580a01064c80c0c9f9f3c868df5125e26e0716add46a060a6aafbee77d",
+    "zombie/core/skinnedmodel/model/jassimp/ImportedStaticMesh": "e7399dd128c1a6ba2733a317df65dc990c4c5fd47716fe4cb35026b56edbcb64"
+  },
+  "loadFBX_default_flags": [
+    "FIND_INSTANCES",
+    "MAKE_LEFT_HANDED",
+    "LIMIT_BONE_WEIGHTS",
+    "TRIANGULATE",
+    "OPTIMIZE_MESHES",
+    "REMOVE_REDUNDANT_MATERIALS",
+    "JOIN_IDENTICAL_VERTICES"
+  ],
+  "postprocess_override_in_Cortado": false,
+  "attribute_zero": "ImportedStaticMesh copies AiMesh getPositionX/Y/Z directly; no pre-attribute coordinate transform",
+  "matrix_upload": "Shader.setMatrix float[] uses glUniformMatrix4fv transpose=true"
+}
