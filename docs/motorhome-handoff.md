@@ -24,13 +24,16 @@ The user reauthorized Deck sync: the current canonical common/42 payload passed
 full validation and checksum deployment, preserving the enabled state. No Deck
 game was launched. The Mac awake assertion expires at 02:00 Madrid on 28 October.
 
-User review now owns live Blender: [all eight variants in one saved scene](motorhome-gallery-20261027.md).
-Open file: `.local/motorhome-gallery-20261027/review-v2/Nomad_All_Eight_Variants.blend`.
-It uses both latest DoorFit masters, four compacts in front and four larger
-Nomads behind, with labels. Sources/geometry/materials/child poses remain intact;
-only complete-vehicle placement and the gallery studio were added. The prior
-Cortado file was clean and preserved, and its chat confirmed the handoff.
-Leave this gallery open for the user; coordinate before replacing its scene.
+User review owns live Blender: [windshield bars on all four armored Nomads](motorhome-windshield-bars-20261027.md).
+Open file: `.local/motorhome-windshield-bars-20261027/review-v2/Nomad_All_Eight_Windshield_Bars.blend`.
+All eight remain together: compacts in front, larger Nomads behind. New coarse
+wraparound steel guards are additive on the four armored variants; the four
+base models and all original geometry/materials/poses stay unchanged. Evaluated
+glass/wipers and 608 cab-door poses clear the guards. The source gallery and
+both DoorFit masters remain preserved. This is a Blender-only visual candidate;
+native export/ownership/protection are pending, with no deployment for this change.
+Leave the revised gallery open for the user; coordinate before replacing it.
+The [earlier unguarded gallery](motorhome-gallery-20261027.md) remains retained.
 
 Next cab diagnostic is prepared, not installed or natively tested:
 `.local/motorhome-bodywork-20261027/payload-gpu-diagnostic-v1/`. Only the two

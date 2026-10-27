@@ -5,6 +5,11 @@ Current user review: [all eight latest editable Nomads in one Blender scene](../
 DoorFit masters, with named collections, labels and an overview camera. The
 saved gallery is left open for the user; coordinate before replacing it.
 
+Latest visual revision: [steel windshield guards on the four armored variants](../../docs/motorhome-windshield-bars-20261027.md).
+`add-windshield-bars.py` derives a fresh gallery from that preserved source,
+keeps all eight models and adds coarse fixed-cab steel guards. This Blender-only
+candidate is now open for review; native integration remains separate.
+
 Latest prototype: [door fit/self-contact and native Run45](../../docs/motorhome-door-fit-20261027.md).
 The installed closed-body payload remains the earlier Run44 checkpoint. Current
 editable sources/stages and pending native gates are in the [handoff](../../docs/motorhome-handoff.md).
