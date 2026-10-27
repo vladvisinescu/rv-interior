@@ -1,0 +1,1354 @@
+LOG  : General      f:0> 27-10-2026 01:44:32
+LOG  : General      f:0> SLF4J(I): Attempting to load provider "zombie.core.logger.Slf4jBridge" specified via "slf4j.provider" system property
+LOG  : General      f:0> ===== System specs =====
+LOG  : General      f:0> CPU: Apple M5, vendor: Apple Inc., cores: 10, threads: 10
+LOG  : General      f:0> RAM: 24576 Mb
+LOG  : General      f:0> Base board: 5DE34, vendor: Apple Inc.
+LOG  : General      f:0> GPU: Apple M5, vendor: Apple (0x106b), video memory: 0 Mb, driver: unknown
+LOG  : General      f:0> Disk info: 926.30 Gb, free space: 655.01 Gb, usable space: 655.01 Gb
+WARN : General      f:0 at SysctlUtilFFM.sysctlbyname          > Failed sysctl call: MemorySegment{ kind: native, address: 0x92df33e60, byteSize: 14 }, Error code: 12
+LOG  : General      f:0> OS: Mac OS X, version: 26.2, arch: aarch64, build: 25C56
+LOG  : General      f:0> JVM (free: 292 Mb, max: 3072 Mb, total available: 384 Mb)
+LOG  : General      f:0> ========================
+LOG  : General      f:0> java.specification.version=25
+LOG  : General      f:0> sun.jnu.encoding=UTF-8
+LOG  : General      f:0> DocumentsDirectory=/Users/visinescu/Documents
+LOG  : General      f:0> CachesDirectory=/Users/visinescu/Library/Caches
+LOG  : General      f:0> java.vm.vendor=Azul Systems, Inc.
+LOG  : General      f:0> sun.arch.data.model=64
+LOG  : General      f:0> java.vendor.url=http://www.azul.com/
+LOG  : General      f:0> zomboid.steam=0
+LOG  : General      f:0> java.vm.specification.version=25
+LOG  : General      f:0> os.name=Mac OS X
+LOG  : General      f:0> sun.java.launcher=SUN_STANDARD
+LOG  : General      f:0> zomboid.znetlog=1
+LOG  : General      f:0> sun.java.command=zombie.gameStates.MainScreenState -de...
+LOG  : General      f:0> slf4j.provider=zombie.core.logger.Slf4jBridge
+LOG  : General      f:0> http.nonProxyHosts=local|*.local|169.254/16|*.169.254/16
+LOG  : General      f:0> jdk.debug=release
+LOG  : General      f:0> sun.cpu.endian=little
+LOG  : General      f:0> java.specification.vendor=Oracle Corporation
+LOG  : General      f:0> java.version.date=2025-10-21
+LOG  : General      f:0> java.home=/Users/visinescu/Applications/PZ Test...
+LOG  : General      f:0> file.separator=/
+LOG  : General      f:0> line.separator=
+
+LOG  : General      f:0> java.vm.specification.vendor=Oracle Corporation
+LOG  : General      f:0> java.specification.name=Java Platform API Specification
+LOG  : General      f:0> java.awt.headless=true
+LOG  : General      f:0> ApplicationSupportDirectory=/Users/visinescu/Library/Application ...
+LOG  : General      f:0> apple.awt.application.name=MainScreenState
+LOG  : General      f:0> sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+LOG  : General      f:0> ftp.nonProxyHosts=local|*.local|169.254/16|*.169.254/16
+LOG  : General      f:0> java.runtime.version=25.0.1+8-LTS
+LOG  : General      f:0> stdout.encoding=UTF-8
+LOG  : General      f:0> SandboxEnabled=true
+LOG  : General      f:0> os.version=26.2
+LOG  : General      f:0> java.runtime.name=OpenJDK Runtime Environment
+LOG  : General      f:0> file.encoding=UTF-8
+LOG  : General      f:0> java.vm.name=OpenJDK 64-Bit Server VM
+LOG  : General      f:0> java.vendor.version=Zulu25.30+17-CA
+LOG  : General      f:0> jna.loaded=true
+LOG  : General      f:0> java.vendor.url.bug=http://www.azul.com/support/
+LOG  : General      f:0> java.version=25.0.1
+LOG  : General      f:0> os.arch=aarch64
+LOG  : General      f:0> java.vm.specification.name=Java Virtual Machine Specification
+LOG  : General      f:0> LibraryDirectory=/Users/visinescu/Library
+LOG  : General      f:0> native.encoding=UTF-8
+LOG  : General      f:0> java.vm.info=mixed mode, sharing
+LOG  : General      f:0> stderr.encoding=UTF-8
+LOG  : General      f:0> java.vendor=Azul Systems, Inc.
+LOG  : General      f:0> java.vm.version=25.0.1+8-LTS
+LOG  : General      f:0> stdin.encoding=UTF-8
+LOG  : General      f:0> sun.io.unicode.encoding=UnicodeBig
+LOG  : General      f:0> socksNonProxyHosts=local|*.local|169.254/16|*.169.254/16
+LOG  : General      f:0> java.class.version=69.0
+LOG  : General      f:0> -----
+LOG  : General      f:0> version=42.21.0 4a0e9546ec demo=false
+LOG  : General      f:0> revision=4a0e9546ec pzbullet=1.0.0.28
+LOG  : General      f:0> You can setup the log levels in the debuglog.cfg file
+LOG  : General      f:0> Logs configuration:
+LOG  : General      f:0>      General: General
+LOG  : General      f:0>      Network: General
+LOG  : General      f:0>          Lua: General
+LOG  : General      f:0>          Mod: General
+LOG  : General      f:0>  Multiplayer: General
+LOG  : General      f:0> ClientCommand: General
+LOG  : General      f:0>      Default: General
+LOG  : General      f:0> LightingFPS set to 15
+LOG  : General      f:0> Display mode changed to 1280x800 freq=0 fullScreen=false
+LOG  : General      f:0> GraphicsCard: Apple Apple M5
+LOG  : General      f:0> OpenGL version: 2.1 Metal - 90.5
+LOG  : General      f:0> Desktop resolution 1512x982
+LOG  : General      f:0> Initial resolution 1280x800 fullScreen=false
+LOG  : General      f:0> OpenGL 1.5 buffer objects supported
+LOG  : General      f:0> VSync: OFF
+LOG  : General      f:0> 1793061873530 fmod: Java loging: OK
+LOG  : General      f:0> 1793061873532 fmod: FMOD::Studio::System::create() result: No errors.
+LOG  : General      f:0> 1793061873532 fmod: FMOD::Studio::System::getCoreSystem() result: No errors.
+LOG  : General      f:0> 1793061873532 fmod: FMOD_System_GetVersion() result: No errors.
+LOG  : General      f:0> 1793061873532 fmod: fmodintegration built with version 20309, fmod shared library version 20309
+LOG  : General      f:0> 1793061873532 fmod: System Create: OK
+LOG  : General      f:0> 1793061873533 fmod: FMOD_System_SetSoftwareFormat() result: No errors.
+LOG  : General      f:0> 1793061873595 fmod: FMOD::Studio::System::Initialize() result: No errors.
+LOG  : General      f:0> 1793061873595 fmod: Creating DSP for capture sound
+LOG  : General      f:0> 1793061873595 fmod: FMOD_System_CreateDSP() result: No errors.
+LOG  : General      f:0> 1793061873595 fmod: FMOD_DSP_SetBypass() result: No errors.
+LOG  : General      f:0> 1793061873596 fmod: FMOD_System_GetMasterChannelGroup() result: No errors.
+LOG  : General      f:0> 1793061873596 fmod: FMOD_ChannelGroup_AddDSP() result: No errors.
+LOG  : General      f:0> 1793061873596 fmod: FMOD_System_Set3DSettings() result: No errors.
+ERROR: General      f:0 at AngelCodeFont.parseFnt              > AngelCodeFont failed to load page 0 texture /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/mainfont_0.png
+ERROR: General      f:0 at AngelCodeFont.parseFnt              > AngelCodeFont failed to load page 0 texture /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/mainfont2_0.png
+ERROR: General      f:0 at AngelCodeFont.parseFnt              > AngelCodeFont failed to load page 0 texture /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/fonts/zomboidDialogue.bmfc_0.png
+LOG  : General      f:0> Loading networking libraries...
+LOG  : General      f:0> Loading RakNet...
+LOG  : General      f:0> Loading ZNetNoSteam...
+LOG  : General      f:0> SteamUtils started without Steam
+LOG  : General      f:0> Loading Mods
+LOG  : General      f:0> Loading Translations
+ERROR: General      f:0 at AngelCodeFont.parseFnt              > AngelCodeFont failed to load page 0 texture /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/mainfont_0.png
+ERROR: General      f:0 at AngelCodeFont.parseFnt              > AngelCodeFont failed to load page 0 texture /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/mainfont2_0.png
+ERROR: General      f:0 at AngelCodeFont.parseFnt              > AngelCodeFont failed to load page 0 texture /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/fonts/zomboidDialogue.bmfc_0.png
+LOG  : General      f:0> texturepack: loading UI
+LOG  : General      f:0> Loading UI texture pack
+LOG  : General      f:0> texturepack: loading UI2
+LOG  : General      f:0> Loading UI2 texture pack
+LOG  : General      f:0> texturepack: loading IconsMoveables
+LOG  : General      f:0> Loading IconsMoveables texture pack
+LOG  : General      f:0> texturepack: loading RadioIcons
+LOG  : General      f:0> Loading RadioIcons texture pack
+LOG  : General      f:0> texturepack: loading ApComUI
+LOG  : General      f:0> Loading ApComUI texture pack
+LOG  : General      f:0> texturepack: loading Mechanics
+LOG  : General      f:0> Loading Mechanics texture pack
+LOG  : General      f:0> texturepack: loading WeatherFx
+LOG  : General      f:0> Loading WeatherFx texture pack
+LOG  : General      f:0> Loading Scripts
+ERROR: General      f:0 at FluidContainerScript.load           > Sanitizing container name 'Large Bucket', name may not contain whitespaces.
+ERROR: General      f:0 at FluidContainerScript.load           > Sanitizing container name 'Fuel Pump', name may not contain whitespaces.
+WARN : General      f:0 at XuiSkin$EntityUiStyle.Load          > Could not find icon: Build_AnvilStone, script = Stone Anvil
+WARN : General      f:0 at XuiSkin$EntityUiStyle.LoadComponentInfo> Could not find icon: Build_AnvilStone
+WARN : General      f:0 at XuiSkin$EntityUiStyle.Load          > Could not find icon: Build_AnvilStone, script = Stone Anvil
+WARN : General      f:0 at XuiSkin$EntityUiStyle.LoadComponentInfo> Could not find icon: Build_AnvilStone
+WARN : General      f:0 at XuiSkin$EntityUiStyle.Load          > Could not find icon: Build_AnvilStone, script = Stone Anvil
+WARN : General      f:0 at XuiSkin$EntityUiStyle.LoadComponentInfo> Could not find icon: Build_AnvilStone
+WARN : General      f:0 at XuiSkin$EntityUiStyle.Load          > Could not find icon: Build_AnvilStone, script = Stone Anvil
+WARN : General      f:0 at XuiSkin$EntityUiStyle.LoadComponentInfo> Could not find icon: Build_AnvilStone
+WARN : General      f:0 at TaggedObjectManager.createTagBits   > manager-> new tag discovered that was not preprocessed, tag: keyduplicator
+WARN : General      f:0 at TaggedObjectManager.createTagBits   > manager-> new tag discovered that was not preprocessed, tag: choppingblock
+WARN : General      f:0 at SoundManager.debugScriptSound       > no such sound "CorpseDrop" in item Base.CorpseFemale
+WARN : General      f:0 at SoundManager.debugScriptSound       > no such sound "CorpseDrop" in item Base.CorpseMale
+LOG  : General      f:0> Loading Clothing
+LOG  : General      f:0>
+LOG  : General      f:0> Loading Lua
+WARN : Lua          f:0 at Lua(Vanilla).corpseStorageCheck.lua > require("ISUI/ISInventoryPaneContextMenu") failed
+WARN : Lua          f:0 at Lua(Vanilla).corpseStorageCheck.lua > require("ISUI/ISVehicleMenu") failed
+WARN : Lua          f:0 at Lua(Vanilla).corpseStorageCheck.lua > require("ISUI/ISContextMenu") failed
+WARN : Lua          f:0 at Lua(Vanilla).ISCampingMenu.lua      > require("Camping/CCampfireSystem") failed
+WARN : Lua          f:0 at Lua(Vanilla).ISInventoryTransferUtil.lua> require("TimedActions/ISInventoryTransferAction") failed
+WARN : Lua          f:0 at Lua(Vanilla).ISInventoryTransferUtil.lua> require("ISUI/PlayerData/ISPlayerData") failed
+WARN : Lua          f:0 at Lua(Vanilla).ISAnimalContextMenu.lua> require("BuildingObjects/ISAnimalPickMateCursor") failed
+WARN : Lua          f:0 at Lua(Vanilla).TakeSameType.lua       > require("ISUI/InventoryWindow/ISLootWindowControlHandler") failed
+WARN : Lua          f:0 at Lua(Vanilla).FloorTakeSameType.lua  > require("ISUI/InventoryWindow/ISLootWindowControlHandler") failed
+WARN : Lua          f:0 at Lua(Vanilla).testUI.lua             > require("pzapi/ui/ui") failed
+LOG  : Lua          f:0> OnLoadSoundbanks
+LOG  : General      f:0> texturepack: loading Tiles2x
+LOG  : General      f:0> Loading Tiles2x texture pack
+LOG  : General      f:0> texturepack: loading Overlays2x
+LOG  : General      f:0> Loading Overlays2x texture pack
+LOG  : General      f:0> texturepack: loading JumboTrees2x
+LOG  : General      f:0> Loading JumboTrees2x texture pack
+LOG  : General      f:0> texturepack: loading JumboTreesBigs2x
+LOG  : General      f:0> Loading JumboTreesBigs2x texture pack
+LOG  : General      f:0> texturepack: loading Tiles2x.floor
+LOG  : General      f:0> Loading Tiles2x.floor texture pack
+LOG  : General      f:0> texturepack: loading B42ChunkCaching2x
+LOG  : General      f:0> Loading B42ChunkCaching2x texture pack
+LOG  : General      f:0> texturepack: loading B42ChunkCaching2x.floor
+LOG  : General      f:0> Loading B42ChunkCaching2x.floor texture pack
+LOG  : General      f:0> texturepack: loading Clock2x
+LOG  : General      f:0> Loading Clock2x texture pack
+LOG  : General      f:0> Loading models and animations
+LOG  : General      f:0> 1793061881068 fmod: globalSystem = 0x30D4C008
+LOG  : General      f:0> 1793061881068 fmod: FMOD_System_GetRecordDriverInfo: nativeRate = 48000, nativeChannels = 1
+LOG  : General      f:0> 1793061881068 fmod: System create record sound: OK
+LOG  : General      f:0> 1793061881069 fmod: Create resampler: OK
+LOG  : General      f:0> 1793061881069 fmod: Create acoustic echo canceller: OK
+LOG  : General      f:0> 1793061881110 fmod: GetRecordNumDrivers id = 0, sound = 0x2a6b3608 loop=1
+LOG  : General      f:0> Game booting
+LOG  : General      f:0> STATE: exit zombie.gameStates.TermsOfServiceState
+LOG  : General      f:0> binkId: 1
+WARN : Lua          f:0 at Lua(Vanilla).namedColorToTable      > env.lua-> namedColorToTable color not found: ProgressYellow
+LOG  : General      f:0> binkId: 2
+LOG  : General      f:0> MapGroup 1/8
+LOG  : General      f:0>   vehicle_interior
+LOG  : General      f:0>   Valley Station, KY
+LOG  : General      f:0>   March Ridge, KY
+LOG  : General      f:0>   Rosewood, KY
+LOG  : General      f:0>   Ekron, KY
+LOG  : General      f:0>   Brandenburg, KY
+LOG  : General      f:0>   Echo Creek, KY
+LOG  : General      f:0>   Fallas Lake, KY
+LOG  : General      f:0>   West Point, KY
+LOG  : General      f:0>   Irvington, KY
+LOG  : General      f:0>   Riverside, KY
+LOG  : General      f:0>   Muldraugh, KY
+LOG  : General      f:0> MapGroup 2/8
+LOG  : General      f:0>   challengemaps/Studio
+LOG  : General      f:0> MapGroup 3/8
+LOG  : General      f:0>   challengemaps/Tutorial
+LOG  : General      f:0> MapGroup 4/8
+LOG  : General      f:0>   challengemaps/The Forest
+LOG  : General      f:0> MapGroup 5/8
+LOG  : General      f:0>   challengemaps/Kingsmouth
+LOG  : General      f:0> MapGroup 6/8
+LOG  : General      f:0>   challengemaps/Challenge1
+LOG  : General      f:0> MapGroup 7/8
+LOG  : General      f:0>   challengemaps/Challenge2
+LOG  : General      f:0> MapGroup 8/8
+LOG  : General      f:0>   challengemaps/KnoxCounty
+LOG  : General      f:0> -----
+LOG  : Mod          f:0> loading damnlib
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/it/ig_ui.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/it/recipes.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/it/tooltip.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/it/sandbox.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/it/fluids.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/en/ig_ui.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/en/recipes.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/en/tooltip.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/en/sandbox.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/lua/shared/translate/en/fluids.json
+LOG  : Mod          f:0> mod "damnlib" overrides media/animsets/player-vehicle/enter/damn_enter.xml
+LOG  : Mod          f:0> mod "damnlib" overrides media/fileguidtable.xml
+LOG  : Mod          f:0> loading 85chevyStepVan
+LOG  : Mod          f:0> mod "85chevyStepVan" overrides media/lua/shared/translate/it/ig_ui.json
+LOG  : Mod          f:0> mod "85chevyStepVan" overrides media/lua/shared/translate/it/recipes.json
+LOG  : Mod          f:0> mod "85chevyStepVan" overrides media/lua/shared/translate/en/ig_ui.json
+LOG  : Mod          f:0> mod "85chevyStepVan" overrides media/lua/shared/translate/en/recipes.json
+LOG  : Mod          f:0> mod "85chevyStepVan" overrides icon.png
+LOG  : Mod          f:0> mod "85chevyStepVan" overrides preview.png
+LOG  : Mod          f:0> loading 85chevyStepVanexpanded
+LOG  : Mod          f:0> mod "85chevyStepVanexpanded" overrides icon.png
+LOG  : Mod          f:0> mod "85chevyStepVanexpanded" overrides preview.png
+LOG  : Mod          f:0> mod "85chevyStepVanexpanded" overrides media/lua/shared/translate/en/ig_ui_en.txt
+LOG  : Mod          f:0> loading 87fordB700
+LOG  : Mod          f:0> mod "87fordB700" overrides media/lua/shared/translate/en/ig_ui.json
+LOG  : Mod          f:0> mod "87fordB700" overrides media/lua/shared/translate/en/recipes.json
+LOG  : Mod          f:0> mod "87fordB700" overrides media/lua/shared/translate/en/sandbox.json
+LOG  : Mod          f:0> mod "87fordB700" overrides icon.png
+LOG  : Mod          f:0> mod "87fordB700" overrides preview.png
+LOG  : Mod          f:0> loading KI5campers
+LOG  : Mod          f:0> mod "KI5campers" overrides media/lua/shared/translate/it/ig_ui.json
+LOG  : Mod          f:0> mod "KI5campers" overrides media/lua/shared/translate/it/recipes.json
+LOG  : Mod          f:0> mod "KI5campers" overrides media/lua/shared/translate/en/ig_ui.json
+LOG  : Mod          f:0> mod "KI5campers" overrides media/lua/shared/translate/en/recipes.json
+LOG  : Mod          f:0> mod "KI5campers" overrides media/lua/shared/translate/tr/ig_ui.json
+LOG  : Mod          f:0> mod "KI5campers" overrides media/lua/shared/translate/tr/recipes.json
+LOG  : Mod          f:0> mod "KI5campers" overrides icon.png
+LOG  : Mod          f:0> mod "KI5campers" overrides preview.png
+LOG  : Mod          f:0> mod "KI5campers" overrides media/lua/shared/translate/en/recipes_en.txt
+LOG  : Mod          f:0> mod "KI5campers" overrides media/lua/shared/translate/en/ig_ui_en.txt
+LOG  : Mod          f:0> loading SWMG
+LOG  : Mod          f:0> mod "SWMG" overrides media/registries.lua
+LOG  : Mod          f:0> mod "SWMG" overrides media/lua/shared/translate/en/ig_ui.json
+LOG  : Mod          f:0> mod "SWMG" overrides media/lua/shared/translate/en/contextmenu.json
+LOG  : Mod          f:0> mod "SWMG" overrides media/lua/shared/translate/en/ui.json
+LOG  : Mod          f:0> mod "SWMG" overrides media/lua/shared/translate/en/itemname.json
+LOG  : Mod          f:0> loading GunsOfMarz
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides changelog.txt
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides logo_mini.png
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides media/registries.lua
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides media/lua/shared/translate/en/ig_ui.json
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides media/lua/shared/translate/en/recipes.json
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides media/lua/shared/translate/en/tooltip.json
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides media/lua/shared/translate/en/sandbox.json
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides media/lua/shared/translate/en/itemname.json
+LOG  : Mod          f:0> mod "GunsOfMarz" overrides media/sandbox-options.txt
+LOG  : Mod          f:0> loading RVInteriorRepair
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/ua/sandbox.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/ua/ui.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/cn/sandbox.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/cn/ui.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/ru/sandbox.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/ru/ui.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/de/sandbox.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/de/ui.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/fr/sandbox.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/fr/ui.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/es/sandbox.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/es/ui.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/en/ig_ui.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/en/sandbox.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/lua/shared/translate/en/ui.json
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/sandbox-options.txt
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides media/tiledepthtextureassignments.txt
+LOG  : Mod          f:0> mod "RVInteriorRepair" overrides icon.png
+LOG  : Mod          f:0> loading EricVehicleSpawnBalance
+LOG  : Mod          f:0> mod "EricVehicleSpawnBalance" overrides preview.png
+LOG  : Mod          f:0> mod "EricVehicleSpawnBalance" overrides media/lua/shared/translate/en/sandbox.json
+LOG  : Mod          f:0> mod "EricVehicleSpawnBalance" overrides media/sandbox-options.txt
+LOG  : Mod          f:0> loading FordTranscontinental
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides preview.png
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ru/ig_ui.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ru/recipes.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ru/sandbox.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ru/itemname.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ru/fluids.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ptbr/ig_ui.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ptbr/recipes.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ptbr/sandbox.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ptbr/itemname.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/ptbr/fluids.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/fr/ig_ui.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/fr/recipes.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/fr/sandbox.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/fr/itemname.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/fr/fluids.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/en/ig_ui.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/en/recipes.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/en/itemname.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/en/fluids.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/tr/ig_ui.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/tr/recipes.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/tr/sandbox.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/tr/itemname.json
+LOG  : Mod          f:0> mod "FordTranscontinental" overrides media/lua/shared/translate/tr/fluids.json
+LOG  : Mod          f:0> loading FordTranscontinentalVanillaTires
+LOG  : Mod          f:0> mod "FordTranscontinentalVanillaTires" overrides preview.png
+LOG  : General      f:0> texturepack: loading rvinterior2x
+LOG  : General      f:0> Loading rvinterior2x texture pack
+ERROR: General      f:0 at FluidContainerScript.load           > Sanitizing container name 'Large Bucket', name may not contain whitespaces.
+LOG  : General      f:0> ERROR: template "B700SideStorage" not found B
+LOG  : General      f:0> ERROR: template "B700Mudflaps" not found B
+LOG  : General      f:0> ERROR: template "KI5CRStabilizerB16" not found B
+LOG  : General      f:0> ERROR: template "B700SideStorage" not found B
+LOG  : General      f:0> ERROR: template "B700Mudflaps" not found B
+LOG  : General      f:0> ERROR: template "KI5CRStabilizerB16" not found B
+LOG  : General      f:0> ERROR: template "B700SideStorage" not found B
+LOG  : General      f:0> ERROR: template "B700Mudflaps" not found B
+ERROR: General      f:0 at FluidContainerScript.load           > Sanitizing container name 'Fuel Pump', name may not contain whitespaces.
+WARN : General      f:0 at XuiSkin$EntityUiStyle.Load          > Could not find icon: Build_AnvilStone, script = Stone Anvil
+WARN : General      f:0 at XuiSkin$EntityUiStyle.LoadComponentInfo> Could not find icon: Build_AnvilStone
+WARN : General      f:0 at XuiSkin$EntityUiStyle.Load          > Could not find icon: Build_AnvilStone, script = Stone Anvil
+WARN : General      f:0 at XuiSkin$EntityUiStyle.LoadComponentInfo> Could not find icon: Build_AnvilStone
+WARN : General      f:0 at XuiSkin$EntityUiStyle.Load          > Could not find icon: Build_AnvilStone, script = Stone Anvil
+WARN : General      f:0 at XuiSkin$EntityUiStyle.LoadComponentInfo> Could not find icon: Build_AnvilStone
+WARN : General      f:0 at XuiSkin$EntityUiStyle.Load          > Could not find icon: Build_AnvilStone, script = Stone Anvil
+WARN : General      f:0 at XuiSkin$EntityUiStyle.LoadComponentInfo> Could not find icon: Build_AnvilStone
+WARN : General      f:0 at TaggedObjectManager.createTagBits   > manager-> new tag discovered that was not preprocessed, tag: keyduplicator
+WARN : General      f:0 at TaggedObjectManager.createTagBits   > manager-> new tag discovered that was not preprocessed, tag: choppingblock
+WARN : General      f:0 at SoundManager.debugScriptSound       > no such sound "CorpseDrop" in item Base.CorpseFemale
+WARN : General      f:0 at SoundManager.debugScriptSound       > no such sound "CorpseDrop" in item Base.CorpseMale
+ERROR: General      f:0 at AngelCodeFont.parseFnt              > AngelCodeFont failed to load page 0 texture /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/fonts/zomboidDialogue.bmfc_0.png
+WARN : Lua          f:0 at Lua(Vanilla).corpseStorageCheck.lua > require("ISUI/ISInventoryPaneContextMenu") failed
+WARN : Lua          f:0 at Lua(Vanilla).corpseStorageCheck.lua > require("ISUI/ISVehicleMenu") failed
+WARN : Lua          f:0 at Lua(Vanilla).corpseStorageCheck.lua > require("ISUI/ISContextMenu") failed
+WARN : Lua          f:0 at Lua(Vanilla).ISCampingMenu.lua      > require("Camping/CCampfireSystem") failed
+WARN : Lua          f:0 at Lua(Vanilla).ISInventoryTransferUtil.lua> require("TimedActions/ISInventoryTransferAction") failed
+WARN : Lua          f:0 at Lua(Vanilla).ISInventoryTransferUtil.lua> require("ISUI/PlayerData/ISPlayerData") failed
+WARN : Lua          f:0 at Lua((MOD:Ford Transcontinental)).Transcontinental_iscarmechanicsoverlay.lua> require("Vehicles/ISUI/ISCarMechanicsOverlay") failed
+WARN : Lua          f:0 at Lua(Vanilla).ISAnimalContextMenu.lua> require("BuildingObjects/ISAnimalPickMateCursor") failed
+WARN : Lua          f:0 at Lua(Vanilla).TakeSameType.lua       > require("ISUI/InventoryWindow/ISLootWindowControlHandler") failed
+WARN : Lua          f:0 at Lua(Vanilla).FloorTakeSameType.lua  > require("ISUI/InventoryWindow/ISLootWindowControlHandler") failed
+WARN : General      f:0> Translator.reportMissingArgumentsFromPastAbuse> Exception thrown java.util.UnknownFormatConversionException: Conversion = 'l' at Formatter$FormatSpecifier.conversion(null:-1). Message: ERROR: Formatting "Sandbox_EVSB_TruckMultiplier_tooltip"
+WARN : General      f:0> Translator.reportMissingArgumentsFromPastAbuse> Exception thrown java.util.UnknownFormatConversionException: Conversion = 'l' at Formatter$FormatSpecifier.conversion(null:-1). Message: ERROR: Formatting "Sandbox_EVSB_TrailerMultiplier_tooltip"
+WARN : General      f:0> Translator.reportMissingArgumentsFromPastAbuse> Exception thrown java.util.UnknownFormatConversionException: Conversion = 'l' at Formatter$FormatSpecifier.conversion(null:-1). Message: ERROR: Formatting "Sandbox_EVSB_SpecialTruckMultiplier_tooltip"
+WARN : Lua          f:0 at Lua(Vanilla).testUI.lua             > require("pzapi/ui/ui") failed
+LOG  : Lua          f:0> NWDOOR	CONTROLS	RVInteriorRepair_NomadDoors_20261027_Run45	Automatic normal actions; F12 next; F5 demo open all
+WARN : Lua          f:0 at Lua((MOD:Ford Transcontinental)).Transcontinental_client_trailer.lua> require("Vehicles/ISVehicleMenu") failed
+WARN : Lua          f:0 at Lua(Vanilla).namedColorToTable      > env.lua-> namedColorToTable color not found: ProgressYellow
+LOG  : General      f:0> MapGroup 1/8
+LOG  : General      f:0>   vehicle_interior
+LOG  : General      f:0>   Valley Station, KY
+LOG  : General      f:0>   March Ridge, KY
+LOG  : General      f:0>   Rosewood, KY
+LOG  : General      f:0>   Ekron, KY
+LOG  : General      f:0>   Brandenburg, KY
+LOG  : General      f:0>   Echo Creek, KY
+LOG  : General      f:0>   Fallas Lake, KY
+LOG  : General      f:0>   West Point, KY
+LOG  : General      f:0>   Irvington, KY
+LOG  : General      f:0>   Riverside, KY
+LOG  : General      f:0>   Muldraugh, KY
+LOG  : General      f:0> MapGroup 2/8
+LOG  : General      f:0>   challengemaps/Studio
+LOG  : General      f:0> MapGroup 3/8
+LOG  : General      f:0>   challengemaps/Tutorial
+LOG  : General      f:0> MapGroup 4/8
+LOG  : General      f:0>   challengemaps/The Forest
+LOG  : General      f:0> MapGroup 5/8
+LOG  : General      f:0>   challengemaps/Kingsmouth
+LOG  : General      f:0> MapGroup 6/8
+LOG  : General      f:0>   challengemaps/Challenge1
+LOG  : General      f:0> MapGroup 7/8
+LOG  : General      f:0>   challengemaps/Challenge2
+LOG  : General      f:0> MapGroup 8/8
+LOG  : General      f:0>   challengemaps/KnoxCounty
+LOG  : General      f:0> -----
+LOG  : General      f:0> STATE: exit zombie.gameStates.MainScreenState
+LOG  : General      f:0> LOADED UP A TOTAL OF 608 TEXTURES
+LOG  : General      f:0> STATE: exit zombie.gameStates.LoadingQueueState
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: appliances_01_30
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_32
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_33
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_34
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_35
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_36
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_37
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_38
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_39
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_40
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_41
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_42
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_43
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_44
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_45
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_46
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_47
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_40
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_41
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_42
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_43
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_44
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_45
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_46
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_47
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_40
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_41
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_42
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_43
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_44
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_45
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_46
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_47
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_0
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_1
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_2
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_3
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_4
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_5
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_6
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_7
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_8
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_9
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_10
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_11
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_12
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_13
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_14
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_15
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_16
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_17
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_18
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_19
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_20
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_21
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_22
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_23
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_8
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_9
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_10
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_11
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_12
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_13
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_14
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_15
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_40
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_41
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_42
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_43
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_44
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_45
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_46
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_47
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_48
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_49
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_50
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_51
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_52
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_53
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_54
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_55
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_8
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_9
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_10
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_11
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_12
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_13
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_14
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_15
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_40
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_41
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_42
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_43
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_44
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_45
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_46
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_47
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_24
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_25
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_26
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_27
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_28
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_29
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_30
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_31
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_32
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_33
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_34
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_35
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_36
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_37
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_38
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_39
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_24
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_25
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_26
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_27
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_28
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_29
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_30
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_31
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_32
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_33
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_34
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_35
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_36
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_37
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_38
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_39
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_0
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_1
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_2
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_3
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_4
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_5
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_6
+LOG  : General      f:0> BLANK OVERLAY TEXTURE. Set it to "none".: floors_overlay_wood_01_7
+LOG  : Lua          f:0> Initializing Randomized World Tabletop Clutter Tables
+WARN : Lua          f:0 at Lua(Vanilla).Features.lua           > recursive require(): /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/lua/server/WorldGen/WorldGen.lua
+WARN : Lua          f:0 at Lua(Vanilla).Biomes.lua             > recursive require(): /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/lua/server/WorldGen/WorldGen.lua
+WARN : Lua          f:0 at Lua(Vanilla).Selection.lua          > recursive require(): /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/lua/server/WorldGen/WorldGen.lua
+WARN : Lua          f:0 at Lua(Vanilla).Veins.lua              > recursive require(): /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/lua/server/WorldGen/WorldGen.lua
+WARN : Lua          f:0 at Lua(Vanilla).Roads.lua              > recursive require(): /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/lua/server/WorldGen/WorldGen.lua
+WARN : Lua          f:0 at Lua(Vanilla).WorldGen.lua           > recursive require(): /Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/PZ RV Tour.app/Contents/Java/media/lua/server/WorldGen/attachments/Priorities.lua
+ERROR: General      f:0 at CraftRecipeComponentScript.getIconTexture> CraftRecipeComponentScript: Recipe Piano missing UiConfigScript - falling back to SpriteConfigScript first world object face for recipe icon.
+LOG  : General      f:0> SafeMode is off
+LOG  : General      f:0> Loading worldgen params
+LOG  : General      f:0> IsoMetaGrid.Create: begin scanning directories
+LOG  : General      f:0> Looking in these map folders:
+LOG  : General      f:0> <End of map-folders list>
+LOG  : General      f:0> IsoMetaGrid.Create: X: [ -250 250 ], Y: [ -250 250 ]
+LOG  : General      f:0> World seed: TXgEbmzkgbvMMFRi -1521834656
+LOG  : General      f:0> IsoMetaGrid.Create: finished scanning directories in 0.035 seconds
+LOG  : General      f:0> IsoMetaGrid.Create: begin loading
+LOG  : Lua          f:0> ### Merging distribution tables ###
+LOG  : Lua          f:0> Merging distribution addon #	1
+LOG  : Lua          f:0> Merging distribution addon #	2
+LOG  : Lua          f:0> ###################################
+LOG  : General      f:0> VehiclesDB2.init() start
+LOG  : General      f:0> VehiclesDB2.init() end
+LOG  : General      f:0> triggerEvent OnInitWorld
+LOG  : Lua          f:0> Ford Transcontinental UI Mod Loaded: OnInitWorld
+LOG  : General      f:0> SandboxOptions.load() start
+LOG  : General      f:0> SandboxOptions.load() end
+LOG  : General      f:0> ItemPickerJava.Parse() start
+LOG  : General      f:0> ItemPickerJava.Parse() end
+LOG  : General      f:0> LoadTileDefinitions start
+LOG  : General      f:0> LoadTileDefinitions end
+LOG  : General      f:0> triggerEvent OnLoadedTileDefinitions
+LOG  : General      f:0> loadAnimalDefinitions start
+LOG  : General      f:0> loadAnimalDefinitions end
+LOG  : General      f:0> GameTime.init() and load() start
+LOG  : General      f:0> GameTime.init() and load() end
+LOG  : General      f:0> ZomboidRadio.Init() start
+LOG  : Lua          f:0> scriptmanager = zombie.radio.scripting.RadioScriptManager@3ed8609f, isNewGame = false
+LOG  : Lua          f:0> name = Automated Emergency Broadcast System, freq = 89800, cat = Emergency, uuid = EMRG-711984
+LOG  : Lua          f:0> Found radio channel: Automated Emergency Broadcast System, freq = EMRG-711984, freqcheck = 89800, multi = 1
+LOG  : General      f:0> Radio Loading channels...
+LOG  : General      f:0> ZomboidRadio.Init() end
+LOG  : General      f:0> GlobalModData.init() start
+LOG  : General      f:0> GlobalModData.init() end
+LOG  : General      f:0> InstanceTracker.load() start
+LOG  : General      f:0> InstanceTracker.load() end
+LOG  : General      f:0> ErosionGlobals.Boot() start
+LOG  : General      f:0> ErosionGlobals.Boot() end
+LOG  : General      f:0> WorldDictionary.init() start
+LOG  : General      f:0> WorldDictionary: Checking dictionary...
+LOG  : General      f:0> Loading WorldDictionary:/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/Saves/Sandbox/RVInteriorRepair_NomadDoors_20261027_Run45/WorldDictionary.bin
+LOG  : General      f:0> WorldDictionary.init() end
+LOG  : General      f:0> GameEntityManager.Init() start
+LOG  : General      f:0> GameEntityManager.Init() end
+LOG  : General      f:0> PersistentOutfits.init() start
+LOG  : General      f:0> PersistentOutfits.init() end
+LOG  : General      f:0> IsoMetaGrid.Create: finished loading in 4.969 seconds
+ERROR: Lua          f:0 at Lua(Vanilla).handleMannequinZone    > ERROR: Mannequin zone missing properties in media/maps/Muldraugh, KY/objects.lua coords: 13583, 1299, 0
+WARN : Lua          f:0 at Lua(Vanilla).doMapZones             > can't find map objects file: media/maps/vehicle_interior/objects.lua
+LOG  : General      f:0> 111ERROR: not adding suspicious zone "" "Nav" 8343,12316,0 2244x18
+ERROR: General      f:0 at Basements.mergeRoomsOntoMetaCell    > duplicate RoomDef.metaID for room at 10707,9484,0
+ERROR: General      f:0 at IsoMetaGrid.load                    > invalid room metaID #231 in cell 25,33 while reading map_meta.bin
+ERROR: General      f:0 at IsoMetaGrid.load                    > invalid room metaID #327914 in cell 25,33 while reading map_meta.bin
+ERROR: General      f:0 at IsoMetaGrid.load                    > invalid room metaID #327911 in cell 25,33 while reading map_meta.bin
+ERROR: General      f:0 at IsoMetaGrid.load                    > invalid room metaID #655594 in cell 25,33 while reading map_meta.bin
+LOG  : General      f:0> loading 5991 zones from map_zone.bin
+LOG  : General      f:0> loading 218 zones from map_animals.bin
+LOG  : General      f:0> Max #ZONES on one chunk is 27
+LOG  : General      f:0> triggerEvent OnLoadedMapZones
+LOG  : General      f:0> ItemConfigurator.Preprocess() start
+LOG  : General      f:0> ItemConfigurator.Preprocess() end
+LOG  : General      f:0> MapCollisionData.init() start
+LOG  : General      f:0> MapCollisionData.init() end
+LOG  : General      f:0> AnimalPopulationManager.init() start
+LOG  : General      f:0> AnimalPopulationManager.init() end
+LOG  : General      f:0> ZombiePopulationManager.init() start
+LOG  : General      f:0> ZombiePopulationManager.init() end
+LOG  : General      f:0> Pathfind init() start
+LOG  : General      f:0> Pathfind init() end
+LOG  : General      f:0> WorldStreamer.create() start
+LOG  : General      f:0> WorldStreamer.create() end
+LOG  : General      f:0> CellLoader.LoadCellBinaryChunk start
+LOG  : General      f:0> CellLoader.LoadCellBinaryChunk start
+LOG  : General      f:0> MapItem.LoadWorldMap() start
+LOG  : General      f:0> MapItem.LoadWorldMap() start
+LOG  : General      f:0> WorldStreamer.isBusy() loop start
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "Body"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "Body"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "Body"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "L85A1.x_Root_Base_000.001"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "MP5_Aim_Rack.X_Dummy01"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "MP5_Rack.X_Dummy01"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "Cube"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "MP5_Rack.X_Dummy01"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "Root"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "L85A1.x_Root_Base_000"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "L85A1.x_Root_Base_000.001"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "SA80_CarryHandle.x_Root_Base_001"
+ERROR: General      f:0 at ImportedSkeleton.collectBoneFrames  > Could not find bone index for node name: "SUSAT.x_Root_Cube_001"
+LOG  : General      f:0> WorldStreamer.isBusy() loop end
+LOG  : General      f:0> Verifying that all Craft Recipes are Learnable
+LOG  : General      f:0> CraftRecipe 84gmCbodyMakeFrontSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe MakeTarpTankTop only learnable by: Research. Profession(base:tailor;)
+LOG  : General      f:0> CraftRecipe MakeTarpChestRig only learnable by: Research. Profession(base:veteran;base:tailor;)
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeRearSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeWagonRoofrack only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeFrontWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeRoofrack only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeSplitRearWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeFrontSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 84gmCbodyMakeRearSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeBackSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 84gmCbodyMakeRearDoor only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 84gmCbodyMakeFrontDoor only learnable by: Research.
+LOG  : General      f:0> CraftRecipe utilityBedBoxMakeTrunkLid only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeWagonRearWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe damnCraftMakeSmallVintageRoofrack only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeRearSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 84gmCbodyMakeCoupeRearSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe USMILMakeMilitaryVehicleSeatST1 only learnable by: Research.
+LOG  : General      f:0> CraftRecipe USMILMakeMilitaryVehicleSeatST2 only learnable by: Research.
+LOG  : General      f:0> CraftRecipe USMILMakeMilitaryVehicleSeatST3 only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeSidesteps only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 8thGenFordFseriesMakeHood only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeRearDoor only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeRoofRails only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeRearDoor only learnable by: Research.
+LOG  : General      f:0> CraftRecipe SewShellsBandolier only learnable by: Research. Profession(base:tailor;)
+LOG  : General      f:0> CraftRecipe 80sPickupMakeFrontSeat only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeTrunkLid only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 84gmCbodyMakeRearWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 8thGenFordFseriesMakeFrontDoor only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeFrontDoor only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 80sPickupMakeRoofrack only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 80sPickupMakeRearSeat only learnable by: Research.
+LOG  : General      f:0> CraftRecipe damnCraftMakeModernSmallRoofrack only learnable by: Research.
+LOG  : General      f:0> CraftRecipe SewHidePants2 only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeFrontWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeFrontSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe MakeBodyMagazineArmor only learnable by: Research. Profession(base:burglar;)
+LOG  : General      f:0> CraftRecipe 8thGenFordFseriesMakeFrontSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 8thGenFordFseriesMakeFrontWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeSunVisor only learnable by: Research.
+LOG  : General      f:0> CraftRecipe AssembleLargeTarpFramepack only learnable by: Research.
+LOG  : General      f:0> CraftRecipe utilityBedBoxStorageLids only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeCoupeRearSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 84gmCbodyMakeFrontWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeRearWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 8thGenFordFseriesMakeFrontSeat only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeFrontDoor only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 3rdGenChevyCKseriesMakeRearWindshield only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeWagonBackSideWindow only learnable by: Research.
+LOG  : General      f:0> CraftRecipe damnCraftMakeModernLargeRoofrack only learnable by: Research.
+LOG  : General      f:0> CraftRecipe SewTarpFannyBag only learnable by: Research.
+LOG  : General      f:0> CraftRecipe 85gmBbodyMakeWagonRoofrack2 only learnable by: Research.
+LOG  : General      f:0> CraftRecipe USMILMakeMilitaryVehicleSeatST2R only learnable by: Research.
+LOG  : General      f:0> Craft Recipe Learning possible issues detected; this may be a false positive on account of intentional design however.
+LOG  : General      f:0> MetaTracker.load() start
+LOG  : General      f:0> MetaTracker.load() end
+LOG  : General      f:0> triggerEvent OnGameTimeLoaded
+LOG  : General      f:0> GlobalObjects.initSystems() start
+LOG  : General      f:0> SGlobalObjects: newSystem campfire
+LOG  : Lua          f:0> campfire: added luaObject 10772,9885,0
+LOG  : General      f:0> SGlobalObjects: newSystem farming
+LOG  : Lua          f:0> farming: added luaObject 10728,10001,0
+LOG  : Lua          f:0> farming: added luaObject 10728,10002,0
+LOG  : Lua          f:0> farming: added luaObject 10729,10001,0
+LOG  : Lua          f:0> farming: added luaObject 10729,10002,0
+LOG  : Lua          f:0> farming: added luaObject 10730,10001,0
+LOG  : Lua          f:0> farming: added luaObject 10730,10002,0
+LOG  : Lua          f:0> farming: added luaObject 10728,9995,0
+LOG  : Lua          f:0> farming: added luaObject 10728,9996,0
+LOG  : Lua          f:0> farming: added luaObject 10728,9998,0
+LOG  : Lua          f:0> farming: added luaObject 10728,9999,0
+LOG  : Lua          f:0> farming: added luaObject 10729,9995,0
+LOG  : Lua          f:0> farming: added luaObject 10729,9996,0
+LOG  : Lua          f:0> farming: added luaObject 10729,9998,0
+LOG  : Lua          f:0> farming: added luaObject 10729,9999,0
+LOG  : Lua          f:0> farming: added luaObject 10730,9995,0
+LOG  : Lua          f:0> farming: added luaObject 10730,9996,0
+LOG  : Lua          f:0> farming: added luaObject 10730,9998,0
+LOG  : Lua          f:0> farming: added luaObject 10730,9999,0
+LOG  : Lua          f:0> farming: added luaObject 10727,10001,0
+LOG  : Lua          f:0> farming: added luaObject 10727,10002,0
+LOG  : Lua          f:0> farming: added luaObject 10727,9995,0
+LOG  : Lua          f:0> farming: added luaObject 10727,9996,0
+LOG  : Lua          f:0> farming: added luaObject 10727,9998,0
+LOG  : Lua          f:0> farming: added luaObject 10727,9999,0
+LOG  : Lua          f:0> farming: added luaObject 10880,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10880,10009,0
+LOG  : Lua          f:0> farming: added luaObject 10880,10010,0
+LOG  : Lua          f:0> farming: added luaObject 10882,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10882,10009,0
+LOG  : Lua          f:0> farming: added luaObject 10882,10010,0
+LOG  : Lua          f:0> farming: added luaObject 10883,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10883,10009,0
+LOG  : Lua          f:0> farming: added luaObject 10883,10010,0
+LOG  : Lua          f:0> farming: added luaObject 10872,10007,0
+LOG  : Lua          f:0> farming: added luaObject 10874,10007,0
+LOG  : Lua          f:0> farming: added luaObject 10875,10007,0
+LOG  : Lua          f:0> farming: added luaObject 10876,10007,0
+LOG  : Lua          f:0> farming: added luaObject 10872,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10874,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10875,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10876,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10879,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10879,10009,0
+LOG  : Lua          f:0> farming: added luaObject 10879,10010,0
+LOG  : Lua          f:0> farming: added luaObject 10870,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10871,10008,0
+LOG  : Lua          f:0> farming: added luaObject 10870,10007,0
+LOG  : Lua          f:0> farming: added luaObject 10871,10007,0
+LOG  : Lua          f:0> farming: added luaObject 10936,10071,0
+LOG  : Lua          f:0> farming: added luaObject 10937,10071,0
+LOG  : Lua          f:0> farming: added luaObject 10938,10071,0
+LOG  : Lua          f:0> farming: added luaObject 10932,10071,0
+LOG  : Lua          f:0> farming: added luaObject 10933,10071,0
+LOG  : Lua          f:0> farming: added luaObject 10934,10071,0
+LOG  : Lua          f:0> farming: added luaObject 10936,10072,0
+LOG  : Lua          f:0> farming: added luaObject 10936,10073,0
+LOG  : Lua          f:0> farming: added luaObject 10936,10074,0
+LOG  : Lua          f:0> farming: added luaObject 10936,10075,0
+LOG  : Lua          f:0> farming: added luaObject 10937,10072,0
+LOG  : Lua          f:0> farming: added luaObject 10937,10073,0
+LOG  : Lua          f:0> farming: added luaObject 10937,10074,0
+LOG  : Lua          f:0> farming: added luaObject 10937,10075,0
+LOG  : Lua          f:0> farming: added luaObject 10938,10072,0
+LOG  : Lua          f:0> farming: added luaObject 10938,10073,0
+LOG  : Lua          f:0> farming: added luaObject 10938,10074,0
+LOG  : Lua          f:0> farming: added luaObject 10938,10075,0
+LOG  : Lua          f:0> farming: added luaObject 10932,10072,0
+LOG  : Lua          f:0> farming: added luaObject 10932,10073,0
+LOG  : Lua          f:0> farming: added luaObject 10932,10074,0
+LOG  : Lua          f:0> farming: added luaObject 10932,10075,0
+LOG  : Lua          f:0> farming: added luaObject 10933,10072,0
+LOG  : Lua          f:0> farming: added luaObject 10933,10073,0
+LOG  : Lua          f:0> farming: added luaObject 10933,10074,0
+LOG  : Lua          f:0> farming: added luaObject 10933,10075,0
+LOG  : Lua          f:0> farming: added luaObject 10934,10072,0
+LOG  : Lua          f:0> farming: added luaObject 10934,10073,0
+LOG  : Lua          f:0> farming: added luaObject 10934,10074,0
+LOG  : Lua          f:0> farming: added luaObject 10934,10075,0
+LOG  : Lua          f:0> farming: added luaObject 10880,10081,0
+LOG  : Lua          f:0> farming: added luaObject 10880,10083,0
+LOG  : Lua          f:0> farming: added luaObject 10880,10085,0
+LOG  : Lua          f:0> farming: added luaObject 10880,10087,0
+LOG  : Lua          f:0> farming: added luaObject 10885,10101,0
+LOG  : Lua          f:0> farming: added luaObject 10885,10102,0
+LOG  : Lua          f:0> farming: added luaObject 10885,10103,0
+LOG  : Lua          f:0> farming: added luaObject 10886,10101,0
+LOG  : Lua          f:0> farming: added luaObject 10886,10102,0
+LOG  : Lua          f:0> farming: added luaObject 10886,10103,0
+LOG  : Lua          f:0> farming: added luaObject 10876,10080,0
+LOG  : Lua          f:0> farming: added luaObject 10876,10081,0
+LOG  : Lua          f:0> farming: added luaObject 10876,10082,0
+LOG  : Lua          f:0> farming: added luaObject 10885,10105,0
+LOG  : Lua          f:0> farming: added luaObject 10885,10106,0
+LOG  : Lua          f:0> farming: added luaObject 10885,10107,0
+LOG  : Lua          f:0> farming: added luaObject 10886,10105,0
+LOG  : Lua          f:0> farming: added luaObject 10886,10106,0
+LOG  : Lua          f:0> farming: added luaObject 10886,10107,0
+LOG  : General      f:0> SGlobalObjects: newSystem feedingTrough
+LOG  : Lua          f:0> feedingTrough: added luaObject 10892,9913,0
+LOG  : Lua          f:0> feedingTrough: added luaObject 10892,9914,0
+LOG  : Lua          f:0> feedingTrough: added luaObject 10932,10119,0
+LOG  : Lua          f:0> feedingTrough: added luaObject 10933,10112,0
+LOG  : Lua          f:0> feedingTrough: added luaObject 10933,10119,0
+LOG  : Lua          f:0> feedingTrough: added luaObject 10934,10112,0
+LOG  : General      f:0> SGlobalObjects: newSystem trap
+LOG  : Lua          f:0> trap: added luaObject 10699,10050,0
+LOG  : General      f:0> SGlobalObjects: newSystem rainbarrel
+LOG  : General      f:0> CGlobalObjects: newSystem campfire
+LOG  : Lua          f:0> C campfire: added luaObject 10772,9885,0
+LOG  : General      f:0> CGlobalObjects: newSystem farming
+LOG  : Lua          f:0> C farming: added luaObject 10728,10001,0
+LOG  : Lua          f:0> C farming: added luaObject 10728,10002,0
+LOG  : Lua          f:0> C farming: added luaObject 10729,10001,0
+LOG  : Lua          f:0> C farming: added luaObject 10729,10002,0
+LOG  : Lua          f:0> C farming: added luaObject 10730,10001,0
+LOG  : Lua          f:0> C farming: added luaObject 10730,10002,0
+LOG  : Lua          f:0> C farming: added luaObject 10728,9995,0
+LOG  : Lua          f:0> C farming: added luaObject 10728,9996,0
+LOG  : Lua          f:0> C farming: added luaObject 10728,9998,0
+LOG  : Lua          f:0> C farming: added luaObject 10728,9999,0
+LOG  : Lua          f:0> C farming: added luaObject 10729,9995,0
+LOG  : Lua          f:0> C farming: added luaObject 10729,9996,0
+LOG  : Lua          f:0> C farming: added luaObject 10729,9998,0
+LOG  : Lua          f:0> C farming: added luaObject 10729,9999,0
+LOG  : Lua          f:0> C farming: added luaObject 10730,9995,0
+LOG  : Lua          f:0> C farming: added luaObject 10730,9996,0
+LOG  : Lua          f:0> C farming: added luaObject 10730,9998,0
+LOG  : Lua          f:0> C farming: added luaObject 10730,9999,0
+LOG  : Lua          f:0> C farming: added luaObject 10727,10001,0
+LOG  : Lua          f:0> C farming: added luaObject 10727,10002,0
+LOG  : Lua          f:0> C farming: added luaObject 10727,9995,0
+LOG  : Lua          f:0> C farming: added luaObject 10727,9996,0
+LOG  : Lua          f:0> C farming: added luaObject 10727,9998,0
+LOG  : Lua          f:0> C farming: added luaObject 10727,9999,0
+LOG  : Lua          f:0> C farming: added luaObject 10880,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10880,10009,0
+LOG  : Lua          f:0> C farming: added luaObject 10880,10010,0
+LOG  : Lua          f:0> C farming: added luaObject 10882,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10882,10009,0
+LOG  : Lua          f:0> C farming: added luaObject 10882,10010,0
+LOG  : Lua          f:0> C farming: added luaObject 10883,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10883,10009,0
+LOG  : Lua          f:0> C farming: added luaObject 10883,10010,0
+LOG  : Lua          f:0> C farming: added luaObject 10872,10007,0
+LOG  : Lua          f:0> C farming: added luaObject 10874,10007,0
+LOG  : Lua          f:0> C farming: added luaObject 10875,10007,0
+LOG  : Lua          f:0> C farming: added luaObject 10876,10007,0
+LOG  : Lua          f:0> C farming: added luaObject 10872,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10874,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10875,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10876,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10879,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10879,10009,0
+LOG  : Lua          f:0> C farming: added luaObject 10879,10010,0
+LOG  : Lua          f:0> C farming: added luaObject 10870,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10871,10008,0
+LOG  : Lua          f:0> C farming: added luaObject 10870,10007,0
+LOG  : Lua          f:0> C farming: added luaObject 10871,10007,0
+LOG  : Lua          f:0> C farming: added luaObject 10936,10071,0
+LOG  : Lua          f:0> C farming: added luaObject 10937,10071,0
+LOG  : Lua          f:0> C farming: added luaObject 10938,10071,0
+LOG  : Lua          f:0> C farming: added luaObject 10932,10071,0
+LOG  : Lua          f:0> C farming: added luaObject 10933,10071,0
+LOG  : Lua          f:0> C farming: added luaObject 10934,10071,0
+LOG  : Lua          f:0> C farming: added luaObject 10936,10072,0
+LOG  : Lua          f:0> C farming: added luaObject 10936,10073,0
+LOG  : Lua          f:0> C farming: added luaObject 10936,10074,0
+LOG  : Lua          f:0> C farming: added luaObject 10936,10075,0
+LOG  : Lua          f:0> C farming: added luaObject 10937,10072,0
+LOG  : Lua          f:0> C farming: added luaObject 10937,10073,0
+LOG  : Lua          f:0> C farming: added luaObject 10937,10074,0
+LOG  : Lua          f:0> C farming: added luaObject 10937,10075,0
+LOG  : Lua          f:0> C farming: added luaObject 10938,10072,0
+LOG  : Lua          f:0> C farming: added luaObject 10938,10073,0
+LOG  : Lua          f:0> C farming: added luaObject 10938,10074,0
+LOG  : Lua          f:0> C farming: added luaObject 10938,10075,0
+LOG  : Lua          f:0> C farming: added luaObject 10932,10072,0
+LOG  : Lua          f:0> C farming: added luaObject 10932,10073,0
+LOG  : Lua          f:0> C farming: added luaObject 10932,10074,0
+LOG  : Lua          f:0> C farming: added luaObject 10932,10075,0
+LOG  : Lua          f:0> C farming: added luaObject 10933,10072,0
+LOG  : Lua          f:0> C farming: added luaObject 10933,10073,0
+LOG  : Lua          f:0> C farming: added luaObject 10933,10074,0
+LOG  : Lua          f:0> C farming: added luaObject 10933,10075,0
+LOG  : Lua          f:0> C farming: added luaObject 10934,10072,0
+LOG  : Lua          f:0> C farming: added luaObject 10934,10073,0
+LOG  : Lua          f:0> C farming: added luaObject 10934,10074,0
+LOG  : Lua          f:0> C farming: added luaObject 10934,10075,0
+LOG  : Lua          f:0> C farming: added luaObject 10880,10081,0
+LOG  : Lua          f:0> C farming: added luaObject 10880,10083,0
+LOG  : Lua          f:0> C farming: added luaObject 10880,10085,0
+LOG  : Lua          f:0> C farming: added luaObject 10880,10087,0
+LOG  : Lua          f:0> C farming: added luaObject 10885,10101,0
+LOG  : Lua          f:0> C farming: added luaObject 10885,10102,0
+LOG  : Lua          f:0> C farming: added luaObject 10885,10103,0
+LOG  : Lua          f:0> C farming: added luaObject 10886,10101,0
+LOG  : Lua          f:0> C farming: added luaObject 10886,10102,0
+LOG  : Lua          f:0> C farming: added luaObject 10886,10103,0
+LOG  : Lua          f:0> C farming: added luaObject 10876,10080,0
+LOG  : Lua          f:0> C farming: added luaObject 10876,10081,0
+LOG  : Lua          f:0> C farming: added luaObject 10876,10082,0
+LOG  : Lua          f:0> C farming: added luaObject 10885,10105,0
+LOG  : Lua          f:0> C farming: added luaObject 10885,10106,0
+LOG  : Lua          f:0> C farming: added luaObject 10885,10107,0
+LOG  : Lua          f:0> C farming: added luaObject 10886,10105,0
+LOG  : Lua          f:0> C farming: added luaObject 10886,10106,0
+LOG  : Lua          f:0> C farming: added luaObject 10886,10107,0
+LOG  : General      f:0> CGlobalObjects: newSystem feedingTrough
+LOG  : Lua          f:0> C feedingTrough: added luaObject 10892,9913,0
+LOG  : Lua          f:0> C feedingTrough: added luaObject 10892,9914,0
+LOG  : Lua          f:0> C feedingTrough: added luaObject 10932,10119,0
+LOG  : Lua          f:0> C feedingTrough: added luaObject 10933,10112,0
+LOG  : Lua          f:0> C feedingTrough: added luaObject 10933,10119,0
+LOG  : Lua          f:0> C feedingTrough: added luaObject 10934,10112,0
+LOG  : General      f:0> CGlobalObjects: newSystem rainbarrel
+LOG  : General      f:0> CGlobalObjects: newSystem trap
+LOG  : Lua          f:0> C trap: added luaObject 10699,10050,0
+LOG  : General      f:0> GlobalObjects.initSystems() end
+LOG  : General      f:0> [27-10-26 01:45:09.514][info] Init chat system....
+LOG  : General      f:0> [27-10-26 01:45:09.514][info] Mode: single player.
+LOG  : General      f:0> bWaitForAssetLoadingToFinish2 start
+LOG  : General      f:0> bWaitForAssetLoadingToFinish2 end
+LOG  : General      f:0> FBORenderChunkManager.gameLoaded() start
+LOG  : General      f:0> FBORenderChunkManager.gameLoaded() end
+LOG  : General      f:0> Bullet.initPhysicsMeshes() start
+LOG  : General      f:0> Bullet.initPhysicsMeshes() end
+LOG  : General      f:0> game loading took 11 seconds
+LOG  : General      f:0> STATE: exit zombie.gameStates.GameLoadingState
+LOG  : Lua          f:0> 1 players found
+LOG  : Lua          f:0> player 0 is mouse
+LOG  : General      f:0> Game Mode: Sandbox
+LOG  : General      f:0> Sandbox Options:
+LOG  : General      f:0> Zombies 6
+LOG  : General      f:0> Distribution 1
+LOG  : General      f:0> ZombieVoronoiNoise true
+LOG  : General      f:0> ZombieRespawn 4
+LOG  : General      f:0> ZombieMigrate true
+LOG  : General      f:0> DayLength 4
+LOG  : General      f:0> StartYear 1
+LOG  : General      f:0> StartMonth 7
+LOG  : General      f:0> StartDay 9
+LOG  : General      f:0> StartTime 2
+LOG  : General      f:0> DayNightCycle 1
+LOG  : General      f:0> ClimateCycle 1
+LOG  : General      f:0> FogCycle 1
+LOG  : General      f:0> WaterShut 2
+LOG  : General      f:0> ElecShut 2
+LOG  : General      f:0> AlarmDecay 2
+LOG  : General      f:0> WaterShutModifier 18
+LOG  : General      f:0> ElecShutModifier 18
+LOG  : General      f:0> AlarmDecayModifier 14
+LOG  : General      f:0> FoodLootNew 0.8
+LOG  : General      f:0> LiteratureLootNew 0.6
+LOG  : General      f:0> SkillBookLoot 0.6
+LOG  : General      f:0> RecipeResourceLoot 0.6
+LOG  : General      f:0> MedicalLootNew 0.6
+LOG  : General      f:0> SurvivalGearsLootNew 0.6
+LOG  : General      f:0> CannedFoodLootNew 0.6
+LOG  : General      f:0> WeaponLootNew 0.6
+LOG  : General      f:0> RangedWeaponLootNew 1.2
+LOG  : General      f:0> AmmoLootNew 0.6
+LOG  : General      f:0> MechanicsLootNew 0.6
+LOG  : General      f:0> OtherLootNew 0.8
+LOG  : General      f:0> ClothingLootNew 0.6
+LOG  : General      f:0> ContainerLootNew 0.6
+LOG  : General      f:0> KeyLootNew 0.4
+LOG  : General      f:0> MediaLootNew 0.6
+LOG  : General      f:0> MementoLootNew 0.6
+LOG  : General      f:0> CookwareLootNew 0.6
+LOG  : General      f:0> MaterialLootNew 0.6
+LOG  : General      f:0> FarmingLootNew 0.6
+LOG  : General      f:0> ToolLootNew 0.6
+LOG  : General      f:0> RollsMultiplier 1.0
+LOG  : General      f:0> LootItemRemovalList
+LOG  : General      f:0> RemoveStoryLoot false
+LOG  : General      f:0> RemoveZombieLoot false
+LOG  : General      f:0> ZombiePopLootEffect 0
+LOG  : General      f:0> InsaneLootFactor 0.05
+LOG  : General      f:0> ExtremeLootFactor 0.2
+LOG  : General      f:0> RareLootFactor 0.6
+LOG  : General      f:0> NormalLootFactor 1.0
+LOG  : General      f:0> CommonLootFactor 2.0
+LOG  : General      f:0> AbundantLootFactor 3.0
+LOG  : General      f:0> Temperature 3
+LOG  : General      f:0> Rain 3
+LOG  : General      f:0> ErosionSpeed 4
+LOG  : General      f:0> ErosionDays 0
+LOG  : General      f:0> Farming 3
+LOG  : General      f:0> CompostTime 2
+LOG  : General      f:0> StatsDecrease 3
+LOG  : General      f:0> NatureAbundance 3
+LOG  : General      f:0> Alarm 4
+LOG  : General      f:0> LockedHouses 6
+LOG  : General      f:0> StarterKit false
+LOG  : General      f:0> Nutrition true
+LOG  : General      f:0> FoodRotSpeed 3
+LOG  : General      f:0> FridgeFactor 3
+LOG  : General      f:0> SeenHoursPreventLootRespawn 0
+LOG  : General      f:0> HoursForLootRespawn 0
+LOG  : General      f:0> MaxItemsForLootRespawn 5
+LOG  : General      f:0> ConstructionPreventsLootRespawn true
+LOG  : General      f:0> WorldItemRemovalList Base.Hat, Base.Glasses, Base.Maggots, Base.Slug, Base.Slug2, Base.Snail, Base.Worm, Base.Dung_Mouse, Base.Dung_Rat
+LOG  : General      f:0> HoursForWorldItemRemoval 24.0
+LOG  : General      f:0> ItemRemovalListBlacklistToggle false
+LOG  : General      f:0> TimeSinceApo 1
+LOG  : General      f:0> PlantResilience 3
+LOG  : General      f:0> PlantAbundance 3
+LOG  : General      f:0> EndRegen 3
+LOG  : General      f:0> Helicopter 2
+LOG  : General      f:0> MetaEvent 2
+LOG  : General      f:0> SleepingEvent 1
+LOG  : General      f:0> GeneratorFuelConsumption 0.1
+LOG  : General      f:0> GeneratorSpawning 4
+LOG  : General      f:0> AnnotatedMapChance 4
+LOG  : General      f:0> CharacterFreePoints 0
+LOG  : General      f:0> ConstructionBonusPoints 3
+LOG  : General      f:0> NightDarkness 3
+LOG  : General      f:0> NightLength 3
+LOG  : General      f:0> BoneFracture true
+LOG  : General      f:0> InjurySeverity 2
+LOG  : General      f:0> HoursForCorpseRemoval 216.0
+LOG  : General      f:0> DecayingCorpseHealthImpact 3
+LOG  : General      f:0> ZombieHealthImpact false
+LOG  : General      f:0> BloodLevel 3
+LOG  : General      f:0> ClothingDegradation 3
+LOG  : General      f:0> FireSpread true
+LOG  : General      f:0> DaysForRottenFoodRemoval -1
+LOG  : General      f:0> AllowExteriorGenerator true
+LOG  : General      f:0> MaxFogIntensity 1
+LOG  : General      f:0> MaxRainFxIntensity 1
+LOG  : General      f:0> EnableSnowOnGround true
+LOG  : General      f:0> AttackBlockMovements true
+LOG  : General      f:0> SurvivorHouseChance 3
+LOG  : General      f:0> VehicleStoryChance 3
+LOG  : General      f:0> ZoneStoryChance 3
+LOG  : General      f:0> AllClothesUnlocked false
+LOG  : General      f:0> EnableTaintedWaterText true
+LOG  : General      f:0> EnableVehicles true
+LOG  : General      f:0> CarSpawnRate 3
+LOG  : General      f:0> ZombieAttractionMultiplier 1.0
+LOG  : General      f:0> VehicleEasyUse false
+LOG  : General      f:0> InitialGas 2
+LOG  : General      f:0> FuelStationGasInfinite false
+LOG  : General      f:0> FuelStationGasMin 0.0
+LOG  : General      f:0> FuelStationGasMax 0.8
+LOG  : General      f:0> FuelStationGasEmptyChance 20
+LOG  : General      f:0> LockedCar 4
+LOG  : General      f:0> CarGasConsumption 1.0
+LOG  : General      f:0> CarGeneralCondition 3
+LOG  : General      f:0> CarDamageOnImpact 3
+LOG  : General      f:0> DamageToPlayerFromHitByACar 1
+LOG  : General      f:0> TrafficJam true
+LOG  : General      f:0> CarAlarm 3
+LOG  : General      f:0> PlayerDamageFromCrash true
+LOG  : General      f:0> SirenShutoffHours 0.0
+LOG  : General      f:0> ChanceHasGas 2
+LOG  : General      f:0> RecentlySurvivorVehicles 2
+LOG  : General      f:0> MultiHitZombies false
+LOG  : General      f:0> RearVulnerability 3
+LOG  : General      f:0> SirenEffectsZombies true
+LOG  : General      f:0> AnimalStatsModifier 4
+LOG  : General      f:0> AnimalMetaStatsModifier 4
+LOG  : General      f:0> AnimalPregnancyTime 4
+LOG  : General      f:0> AnimalAgeModifier 4
+LOG  : General      f:0> AnimalMilkIncModifier 4
+LOG  : General      f:0> AnimalWoolIncModifier 4
+LOG  : General      f:0> AnimalRanchChance 5
+LOG  : General      f:0> AnimalGrassRegrowTime 240
+LOG  : General      f:0> AnimalMetaPredator false
+LOG  : General      f:0> AnimalMatingSeason true
+LOG  : General      f:0> AnimalEggHatch 4
+LOG  : General      f:0> AnimalSoundAttractZombies true
+LOG  : General      f:0> AnimalTrackChance 4
+LOG  : General      f:0> AnimalPathChance 4
+LOG  : General      f:0> MaximumRatIndex 25
+LOG  : General      f:0> DaysUntilMaximumRatIndex 90
+LOG  : General      f:0> MetaKnowledge 3
+LOG  : General      f:0> SeeNotLearntRecipe true
+LOG  : General      f:0> MaximumLootedBuildingRooms 50
+LOG  : General      f:0> EnablePoisoning 1
+LOG  : General      f:0> MaggotSpawn 1
+LOG  : General      f:0> LightBulbLifespan 2.0
+LOG  : General      f:0> FishAbundance 2
+LOG  : General      f:0> LevelForMediaXPCutoff 3
+LOG  : General      f:0> LevelForDismantleXPCutoff 0
+LOG  : General      f:0> BloodSplatLifespanDays 0
+LOG  : General      f:0> LiteratureCooldown 45
+LOG  : General      f:0> NegativeTraitsPenalty 1
+LOG  : General      f:0> MinutesPerPage 2.0
+LOG  : General      f:0> KillInsideCrops true
+LOG  : General      f:0> PlantGrowingSeasons true
+LOG  : General      f:0> PlaceDirtAboveground false
+LOG  : General      f:0> FarmingSpeedNew 1.0
+LOG  : General      f:0> FarmingAmountNew 1.0
+LOG  : General      f:0> MaximumLooted 25
+LOG  : General      f:0> DaysUntilMaximumLooted 90
+LOG  : General      f:0> RuralLooted 0.5
+LOG  : General      f:0> MaximumDiminishedLoot 20
+LOG  : General      f:0> DaysUntilMaximumDiminishedLoot 3650
+LOG  : General      f:0> MuscleStrainFactor 0.7
+LOG  : General      f:0> DiscomfortFactor 0.8
+LOG  : General      f:0> WoundInfectionFactor 1.0
+LOG  : General      f:0> NoBlackClothes true
+LOG  : General      f:0> EasyClimbing false
+LOG  : General      f:0> MaximumFireFuelHours 8
+LOG  : General      f:0> FirearmUseDamageChance 2
+LOG  : General      f:0> FirearmNoiseMultiplier 1.0
+LOG  : General      f:0> FirearmJamMultiplier 1.0
+LOG  : General      f:0> FirearmMoodleMultiplier 1.0
+LOG  : General      f:0> FirearmWeatherMultiplier 1.0
+LOG  : General      f:0> FirearmHeadGearEffect true
+LOG  : General      f:0> ClayLakeChance 0.05
+LOG  : General      f:0> ClayRiverChance 0.05
+LOG  : General      f:0> GeneratorTileRange 20
+LOG  : General      f:0> GeneratorVerticalPowerRange 3
+LOG  : General      f:0> SpawnFrequency 4
+LOG  : General      f:0> AllowMiniMap false
+LOG  : General      f:0> AllowWorldMap true
+LOG  : General      f:0> MapAllKnown false
+LOG  : General      f:0> MapNeedsLight true
+LOG  : General      f:0> Speed 4
+LOG  : General      f:0> SprinterPercentage 0
+LOG  : General      f:0> Strength 2
+LOG  : General      f:0> Toughness 4
+LOG  : General      f:0> Transmission 1
+LOG  : General      f:0> Mortality 5
+LOG  : General      f:0> Reanimate 3
+LOG  : General      f:0> Cognition 3
+LOG  : General      f:0> DoorOpeningPercentage 0
+LOG  : General      f:0> CrawlUnderVehicle 5
+LOG  : General      f:0> Memory 2
+LOG  : General      f:0> Sight 5
+LOG  : General      f:0> Hearing 5
+LOG  : General      f:0> SpottedLogic true
+LOG  : General      f:0> ThumpNoChasing false
+LOG  : General      f:0> ThumpOnConstruction true
+LOG  : General      f:0> ActiveOnly 1
+LOG  : General      f:0> TriggerHouseAlarm true
+LOG  : General      f:0> ZombiesDragDown true
+LOG  : General      f:0> ZombiesCrawlersDragDown false
+LOG  : General      f:0> ZombiesFenceLunge true
+LOG  : General      f:0> ZombiesArmorFactor 2.0
+LOG  : General      f:0> ZombiesMaxDefense 85
+LOG  : General      f:0> ChanceOfAttachedWeapon 6
+LOG  : General      f:0> ZombiesFallDamage 1.0
+LOG  : General      f:0> DisableFakeDead 1
+LOG  : General      f:0> PlayerSpawnZombieRemoval 1
+LOG  : General      f:0> FenceThumpersRequired 25
+LOG  : General      f:0> FenceDamageMultiplier 1.0
+LOG  : General      f:0> PopulationMultiplier 0.0
+LOG  : General      f:0> PopulationStartMultiplier 1.0
+LOG  : General      f:0> PopulationPeakMultiplier 1.5
+LOG  : General      f:0> PopulationPeakDay 28
+LOG  : General      f:0> RespawnHours 0.0
+LOG  : General      f:0> RespawnUnseenHours 0.0
+LOG  : General      f:0> RespawnMultiplier 0.0
+LOG  : General      f:0> RedistributeHours 12.0
+LOG  : General      f:0> FollowSoundDistance 100
+LOG  : General      f:0> RallyGroupSize 20
+LOG  : General      f:0> RallyGroupSizeVariance 50
+LOG  : General      f:0> RallyTravelDistance 20
+LOG  : General      f:0> RallyGroupSeparation 15
+LOG  : General      f:0> RallyGroupRadius 3
+LOG  : General      f:0> ZombiesCountBeforeDelete 300
+LOG  : General      f:0> Global 1.0
+LOG  : General      f:0> GlobalToggle true
+LOG  : General      f:0> Fitness 1.0
+LOG  : General      f:0> Strength 1.0
+LOG  : General      f:0> Sprinting 1.0
+LOG  : General      f:0> Lightfoot 1.0
+LOG  : General      f:0> Nimble 1.0
+LOG  : General      f:0> Sneak 1.0
+LOG  : General      f:0> Axe 1.0
+LOG  : General      f:0> Blunt 1.0
+LOG  : General      f:0> SmallBlunt 1.0
+LOG  : General      f:0> LongBlade 1.0
+LOG  : General      f:0> SmallBlade 1.0
+LOG  : General      f:0> Spear 1.0
+LOG  : General      f:0> Maintenance 1.0
+LOG  : General      f:0> Woodwork 1.0
+LOG  : General      f:0> Cooking 1.0
+LOG  : General      f:0> Farming 1.0
+LOG  : General      f:0> Doctor 1.0
+LOG  : General      f:0> Electricity 1.0
+LOG  : General      f:0> MetalWelding 1.0
+LOG  : General      f:0> Mechanics 1.0
+LOG  : General      f:0> Tailoring 1.0
+LOG  : General      f:0> Aiming 1.0
+LOG  : General      f:0> Reloading 1.0
+LOG  : General      f:0> Fishing 1.0
+LOG  : General      f:0> Trapping 1.0
+LOG  : General      f:0> PlantScavenging 1.0
+LOG  : General      f:0> FlintKnapping 1.0
+LOG  : General      f:0> Masonry 1.0
+LOG  : General      f:0> Pottery 1.0
+LOG  : General      f:0> Carving 1.0
+LOG  : General      f:0> Husbandry 1.0
+LOG  : General      f:0> Tracking 1.0
+LOG  : General      f:0> Blacksmith 1.0
+LOG  : General      f:0> Butchering 1.0
+LOG  : General      f:0> Glassmaking 1.0
+LOG  : General      f:0> AllowMrBusSpawns true
+LOG  : General      f:0> AllowChonkerSpawns true
+LOG  : General      f:0> AllowCashcowSpawns true
+LOG  : General      f:0> AllowMcBoxySpawns true
+LOG  : General      f:0> VanillaWeaponReplacement true
+LOG  : General      f:0> VanillaAmmoReplacement true
+LOG  : General      f:0> VanillaAttachmentReplacement true
+LOG  : General      f:0> LootMultiplier 1.0
+LOG  : General      f:0> SpawnHighCapMags true
+LOG  : General      f:0> SpawnExplosives true
+LOG  : General      f:0> SafeZombieDistance 20
+LOG  : General      f:0> NotWhenChased true
+LOG  : General      f:0> Enabled true
+LOG  : General      f:0> TruckMultiplier 0.25
+LOG  : General      f:0> TrailerMultiplier 0.25
+LOG  : General      f:0> SpecialTruckMultiplier 0.25
+LOG  : General      f:0> AllowProfessionSpawns false
+LOG  : General      f:0> AllowMilitaryProfessionSpawns false
+LOG  : General      f:0> VerboseLogging false
+LOG  : General      f:0> binkId: 3
+LOG  : General      f:0> IsoChunk.removeFromWorld: vehicle wasn't removed from world id=255
+LOG  : Lua          f:120> NWDOOR	SPAWN	1	Base.NWNomadCompactIvory	35
+LOG  : Lua          f:120> NWDOOR	SPAWN	2	Base.NWNomadCompactForest	35
+LOG  : Lua          f:120> NWDOOR	SPAWN	3	Base.NWNomadCompactIvoryArmored	35
+LOG  : Lua          f:120> NWDOOR	SPAWN	4	Base.NWNomadCompactForestArmored	35
+LOG  : Lua          f:120> NWDOOR	SPAWN	5	Base.NWNomadMotorhomeIvory	35
+LOG  : Lua          f:120> NWDOOR	SPAWN	6	Base.NWNomadMotorhomeForest	35
+LOG  : Lua          f:120> NWDOOR	SPAWN	7	Base.NWNomadMotorhomeIvoryArmored	35
+LOG  : Lua          f:120> NWDOOR	SPAWN	8	Base.NWNomadMotorhomeForestArmored	35
+LOG  : Lua          f:120> NWDOOR	BEGIN	1	OPEN	1	DoorFrontLeft
+ERROR: General      f:130 at CellLoader.DoTileObjectCreation     > CellLoader> missing tile vegetation_groundcover_01_22
+ERROR: General      f:134 at CellLoader.DoTileObjectCreation     > CellLoader> missing tile vegetation_groundcover_01_18
+ERROR: General      f:134 at CellLoader.DoTileObjectCreation     > CellLoader> missing tile vegetation_groundcover_01_19
+ERROR: General      f:134 at CellLoader.DoTileObjectCreation     > CellLoader> missing tile vegetation_groundcover_01_21
+ERROR: General      f:138 at CellLoader.DoTileObjectCreation     > CellLoader> missing tile vegetation_groundcover_01_23
+LOG  : Lua          f:300> NWDOOR	PASS	1	OPEN	1	DoorFrontLeft	true	false
+LOG  : Lua          f:300> NWDOOR	BEGIN	2	CLOSE	1	DoorFrontLeft
+LOG  : Lua          f:481> NWDOOR	PASS	2	CLOSE	1	DoorFrontLeft	false	false
+LOG  : Lua          f:481> NWDOOR	BEGIN	3	OPEN	1	DoorFrontRight
+LOG  : Lua          f:661> NWDOOR	PASS	3	OPEN	1	DoorFrontRight	true	false
+LOG  : Lua          f:661> NWDOOR	BEGIN	4	CLOSE	1	DoorFrontRight
+LOG  : Lua          f:842> NWDOOR	PASS	4	CLOSE	1	DoorFrontRight	false	false
+LOG  : Lua          f:842> NWDOOR	BEGIN	5	OPEN	1	DoorRear
+LOG  : Lua          f:1022> NWDOOR	PASS	5	OPEN	1	DoorRear	true	false
+LOG  : Lua          f:1022> NWDOOR	BEGIN	6	CLOSE	1	DoorRear
+LOG  : Lua          f:1203> NWDOOR	PASS	6	CLOSE	1	DoorRear	false	false
+LOG  : Lua          f:1203> NWDOOR	BEGIN	7	ENTRY	1	DoorFrontLeft
+LOG  : Lua          f:2158> NWDOOR	PASS	7	ENTRY	1	DoorFrontLeft	false	true
+LOG  : Lua          f:2158> NWDOOR	BEGIN	8	EXIT	1	DoorFrontLeft
+LOG  : Lua          f:3119> NWDOOR	PASS	8	EXIT	1	DoorFrontLeft	false	false
+LOG  : Lua          f:3119> NWDOOR	BEGIN	9	CLOSE_AFTER_EXIT	1	DoorFrontLeft
+LOG  : Lua          f:3299> NWDOOR	PASS	9	CLOSE_AFTER_EXIT	1	DoorFrontLeft	false	false
+LOG  : Lua          f:3299> NWDOOR	BEGIN	10	OPEN	2	DoorFrontLeft
+LOG  : Lua          f:3479> NWDOOR	PASS	10	OPEN	2	DoorFrontLeft	true	false
+LOG  : Lua          f:3479> NWDOOR	BEGIN	11	CLOSE	2	DoorFrontLeft
+LOG  : Lua          f:3660> NWDOOR	PASS	11	CLOSE	2	DoorFrontLeft	false	false
+LOG  : Lua          f:3660> NWDOOR	BEGIN	12	OPEN	2	DoorFrontRight
+LOG  : Lua          f:3840> NWDOOR	PASS	12	OPEN	2	DoorFrontRight	true	false
+LOG  : Lua          f:3840> NWDOOR	BEGIN	13	CLOSE	2	DoorFrontRight
+LOG  : Lua          f:4021> NWDOOR	PASS	13	CLOSE	2	DoorFrontRight	false	false
+LOG  : Lua          f:4021> NWDOOR	BEGIN	14	OPEN	2	DoorRear
+LOG  : Lua          f:4200> NWDOOR	PASS	14	OPEN	2	DoorRear	true	false
+LOG  : Lua          f:4200> NWDOOR	BEGIN	15	CLOSE	2	DoorRear
+LOG  : Lua          f:4381> NWDOOR	PASS	15	CLOSE	2	DoorRear	false	false
+LOG  : Lua          f:4381> NWDOOR	BEGIN	16	OPEN	3	DoorFrontLeft
+LOG  : Lua          f:4561> NWDOOR	PASS	16	OPEN	3	DoorFrontLeft	true	false
+LOG  : Lua          f:4561> NWDOOR	BEGIN	17	CLOSE	3	DoorFrontLeft
+LOG  : Lua          f:4741> NWDOOR	PASS	17	CLOSE	3	DoorFrontLeft	false	false
+LOG  : Lua          f:4741> NWDOOR	BEGIN	18	OPEN	3	DoorFrontRight
+LOG  : Lua          f:4921> NWDOOR	PASS	18	OPEN	3	DoorFrontRight	true	false
+LOG  : Lua          f:4921> NWDOOR	BEGIN	19	CLOSE	3	DoorFrontRight
+LOG  : Lua          f:5102> NWDOOR	PASS	19	CLOSE	3	DoorFrontRight	false	false
+LOG  : Lua          f:5102> NWDOOR	BEGIN	20	OPEN	3	DoorRear
+LOG  : Lua          f:5283> NWDOOR	PASS	20	OPEN	3	DoorRear	true	false
+LOG  : Lua          f:5283> NWDOOR	BEGIN	21	CLOSE	3	DoorRear
+LOG  : Lua          f:5463> NWDOOR	PASS	21	CLOSE	3	DoorRear	false	false
+LOG  : Lua          f:5463> NWDOOR	BEGIN	22	OPEN	4	DoorFrontLeft
+LOG  : Lua          f:5641> NWDOOR	PASS	22	OPEN	4	DoorFrontLeft	true	false
+LOG  : Lua          f:5641> NWDOOR	BEGIN	23	CLOSE	4	DoorFrontLeft
+LOG  : Lua          f:5822> NWDOOR	PASS	23	CLOSE	4	DoorFrontLeft	false	false
+LOG  : Lua          f:5822> NWDOOR	BEGIN	24	OPEN	4	DoorFrontRight
+LOG  : Lua          f:6002> NWDOOR	PASS	24	OPEN	4	DoorFrontRight	true	false
+LOG  : Lua          f:6002> NWDOOR	BEGIN	25	CLOSE	4	DoorFrontRight
+LOG  : Lua          f:6182> NWDOOR	PASS	25	CLOSE	4	DoorFrontRight	false	false
+LOG  : Lua          f:6182> NWDOOR	BEGIN	26	OPEN	4	DoorRear
+LOG  : Lua          f:6363> NWDOOR	PASS	26	OPEN	4	DoorRear	true	false
+LOG  : Lua          f:6363> NWDOOR	BEGIN	27	CLOSE	4	DoorRear
+LOG  : Lua          f:6544> NWDOOR	PASS	27	CLOSE	4	DoorRear	false	false
+LOG  : Lua          f:6544> NWDOOR	BEGIN	28	OPEN	5	DoorFrontLeft
+LOG  : Lua          f:6724> NWDOOR	PASS	28	OPEN	5	DoorFrontLeft	true	false
+LOG  : Lua          f:6724> NWDOOR	BEGIN	29	CLOSE	5	DoorFrontLeft
+LOG  : Lua          f:6904> NWDOOR	PASS	29	CLOSE	5	DoorFrontLeft	false	false
+LOG  : Lua          f:6904> NWDOOR	BEGIN	30	OPEN	5	DoorFrontRight
+LOG  : Lua          f:7084> NWDOOR	PASS	30	OPEN	5	DoorFrontRight	true	false
+LOG  : Lua          f:7084> NWDOOR	BEGIN	31	CLOSE	5	DoorFrontRight
+LOG  : Lua          f:7265> NWDOOR	PASS	31	CLOSE	5	DoorFrontRight	false	false
+LOG  : Lua          f:7265> NWDOOR	BEGIN	32	OPEN	5	DoorRear
+LOG  : Lua          f:7445> NWDOOR	PASS	32	OPEN	5	DoorRear	true	false
+LOG  : Lua          f:7445> NWDOOR	BEGIN	33	CLOSE	5	DoorRear
+LOG  : Lua          f:7625> NWDOOR	PASS	33	CLOSE	5	DoorRear	false	false
+LOG  : Lua          f:7625> NWDOOR	BEGIN	34	ENTRY	5	DoorFrontLeft
+LOG  : Lua          f:8584> NWDOOR	PASS	34	ENTRY	5	DoorFrontLeft	false	true
+LOG  : Lua          f:8584> NWDOOR	BEGIN	35	EXIT	5	DoorFrontLeft
+LOG  : Lua          f:9545> NWDOOR	PASS	35	EXIT	5	DoorFrontLeft	false	false
+LOG  : Lua          f:9545> NWDOOR	BEGIN	36	CLOSE_AFTER_EXIT	5	DoorFrontLeft
+LOG  : Lua          f:9726> NWDOOR	PASS	36	CLOSE_AFTER_EXIT	5	DoorFrontLeft	false	false
+LOG  : Lua          f:9726> NWDOOR	BEGIN	37	OPEN	6	DoorFrontLeft
+LOG  : Lua          f:9907> NWDOOR	PASS	37	OPEN	6	DoorFrontLeft	true	false
+LOG  : Lua          f:9907> NWDOOR	BEGIN	38	CLOSE	6	DoorFrontLeft
+LOG  : Lua          f:10087> NWDOOR	PASS	38	CLOSE	6	DoorFrontLeft	false	false
+LOG  : Lua          f:10087> NWDOOR	BEGIN	39	OPEN	6	DoorFrontRight
+LOG  : Lua          f:10267> NWDOOR	PASS	39	OPEN	6	DoorFrontRight	true	false
+LOG  : Lua          f:10267> NWDOOR	BEGIN	40	CLOSE	6	DoorFrontRight
+LOG  : Lua          f:10448> NWDOOR	PASS	40	CLOSE	6	DoorFrontRight	false	false
+LOG  : Lua          f:10448> NWDOOR	BEGIN	41	OPEN	6	DoorRear
+LOG  : Lua          f:10629> NWDOOR	PASS	41	OPEN	6	DoorRear	true	false
+LOG  : Lua          f:10629> NWDOOR	BEGIN	42	CLOSE	6	DoorRear
+LOG  : Lua          f:10810> NWDOOR	PASS	42	CLOSE	6	DoorRear	false	false
+LOG  : Lua          f:10810> NWDOOR	BEGIN	43	OPEN	7	DoorFrontLeft
+LOG  : Lua          f:10990> NWDOOR	PASS	43	OPEN	7	DoorFrontLeft	true	false
+LOG  : Lua          f:10990> NWDOOR	BEGIN	44	CLOSE	7	DoorFrontLeft
+LOG  : Lua          f:11171> NWDOOR	PASS	44	CLOSE	7	DoorFrontLeft	false	false
+LOG  : Lua          f:11171> NWDOOR	BEGIN	45	OPEN	7	DoorFrontRight
+LOG  : Lua          f:11352> NWDOOR	PASS	45	OPEN	7	DoorFrontRight	true	false
+LOG  : Lua          f:11352> NWDOOR	BEGIN	46	CLOSE	7	DoorFrontRight
+LOG  : Lua          f:11533> NWDOOR	PASS	46	CLOSE	7	DoorFrontRight	false	false
+LOG  : Lua          f:11533> NWDOOR	BEGIN	47	OPEN	7	DoorRear
+LOG  : Lua          f:11713> NWDOOR	PASS	47	OPEN	7	DoorRear	true	false
+LOG  : Lua          f:11713> NWDOOR	BEGIN	48	CLOSE	7	DoorRear
+LOG  : Lua          f:11894> NWDOOR	PASS	48	CLOSE	7	DoorRear	false	false
+LOG  : Lua          f:11894> NWDOOR	BEGIN	49	OPEN	8	DoorFrontLeft
+LOG  : Lua          f:12074> NWDOOR	PASS	49	OPEN	8	DoorFrontLeft	true	false
+LOG  : Lua          f:12074> NWDOOR	BEGIN	50	CLOSE	8	DoorFrontLeft
+LOG  : Lua          f:12255> NWDOOR	PASS	50	CLOSE	8	DoorFrontLeft	false	false
+LOG  : Lua          f:12255> NWDOOR	BEGIN	51	OPEN	8	DoorFrontRight
+LOG  : Lua          f:12436> NWDOOR	PASS	51	OPEN	8	DoorFrontRight	true	false
+LOG  : Lua          f:12436> NWDOOR	BEGIN	52	CLOSE	8	DoorFrontRight
+LOG  : Lua          f:12616> NWDOOR	PASS	52	CLOSE	8	DoorFrontRight	false	false
+LOG  : Lua          f:12616> NWDOOR	BEGIN	53	OPEN	8	DoorRear
+LOG  : Lua          f:12796> NWDOOR	PASS	53	OPEN	8	DoorRear	true	false
+LOG  : Lua          f:12796> NWDOOR	BEGIN	54	CLOSE	8	DoorRear
+LOG  : Lua          f:12977> NWDOOR	PASS	54	CLOSE	8	DoorRear	false	false
+LOG  : Lua          f:12977> NWDOOR	BEGIN	55	SAVE_OPEN	1	DoorFrontLeft
+LOG  : Lua          f:13157> NWDOOR	PASS	55	SAVE_OPEN	1	DoorFrontLeft	true	false
+LOG  : Lua          f:13157> NWDOOR	BEGIN	56	SAVE_OPEN	5	DoorFrontLeft
+LOG  : Lua          f:13338> NWDOOR	PASS	56	SAVE_OPEN	5	DoorFrontLeft	true	false
+LOG  : Lua          f:13338> NWDOOR	AUTO_COMPLETE	56
+LOG  : Lua          f:13338> NWDOOR	BEGIN	1	DEMO_OPEN	6	DoorFrontLeft
+LOG  : Lua          f:13516> NWDOOR	PASS	1	DEMO_OPEN	6	DoorFrontLeft	true	false
+LOG  : Lua          f:13516> NWDOOR	BEGIN	2	DEMO_OPEN	6	DoorFrontRight
+LOG  : Lua          f:13696> NWDOOR	PASS	2	DEMO_OPEN	6	DoorFrontRight	true	false
+LOG  : Lua          f:13696> NWDOOR	BEGIN	3	DEMO_OPEN	6	DoorRear
+LOG  : Lua          f:13877> NWDOOR	PASS	3	DEMO_OPEN	6	DoorRear	true	false
+LOG  : Lua          f:13877> NWDOOR	DEMO_COMPLETE	6
+LOG  : General      f:13878> Saving worldgen params
+LOG  : General      f:13878> Saving GlobalModData
+LOG  : Lua          f:13878> removing all player data
+LOG  : Lua          f:13878> - player: 0
+LOG  : Lua          f:13878> removing all player data
+LOG  : Lua          f:13878> - player: 0
+LOG  : General      f:13878> GameThread exited.

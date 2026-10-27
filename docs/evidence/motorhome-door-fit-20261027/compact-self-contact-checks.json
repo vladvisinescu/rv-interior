@@ -1,0 +1,101 @@
+[
+  {
+    "name": "NW_FinishedCompactIvoryBase",
+    "model_sha256": "97dfe3f54792fca66c283a272bd3ff4bbd1595a97a8972e7795594a792a9e8d5",
+    "mask_sha256": "88240128d5a77e7d2e0985cea2234c70156ea2f6817f84899cd0091d1b556b5b",
+    "groups": {
+      "fixed": {
+        "opaque_faces": 8188,
+        "receiver_faces": 5310
+      },
+      "left_cab": {
+        "opaque_faces": 626,
+        "receiver_faces": 284
+      },
+      "right_cab": {
+        "opaque_faces": 626,
+        "receiver_faces": 284
+      },
+      "rear": {
+        "opaque_faces": 510,
+        "receiver_faces": 406
+      }
+    },
+    "independence_control": {
+      "self_closed_vs_detached_changed_pixels": 0,
+      "coupled_negative_changed_pixels": 8589
+    }
+  },
+  {
+    "name": "NW_FinishedCompactForestBase",
+    "model_sha256": "3617db9a7a3da901a70b06944093829db546db2d6ab9e16fa3b087d10293cb1b",
+    "mask_sha256": "77426b6e2614ee15774b9df2d1f2be74834f6589cb6f54efac37401b7e098ccb",
+    "groups": {
+      "fixed": {
+        "opaque_faces": 8188,
+        "receiver_faces": 5310
+      },
+      "left_cab": {
+        "opaque_faces": 626,
+        "receiver_faces": 284
+      },
+      "right_cab": {
+        "opaque_faces": 626,
+        "receiver_faces": 284
+      },
+      "rear": {
+        "opaque_faces": 510,
+        "receiver_faces": 406
+      }
+    },
+    "independence_control": null
+  },
+  {
+    "name": "NW_FinishedCompactIvoryArmored",
+    "model_sha256": "ffe315a191128271bf60633872f48f722335dd9c796bdf7dca8ab56256f8f92a",
+    "mask_sha256": "ecf7d33f7732570334c95d711059e0d8265f104fe62784e7ae56c28fca498e16",
+    "groups": {
+      "fixed": {
+        "opaque_faces": 11576,
+        "receiver_faces": 7094
+      },
+      "left_cab": {
+        "opaque_faces": 626,
+        "receiver_faces": 284
+      },
+      "right_cab": {
+        "opaque_faces": 626,
+        "receiver_faces": 284
+      },
+      "rear": {
+        "opaque_faces": 548,
+        "receiver_faces": 432
+      }
+    },
+    "independence_control": null
+  },
+  {
+    "name": "NW_FinishedCompactForestArmored",
+    "model_sha256": "4c89316d05ac347f35161b2e61913e55cd04b5b63a0baa6b2751f0574d2589e8",
+    "mask_sha256": "2da436f1b43b199b62b3654425cedd1f21ba4f361df7a0170300104e9290e855",
+    "groups": {
+      "fixed": {
+        "opaque_faces": 11576,
+        "receiver_faces": 7094
+      },
+      "left_cab": {
+        "opaque_faces": 626,
+        "receiver_faces": 284
+      },
+      "right_cab": {
+        "opaque_faces": 626,
+        "receiver_faces": 284
+      },
+      "rear": {
+        "opaque_faces": 548,
+        "receiver_faces": 432
+      }
+    },
+    "independence_control": null
+  }
+]

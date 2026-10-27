@@ -23,7 +23,14 @@ from fbx_normals import normalize_native_normals
 OUT=Path(sys.argv[sys.argv.index('--')+1]).resolve()
 assert not OUT.exists(),'Use a fresh door stage'
 (OUT/'models').mkdir(parents=True)
-baseline=json.loads((ROOT/'tools/motorhome/finished-native-assets.json').read_text())
+fit_stage=Path(sys.argv[sys.argv.index('--source-stage')+1]).resolve() if '--source-stage' in sys.argv else None
+baseline=json.loads(((fit_stage/'manifest.json') if fit_stage else ROOT/'tools/motorhome/finished-native-assets.json').read_text())
+if fit_stage:
+    from door_fit_contract import check_stage
+    checked=check_stage(fit_stage)
+    source_certificate=fit_stage/('parent-fit-checks.json' if baseline.get('articulated_contact_revision') else 'fit-checks.json')
+    certificate=json.loads(source_certificate.read_text());assert certificate['source_sha256']==checked['source_sha256']
+    assert {a['name']:a['fbx_sha256'] for a in certificate['assets']}=={a['name']:a['fbx_sha256'] for a in checked['assets']}
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 master=Path(bpy.data.filepath);master_sha=sha(master)
 assert master_sha in {a['source_sha256'] for a in baseline['assets']}
@@ -35,8 +42,8 @@ for scene_name,suffix in (('01 Ivory Base','IvoryBase'),('02 Forest Base','Fores
     large=bool(authored.get('large_review'));prefix='NW_Finished'+('Motorhome' if large else 'Compact')+suffix
     asset=next(a for a in baseline['assets'] if a['name']==prefix)
     assert asset['source_sha256']==master_sha
-    source=ROOT/'common/media/models_X/vehicles'/(prefix+'.fbx');assert sha(source)==asset['fbx_sha256']
-    ownership_path=ROOT/asset['ownership_path'];assert sha(ownership_path)==asset['ownership_sha256']
+    source=(fit_stage/'models' if fit_stage else ROOT/'common/media/models_X/vehicles')/(prefix+'.fbx');assert sha(source)==asset['fbx_sha256']
+    ownership_path=fit_stage/asset['ownership_file'] if fit_stage else ROOT/asset['ownership_path'];assert sha(ownership_path)==asset['ownership_sha256']
     ownership=json.loads(ownership_path.read_text());source_faces,fields=faces(source.read_bytes())
     assert len(source_faces)==ownership['faces']
     provenance=[None]*len(source_faces);owner_names=[None]*len(source_faces)
@@ -52,12 +59,12 @@ for scene_name,suffix in (('01 Ivory Base','IvoryBase'),('02 Forest Base','Fores
         p=model_matrix(pivot).translation
         pivots[group]=dict(pivot_fbx=[p.x*10,(p.z-.4)*10,-p.y*10],open_degrees=angle,side=side)
     row=dict(name=prefix,source_sha256=sha(source),source_commit=source_commit,source_master_sha256=master_sha,
-        source_ownership_sha256=sha(ownership_path),source_faces=len(source_faces),parts=[])
+        source_ownership_sha256=sha(ownership_path),source_faces=len(source_faces),animation_family='Motorhome' if large else 'Compact',parts=[])
     for group in ('fixed',*groups):
         selected=[i for i,g in enumerate(provenance) if g==group]
         polygons=[source_faces[i] for i in selected];assert polygons
         name=prefix if group=='fixed' else prefix+'_'+groups[group][0]+'Door'
-        clip='NWNomad'+groups[group][0]+'Closing' if group!='fixed' else name+'Static'
+        clip='NWNomad'+row['animation_family']+groups[group][0]+'Closing' if group!='fixed' else name+'Static'
         scene=bpy.data.scenes.new(clip);bpy.context.window.scene=scene
         verts=[];lookup={};indices=[];normals=[];uvs=[[],[]]
         for poly in polygons:
@@ -116,6 +123,8 @@ for scene_name,suffix in (('01 Ivory Base','IvoryBase'),('02 Forest Base','Fores
         for o in selected_objects:bpy.data.objects.remove(o,do_unlink=True)
         bpy.data.scenes.remove(scene)
     records.append(row)
-(OUT/'manifest.json').write_text(json.dumps(dict(source_commit=source_commit,source_master_sha256=master_sha,
-    scope='staged original ownership/rig prototype; no game/payload installation; cross-part contact and native bindings pending',assets=records),indent=2)+'\n')
+manifest=dict(source_commit=source_commit,source_master_sha256=master_sha,
+    scope='staged original ownership/rig prototype; no game/payload installation; cross-part contact and native bindings pending',assets=records)
+if fit_stage:manifest.update(fit_source_stage=str(fit_stage),fit_revision=baseline['fit_revision'])
+(OUT/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 assert sha(master)==master_sha

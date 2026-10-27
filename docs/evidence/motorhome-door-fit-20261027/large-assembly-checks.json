@@ -1,0 +1,73 @@
+{
+  "source_commit": "7f1816e",
+  "scope": "exact complete closed assembly and original hinge ownership; actual native import/runtime separate",
+  "assets": [
+    {
+      "name": "NW_FinishedMotorhomeIvoryBase",
+      "source_sha256": "a473f6066f81c30cc459b0f307e5adf71480f8cb6f57ccf446107838afa9b233",
+      "negative_controls": [
+        "ownership",
+        "missing surface",
+        "position",
+        "normal",
+        "primary UV",
+        "contact UV"
+      ],
+      "source_faces": 10974,
+      "fixed_faces": 9186,
+      "moving_faces": 1788,
+      "protected_channels": [
+        "position",
+        "winding",
+        "normal",
+        "UV0",
+        "UV2"
+      ]
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestBase",
+      "source_sha256": "41c70cb0c8490f8f28eede389b1d63d94d390df0409de8476add51405ce67d5f",
+      "negative_controls": [],
+      "source_faces": 10974,
+      "fixed_faces": 9186,
+      "moving_faces": 1788,
+      "protected_channels": [
+        "position",
+        "winding",
+        "normal",
+        "UV0",
+        "UV2"
+      ]
+    },
+    {
+      "name": "NW_FinishedMotorhomeIvoryArmored",
+      "source_sha256": "4bd3d7d40b7834a64dc6a7924f65d4601b826ec24b232cf8f49b7dce6bf45046",
+      "negative_controls": [],
+      "source_faces": 14280,
+      "fixed_faces": 12474,
+      "moving_faces": 1806,
+      "protected_channels": [
+        "position",
+        "winding",
+        "normal",
+        "UV0",
+        "UV2"
+      ]
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestArmored",
+      "source_sha256": "818828077cf3eea968625d405e65b8b656c420df2899e85ca7aefb8e91d3f556",
+      "negative_controls": [],
+      "source_faces": 14280,
+      "fixed_faces": 12474,
+      "moving_faces": 1806,
+      "protected_channels": [
+        "position",
+        "winding",
+        "normal",
+        "UV0",
+        "UV2"
+      ]
+    }
+  ]
+}

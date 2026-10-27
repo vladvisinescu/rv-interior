@@ -19,7 +19,7 @@ for stage in stages:
             path=stage/'models'/(part['name']+'.fbx');assert hashlib.sha256(path.read_bytes()).hexdigest()==part['sha256'];paths.append(path)
             if part['group']=='fixed':continue
             args=[str(JAVA),'--enable-native-access=ALL-UNNAMED','-cp',str(out)+':'+str(JAR),'CheckNomadDoor',str(GAME/'Java/libjassimp.dylib'),
-                '--side',part['side'],'--pivot',*map(str,part['pivot_fbx']),str(path)]
+                '--side',part['side'],'--clip',part['clip'],'--pivot',*map(str,part['pivot_fbx']),str(path)]
             r=subprocess.run(args,capture_output=True,text=True);logs.append(r.stdout+r.stderr)
             (out/'native-doors.txt').write_text(''.join(logs));assert r.returncode==0,r.stdout+r.stderr
             assets.append(dict(name=part['name'],sha256=part['sha256'],result=r.stdout.strip()))

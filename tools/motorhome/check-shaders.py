@@ -26,13 +26,14 @@ def run(vertex, fragment, prefix):
     vert.write_text(translated)
     frag.write_text(fragment)
     arguments=[str(exe),str(vert),str(frag)]
-    if '--contact' in sys.argv:arguments.append('--contact')
+    if '--door' in sys.argv:arguments.append('--door')
+    elif '--contact' in sys.argv:arguments.append('--contact')
     return subprocess.run(arguments, capture_output=True, text=True)
 
 
 base = (Path(sys.argv[sys.argv.index('--shader-dir')+1]) if '--shader-dir' in sys.argv
-        else ROOT/'common/media/shaders')/'NW_MotorhomeBody'
-result = run(Path(str(base) + '_static.vert').read_text(), base.with_suffix('.frag').read_text(), 'candidate')
+        else ROOT/'common/media/shaders')/('NW_MotorhomeDoor' if '--door' in sys.argv else 'NW_MotorhomeBody')
+result = run(Path(str(base) + ('.vert' if '--door' in sys.argv else '_static.vert')).read_text(), base.with_suffix('.frag').read_text(), 'candidate')
 (stage / 'candidate.txt').write_text(result.stdout + result.stderr)
 assert result.returncode == 0, result.stdout + result.stderr
 print(result.stdout, end='')

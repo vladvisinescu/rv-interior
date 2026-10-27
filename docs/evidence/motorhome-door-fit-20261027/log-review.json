@@ -1,0 +1,26 @@
+{
+  "baseline": "docs/evidence/motorhome-contact-20261027/console-run44.txt",
+  "baseline_skeleton_errors": {
+    "Could not find bone index for node name: \"Body\"": 3,
+    "Could not find bone index for node name: \"Cube\"": 1,
+    "Could not find bone index for node name: \"L85A1.x_Root_Base_000.001\"": 2,
+    "Could not find bone index for node name: \"MP5_Aim_Rack.X_Dummy01\"": 1,
+    "Could not find bone index for node name: \"MP5_Rack.X_Dummy01\"": 2,
+    "Could not find bone index for node name: \"Root\"": 1,
+    "Could not find bone index for node name: \"L85A1.x_Root_Base_000\"": 1,
+    "Could not find bone index for node name: \"SA80_CarryHandle.x_Root_Base_001\"": 1,
+    "Could not find bone index for node name: \"SUSAT.x_Root_Cube_001\"": 1
+  },
+  "runs": [
+    {
+      "log": "warm-console.txt",
+      "same_skeleton_error_multiset_as_run44": true,
+      "new_nomad_shader_or_model_errors": []
+    },
+    {
+      "log": "cold-console.txt",
+      "same_skeleton_error_multiset_as_run44": true,
+      "new_nomad_shader_or_model_errors": []
+    }
+  ]
+}

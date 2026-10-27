@@ -1,0 +1,130 @@
+{
+  "source_sha256": "7f82e64dd79d924d1cdc659e592ebbebf1d731eea75c4ba4f064c251f1caffca",
+  "revision": "internal-clearance-v1",
+  "assets": [
+    {
+      "name": "NW_FinishedCompactIvoryBase",
+      "fbx_sha256": "97dfe3f54792fca66c283a272bd3ff4bbd1595a97a8972e7795594a792a9e8d5",
+      "changed_owners": [
+        {
+          "owner": "Cab entrance step",
+          "changed_native_vertices": 4
+        },
+        {
+          "owner": "Cab entrance step.001",
+          "changed_native_vertices": 4
+        },
+        {
+          "owner": "Closed cab door threshold",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Closed cab door threshold.001",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Closed rear door threshold",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Rear entrance step",
+          "changed_native_vertices": 4
+        }
+      ],
+      "articulated_contact": true
+    },
+    {
+      "name": "NW_FinishedCompactForestBase",
+      "fbx_sha256": "3617db9a7a3da901a70b06944093829db546db2d6ab9e16fa3b087d10293cb1b",
+      "changed_owners": [
+        {
+          "owner": "Cab entrance step.002",
+          "changed_native_vertices": 4
+        },
+        {
+          "owner": "Cab entrance step.003",
+          "changed_native_vertices": 4
+        },
+        {
+          "owner": "Closed cab door threshold.002",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Closed cab door threshold.003",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Closed rear door threshold.001",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Rear entrance step.001",
+          "changed_native_vertices": 4
+        }
+      ],
+      "articulated_contact": true
+    },
+    {
+      "name": "NW_FinishedCompactIvoryArmored",
+      "fbx_sha256": "ffe315a191128271bf60633872f48f722335dd9c796bdf7dca8ab56256f8f92a",
+      "changed_owners": [
+        {
+          "owner": "Cab entrance step.004",
+          "changed_native_vertices": 4
+        },
+        {
+          "owner": "Cab entrance step.005",
+          "changed_native_vertices": 4
+        },
+        {
+          "owner": "Closed cab door threshold.004",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Closed cab door threshold.005",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Rear door.002",
+          "changed_native_vertices": 40
+        },
+        {
+          "owner": "Rear entrance step.002",
+          "changed_native_vertices": 4
+        }
+      ],
+      "articulated_contact": true
+    },
+    {
+      "name": "NW_FinishedCompactForestArmored",
+      "fbx_sha256": "4c89316d05ac347f35161b2e61913e55cd04b5b63a0baa6b2751f0574d2589e8",
+      "changed_owners": [
+        {
+          "owner": "Cab entrance step.006",
+          "changed_native_vertices": 4
+        },
+        {
+          "owner": "Cab entrance step.007",
+          "changed_native_vertices": 4
+        },
+        {
+          "owner": "Closed cab door threshold.006",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Closed cab door threshold.007",
+          "changed_native_vertices": 8
+        },
+        {
+          "owner": "Rear door.003",
+          "changed_native_vertices": 40
+        },
+        {
+          "owner": "Rear entrance step.003",
+          "changed_native_vertices": 4
+        }
+      ],
+      "articulated_contact": true
+    }
+  ]
+}

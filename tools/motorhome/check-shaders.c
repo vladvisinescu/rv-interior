@@ -10,13 +10,18 @@
 int main(int argc, char **argv) {
     if(argc!=3 && argc!=4)return 2;
     int contact=argc==4;
+    int door=contact && strcmp(argv[3],"--door")==0;
+    int uvAttribute=door?4:2, contactAttribute=door?5:3;
+    const char *poseUniform=door?"MatrixPalette[1]":"transform";
+    GLboolean poseTranspose=door?GL_TRUE:GL_FALSE;
     CGLPixelFormatAttribute attrs[]={kCGLPFAAccelerated,kCGLPFAAllowOfflineRenderers,(CGLPixelFormatAttribute)0};
     CGLPixelFormatObj format=NULL;GLint count=0;CGLContextObj context=NULL;
     require(CGLChoosePixelFormat(attrs,&format,&count)==kCGLNoError && count>0,"offline pixel format");
     require(CGLCreateContext(format,NULL,&context)==kCGLNoError,"offline context");
     CGLDestroyPixelFormat(format);CGLSetCurrentContext(context);
     GLuint p=glCreateProgram();glAttachShader(p,compile(GL_VERTEX_SHADER,argv[1]));glAttachShader(p,compile(GL_FRAGMENT_SHADER,argv[2]));
-    glBindAttribLocation(p,0,"vertex");glBindAttribLocation(p,1,"normal");glBindAttribLocation(p,2,"uv");glBindAttribLocation(p,3,"uv2");glLinkProgram(p);
+    glBindAttribLocation(p,0,"vertex");glBindAttribLocation(p,1,"normal");glBindAttribLocation(p,uvAttribute,"uv");glBindAttribLocation(p,contactAttribute,"uv2");
+    if(door){glBindAttribLocation(p,2,"boneWeights");glBindAttribLocation(p,3,"boneIndices");}glLinkProgram(p);
     GLint linked;glGetProgramiv(p,GL_LINK_STATUS,&linked);
     if(!linked){char log[8192];glGetProgramInfoLog(p,sizeof(log),NULL,log);fprintf(stderr,"%s\n",log);return 1;}
     glUseProgram(p);
@@ -26,7 +31,7 @@ int main(int argc, char **argv) {
             "must not depend on skybox units skipped by native OpenGL21/reflections-off");
     const GLfloat identity[]={1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1};
     glUniformMatrix4fv(glGetUniformLocation(p,"ModelViewProjection"),1,GL_FALSE,identity);
-    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,identity);
+    glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,identity);
     glUniform1f(glGetUniformLocation(p,"targetDepth"),.5);
     glUniform4f(glGetUniformLocation(p,"TexturePainColor"),0,0,1,1);
     glUniform1f(glGetUniformLocation(p,"TextureRustA"),0);
@@ -40,8 +45,9 @@ int main(int argc, char **argv) {
     const GLfloat vertices[]={-1,-1,0,1,1,-1,0,1,-1,1,0,1,1,1,0,1};
     GLfloat normals[]={0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0};
     glVertexAttribPointer(0,4,GL_FLOAT,GL_FALSE,0,vertices);glEnableVertexAttribArray(0);
-    glVertexAttribPointer(1,4,GL_FLOAT,GL_FALSE,0,normals);glEnableVertexAttribArray(1);glVertexAttrib2f(2,.5,.5);
-    glVertexAttrib2f(3,-1,-1);
+    glVertexAttribPointer(1,4,GL_FLOAT,GL_FALSE,0,normals);glEnableVertexAttribArray(1);glVertexAttrib2f(uvAttribute,.5,.5);
+    if(door){glVertexAttrib4f(2,1,0,0,0);glVertexAttrib4f(3,1,0,0,0);require(glGetUniformLocation(p,"MatrixPalette[0]")>=0,"active native bone palette");}
+    glVertexAttrib2f(contactAttribute,-1,-1);
     tex(p,0,"Texture0",.3,.32,.34,1);tex(p,1,"TextureMask",0,0,0,1);
     tex(p,2,"TextureLights",1,.87,.64,0);tex(p,3,"TextureRust",0,0,0,0);
     GLubyte pixel[4];v3(p,"AmbientColour",0,0,0);sample(p,pixel);
@@ -55,18 +61,22 @@ int main(int argc, char **argv) {
     sample(p,pixel);int side=pixel[0];
     require(roof>side+12 && side>underside+8,"bounded roof/side/underside ambient exposure");
     if(contact){
-        glVertexAttrib2f(3,.5,.25);tex(p,1,"TextureMask",0,0,0,0);sample(p,pixel);
+        glVertexAttrib2f(contactAttribute,.5,.25);tex(p,1,"TextureMask",0,0,0,0);sample(p,pixel);
         require(pixel[0]<side-15 && pixel[0]>=side*.56,"bounded mask-alpha contact affects ambient");
-        glVertexAttrib2f(3,-1,-1);sample(p,pixel);require(pixel[0]==side,"unbaked sentinel stays neutral");
-        glVertexAttrib2f(3,.5,.25);
+        glVertexAttrib2f(contactAttribute,-1,-1);sample(p,pixel);require(pixel[0]==side,"unbaked sentinel stays neutral");
+        glVertexAttrib2f(contactAttribute,.5,.25);
     }
     v3(p,"AmbientColour",0,0,0);v3(p,"Light0Direction",0,0,1);v3(p,"Light0Colour",.65,.65,.65);
     sample(p,pixel);int facing=pixel[0];require(facing>=49 && facing<=51,"direct light is independent of ambient exposure");
     v3(p,"Light0Direction",0,0,-1);sample(p,pixel);require(pixel[0]==0,"opposed direct light stays dark");
     const GLfloat turned[]={-1,0,0,0,0,1,0,0,0,0,-1,0,0,0,0,1};
-    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,turned);
+    glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,turned);
     sample(p,pixel);require(pixel[0]==facing,"native transform rotates normal response");
-    glUniformMatrix4fv(glGetUniformLocation(p,"transform"),1,GL_FALSE,identity);
+    glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,identity);
+    if(door){GLfloat moved[16];memcpy(moved,identity,sizeof(moved));moved[3]=4;
+        glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,moved);sample(p,pixel);
+        require(pixel[3]==0,"native transposed bone pose moves the leaf");
+        glUniformMatrix4fv(glGetUniformLocation(p,poseUniform),1,poseTranspose,identity);}
     v3(p,"Light0Direction",0,0,1);
     tex(p,1,"TextureMask",.875,.5,.125,1);sample(p,pixel);int mirror=pixel[0];
     const GLfloat oblique[]={.5,0,-.8660254,0,0,1,0,0,.8660254,0,.5,0,0,0,0,1};

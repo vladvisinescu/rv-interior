@@ -14,7 +14,7 @@ def signature(face):
     return min(tuple(corners[i:]+corners[:i]) for i in range(len(corners)))
 
 
-def verify(row,actual,source,owners):
+def verify(row,actual,source,owners,pivot_reference=None):
     assert row['source_commit']==COMMIT
     groups=['fixed','left_cab','right_cab','rear']
     assert [p['group'] for p in row['parts']]==groups
@@ -37,16 +37,19 @@ def verify(row,actual,source,owners):
         if part['group']=='fixed':continue
         group=part['group'];side,angle={'left_cab':('Driver',-75),'right_cab':('Passenger',75),'rear':('Rear',-80)}[group]
         assert part['side']==side and part['open_degrees']==angle
-        assert part['clip']=='NWNomad'+side+'Closing' and part['hinge_bone']=='NWNomad'+side+'Hinge'
+        family=row.get('animation_family','')
+        assert family==('Motorhome' if 'Motorhome' in row['name'] else 'Compact') or not family
+        assert part['clip']=='NWNomad'+family+side+'Closing' and part['hinge_bone']=='NWNomad'+side+'Hinge'
         skin=[o for o in owners['owners'] if o['door_group']==group and
             (re.sub(r'\.\d+$','',o['name'])=='Rear door' if group=='rear' else o['name'].startswith('Cab door seam') and 'trim' not in o['name'])]
         assert len(skin)==1
-        skin_points=[c['p'] for f in source[slice(*skin[0]['faces'])] for c in f]
+        pivot_faces=source if pivot_reference is None else pivot_reference
+        skin_points=[c['p'] for f in pivot_faces[slice(*skin[0]['faces'])] for c in f]
         sign=-1 if group=='left_cab' else 1
         pins=[o for o in owners['owners'] if o['name'].startswith('Rear fixed hinge pin' if group=='rear' else 'Cab fixed hinge pin')]
         pin_points=[]
         for o in pins:
-            pp=[c['p'] for f in source[slice(*o['faces'])] for c in f]
+            pp=[c['p'] for f in pivot_faces[slice(*o['faces'])] for c in f]
             if group=='rear' or sum(p[0] for p in pp)*sign>0:pin_points+=pp
         assert pin_points
         expected_pivot=[sum(p[0] for p in pin_points)/len(pin_points),
@@ -59,17 +62,28 @@ def verify(row,actual,source,owners):
 
 
 stage=Path(sys.argv[1]).resolve();manifest=json.loads((stage/'manifest.json').read_text());reports=[]
+fit_stage=Path(manifest['fit_source_stage']) if manifest.get('fit_source_stage') else None
+if fit_stage:
+    from door_fit_contract import check_stage
+    fit_checked=check_stage(fit_stage);fit_manifest=json.loads((fit_stage/'manifest.json').read_text())
+    assert fit_checked['source_sha256']==manifest['source_master_sha256']
 assert len(manifest['assets'])==4
 for row in manifest['assets']:
     asset=next(a for a in baseline['assets'] if a['name']==row['name'])
     blob=read('common/media/models_X/vehicles/'+row['name']+'.fbx')
-    assert sha(blob)==row['source_sha256']==asset['fbx_sha256']
-    owners_blob=read(asset['ownership_path']);assert sha(owners_blob)==row['source_ownership_sha256']==asset['ownership_sha256']
+    assert sha(blob)==asset['fbx_sha256'];pivot_reference=faces(blob)[0]
+    owners_blob=read(asset['ownership_path']);assert sha(owners_blob)==asset['ownership_sha256']
+    if fit_stage:
+        fit_asset=next(a for a in fit_manifest['assets'] if a['name']==row['name'])
+        blob=(fit_stage/'models'/(row['name']+'.fbx')).read_bytes()
+        owners_blob=(fit_stage/fit_asset['ownership_file']).read_bytes()
+        assert sha(blob)==fit_asset['fbx_sha256'] and sha(owners_blob)==fit_asset['ownership_sha256']
+    assert sha(blob)==row['source_sha256'] and sha(owners_blob)==row['source_ownership_sha256']
     owners=json.loads(owners_blob);source,_=faces(blob);actual={}
     for part in row['parts']:
         blob=(stage/'models'/(part['name']+'.fbx')).read_bytes();assert sha(blob)==part['sha256']
         actual[part['name']]=faces(blob)[0]
-    checked=verify(row,actual,source,owners);controls=[]
+    checked=verify(row,actual,source,owners,pivot_reference);controls=[]
     if '--negative-controls' in sys.argv and not reports:
         for fault in ('ownership','missing surface','position','normal','primary UV','contact UV'):
             rr=copy.deepcopy(row);aa=copy.deepcopy(actual);p=rr['parts'][1];f=aa[p['name']][0]
@@ -79,7 +93,7 @@ for row in manifest['assets']:
             elif fault=='normal':f[0]['n']=[f[0]['n'][0]+.01,*f[0]['n'][1:]]
             elif fault=='primary UV':f[0]['uv'][0]=[f[0]['uv'][0][0]+.01,f[0]['uv'][0][1]]
             else:f[0]['uv'][1]=[f[0]['uv'][1][0]+.01,f[0]['uv'][1][1]]
-            try:verify(rr,aa,source,owners)
+            try:verify(rr,aa,source,owners,pivot_reference)
             except AssertionError:controls.append(fault)
             else:raise AssertionError('Accepted corrupt '+fault)
     reports.append(dict(name=row['name'],source_sha256=row['source_sha256'],negative_controls=controls,**checked))

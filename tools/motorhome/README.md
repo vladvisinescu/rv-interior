@@ -1,5 +1,10 @@
 # Motorhome exterior prototypes, 2026-10-25
 
+Latest prototype: [door fit/self-contact and native Run45](../../docs/motorhome-door-fit-20261027.md).
+The installed closed-body payload remains the earlier Run44 checkpoint. Current
+editable sources/stages and pending native gates are in the [handoff](../../docs/motorhome-handoff.md).
+
+
 Current continuation: [2026-10-26 compact/larger audit and Cortado technical transfer](../../docs/motorhome-cortado-transfer-20261026.md).
 It distinguishes supported motorhome normal encoding from Cortado's failed
 encoding and records the first shader correction, protected source/cost audit,

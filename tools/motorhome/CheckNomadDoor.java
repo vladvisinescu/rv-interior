@@ -194,6 +194,10 @@ public class CheckNomadDoor {
                     throw new IllegalArgumentException("Unknown door side: "+side);
                 HINGE="NWNomad"+side+"Hinge";CLIP="NWNomad"+side+"Closing";
                 OPEN_DEGREES=side.equals("Rear")?-80:(side.equals("Passenger")?75:-75);
+            } else if("--clip".equals(args[i])) {
+                if(i+1>=args.length)throw new IllegalArgumentException("Use --clip NAME");
+                CLIP=args[++i];
+                require(CLIP.matches("NWNomad(Compact|Motorhome)?(Driver|Passenger|Rear)Closing"),"Unknown family clip");
             } else if(args[i].startsWith("--"))throw new IllegalArgumentException("Unknown option: "+args[i]);
             else files.add(args[i]);
         }

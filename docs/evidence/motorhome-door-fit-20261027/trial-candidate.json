@@ -1,0 +1,196 @@
+{
+  "world": "RVInteriorRepair_NomadDoors_20261027_Run45",
+  "data": "/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData",
+  "save": "/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/Saves/Sandbox/RVInteriorRepair_NomadDoors_20261027_Run45",
+  "source_save": "/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/Saves/Sandbox/RVInteriorRepair_FinishedMotorhomes_20261025_Run29",
+  "helper": "/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/mods/RVInteriorRepair/common/media/lua/client/NWNomadDoorTrial.lua",
+  "mod_lists": {
+    "/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/mods/default.txt": "1dbba53e64c2efe0254b70a9a3befc1cf75243ecbd800e6ce832ea6554197c73",
+    "/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/Saves/Sandbox/RVInteriorRepair_FinishedMotorhomes_20261025_Run29/mods.txt": "9b64957bc38857b6a6d75e3cf7d9c401e85fbf36f49f55920a3becfeb25e0eee"
+  },
+  "staged_files": [
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactIvoryBase.fbx",
+      "sha256": "ee58384c5e0aabdb4db7363073b9a328741b516d287f212acec35e89efd081a2"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactIvoryBase_DriverDoor.fbx",
+      "sha256": "39c8a3bb4d263abe8343e7cabad33b24905abefe29b4fd58afa4ac7f3ad1176a"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactIvoryBase_PassengerDoor.fbx",
+      "sha256": "8b9bfbff0d1b53149fa7230e8ffcae761fb095272c238b8ecd21c3771be82477"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactIvoryBase_RearDoor.fbx",
+      "sha256": "570fdc0b1899347bbfa81168607a081f4bdde5287f8ebab6ba8afe99c7a8c116"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/textures/Vehicles/NW_FinishedCompactIvoryBase_Mask.png",
+      "sha256": "88240128d5a77e7d2e0985cea2234c70156ea2f6817f84899cd0091d1b556b5b"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactForestBase.fbx",
+      "sha256": "bffee8015c3558d6e5639f0b599d37d06b0144796bdd968717cfefc46738bb77"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactForestBase_DriverDoor.fbx",
+      "sha256": "784ab42cc9d4f8508238db5d18a1ba86bb23f57f8007ebaed75c002e98bc6fc9"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactForestBase_PassengerDoor.fbx",
+      "sha256": "4cf0da1ef222aa7ca5f5f78db87b23709a615eac3183827e60a303ad6b7a454a"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactForestBase_RearDoor.fbx",
+      "sha256": "da911c8908d49db101a99eb0853f8a6c1af1be22e1e22d81f59bc1d58f5978cb"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/textures/Vehicles/NW_FinishedCompactForestBase_Mask.png",
+      "sha256": "77426b6e2614ee15774b9df2d1f2be74834f6589cb6f54efac37401b7e098ccb"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored.fbx",
+      "sha256": "708bac7712c046bf451e4d5144728074e6839d8136080f8a8080b8b3756e268d"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored_DriverDoor.fbx",
+      "sha256": "70ba82f495705ce2898f62a0f819178917ac32c26632ad93623356a789f9281d"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored_PassengerDoor.fbx",
+      "sha256": "4bee1f77f6eb6027af2ed63bea06b69f8f2e249a31751c9db572bca794b772cb"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored_RearDoor.fbx",
+      "sha256": "98027b33dc9fafc7e777b4d43ab2ca726ef523c3f2d7a958337a2849f494e268"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored_Mask.png",
+      "sha256": "ecf7d33f7732570334c95d711059e0d8265f104fe62784e7ae56c28fca498e16"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactForestArmored.fbx",
+      "sha256": "20fb3cbef4c77b3728714317a2845c55e10c52f6e1f825221a427c7dbcc1583d"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactForestArmored_DriverDoor.fbx",
+      "sha256": "228f093498a409117054e3eecc7661bffa49a53eaeafed420c897cca7a89e780"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactForestArmored_PassengerDoor.fbx",
+      "sha256": "1fb611c45aa5d34f00148afdace2222e51936912c0027d923a32d83ded648a41"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedCompactForestArmored_RearDoor.fbx",
+      "sha256": "202f626d7a78f415567be2326eec5115917d26a4a7216549c6c8916687f1cf9d"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/textures/Vehicles/NW_FinishedCompactForestArmored_Mask.png",
+      "sha256": "2da436f1b43b199b62b3654425cedd1f21ba4f361df7a0170300104e9290e855"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase.fbx",
+      "sha256": "4ada9aab55ad5421d43a393905d6cd44ecbe35003e7cf9381b1a98e611eaf2a2"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase_DriverDoor.fbx",
+      "sha256": "bc1749f9ca538ea30a30afa6636423b4df21364aa34e6fabf1858b5b6d78790a"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase_PassengerDoor.fbx",
+      "sha256": "8dde0ce120ab586a1af27906f729e1d1d9042122097a4842057a72721001c258"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase_RearDoor.fbx",
+      "sha256": "287a5f3057ef45ac760f0349e9397e0cce2a35a9b76b7614bdda4cf1d8d24836"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase_Mask.png",
+      "sha256": "6c08c3b92baebf7cdf26257d82c0ca4486d7607090bd8b64c75059f5e59d713c"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase.fbx",
+      "sha256": "85b68a6d77d10986b5573a27e7cf7454e94757873e7cb4f2976abfadecb58eec"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase_DriverDoor.fbx",
+      "sha256": "790132dd254250d7bc517c82ba85efc1d4ec73f512411032d14af347fc6657e4"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase_PassengerDoor.fbx",
+      "sha256": "803fe549fe1480a6bdbcac9e6c00781e4befafc85a79f58596d372844e8b8b91"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase_RearDoor.fbx",
+      "sha256": "b6b903180063938cebf0cf669879a094569f93274c6bf084f064b6314703e8cc"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase_Mask.png",
+      "sha256": "a3dcdedc61ca55d71eaa6721264b67bf2e9779ec144c16fead749bc6cb68f1f0"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored.fbx",
+      "sha256": "e24f748ad9518b8b62989bab55a86a4fbd247e00bf79e149166a503c6af35921"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored_DriverDoor.fbx",
+      "sha256": "200eb462b6999fda74415ed7cef9c1dd5ee0f81c02ad47c025fbdbaaf806c74f"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored_PassengerDoor.fbx",
+      "sha256": "110683b49b5ec48e27640aed953eb884016ce5c75b545d197272cd2e82c97eab"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored_RearDoor.fbx",
+      "sha256": "41e55a447106d3ce8adb54adb882fc4d5e969661018d9b5eca774f5b172d4781"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored_Mask.png",
+      "sha256": "953ea9fec4453539353d5794d9e091e40d5ae138c19900648725a3c4937b83b0"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored.fbx",
+      "sha256": "73f60565b56e146d02d7dd8c194f8e8f693648ab0cf69b6c8c5ec537f5391a9d"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored_DriverDoor.fbx",
+      "sha256": "070e61d53d79c5209ac64d945c162a15117ff2b26adda41e0d76fb934487de13"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored_PassengerDoor.fbx",
+      "sha256": "aeb8f88b1c6803d566c49d354d5a7fb64bda468dbb82fca6bdf4768131a32e91"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored_RearDoor.fbx",
+      "sha256": "6eef7cde0e814e65d9dc6a54be97eba514677927f5254dd56f4a09984e205037"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored_Mask.png",
+      "sha256": "2ffbf3130fe2baae708d266187dd11d607b9bca7582b42325b755e24cc5c9359"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/scripts/vehicles/NW_FinishedMotorhomes.txt",
+      "sha256": "fec05c61b73b6f4e82e27c79c571ff6a40f7cc918874afdc244419938f49cfac"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/shaders/NW_MotorhomeDoor.vert",
+      "sha256": "e34b7bca108e618b68f9f0507a9c6280b11e4aacb3c8c49651c3e58d9a261808"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/shaders/NW_MotorhomeDoor.frag",
+      "sha256": "14cbbfcaceb70736af4dd8c4a90c660543684665099310662e741005a81d4ebf"
+    },
+    {
+      "path": "mods/RVInteriorRepair/common/media/lua/client/NWNomadDoorTrial.lua",
+      "sha256": "33924e2cff758842ae6dfd4e7c0bbc83113afec069deb0ff170479762e25a20b"
+    }
+  ],
+  "preference_hashes": {
+    "latestSave.ini": "626fe3c92f25e0ad91934d46debf2bda2ac354d55997beeb7173c5e8bb404eb5",
+    "options.ini": "241aa0b8718585f79f9de2b4b0b3edb26b24f7617605e84967458dcc40ca876d"
+  },
+  "scope": "isolated Mac door prototype; exact fresh restoration; no normal game/Deck/list changes",
+  "cold_helper_sha256": "f85dd8e4f0d611964fb8572f632914a0c43fbfb303cfa703ef9251d2f13f4c50",
+  "warm_normal_quit": true
+}

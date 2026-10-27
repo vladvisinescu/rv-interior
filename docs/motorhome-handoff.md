@@ -4,7 +4,9 @@ Scope: compact + larger Nomads, ivory/forest, base/armored (eight). COD-97 and
 COD-123 remain In Progress. User now requests exclusive focus on these two
 families, substantial reviewable chunks, and Mac-only testing/deployment.
 
-Latest prototype: [contact shading and Run44 evidence](motorhome-contact-20261027.md),
+Latest tested prototype: [door fit, self-contact and native Run45](motorhome-door-fit-20261027.md).
+It remains separate from the installed payload. Installed rendering checkpoint:
+[contact shading and Run44 evidence](motorhome-contact-20261027.md),
 following [shell/cab refinement](motorhome-refinement-20261027.md).
 All eight installed body FBXs use the measured native profile: two-segment
 1.5–2 mm returns and three-segment existing cab contours, with exact evaluated
@@ -72,18 +74,34 @@ its existing enabled state was preserved. User explicitly directs no further
 Deck access. Jira native images 10056/10057 and caption 10670 belong to Run42;
 new Run43/44 evidence has its own dated record. No publishing is authorized.
 
-Next: [native leaf prototype and measured fit findings](motorhome-door-prototype-20261027.md).
-All eight fixed/three-leaf assemblies preserve every source corner attribute;
-24 rigid rigs and 32 native imports pass, with six source and three native
-corruption controls per family. Stages are
-`.local/motorhome-doors-20261027/{compact,large}-v1/`. They are not installed.
-Every-degree sweeps find internal step/threshold contacts and armored rear-bumper
-contacts; hinge/trim/seal contacts remain explicitly reported. Resolve bounded
-source-fit issues and per-part occlusion before native bindings/runtime.
-The installed bake belongs to fused closed visual doors. Keep the current 35 mm wheel
-gap, 55 mm recess, door/arch, cargo and spare clearances as baselines. Wheel
-refinement needs a separate finished-wheel stage/binding to preserve legacy
-NWBlockCamper. Native animated leaves need each family's owner partitions,
-pivots and opening angles, followed by normal actions and restart checks.
-Broader shell/wheel/cab/equipment detail, mapped interiors, driving/suspension,
-performance and independent-client MP remain open. Do not close COD-113–116/122.
+Latest editable door-fit masters (not the older installed ShellCab sources):
+
+* Compact `.local/motorhome-door-fit-20261027/compact-v1/Nomad_compact_DoorFit_v1.blend`,
+  SHA `7f82e64dd79d924d1cdc659e592ebbebf1d731eea75c4ba4f064c251f1caffca`.
+* Larger `.local/motorhome-door-fit-20261027/large-v1/Nomad_large_DoorFit_v1.blend`,
+  SHA `741e257ed087353b593299147d83889c2ec35808b120be89da489bd7784ab347`.
+
+Current rigs: `.local/motorhome-door-fit-20261027/{compact,large}-rig-v2/`.
+Self-contact stages: `compact-self-contact-v1/` and `large-self-contact-v3/` under
+the same root. They supersede the uncorrected [earlier staging experiment](motorhome-door-prototype-20261027.md).
+Every-degree sweeps now clear steps/thresholds/armored rear bumpers at all 1,864
+poses. Preserve explicitly reported hinge/trim/seal mating contacts. All eight
+fixed/three-leaf assemblies preserve their bounded-fit source corners/normals/UVs;
+24 rigs and all 32 bundled imports pass, with corruption controls. Preserve the
+family-specific clip names and each family's own original pivots/angles.
+
+Run45 native Open/Close passes all three parts on all eight variants; ordinary
+driver entry/exit passes on compact/larger Ivory. Normal quit and full application
+restart retain both saved-open drivers; close/locked rejection/unlocked reopening
+pass. This is 56 warm + six cold steps, not complete damage/driving acceptance.
+Rear base/armored views and both size side openings are recorded in the dated
+evidence. The temporary Tour payload/preferences were restored exactly, helper
+removed and lists unchanged. No standard payload promotion or Deck access.
+
+Next: native windows/damage/part removal and interruption checks; then an
+assembly-aware installed manifest/host contract and Mac-only deployment. Keep the
+current 35 mm wheel gap, 55 mm recess, door/arch, cargo and spare clearances as
+baselines. Wheel refinement needs a separate finished-wheel stage/binding to
+preserve legacy NWBlockCamper. Broader shell/wheel/cab/equipment detail, mapped
+interiors, driving/suspension, performance and independent-client MP remain open.
+Do not close COD-113–116/122.
