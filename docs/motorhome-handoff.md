@@ -10,6 +10,12 @@ Nomads. Native individual removal exposed and then verified a B42 import-Z
 correction; cab fracture contrast remains open. No canonical promotion. Tour
 has been restored exactly and handed to the Cortado chat for Run50; coordinate
 before reusing the game. New room maps remain offline stages only.
+The world-guarded Run51 interior harness is ready under
+`tools/motorhome/interiors/`: normal rear entry/return, native walking/storage,
+bed Rest, lamp/oven actions, eight distinct assignments and a cold restart.
+It has not run yet. Its installer takes a fresh Tour snapshot only after the
+other chat's explicit cleanup handoff; it preserves that snapshot rather than
+copying unrelated current checkout changes into the shared session.
 
 Earlier tested prototype: [door fit, self-contact and native Run45](motorhome-door-fit-20261027.md).
 It remains separate from the installed payload. Installed rendering checkpoint:

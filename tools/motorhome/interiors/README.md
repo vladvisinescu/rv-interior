@@ -26,3 +26,32 @@ Nomad IDs. It refuses existing cell collisions. Repeated registration rejects
 coordinate/generator/alias remaps and preserves prior allocations and cargo.
 The independent binary reader rejects blocked aisles, missing roofs, incomplete
 beds and unsupported lamps. These host checks do not establish native acceptance.
+
+The development-only `prepare-runtime.py` / `native-trial.lua` pair prepares a
+new Run51 clone of the already disposable Run48 world. Obtain the other chat's
+explicit Tour cleanup handoff first. The preparer refuses a running Tour or
+existing trial, verifies candidate hashes, takes fresh exact payload/preferences
+backups, and changes no enabled lists. It combines the room stage with the
+37-part bodywork candidate; neither is promoted to the main payload.
+
+In the isolated game, `NWNomadLiving.enter(1)` requests ordinary rear entry into
+the first owned compact fixture. `NWNomadLiving.runRoom()` checks its actual
+native enclosure/objects, full aisle, normal storage transfers, bed Rest, lamp
+toggle and, for larger rooms, oven toggle. `NWNomadLiving.exit()` requests the
+normal return and compares the exterior parts, cargo and keys. `all()` runs the
+same sequence on all eight. Fixture positioning, god mode/unlimited carry and
+temporary pencils for empty-container transfers are explicit setup; no room
+furniture, stock, allocation or generator is injected by the trial helper.
+
+After all eight return, normal save/quit and a full application restart are
+required. Cold startup compares saved exterior state and assignments; repeat
+`all()` to check saved room cargo and native access. Existing unrelated pool
+records are compared, and their actual baseline count is logged so an empty
+baseline cannot be presented as saved-world migration acceptance. MP and
+physical-controller checks remain separate. Lamp height/color assertions and
+native Rest may expose prototype defects; no pass is assumed in advance.
+
+Run `prepare-runtime.py cleanup` only after normal quit. It refuses intervening
+payload or enabled-list changes, retains raw evidence and the disposable world,
+and restores the exact fresh Tour snapshot/preferences. It never launches the
+game or accesses the normal installation or Deck.
