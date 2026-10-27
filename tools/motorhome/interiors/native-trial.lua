@@ -39,8 +39,12 @@ local function hide()
  for i=0,getNumClassFields(c)-1 do local f=getClassField(c,i);if f:getName()=='commandLine' then getClassFieldVal(c,f):unfocus();break end end
  c:setVisible(false)
 end
+local function detachReturnListener()
+ if N.returnListener then RVInteriorAPI.off('RVInterior.transition','nomad.living_return');N.returnListener=nil end
+end
 local function stop(reason)
  if N.pending then Events.OnTick.Remove(N.pending);N.pending=nil end
+ detachReturnListener()
  if reason then log('FAIL',N.index,reason) end
  N.running=false;hide();setGameSpeed(0)
 end
@@ -255,17 +259,65 @@ function N.runRoom(done)
  end
  walk(getSquare(x+1,y+layout.length-1,0),nextRow,'FULL_CENTRAL_AISLE')
 end
+local function returnLocation(v,returnX,returnY)
+ local function matches(x,y)
+  -- Native teleportTo may truncate fractional world coordinates. Match the
+  -- actual safe exit tile, rather than demanding a floating-point centre.
+  return math.floor(returnX)==math.floor(x) and math.floor(returnY)==math.floor(y)
+ end
+ local rear=v:getScript():getAreaById('TruckBed')
+ if rear then local point=v:areaPositionWorld(rear);if matches(point:getX(),point:getY()) then return 'rear' end end
+ -- The existing RV return intentionally permits an ordinary native side exit
+ -- when rear placement is unavailable. Verify an exact native exit tile.
+ for seat=0,v:getScript():getPassengerCount()-1 do
+  local outside=v:getPassengerPosition(seat,'outside')
+  if outside and not v:isExitBlocked(seat) then
+   local areaId=outside:getArea();local x,y
+   if areaId then
+    local area=v:getScript():getAreaById(areaId)
+    if area then local point=v:areaPositionWorld4PlayerInteract(area,Vector2.new());if point then x,y=point:getX(),point:getY() end end
+   else
+    local position=v:getPassengerPositionWorldPos(outside,Vector3f.new())
+    x,y=position:x(),position:y()
+   end
+   if x and matches(x,y) then return 'native_side_'..seat end
+  end
+ end
+ return nil
+end
 function N.exit(done)
  local p=guard();assert(not N.pending);local r=room();local s=state()
- local ok,why=RVInteriorAPI.requestExit(p,r);assert(ok,why)
- wait('GUARDED_REAR_RETURN',50,function()
-  if RVInteriorAPI.getPlayerContext(p) or p:getVehicle() then return false end
+ local returned,recovered
+ assert(RVInteriorAPI.on('RVInterior.transition','nomad.living_return',function(event)
+  if event.playerId~=p:getOnlineID() or event.vehicleName~=r.vehicleName or event.interiorInstance~=r.interiorInstance then return end
+  if event.phase=='exited' then
+   findVehicles();local v=N.vehicles[N.index]
+   returned={event=event,x=p:getX(),y=p:getY(),z=p:getZ()}
+   if v and v:getId()==event.vehicleId then returned.location=returnLocation(v,returned.x,returned.y) end
+   log('RETURN_NATIVE_EVENT_POSITION',N.index,returned.x,returned.y,returned.z)
+  elseif event.phase=='exit_recovered' then recovered=true end
+ end),'Return listener already owned');N.returnListener=true
+ local ok,why=RVInteriorAPI.requestExit(p,r)
+ if not ok then detachReturnListener();error(why) end
+ wait('GUARDED_RETURN',50,function()
+  assert(not recovered,'Native return recovered inside instead of completing')
+  if not returned or RVInteriorAPI.getPlayerContext(p) or p:getVehicle() then return false end
   findVehicles();return N.vehicles[N.index]~=nil
  end,function()
+  detachReturnListener()
   local v=currentVehicle();local now=vehicleSnapshot(v);assert(now.instance==s.rooms[N.index],'Exterior assignment changed')
+  assert(returned.event.vehicleId==v:getId(),'Native completion belongs to another loaded vehicle')
   checkVehicle(s.before[N.index],now,true);same(s.oldPools,oldPools(),'unrelated allocations')
-  local point=v:areaPositionWorld(assert(v:getScript():getAreaById('TruckBed')))
-  assert((p:getX()-point:getX())^2+(p:getY()-point:getY())^2<9,'Return did not arrive at owned rear')
+  assert(returned.location,'Native completion position does not match an actual owned exit tile')
+  local square=p:getCurrentSquare()
+  assert(square and square:getFloor() and square:isFree(false) and math.floor(p:getZ())==math.floor(v:getZ()),'Native return is not a safe exterior floor')
+  -- Certify the exact native tile at the event. Subsequent collision settling
+  -- can cross its edge (Run54: Y 9941.994141 beside side-exit tile 9942).
+  -- Independently bound settlement to one tile and require a safe floor above;
+  -- nearby placement alone never substitutes for the exact native event proof.
+  local dx,dy=p:getX()-returned.x,p:getY()-returned.y
+  assert(dx*dx+dy*dy<=1 and math.floor(returned.z)==math.floor(p:getZ()),'Player moved more than one tile after native completion')
+  log('RETURN_TARGET_CONFIRMED',N.index,r.vehicleName,r.interiorInstance,returned.event.vehicleId,returned.location,p:getX(),p:getY())
   s.saved[N.index]=now;log('RETURN_PARTS_CARGO_KEYS_POWER',N.index,now.instance,now.battery)
   if done then done()else hide();setGameSpeed(0)end
  end)

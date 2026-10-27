@@ -1,0 +1,17 @@
+{
+  "world": "RVInteriorRepair_NomadLiving_20261027_Run51",
+  "scope": "retained incomplete pilot; corrected-harness native rerun required",
+  "normal_quit": true,
+  "exact_cleanup": true,
+  "files": {
+    "console.txt": "3232eed8110ecbfaa7f684936fb94ed5f3b4fcc09e056415f0a486de72e02beb",
+    "helper-used.lua": "b65ca4937d44ae31d0e094ec6ec989831983f9383e11df82dd232548944d9fac",
+    "session.json": "df087b3f15f60efa998d2f4656222c893a3cc0140bd4ff970654f4bd69acffe9",
+    "cleanup.json": "40f28ab87b94486bf0fc08b3b339ebc7fc2f932aa82473e25c8f2917825b7cc6"
+  },
+  "compact_rooms_checked": 1,
+  "storage_round_trips": 7,
+  "ordinary_return_completed": true,
+  "expected_harness_failure": "furniture-only mattress Rest assertion",
+  "console_lookup_pilots": "dot lookups failed despite live helper; explicit bracket lookup completed the native return"
+}

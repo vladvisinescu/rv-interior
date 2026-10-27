@@ -6,7 +6,7 @@ warm transcript substituted for cold evidence are rejected. This certifies only
 the recorded disposable SP checks, not Sleep, MP, controller or performance.
 """
 from pathlib import Path
-import hashlib,json,re,sys
+import hashlib,json,math,re,sys
 
 HERE=Path(__file__).resolve().parent
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -41,7 +41,7 @@ def verify(path,world,cold):
         expected=roles(family);subset=[r for r in rows if len(r)>1 and r[1]==str(index)]
         labels={r[2] for r in subset if r[0]=='PASS' and len(r)>2}
         needed={'NATIVE_REAR_TARGET','GUARDED_ENTRY','LOADED_NATIVE_POWER','FULL_CENTRAL_AISLE',
-            'NATIVE_BED_REST','GET_UP_AND_RETURN_AISLE','NORMAL_LAMP_TOGGLE','NORMAL_LAMP_RESTORE','GUARDED_REAR_RETURN'}
+            'NATIVE_BED_REST','GET_UP_AND_RETURN_AISLE','NORMAL_LAMP_TOGGLE','NORMAL_LAMP_RESTORE','GUARDED_RETURN'}
         if family=='large':needed|={'NORMAL_OVEN_TOGGLE','NORMAL_OVEN_RESTORE'}
         require(needed<=labels,f'Missing native phase for fixture {index}: {sorted(needed-labels)}')
         for role in expected:
@@ -68,7 +68,17 @@ def verify(path,world,cold):
         require(complete and all(int(r[2])==len(expected) for r in complete),'Normal room actions did not finish')
         returns=[r for r in subset if r[0]=='RETURN_PARTS_CARGO_KEYS_POWER']
         require(returns and all(int(r[2])==instance and 0<float(r[3])<=1 for r in returns),'Native correct-vehicle return/snapshot proof missing')
-        result.append(dict(fixture=index,family=family,instance=instance,key=key,containers=len(expected),rest_modes=sorted(set(modes))))
+        targets=[r for r in subset if r[0]=='RETURN_TARGET_CONFIRMED']
+        require(targets and all(r[2]==canonical and int(r[3])==instance and int(r[4])>=0 and r[5] in ('rear','native_side_0','native_side_1') for r in targets),
+            'Native completion event and exact owned exit-tile proof missing')
+        positions=[r for r in subset if r[0]=='RETURN_NATIVE_EVENT_POSITION']
+        require(len(positions)==len(targets) and positions,'Exact native completion position missing')
+        for position,target in zip(positions,targets):
+            start=list(map(float,position[2:5]));settled=list(map(float,target[6:8]))
+            require(all(math.isfinite(v) for v in start+settled) and start[2]==0,'Invalid native exterior coordinates')
+            require(sum((a-b)**2 for a,b in zip(start[:2],settled))<=1,
+                'Settled position moved more than one tile after native completion')
+        result.append(dict(fixture=index,family=family,instance=instance,key=key,containers=len(expected),rest_modes=sorted(set(modes)),return_locations=sorted({r[5] for r in targets})))
     return result,rows
 
 if __name__=='__main__':
@@ -79,11 +89,11 @@ if __name__=='__main__':
     require(sha(warm)!=sha(cold),'Same transcript supplied as warm and cold')
     a,rows=verify(warm,world,False);b,_=verify(cold,world,True)
     for warm_row,cold_row in zip(a,b):
-        require({k:v for k,v in warm_row.items() if k!='rest_modes'}=={k:v for k,v in cold_row.items() if k!='rest_modes'},
+        require({k:v for k,v in warm_row.items() if k not in ('rest_modes','return_locations')}=={k:v for k,v in cold_row.items() if k not in ('rest_modes','return_locations')},
             'Assigned rooms, keys or native roles changed across cold restart')
     baselines=[r for r in rows if r[0]=='UNRELATED_ALLOCATION_BASELINE'];require(len(baselines)==1,'Unrelated-allocation baseline missing/ambiguous')
     receipt=dict(scope='complete recorded disposable Mac SP native room workflows; Sleep/MP/controller/performance remain separate',
-        world=world,fixtures=a,cold_rest_modes={r['fixture']:r['rest_modes'] for r in b},container_round_trips_per_phase=sum(r['containers'] for r in a),
+        world=world,fixtures=a,cold_rest_modes={r['fixture']:r['rest_modes'] for r in b},cold_return_locations={r['fixture']:r['return_locations'] for r in b},container_round_trips_per_phase=sum(r['containers'] for r in a),
         unrelated_pools=int(baselines[0][1]),unrelated_records=int(baselines[0][2]),
         evidence={str(p):sha(p) for p in (session_path,helper,warm,cold)})
     out.write_text(json.dumps(receipt,indent=2)+'\n');print('PASS eight native room owners, normal actions/returns and cold identity/cargo preservation')

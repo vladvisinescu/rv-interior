@@ -2,23 +2,35 @@
 
 Scope: compact + larger Nomads, ivory/forest, base/armored (eight). COD-97 and
 COD-123 remain In Progress. User now requests exclusive focus on these two
-families, substantial reviewable chunks, and Mac-only testing/deployment.
+families, substantial reviewable chunks, and Mac-only runtime testing.
 
 Latest work: [native bodywork/glazing and new room prototypes](motorhome-bodywork-prototype-20261027.md).
 Run48 passes ordinary part/lock/replacement/cold workflows for eight 37-part
 Nomads. Native individual removal exposed and then verified a B42 import-Z
 correction; cab fracture contrast remains open. No canonical promotion.
-Latest: [Run51 compact interior pilot](motorhome-interiors-native-20261027.md)
-passed normal rear entry, native red light/tabletop height, full aisle and seven
-storage round trips. The mattress uses PZ's ground Rest fallback; a furniture-
-only harness assertion was corrected offline and needs rerunning. After the
-other chat's Run50 cleanup handoff, this chat took a fresh Tour snapshot and
-exclusive reservation. The Mac then locked: Run51 is paused, manual unlock was
-requested, and normal return/quit/cleanup are pending. Do not reuse Tour until
-this chat explicitly releases it. New room maps remain temporary trial assets.
-The world-guarded harness is under `tools/motorhome/interiors/`; all-eight/cold,
-larger-room, lamp/oven and return comparisons remain pending. No unrelated
-current checkout changes were copied into the shared session.
+Latest: [completed Run55 native room acceptance](motorhome-interiors-native-20261027.md).
+All eight pass complete warm and cold workflows: 184 storage round trips,
+native bed Rest/get-up, red lamp/oven actions, powered larger fridge/freezer,
+distinct room/key ownership, actual contents/parts/cargo/power and sixteen owned
+native returns. Ten unrelated pools/twelve existing records stay unchanged.
+Exact native placement is checked at completion; a separate safe-floor guard
+bounds later settling to one tile (observed maximum 0.328149). Eleven evidence
+negative controls pass; Run51–54 failures remain explicit historical pilots.
+All runs normally quit and restored their exact fresh Tour snapshots/preferences.
+Run55's helper is removed, lists/source save unchanged; Tour is closed and
+explicitly released to the Cortado chat. Coordinate before any new runtime use.
+New room/bodywork assets are temporary candidates; no canonical promotion.
+The user reauthorized Deck sync: the current canonical common/42 payload passed
+full validation and checksum deployment, preserving the enabled state. No Deck
+game was launched. The Mac awake assertion expires at 02:00 Madrid on 28 October.
+
+Next cab diagnostic is prepared, not installed or natively tested:
+`.local/motorhome-bodywork-20261027/payload-gpu-diagnostic-v1/`. Only the two
+fixed-body fragment programs differ from frozen v8. Glass shows actual moderate
+state in red, severe in green and absolute crack-coordinate Y in blue, with
+diagnostic alpha 1. Offline Mac compile/link confirms active TextureRust and both
+damage matrices for each size; this proves no native visual result or design
+acceptance. Obtain a fresh coordinated Tour reservation before a diagnostic run.
 
 Earlier tested prototype: [door fit, self-contact and native Run45](motorhome-door-fit-20261027.md).
 It remains separate from the installed payload. Installed rendering checkpoint:
@@ -85,9 +97,10 @@ is distinct from temporary Tour restoration. Live Blender is shared with another
 chat; this Nomad chunk used background processes and did not switch its scene.
 PZ MCP is not exposed here; static capability discovery is not live readiness.
 
-The final requested Deck sync of the preceding rendering prototype succeeded;
-its existing enabled state was preserved. User explicitly directs no further
-Deck access. Jira native images 10056/10057 and caption 10670 belong to Run42;
+The requested Deck sync of that rendering prototype succeeded and preserved
+its enabled state. The later no-Deck direction was superseded for synchronization
+by the current explicit request recorded above; runtime testing remains Mac-only.
+Jira native images 10056/10057 and caption 10670 belong to Run42;
 new Run43/44 evidence has its own dated record. No publishing is authorized.
 
 Latest editable door-fit masters (not the older installed ShellCab sources):

@@ -1,0 +1,73 @@
+{
+  "source_warm_sha256": "748d149dfae18f8853426e2630af6b082d42de249f3618effcd7848bdeeb89c2",
+  "checker_sha256": "2eecb1a5f330a35b74faeb06aa4327837158766dd0775cfa6f67e1c976a07989",
+  "positive_warm": true,
+  "negative_controls": [
+    {
+      "control": "missing-native-completion-position",
+      "rejected": true,
+      "reason": "Exact native completion position missing",
+      "sha256": "bb9d4fee7921432316f46e4760e0ec6997510af0b6a9539209f213dc34aa87c2"
+    },
+    {
+      "control": "missing-native-target",
+      "rejected": true,
+      "reason": "Native completion event and exact owned exit-tile proof missing",
+      "sha256": "b34cbdef1ed6c18f7a2fde7544315578cf479711a852decd17fd663b746df35f"
+    },
+    {
+      "control": "missing-real-withdraw",
+      "rejected": true,
+      "reason": "Missing actual container access/withdraw: 0:0:carpentry_01_16:0",
+      "sha256": "5f904512e6c323a9dda1ccfa5c531b521e2f252c736f6611704d98a330ba284b"
+    },
+    {
+      "control": "wrong-native-emitted-color",
+      "rejected": true,
+      "reason": "Wrong native lamp placement/emitted RGB",
+      "sha256": "cd6fb72b9777cd5b7ba229506a10a04b0187f6a3ea2bb690140aa15312deb706"
+    },
+    {
+      "control": "large-post-event-displacement",
+      "rejected": true,
+      "reason": "Settled position moved more than one tile after native completion",
+      "sha256": "73ce56343feeb7f15506e78e044f69f6d18cbc4dcf522fc7149b3114f74974a1"
+    },
+    {
+      "control": "two-vehicles-one-room",
+      "rejected": true,
+      "reason": "Two fixtures own the same room",
+      "sha256": "6dcec83fc680ba1302fedc77424a18e010578ee00a739b4322a022696e38af9b"
+    },
+    {
+      "control": "warm-substituted-for-cold",
+      "rejected": true,
+      "reason": "Cold exterior proof is absent or warm/cold transcripts are mixed",
+      "sha256": "748d149dfae18f8853426e2630af6b082d42de249f3618effcd7848bdeeb89c2"
+    },
+    {
+      "control": "actual-failed-pilot-51",
+      "rejected": true,
+      "reason": "Failed or empty native room trial: /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-interiors-20261027/runtime/console.txt",
+      "sha256": "3232eed8110ecbfaa7f684936fb94ed5f3b4fcc09e056415f0a486de72e02beb"
+    },
+    {
+      "control": "actual-failed-pilot-52",
+      "rejected": true,
+      "reason": "Failed or empty native room trial: /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-interiors-20261027/runtime-run52/console.txt",
+      "sha256": "6c44f25e8b0d6bc51de0c44fd0914d0eef72dae30f9b48eb7c8dbeac251ad7da"
+    },
+    {
+      "control": "actual-failed-pilot-53",
+      "rejected": true,
+      "reason": "Failed or empty native room trial: /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-interiors-20261027/runtime-run53/console.txt",
+      "sha256": "b7f243b4576930ce0127e5235266abdf35a7d1d7f611be109b86f5ac013197d4"
+    },
+    {
+      "control": "actual-failed-pilot-54",
+      "rejected": true,
+      "reason": "Failed or empty native room trial: /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-interiors-20261027/runtime-run54/console.txt",
+      "sha256": "2a113a897d2e80346283461da7dc69661e930ac49f3cb4742399593be638066b"
+    }
+  ]
+}

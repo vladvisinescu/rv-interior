@@ -1,0 +1,27 @@
+{
+  "world": "RVInteriorRepair_NomadLiving_20261027_Run52",
+  "scope": "retained incomplete pilot; corrected-harness native rerun required",
+  "normal_quit": true,
+  "exact_cleanup": true,
+  "files": {
+    "console.txt": "6c44f25e8b0d6bc51de0c44fd0914d0eef72dae30f9b48eb7c8dbeac251ad7da",
+    "helper-used.lua": "d978f2eb23216d71407e0661bc50355987d260e29f27b0beb48ec807fb3fc9c4",
+    "session.json": "6225e050f0f51e627965a496d2fdf83db174035a9e48a7f8a74f838314fb6d99",
+    "cleanup.json": "40f28ab87b94486bf0fc08b3b339ebc7fc2f932aa82473e25c8f2917825b7cc6"
+  },
+  "compact_rooms_checked": 3,
+  "storage_round_trips": 21,
+  "completed_return_snapshots": 2,
+  "expected_harness_failure": "rear-only location assertion rejected actual native side fallback",
+  "settled_player": [
+    10810,
+    9932,
+    0
+  ],
+  "native_side_point": [
+    10810.709961,
+    9932.25
+  ],
+  "side_point_uses_same_native_tile": true,
+  "cab_heading_zero": "actual front view observed; cab fracture readability remains open"
+}

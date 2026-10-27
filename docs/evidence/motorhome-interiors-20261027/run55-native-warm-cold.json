@@ -1,0 +1,171 @@
+{
+  "scope": "complete recorded disposable Mac SP native room workflows; Sleep/MP/controller/performance remain separate",
+  "world": "RVInteriorRepair_NomadLiving_20261027_Run55",
+  "fixtures": [
+    {
+      "fixture": 1,
+      "family": "compact",
+      "instance": 2,
+      "key": 19167720,
+      "containers": 7,
+      "rest_modes": [
+        "ground_beside_selected_bed"
+      ],
+      "return_locations": [
+        "rear"
+      ]
+    },
+    {
+      "fixture": 2,
+      "family": "compact",
+      "instance": 3,
+      "key": 8293031,
+      "containers": 7,
+      "rest_modes": [
+        "ground_beside_selected_bed"
+      ],
+      "return_locations": [
+        "rear"
+      ]
+    },
+    {
+      "fixture": 3,
+      "family": "compact",
+      "instance": 25,
+      "key": 14263383,
+      "containers": 7,
+      "rest_modes": [
+        "ground_beside_selected_bed"
+      ],
+      "return_locations": [
+        "rear"
+      ]
+    },
+    {
+      "fixture": 4,
+      "family": "compact",
+      "instance": 16,
+      "key": 82425107,
+      "containers": 7,
+      "rest_modes": [
+        "ground_beside_selected_bed"
+      ],
+      "return_locations": [
+        "native_side_0"
+      ]
+    },
+    {
+      "fixture": 5,
+      "family": "large",
+      "instance": 7,
+      "key": 86097270,
+      "containers": 16,
+      "rest_modes": [
+        "furniture"
+      ],
+      "return_locations": [
+        "native_side_0"
+      ]
+    },
+    {
+      "fixture": 6,
+      "family": "large",
+      "instance": 15,
+      "key": 73681389,
+      "containers": 16,
+      "rest_modes": [
+        "furniture"
+      ],
+      "return_locations": [
+        "native_side_0"
+      ]
+    },
+    {
+      "fixture": 7,
+      "family": "large",
+      "instance": 13,
+      "key": 85418295,
+      "containers": 16,
+      "rest_modes": [
+        "furniture"
+      ],
+      "return_locations": [
+        "rear"
+      ]
+    },
+    {
+      "fixture": 8,
+      "family": "large",
+      "instance": 1,
+      "key": 63491621,
+      "containers": 16,
+      "rest_modes": [
+        "furniture"
+      ],
+      "return_locations": [
+        "rear"
+      ]
+    }
+  ],
+  "cold_rest_modes": {
+    "1": [
+      "ground_beside_selected_bed"
+    ],
+    "2": [
+      "ground_beside_selected_bed"
+    ],
+    "3": [
+      "ground_beside_selected_bed"
+    ],
+    "4": [
+      "ground_beside_selected_bed"
+    ],
+    "5": [
+      "furniture"
+    ],
+    "6": [
+      "furniture"
+    ],
+    "7": [
+      "furniture"
+    ],
+    "8": [
+      "furniture"
+    ]
+  },
+  "cold_return_locations": {
+    "1": [
+      "rear"
+    ],
+    "2": [
+      "rear"
+    ],
+    "3": [
+      "native_side_0"
+    ],
+    "4": [
+      "native_side_0"
+    ],
+    "5": [
+      "native_side_0"
+    ],
+    "6": [
+      "rear"
+    ],
+    "7": [
+      "rear"
+    ],
+    "8": [
+      "rear"
+    ]
+  },
+  "container_round_trips_per_phase": 92,
+  "unrelated_pools": 10,
+  "unrelated_records": 12,
+  "evidence": {
+    ".local/motorhome-interiors-20261027/runtime-run55/session.json": "ca1e69b5bdb42c2d266fe4e225248f8bc39170c24ea97bab6f7fb9e2f8a59c09",
+    ".local/motorhome-interiors-20261027/runtime-run55/helper-used.lua": "125dad6c99eab1a1b852ad0baa0e4bdc2645c7e89828d2248007faaf0dacfdc2",
+    ".local/motorhome-interiors-20261027/runtime-run55/warm/console.txt": "748d149dfae18f8853426e2630af6b082d42de249f3618effcd7848bdeeb89c2",
+    ".local/motorhome-interiors-20261027/runtime-run55/console.txt": "1e7f0d14c3e96210b97a010fe294cc7a37792cd978c42fb4f108175fa6f77d2e"
+  }
+}

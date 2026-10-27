@@ -1,15 +1,16 @@
 # Original Nomad room prototypes
 
-Offline stages only. Nothing here changes installed maps, allocated rooms or
-enabled mods. Native walking, storage, sleep, red light/power, return, independent
-room ownership and cold persistence remain pending under COD-117–119/122.
+Staged prototypes, not canonical map promotion. The explicit disposable Mac
+Run55 trial passes all eight native walking/storage/Rest/light/power/return and
+warm/cold identity/content checks. Actual Sleep, controller and independent MP
+remain separate under COD-117–119/122; see the dated native record below.
 
 The compact room is 3×5 with a full makeshift mattress, military locker, supplies,
 one red lamp on a utility crate and shag carpet. The larger room is 3×8 with a
 full bed, wardrobe, supply crates, oven, sink, fridge/freezer, water, the same red
 lamp and shag. Both preserve the whole central aisle and add no chairs or TV.
-Lamp support/footprints come from the installed B42 tile definitions; its actual
-native vertical placement and emitted light still require inspection.
+Lamp support/footprints come from the installed B42 tile definitions; Run55
+confirms native offset −2 and emitted RGB181/255,45/255,70/255 on all eight.
 
 Create a fresh ignored stage, then check it:
 
@@ -71,4 +72,12 @@ returns, cold exterior proof and unchanged room/key identities. The helper itsel
 asserts saved room/exterior item identity, contents and unrelated allocation
 preservation before emitting completion. The checker rejects failed/incomplete
 pilots and a warm transcript reused as cold evidence. Its negative check rejects
-the actual incomplete Run51 pilot; positive native acceptance remains pending.
+the actual failed Run51–54 pilots. Complete Run55 warm/cold evidence passes,
+along with eleven meaningful evidence corruption/missing-phase controls.
+Return proof waits for the actual `exited` API event and verifies the owned
+vehicle's exact native rear or side-exit tile at that event, then a safe settled
+floor within one tile of the event position. Both coordinates are logged and
+checked. This bounded later observation is distinct from the exact native
+placement proof: Run53/54 showed collision settling across tile boundaries.
+The existing side fallback is valid; a rear-only distance assertion was rejected
+by the Run52 pilot. Failed pilots remain separate from complete acceptance.

@@ -1,0 +1,32 @@
+{
+  "world": "RVInteriorRepair_NomadLiving_20261027_Run54",
+  "scope": "retained failed same-tile settlement pilot; no cold acceptance",
+  "normal_quit": true,
+  "exact_cleanup": true,
+  "files": {
+    "console.txt": "2a113a897d2e80346283461da7dc69661e930ac49f3cb4742399593be638066b",
+    "helper-used.lua": "e25cb0bf70772998ea36312e51815f934a3c94545dd54cea718d27f01e204c19",
+    "session.json": "40591dd3b65b0e7c77b4840c60ffc58a4bc78f58fa8117ca909a487d3844a45c",
+    "cleanup.json": "40f28ab87b94486bf0fc08b3b339ebc7fc2f932aa82473e25c8f2917825b7cc6"
+  },
+  "room_actions_complete": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "storage_round_trips": 44,
+  "completed_return_snapshots": 4,
+  "expected_harness_failure": "Fixture 5 native exit tile was verified at the completion event; safe settled position crossed its Y edge by 0.005859375",
+  "settled_player": [
+    10813,
+    9941.994140625,
+    0
+  ],
+  "native_side0_point": [
+    10813.7099609375,
+    9942.1162109375
+  ],
+  "source_gameplay_changed": false
+}
