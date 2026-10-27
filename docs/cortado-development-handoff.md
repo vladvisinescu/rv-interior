@@ -261,6 +261,12 @@ driver-seat/access cases. The Mac preview was synced with its enabled list
 unchanged; the user explicitly deferred the sleeping Deck. Earlier records below
 are historical. Preserve their approved Blender design and immutable references.
 
+The [Run50 coordinate correction](cortado-glazing-handedness-20261027.md) supersedes
+Run47's raw/source-space glazing checks. It uses B42's actual handedness flags,
+all 1,200 imported glass corners and 24 controlled native pane-state cases on grey
+equipped/stock, with selected front/rear visual corroboration. It changes only
+procedural damage coordinates; full side-pane readability remains qualified.
+
 For the current Blender armour/plough and roof-light work, read the
 [Cortado armour handoff](cortado-armour-handoff.md). Its latest source and
 acceptance scope are separate from the installed six-variant payload below.

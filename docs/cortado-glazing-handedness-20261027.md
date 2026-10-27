@@ -1,6 +1,6 @@
 # Cortado procedural damage coordinate correction — 27 October 2026
 
-The installed `a681e05` damage shaders classify raw imported vertices as source
+At `a681e05`, the damage shaders classify raw imported vertices as source
 coordinates. B42 reverses source Z during FBX import, so fixed-body window and
 panel ownership can select the opposite longitudinal region. Nomad's later
 individual-pane review exposed the gap in both families' earlier raw-import and
@@ -8,7 +8,7 @@ source-space GPU probes. Cortado's matrix upload is correct; this is a separate
 coordinate defect. Earlier all-window damage views could not establish individual
 fixed-body pane isolation.
 
-## Staged correction
+## Correction
 
 `shaders-v7` under `.local/cortado-bodywork-20261027/` changes only the procedural
 varying to `vec3(vertex.x, vertex.y, -vertex.z)` and clarifies its source-space
@@ -51,16 +51,33 @@ records exact inputs, hashes and the current acceptance level.
 
 ## Native verification and delivery
 
-**Pending:** a fresh individual-pane Mac SP check of this corrected candidate.
-The Nomad chat currently owns Tour; this Cortado follow-up has not read its live
-console, changed its cachedir, focused its app, launched a duplicate game, or
-changed Blender. A later coordinated handoff is required before using
-`prepare-glazing-runtime.py prepare` and its guarded Run50 helper. Cleanup restores
-the exact fresh payload/preferences snapshot and preserves enabled lists/source
-save. The staged shaders have not been promoted, synced or sent to the Deck.
+Run50 now verifies 24 controlled native pane-state cases on grey equipped and
+stock: all six panes separately at 50 and 0, each with the other five at 100.
+Native window destruction, condition and item absence assertions pass. Selected
+front/rear views corroborate the original failure's correction: both windshield
+halves show fine crack marks at 50, disappear at zero and expose the cab structure;
+destroying rear glass leaves the windshield intact. Rear glass opens its own
+aperture. Full side-pane readability is not certified by the dark backing and
+guarded views; actual-import/GPU tests independently cover every glass corner.
 
-After review, archive the owned console and observed screenshots under that
-attempt and record their hashes in `acceptance.json`. The narrow
+The failed stock placement ran out of clear loaded slots. The existing bounded
+factory action pad retired only the owned diagnostic vehicle, preserving all
+source-world/crafted vehicles. A malformed long console alias call and debugger
+images are excluded. Short binding calls recovered the fixture. The temporarily
+changed debugger-on-error preference was explicitly restored before normal quit.
+
+The owned game normally saved/quit. Exact fresh Tour common/42 payload snapshots,
+options/latestSave and enabled lists were restored; the source Run41 save is
+unchanged and the helper is removed. Nomad received the explicit cleanup handoff
+and owns Tour again for Run51. Blender and the normal game were untouched.
+The correction is promoted to all eighteen shader sources and six asset manifests;
+approved geometry/scripts/textures remain unchanged. The sleeping Deck has not
+been contacted. Final validation and Mac-only checksum sync pass; the preview remains disabled
+and its enabled list is unchanged. Receipts are recorded with the
+[native evidence](evidence/cortado-glazing-native-20261027/README.md).
+
+The owned console and observed screenshots are archived under that attempt,
+with hashes in `acceptance.json`. The narrow
 `install-glazing-correction.py --check` promotion guard requires both grey
 equipped/stock programs to have all six panes individually at 50 and 0 while
 the other five remain at 100, observed image hashes, exact candidate sources and

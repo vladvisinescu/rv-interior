@@ -1,0 +1,19 @@
+{
+  "world": "RVInteriorRepair_CortadoGlazing_20261027_Run50",
+  "scope": "24 exact native condition/destruction/item-presence assertion cases. Selected front/rear visual isolation and aperture corroboration; full side-pane readability is not certified by dark backing/guarded views.",
+  "files": {
+    "README.md": "a7a168e5f1b5c70488f150bd32298c44f2190a0f41eedec9018acf1e90dc401b",
+    "acceptance.json": "37cc88ae64919c0e43df7dffb6975c733485d0defb8f3953df3d400cfe6a8d83",
+    "equipped-rear-0-front-intact.png": "8315f0353d156ab2feb439f35eb876541a9a1c622c96348563f393eedd0d7a76",
+    "equipped-windshield-0.png": "c05ba0e6360134a0a58ada744468e68b911c9fad9dfdaaee34aaae0b395cb8e6",
+    "equipped-windshield-50.png": "e57456a823997f74a68f72a1af9300cdfeb4eff655e9c76a46c20113a73646e4",
+    "host-validation.txt": "929e08c20c06a0fd1df84e3499bde0999660ec8e83f8a7fd83d051e5633d700b",
+    "mac-sync.txt": "ab8cc94c821843b327fe7c122d4efe9c24e226b535d8f32054cf51cf4985428f",
+    "native-pane-milestones.txt": "a7961237a51ff5575d0ebf10392d52c030cc92e23020774a1bf5afba30e852e4",
+    "stock-rear-0.png": "000b6cfeb8b009affec81b0e8b0d2f36053109ab7d7a125607c1e57a9bae44af",
+    "stock-rear-50.png": "b12d10c75d05d8fef27b916dcd44a27576f5bd709117d397aee896bf3c357796",
+    "stock-windshield-0.png": "6a44082d185a9e81c36d23899541d95858915b039eb6b76ce3e3b0f6a57bde60",
+    "stock-windshield-50.png": "c7ea1e4713fb0f3c2718b5810b1cec161b8c33cc861d69fff41c1e3394aee660",
+    "tour-cleanup.json": "a0e765c2f857e819d0d8fa77d20ece7272f4e8c5d5532ffc802f7c93ed3e6c73"
+  }
+}

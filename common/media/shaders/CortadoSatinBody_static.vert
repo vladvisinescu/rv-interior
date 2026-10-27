@@ -13,7 +13,7 @@ varying vec2 camperSurfaceUV;
 varying vec3 camperView;
 varying vec3 camperLocal;
 void main() {
-    camperLocal = vertex.xyz;
+    camperLocal = vec3(vertex.x, vertex.y, -vertex.z);
     camperUV = uv;
     camperSurfaceUV = uv2;
     // PZ uses an orthographic camera. The cross product of its projected

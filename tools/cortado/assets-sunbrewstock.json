@@ -2147,75 +2147,75 @@
     },
     {
       "path": "common/media/shaders/CortadoBody.frag",
-      "sha256": "db0054b332df5b9d5aa82b77e5d512556c58f036d9a860c606880f3d00de872f"
+      "sha256": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767"
     },
     {
       "path": "common/media/shaders/CortadoBodyArmour.frag",
-      "sha256": "73148a10048aa966f2d91fa67135344c24816485349a7b1a49bd3cd08dc72811"
+      "sha256": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f"
     },
     {
       "path": "common/media/shaders/CortadoBodyArmour_static.vert",
-      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+      "sha256": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
     },
     {
       "path": "common/media/shaders/CortadoBody_static.vert",
-      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+      "sha256": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
     },
     {
       "path": "common/media/shaders/CortadoDriverDoor.frag",
-      "sha256": "500017366041608786b8b27397645b199fb78d971b01c42d5a6148a7a37bf16d"
+      "sha256": "4ef116dfcdc2e68d1b8d30590e56b1db40ff2b2f2af13d92c2e9f168715f2f55"
     },
     {
       "path": "common/media/shaders/CortadoDriverDoor.vert",
-      "sha256": "922298a75597d50d8d78fac64adac3ed9c3611eaf9b7e9a83875afa0dbe91873"
+      "sha256": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31"
     },
     {
       "path": "common/media/shaders/CortadoFrontAssembly.frag",
-      "sha256": "32c7312ee1078895e703c4070e34f320f90d527b4f89c7d4a11e947d9ed0e85e"
+      "sha256": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418"
     },
     {
       "path": "common/media/shaders/CortadoFrontAssembly_static.vert",
-      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+      "sha256": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
     },
     {
       "path": "common/media/shaders/CortadoPassengerDoor.frag",
-      "sha256": "626c19be8a86da290d5cdd3c5378489d55bc0722fc4afd19f147d19416d19c8d"
+      "sha256": "2d0da9c6a39d51ce92e63427156fe80160ca629cefe83dafe0a6cc3d1ae73961"
     },
     {
       "path": "common/media/shaders/CortadoPassengerDoor.vert",
-      "sha256": "922298a75597d50d8d78fac64adac3ed9c3611eaf9b7e9a83875afa0dbe91873"
+      "sha256": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31"
     },
     {
       "path": "common/media/shaders/CortadoRearBumper.frag",
-      "sha256": "73148a10048aa966f2d91fa67135344c24816485349a7b1a49bd3cd08dc72811"
+      "sha256": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f"
     },
     {
       "path": "common/media/shaders/CortadoRearBumper_static.vert",
-      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+      "sha256": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
     },
     {
       "path": "common/media/shaders/CortadoRearDoor.frag",
-      "sha256": "8af080d379e5e76498f5b698aa9ca36dd9b0a2f914bac67843abfb3d771319dc"
+      "sha256": "830d394b7ac538c859f45127681bdd378155b739d3c28675df965fab8617c56f"
     },
     {
       "path": "common/media/shaders/CortadoRearDoor.vert",
-      "sha256": "922298a75597d50d8d78fac64adac3ed9c3611eaf9b7e9a83875afa0dbe91873"
+      "sha256": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31"
     },
     {
       "path": "common/media/shaders/CortadoSatinBody.frag",
-      "sha256": "db0054b332df5b9d5aa82b77e5d512556c58f036d9a860c606880f3d00de872f"
+      "sha256": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767"
     },
     {
       "path": "common/media/shaders/CortadoSatinBody_static.vert",
-      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+      "sha256": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
     },
     {
       "path": "common/media/shaders/CortadoServicePanels.frag",
-      "sha256": "32c7312ee1078895e703c4070e34f320f90d527b4f89c7d4a11e947d9ed0e85e"
+      "sha256": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418"
     },
     {
       "path": "common/media/shaders/CortadoServicePanels_static.vert",
-      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+      "sha256": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
     },
     {
       "path": "common/media/textures/Item_CortadoBodyworkManual.png",
@@ -2398,5 +2398,6 @@
       "triangles": 88,
       "split_vertices": 106
     }
-  }
+  },
+  "damage_coordinate_revision": "source-space-from-B42-left-handed-import-20261027"
 }

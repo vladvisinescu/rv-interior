@@ -1,0 +1,219 @@
+{
+  "world": "RVInteriorRepair_CortadoGlazing_20261027_Run50",
+  "mac_singleplayer_individual_panes_passed": true,
+  "deck_deferred": true,
+  "native_console_sha256": "e5ef79f6a9eaa0bea878c34c3fe1f4069fced20cc4b0598873e8b2c55f6debcf",
+  "helper_sha256": "13d3a341a543a3c9ec4c0ed7ca6f9ed9adf47c08535aa71f3dd9a1096a5462de",
+  "shaders": {
+    "CortadoBody.frag": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767",
+    "CortadoBody_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoSatinBody.frag": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767",
+    "CortadoSatinBody_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoDriverDoor.frag": "4ef116dfcdc2e68d1b8d30590e56b1db40ff2b2f2af13d92c2e9f168715f2f55",
+    "CortadoDriverDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoPassengerDoor.frag": "2d0da9c6a39d51ce92e63427156fe80160ca629cefe83dafe0a6cc3d1ae73961",
+    "CortadoPassengerDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoRearDoor.frag": "830d394b7ac538c859f45127681bdd378155b739d3c28675df965fab8617c56f",
+    "CortadoRearDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoFrontAssembly.frag": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418",
+    "CortadoFrontAssembly_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoRearBumper.frag": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f",
+    "CortadoRearBumper_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoServicePanels.frag": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418",
+    "CortadoServicePanels_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoBodyArmour.frag": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f",
+    "CortadoBodyArmour_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
+  },
+  "native_state_cases": [
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindowFrontLeft",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindowFrontLeft",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindowFrontRight",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindowFrontRight",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindowRearLeft",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindowRearLeft",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindowRearRight",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindowRearRight",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "Windshield",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "Windshield",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindshieldRear",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65Nightcap",
+      "pane": "WindshieldRear",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindowFrontLeft",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindowFrontLeft",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindowFrontRight",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindowFrontRight",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindowRearLeft",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindowRearLeft",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindowRearRight",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindowRearRight",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "Windshield",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "Windshield",
+      "condition": 50,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindshieldRear",
+      "condition": 0,
+      "other_panes": 100
+    },
+    {
+      "edition": "Base.Cortado65NightcapStock",
+      "pane": "WindshieldRear",
+      "condition": 50,
+      "other_panes": 100
+    }
+  ],
+  "visual_review": [
+    {
+      "image": "equipped-windshield-50.png",
+      "sha256": "e57456a823997f74a68f72a1af9300cdfeb4eff655e9c76a46c20113a73646e4",
+      "observed": "Fine cracks appear in both split windshield halves; adjacent cab/living glazing remains intact."
+    },
+    {
+      "image": "equipped-windshield-0.png",
+      "sha256": "c05ba0e6360134a0a58ada744468e68b911c9fad9dfdaaee34aaae0b395cb8e6",
+      "observed": "Both windshield panes disappear and expose the cab structure; the fixed guard remains."
+    },
+    {
+      "image": "equipped-rear-0-front-intact.png",
+      "sha256": "8315f0353d156ab2feb439f35eb876541a9a1c622c96348563f393eedd0d7a76",
+      "observed": "Destroying rear glazing leaves both windshield panes visibly intact."
+    },
+    {
+      "image": "stock-windshield-50.png",
+      "sha256": "c7ea1e4713fb0f3c2718b5810b1cec161b8c33cc861d69fff41c1e3394aee660",
+      "observed": "Split stock windshield shows fine branching marks while side glazing remains intact."
+    },
+    {
+      "image": "stock-windshield-0.png",
+      "sha256": "6a44082d185a9e81c36d23899541d95858915b039eb6b76ce3e3b0f6a57bde60",
+      "observed": "Stock windshield opening reveals the cab inner structure and opposite wall; side panes stay intact."
+    },
+    {
+      "image": "stock-rear-50.png",
+      "sha256": "b12d10c75d05d8fef27b916dcd44a27576f5bd709117d397aee896bf3c357796",
+      "observed": "Rear door glazing has fine light crack marks while the large living panes stay intact."
+    },
+    {
+      "image": "stock-rear-0.png",
+      "sha256": "000b6cfeb8b009affec81b0e8b0d2f36053109ab7d7a125607c1e57a9bae44af",
+      "observed": "Rear pane disappears, exposing the inner rear aperture structure; living glazing remains."
+    }
+  ],
+  "scope": "24 exact native condition/destruction/item-presence assertion cases. Selected front/rear visual isolation and aperture corroboration; full side-pane readability is not certified by dark backing/guarded views.",
+  "excluded_pilots": [
+    "No clear loaded fixture slot before stock placement; bounded owned factory action pad used afterward.",
+    "Malformed console alias/pad call and debugger images excluded; short actual binding calls recovered."
+  ],
+  "debugger_preference_restored": true,
+  "multiplayer_claimed": false,
+  "deck_tested": false,
+  "normal_game_touched": false
+}

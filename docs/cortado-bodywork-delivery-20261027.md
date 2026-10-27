@@ -1,9 +1,10 @@
 # Cortado bodywork, damage and manual — 27 October 2026
 
 Follow-up: [the importer-handedness audit](cortado-glazing-handedness-20261027.md)
-found a fixed-body damage/glazing coordinate defect in this checkpoint. The
-correction passes stronger offline tests and awaits individual-pane native
-verification. The Run47 evidence below retains its original, qualified scope.
+found and corrected a fixed-body damage/glazing coordinate defect in this
+checkpoint. Stronger actual-import/GPU tests and Run50's 24 controlled native
+pane cases now pass; see the linked record for visual scope and delivery.
+The Run47 evidence below retains its original, qualified scope.
 
 The six Cortado identities now ship native removable bodywork, visible wear and
 breakable glazing, plus one original workshop manual. The approved tall plough,
