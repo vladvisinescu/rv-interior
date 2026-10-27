@@ -7,6 +7,11 @@ GMC's room size remains open; the T2's 2×2 access and furnishing fit need a
 layout check. These preferences do not replace the existing Nomad or Cortado
 designs or authorize their modification.
 
+Further research: [antennas generator dishes survival details wheels and general materials](survival-hardware-materials-20261027.md).
+The user clarified that the material search covers textures across the mod,
+not only wheel textures. The existing roof-cargo and armour preferences below
+remain in effect.
+
 ## Preferred vehicle candidates
 
 | Model and creator | Listing details | Intended role |

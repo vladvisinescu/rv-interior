@@ -1,0 +1,165 @@
+{
+  "study_date": "2026-10-27",
+  "scope": "Public metadata and creator previews only. No model archives or texture packs acquired; no native installation or runtime validation. Preview files were temporary; source URLs and hashes retained.",
+  "sources": [
+    {
+      "key": "radio_antenna",
+      "name": "Wireless Radio Antenna PBR|SUBD",
+      "creator": "EmrysRyan",
+      "creator_url": "https://sketchfab.com/EmrysRyan",
+      "model_url": "https://sketchfab.com/3d-models/wireless-radio-antenna-pbrsubd-f079c86d6c914fd69de4fba5cc92d7a8",
+      "metadata_url": "https://api.sketchfab.com/v3/models/f079c86d6c914fd69de4fba5cc92d7a8",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 7978,
+      "listed_vertices": 4104,
+      "preview_url": "https://media.sketchfab.com/models/f079c86d6c914fd69de4fba5cc92d7a8/thumbnails/9d7c3d7f0fe24061a306b472aa0f130f/633cfdeffa0a42b8825965eb6cdf51cf.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "a29dd5b649689129891fbef493f4ae10b49c0c6248986665b97d4ef9d55a6566",
+      "preview_bytes": 256520
+    },
+    {
+      "key": "small_antenna",
+      "name": "Small Wireless Radio Antenna PBR|SUBD",
+      "creator": "EmrysRyan",
+      "creator_url": "https://sketchfab.com/EmrysRyan",
+      "model_url": "https://sketchfab.com/3d-models/small-wireless-radio-antenna-pbrsubd-757870152ba84e25b246d9e33cbf4066",
+      "metadata_url": "https://api.sketchfab.com/v3/models/757870152ba84e25b246d9e33cbf4066",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 8112,
+      "listed_vertices": 4179,
+      "preview_url": "https://media.sketchfab.com/models/757870152ba84e25b246d9e33cbf4066/thumbnails/3c56774d893c4cd9acb67cefba116b3b/ed53f144dbfc49e4ae00c831d692f9dc.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "96772d968894586caa29f128776e0b63a3b411ac8f05d1b5463be5480db7796b",
+      "preview_bytes": 246681
+    },
+    {
+      "key": "dish_pbr",
+      "name": "Satellite Dish",
+      "creator": "Whostea",
+      "creator_url": "https://sketchfab.com/Whostea",
+      "model_url": "https://sketchfab.com/3d-models/satellite-dish-c40081238c7645009a1a883803eba786",
+      "metadata_url": "https://api.sketchfab.com/v3/models/c40081238c7645009a1a883803eba786",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 32282,
+      "listed_vertices": 16198,
+      "preview_url": "https://media.sketchfab.com/models/c40081238c7645009a1a883803eba786/thumbnails/28c8e8cf14ad4b1e978c1c08b59a676b/f36e660903ea44b4a89cfd61a41bdf7a.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "fd460e7bb4365f2bbcdd9a6980349638f29da3080dede538f3a88d4db00f92a2",
+      "preview_bytes": 164463
+    },
+    {
+      "key": "dish_rusty",
+      "name": "Rusty House Satellite Dish",
+      "creator": "TomasKiniulis",
+      "creator_url": "https://sketchfab.com/TomasKiniulis",
+      "model_url": "https://sketchfab.com/3d-models/rusty-house-satellite-dish-929f056abe02416da19d7b1aa805d235",
+      "metadata_url": "https://api.sketchfab.com/v3/models/929f056abe02416da19d7b1aa805d235",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 3176,
+      "listed_vertices": 1670,
+      "preview_url": "https://media.sketchfab.com/models/929f056abe02416da19d7b1aa805d235/thumbnails/92e182c1610c4a0ba7b7a8f1c9d47ba6/9f0c5fc3846647a09d1a9ee0b5775cfe.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "d0c4b69a924bd363a543fb10139526a064674fa8a125a6174fa1d61a75bcdac3",
+      "preview_bytes": 319836
+    },
+    {
+      "key": "classic_wheel",
+      "name": "Classic Wheel R15",
+      "creator": "PaperDiCE",
+      "creator_url": "https://sketchfab.com/PaperDiCE",
+      "model_url": "https://sketchfab.com/3d-models/classic-wheel-r15-c853b0d6c8bc42549bf61692b3ec0cd7",
+      "metadata_url": "https://api.sketchfab.com/v3/models/c853b0d6c8bc42549bf61692b3ec0cd7",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 13880,
+      "listed_vertices": 7161,
+      "preview_url": "https://media.sketchfab.com/models/c853b0d6c8bc42549bf61692b3ec0cd7/thumbnails/26a5f116ce6d4c05b7fe0592cdbef6ab/430e636095794409a8340788a79e4025.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "70ea42d2d8859bf5fe732ffcd631d48ceff5e701d4f39b2063660d69756765fe",
+      "preview_bytes": 291691
+    },
+    {
+      "key": "pickup_wheel",
+      "name": "Pickup truck Wheel",
+      "creator": "\u272e\ud835\udd80\ud835\udd93\ud835\udd8b\ud835\udd94\ud835\udd97\ud835\udd8c\ud835\udd8a\ud835\udd99\ud835\udd99\ud835\udd86\ud835\udd87\ud835\udd91\ud835\udd8a \ud835\udd79\ud835\udd86\ud835\udd92\ud835\udd8a\u272e",
+      "creator_url": "https://sketchfab.com/UnforgettableName",
+      "model_url": "https://sketchfab.com/3d-models/pickup-truck-wheel-35bfe2c4e48341648cef9ba488832cee",
+      "metadata_url": "https://api.sketchfab.com/v3/models/35bfe2c4e48341648cef9ba488832cee",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 10408,
+      "listed_vertices": 5310,
+      "preview_url": "https://media.sketchfab.com/models/35bfe2c4e48341648cef9ba488832cee/thumbnails/beeab38ad5574cc7a3eec059dbe5e348/eb5c9471b41142c7aec3d7b3b4fa0959.jpeg",
+      "preview_inspected": true,
+      "preview_sha256": "63613fc4c998545284014c15add1324be2b94d2fdfa26b1755043da1a8ecf2ee",
+      "preview_bytes": 111073
+    },
+    {
+      "key": "vw_wheel",
+      "name": "Volkswagen Wheel",
+      "creator": "S.Design101",
+      "creator_url": "https://sketchfab.com/S.Design101",
+      "model_url": "https://sketchfab.com/3d-models/volkswagen-wheel-d57f82732948406f88590d9e82696ff2",
+      "metadata_url": "https://api.sketchfab.com/v3/models/d57f82732948406f88590d9e82696ff2",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "downloadable": true,
+      "listed_triangles": 59316,
+      "listed_vertices": 30706,
+      "preview_url": "https://media.sketchfab.com/models/d57f82732948406f88590d9e82696ff2/thumbnails/3be6703bd6994fce9e4b01deff20065a/9efd303734d94f74ab5168ace5881e8d.jpeg",
+      "preview_inspected": false
+    }
+  ]
+}
