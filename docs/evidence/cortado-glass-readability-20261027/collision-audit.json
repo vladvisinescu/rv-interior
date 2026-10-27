@@ -1,0 +1,132 @@
+{
+  "resolved_native_chassis": {
+    "Nightcap": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "Sunbrew": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "CriticalBrew": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "NightcapStock": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "SunbrewStock": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "CriticalBrewStock": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "front_assembly_native_forward_metres": 3.4574512481689457,
+  "chassis_forward_metres": 2.7249999046325684,
+  "plough_forward_overhang_metres": 0.7324513435363773,
+  "source_mesh_sha256": "1ab431f5746d1388615d1cde18fff9e5d6b31dcf3c08b08c6ee49b5bf90d51cd",
+  "read_only_sources": {
+    "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3614034284_85chevyStepVan/42.13/media/scripts/vehicles/85chevyStepVan.txt": "1e1fbc9d3d74acb1202521ea9f552cbce0fd2eb1e2004baebf9becfe7995b132",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/projectzomboid.jar": "e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33"
+  },
+  "observations": [
+    "KI5 reference declares six static native boxes and disables chassis collision.",
+    "VehicleScript.LoadPhysicsShape reads box/sphere/mesh offset/extents/rotate/scale; no native part slot binding in that script structure.",
+    "VehicleScript.toBullet serializes script-wide shapes. BaseVehicle.updateBulletStats updates wheel/brake/friction parameters, not a detachable plough hull.",
+    "No collision payload or armour protection changes were made. Native obstacle/driving acceptance remains separate."
+  ]
+}

@@ -1,24 +1,30 @@
 """Prepare/clean a fresh Cortado pane regression after a shared runtime handoff.
 
-Usage: python3 THIS prepare|cleanup
+Usage: python3 THIS prepare|cleanup [--attempt handedness|readability]
 Must be run only after the other chat releases Tour. Exact fresh payload and
 preferences are backed up/restored; no enabled lists, Deck or production saves.
 """
 from pathlib import Path
-import json,re,shutil,subprocess,sys
+import argparse,json,re,shutil,subprocess
 import review_contract as rc
 
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('mode',choices=('prepare','cleanup'))
+parser.add_argument('--attempt',choices=('handedness','readability'),default='handedness')
+args=parser.parse_args()
 ROOT=rc.ROOT;BASE=ROOT/'.local/cortado-bodywork-20261027'
-WORK=BASE/'runtime-handedness';SHADERS=BASE/'shaders-v7'
+WORK=BASE/('runtime-handedness' if args.attempt=='handedness' else 'runtime-readability')
+SHADERS=BASE/('shaders-v7' if args.attempt=='handedness' else 'shaders-v8')
 TOUR=Path('/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021')
 DATA=TOUR/'UserData';MOD=DATA/'mods/RVInteriorRepair'
-WORLD='RVInteriorRepair_CortadoGlazing_20261027_Run50'
+WORLD=('RVInteriorRepair_CortadoGlazing_20261027_Run50' if args.attempt=='handedness'
+       else 'RVInteriorRepair_CortadoReadability_20261027_Run56')
 HELPER=MOD/'common/media/lua/client/CortadoGlazingTrial.lua'
 def inventory(path):return {str(p.relative_to(path)):rc.sha(p) for p in path.rglob('*') if p.is_file()}
 def write(path,value):path.write_text(json.dumps(value,indent=2)+'\n')
 processes=subprocess.check_output(['ps','ax','-o','command='],text=True).splitlines()
 assert not any('PZ RV Tour.app/Contents/MacOS/' in p for p in processes),'Shared Tour still in use'
-mode=sys.argv[1];assert mode in ('prepare','cleanup')
+mode=args.mode
 if mode=='prepare':
     assert not WORK.exists() and not HELPER.exists(),'Fresh owned attempt required'
     assert not list((MOD/'common/media/lua/client').glob('*Trial.lua')),'Other trial helper remains; coordinate cleanup first'
@@ -46,7 +52,11 @@ if mode=='prepare':
     text=text.replace('RVInteriorRepair_CortadoAudit_20261026_Run36',WORLD)
     text=text.replace("local editions={'Nightcap','Sunbrew','CriticalBrew'}","local editions={'Nightcap','Sunbrew','CriticalBrew','NightcapStock','SunbrewStock','CriticalBrewStock'}")
     text=text.replace('cortadoReviewFixture','cortadoGlazingFixture')
-    HELPER.write_text(text+'\n'+(ROOT/'tools/cortado/glazing-native-trial.lua').read_text())
+    pane_helper=(ROOT/'tools/cortado/glazing-native-trial.lua').read_text().replace(
+        'RVInteriorRepair_CortadoGlazing_20261027_Run50',WORLD)
+    if args.attempt=='readability':
+        pane_helper+='\n'+(ROOT/'tools/cortado/readability-native-trial.lua').read_text()
+    HELPER.write_text(text+'\n'+pane_helper)
     subprocess.run(['/opt/homebrew/bin/luac','-p',str(HELPER)],check=True)
     shutil.copytree(source,target);assert inventory(source)==source_before
     options=(DATA/'options.ini').read_text()

@@ -1,0 +1,48 @@
+{
+  "changes": {
+    "common/media/shaders/CortadoBody.frag": {
+      "before": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767",
+      "candidate": "dbab73aa15758f188a1a710cdfd66f2c0d8031920191bda4229fb91301a6b3ce"
+    },
+    "common/media/shaders/CortadoSatinBody.frag": {
+      "before": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767",
+      "candidate": "dbab73aa15758f188a1a710cdfd66f2c0d8031920191bda4229fb91301a6b3ce"
+    },
+    "common/media/shaders/CortadoDriverDoor.frag": {
+      "before": "4ef116dfcdc2e68d1b8d30590e56b1db40ff2b2f2af13d92c2e9f168715f2f55",
+      "candidate": "e94555f199a6d6ceae6e59e564510314d45e51f4ff6d6a1d1e22496b9373447a"
+    },
+    "common/media/shaders/CortadoPassengerDoor.frag": {
+      "before": "2d0da9c6a39d51ce92e63427156fe80160ca629cefe83dafe0a6cc3d1ae73961",
+      "candidate": "7097e39852e604ed1e2d432ef0ca03c4179043f555088ed2aa1fe24a812f3eb0"
+    },
+    "common/media/shaders/CortadoRearDoor.frag": {
+      "before": "830d394b7ac538c859f45127681bdd378155b739d3c28675df965fab8617c56f",
+      "candidate": "617b4b63e73bdfe25f82bad379625e990b3087382143ab13d2cea43dca671419"
+    },
+    "common/media/shaders/CortadoFrontAssembly.frag": {
+      "before": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418",
+      "candidate": "a180a4549bb6c9621ae6cb182c9675b17167ba34bc102117d75ab3fa5a3df780"
+    },
+    "common/media/shaders/CortadoRearBumper.frag": {
+      "before": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f",
+      "candidate": "9660158187fd18b20b7118e47b102c416893e01d4333fea2e13f67e25a0d9a6f"
+    },
+    "common/media/shaders/CortadoServicePanels.frag": {
+      "before": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418",
+      "candidate": "a180a4549bb6c9621ae6cb182c9675b17167ba34bc102117d75ab3fa5a3df780"
+    },
+    "common/media/shaders/CortadoBodyArmour.frag": {
+      "before": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f",
+      "candidate": "9660158187fd18b20b7118e47b102c416893e01d4333fea2e13f67e25a0d9a6f"
+    }
+  },
+  "manifests": [
+    "tools/cortado/native-assets.json",
+    "tools/cortado/assets-sunbrew.json",
+    "tools/cortado/assets-criticalbrew.json",
+    "tools/cortado/assets-nightcapstock.json",
+    "tools/cortado/assets-sunbrewstock.json",
+    "tools/cortado/assets-criticalbrewstock.json"
+  ]
+}

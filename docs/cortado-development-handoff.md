@@ -267,6 +267,13 @@ all 1,200 imported glass corners and 24 controlled native pane-state cases on gr
 equipped/stock, with selected front/rear visual corroboration. It changes only
 procedural damage coordinates; full side-pane readability remains qualified.
 
+The [Run56 glass-readability pass](cortado-glass-readability-20261027.md) widens
+the original crack artwork with derivative coverage, retains every native selector,
+and verifies clear living apertures when both opposing panes are removed. Its
+resolved chassis/plough comparison is tracked separately in COD-185; no new
+protective hull or real-time dent deformation is implied. The earlier sleeping
+Deck deferral ended with the user's explicit 27 October sync authorization.
+
 For the current Blender armour/plough and roof-light work, read the
 [Cortado armour handoff](cortado-armour-handoff.md). Its latest source and
 acceptance scope are separate from the installed six-variant payload below.

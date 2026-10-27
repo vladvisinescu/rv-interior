@@ -1,5 +1,9 @@
 # Cortado bodywork, damage and manual — 27 October 2026
 
+Latest continuation: [Run56 glass readability and collision audit](cortado-glass-readability-20261027.md).
+The user later woke the Deck and authorized the complete checksum-verified
+delivery; the sleeping-Deck statements below describe the earlier checkpoint.
+
 Follow-up: [the importer-handedness audit](cortado-glazing-handedness-20261027.md)
 found and corrected a fixed-body damage/glazing coordinate defect in this
 checkpoint. Stronger actual-import/GPU tests and Run50's 24 controlled native

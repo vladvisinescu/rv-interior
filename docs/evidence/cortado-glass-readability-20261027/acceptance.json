@@ -1,0 +1,368 @@
+{
+  "world": "RVInteriorRepair_CortadoReadability_20261027_Run56",
+  "shaders": {
+    "CortadoBody.frag": "dbab73aa15758f188a1a710cdfd66f2c0d8031920191bda4229fb91301a6b3ce",
+    "CortadoBody_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoSatinBody.frag": "dbab73aa15758f188a1a710cdfd66f2c0d8031920191bda4229fb91301a6b3ce",
+    "CortadoSatinBody_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoDriverDoor.frag": "e94555f199a6d6ceae6e59e564510314d45e51f4ff6d6a1d1e22496b9373447a",
+    "CortadoDriverDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoPassengerDoor.frag": "7097e39852e604ed1e2d432ef0ca03c4179043f555088ed2aa1fe24a812f3eb0",
+    "CortadoPassengerDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoRearDoor.frag": "617b4b63e73bdfe25f82bad379625e990b3087382143ab13d2cea43dca671419",
+    "CortadoRearDoor.vert": "e52c128baffc64e14a9a0e80ffc21f175a1804c81683b2edb3d4d852330cac31",
+    "CortadoFrontAssembly.frag": "a180a4549bb6c9621ae6cb182c9675b17167ba34bc102117d75ab3fa5a3df780",
+    "CortadoFrontAssembly_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoRearBumper.frag": "9660158187fd18b20b7118e47b102c416893e01d4333fea2e13f67e25a0d9a6f",
+    "CortadoRearBumper_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoServicePanels.frag": "a180a4549bb6c9621ae6cb182c9675b17167ba34bc102117d75ab3fa5a3df780",
+    "CortadoServicePanels_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22",
+    "CortadoBodyArmour.frag": "9660158187fd18b20b7118e47b102c416893e01d4333fea2e13f67e25a0d9a6f",
+    "CortadoBodyArmour_static.vert": "31811373b36456031bfa68fc249738786c8e19e06f5e024d20df9fe5b3c78b22"
+  },
+  "native_console_sha256": "bb4f19c0b7cdf9973317b84e6457ad35d476fdd337cf5a824ef74d1bb3139684",
+  "unique_native_pane_state_cases": 36,
+  "cases": [
+    [
+      "Base.Cortado65Nightcap",
+      "WindowFrontLeft",
+      0
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowFrontLeft",
+      20
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowFrontLeft",
+      50
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowFrontRight",
+      0
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowFrontRight",
+      20
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowFrontRight",
+      50
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowRearLeft",
+      0
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowRearLeft",
+      20
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowRearLeft",
+      50
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowRearRight",
+      0
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowRearRight",
+      20
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindowRearRight",
+      50
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "Windshield",
+      0
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "Windshield",
+      20
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "Windshield",
+      50
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindshieldRear",
+      0
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindshieldRear",
+      20
+    ],
+    [
+      "Base.Cortado65Nightcap",
+      "WindshieldRear",
+      50
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowFrontLeft",
+      0
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowFrontLeft",
+      20
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowFrontLeft",
+      50
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowFrontRight",
+      0
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowFrontRight",
+      20
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowFrontRight",
+      50
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowRearLeft",
+      0
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowRearLeft",
+      20
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowRearLeft",
+      50
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowRearRight",
+      0
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowRearRight",
+      20
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindowRearRight",
+      50
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "Windshield",
+      0
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "Windshield",
+      20
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "Windshield",
+      50
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindshieldRear",
+      0
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindshieldRear",
+      20
+    ],
+    [
+      "Base.Cortado65NightcapStock",
+      "WindshieldRear",
+      50
+    ]
+  ],
+  "resolved_collision": {
+    "Nightcap": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "Sunbrew": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "CriticalBrew": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "NightcapStock": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "SunbrewStock": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "CriticalBrewStock": {
+      "scripted_shapes": 0,
+      "chassis_collision": true,
+      "extents": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "chassis": [
+        2.3368000984191895,
+        2.25,
+        5.449999809265137
+      ],
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "visual_review": [
+    {
+      "image": "equipped-living-left-50.png",
+      "sha256": "4bf1b3eeb3dc24454d5bd9a38ad30efeed2838cb16020bd960d7b3f50b42e1af",
+      "observed": true,
+      "observation": "Moderate cracks visible behind the retained coarse guard."
+    },
+    {
+      "image": "equipped-windshield-50.png",
+      "sha256": "18b02f4fefb7cbb788a42c53cfc9127376b71df02c779736e4eb7574199bb071",
+      "observed": true,
+      "observation": "Both windshield halves visibly cracked; other windows intact."
+    },
+    {
+      "image": "stock-living-left-50.png",
+      "sha256": "3c16bc5a01d5d526a5314b2a60bd04d10141c207aa55f500fac8cc4837b939b4",
+      "observed": true,
+      "observation": "Moderate living-pane impact star visible without a guard."
+    },
+    {
+      "image": "stock-both-living-removed.png",
+      "sha256": "e74846b729d6fe609c202e59b6352e629729127a94b8f724954871ccc25a4c86",
+      "observed": true,
+      "observation": "Both native living panes absent; clear structural apertures."
+    },
+    {
+      "image": "stock-living-right-20.png",
+      "sha256": "2abff5f5c796c0e773e2388404e4347e9aa55f6b7c0c5467e07fd1894424b7eb",
+      "observed": true,
+      "observation": "Severe branching cracks on the opposite living pane."
+    },
+    {
+      "image": "stock-cab-door-open-50.png",
+      "sha256": "7b67916f360cd5fac697a19e15d46f7e31b484cabfdeab131d8a2fd80df8e41e",
+      "observed": true,
+      "observation": "Moderately cracked cab glass follows the normally opened leaf."
+    }
+  ],
+  "caveats": [
+    "Pane-loop assertions are immediate native state checks, not 36 separately observed rendered frames.",
+    "Only selected grey equipped/stock views were inspected; other colours share the checked programs.",
+    "Action-pad reuse/slot exhaustion guards interrupted fixture selection; recovered through the existing factory-only replacement guard.",
+    "No new crash, protective collider, driving, MP, loot-discovery or occupied-room result.",
+    "An initial menu-only launch was normally quit before staging; no world was entered."
+  ]
+}

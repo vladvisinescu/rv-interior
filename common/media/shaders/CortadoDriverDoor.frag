@@ -84,10 +84,16 @@ float cortadoCracks(vec2 p, float severe) {
     vec2 q = p - vec2(0.19, 1.22);
     float radius = length(q);
     float angle = atan(q.y, q.x);
-    float rays = abs(sin(angle * 5.0 + 0.11 * sin(radius * 24.0))) * radius;
-    float mainCrack = 1.0 - smoothstep(0.0025, 0.0075, rays);
-    float branches = 1.0 - smoothstep(0.002, 0.006,
-        abs(sin(angle * 9.0 - radius * 8.0)) * radius);
+    // Divide by the angular frequency to approximate perpendicular distance.
+    // Without this, a nominal 7.5mm crack is only about 1.5mm wide and flickers
+    // out at gameplay zoom. Derivative coverage softens subpixel edges without
+    // changing healthy glass or adding another fine repeating mesh.
+    float rays = abs(sin(angle * 5.0 + 0.11 * sin(radius * 24.0))) * radius / 5.0;
+    float coverage = max(fwidth(rays), 0.001);
+    float mainCrack = 1.0 - smoothstep(0.005 - coverage, 0.005 + coverage, rays);
+    float branchDistance = abs(sin(angle * 9.0 - radius * 8.0)) * radius / 9.0;
+    float branchCoverage = max(fwidth(branchDistance), 0.001);
+    float branches = 1.0 - smoothstep(0.003 - branchCoverage, 0.003 + branchCoverage, branchDistance);
     float reach = 1.0 - smoothstep(0.42 + severe * 0.30, 0.82 + severe * 0.30, radius);
     return clamp((mainCrack + severe * 0.7 * branches) * reach, 0.0, 1.0);
 }

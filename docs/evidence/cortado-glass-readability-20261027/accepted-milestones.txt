@@ -1,0 +1,55 @@
+LOG  : Lua          f:1108> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	INTACT	100	other_panes=100
+LOG  : Lua          f:1848> CORTADO_READABILITY	COLLISION	Nightcap	0	true	2.3368000984191895	2.25	5.449999809265137	2.3368000984191895	2.25	5.449999809265137	0	1	0
+LOG  : Lua          f:1848> CORTADO_READABILITY	COLLISION	Sunbrew	0	true	2.3368000984191895	2.25	5.449999809265137	2.3368000984191895	2.25	5.449999809265137	0	1	0
+LOG  : Lua          f:1848> CORTADO_READABILITY	COLLISION	CriticalBrew	0	true	2.3368000984191895	2.25	5.449999809265137	2.3368000984191895	2.25	5.449999809265137	0	1	0
+LOG  : Lua          f:1848> CORTADO_READABILITY	COLLISION	NightcapStock	0	true	2.3368000984191895	2.25	5.449999809265137	2.3368000984191895	2.25	5.449999809265137	0	1	0
+LOG  : Lua          f:1848> CORTADO_READABILITY	COLLISION	SunbrewStock	0	true	2.3368000984191895	2.25	5.449999809265137	2.3368000984191895	2.25	5.449999809265137	0	1	0
+LOG  : Lua          f:1848> CORTADO_READABILITY	COLLISION	CriticalBrewStock	0	true	2.3368000984191895	2.25	5.449999809265137	2.3368000984191895	2.25	5.449999809265137	0	1	0
+LOG  : Lua          f:1848> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowRearLeft	50	other_panes=100
+LOG  : Lua          f:2016> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	Windshield	50	other_panes=100
+LOG  : Lua          f:2193> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	INTACT	100	other_panes=100
+LOG  : Lua          f:2360> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearLeft	50	other_panes=100
+LOG  : Lua          f:2523> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearLeft	0	other_panes=100
+LOG  : Lua          f:2523> CORTADO_READABILITY	BOTH_LIVING_REMOVED	Base.Cortado65NightcapStock
+LOG  : Lua          f:2687> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	INTACT	100	other_panes=100
+LOG  : Lua          f:2687> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearRight	20	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	Windshield	50	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	Windshield	20	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	Windshield	0	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindshieldRear	50	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindshieldRear	20	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindshieldRear	0	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowFrontLeft	50	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowFrontLeft	20	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowFrontLeft	0	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowFrontRight	50	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowFrontRight	20	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowFrontRight	0	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearLeft	50	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearLeft	20	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearLeft	0	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearRight	50	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearRight	20	other_panes=100
+LOG  : Lua          f:2863> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowRearRight	0	other_panes=100
+LOG  : Lua          f:3036> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	INTACT	100	other_panes=100
+LOG  : Lua          f:3036> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	WindowFrontLeft	50	other_panes=100
+LOG  : Lua          f:3332> CORTADO_GLAZING	CASE	Base.Cortado65NightcapStock	INTACT	100	other_panes=100
+LOG  : Lua          f:6412> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	INTACT	100	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	Windshield	50	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	Windshield	20	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	Windshield	0	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindshieldRear	50	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindshieldRear	20	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindshieldRear	0	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowFrontLeft	50	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowFrontLeft	20	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowFrontLeft	0	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowFrontRight	50	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowFrontRight	20	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowFrontRight	0	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowRearLeft	50	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowRearLeft	20	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowRearLeft	0	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowRearRight	50	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowRearRight	20	other_panes=100
+LOG  : Lua          f:6589> CORTADO_GLAZING	CASE	Base.Cortado65Nightcap	WindowRearRight	0	other_panes=100

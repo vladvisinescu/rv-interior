@@ -1,0 +1,72 @@
+{
+  "candidate_manifest_sha256": "427dccccd9de41d90abbd88931398c7840cb07d05c93685d9f21b54a152fa2e1",
+  "previous_manifest_sha256": "ed380a85f607eaa027821d70319841b0d81290de49492ddaba703c3bb00af1db",
+  "projected_living_pane_metres": [
+    2.102,
+    0.682
+  ],
+  "subpixel_phases": 8,
+  "checks": [
+    {
+      "width": 32,
+      "severe": 0,
+      "coverage_gain": 4.827521959009848,
+      "translation_range": 0.1683483119222216
+    },
+    {
+      "width": 32,
+      "severe": 1,
+      "coverage_gain": 7.3997237387357755,
+      "translation_range": 0.06599228430727658
+    },
+    {
+      "width": 48,
+      "severe": 0,
+      "coverage_gain": 9.03680017951307,
+      "translation_range": 0.032975355391396115
+    },
+    {
+      "width": 48,
+      "severe": 1,
+      "coverage_gain": 11.699186505562867,
+      "translation_range": 0.05395041592743894
+    },
+    {
+      "width": 64,
+      "severe": 0,
+      "coverage_gain": 7.196927848039929,
+      "translation_range": 0.10476491856480141
+    },
+    {
+      "width": 64,
+      "severe": 1,
+      "coverage_gain": 9.186272892262004,
+      "translation_range": 0.035346097201767304
+    },
+    {
+      "width": 96,
+      "severe": 0,
+      "coverage_gain": 7.230318302387268,
+      "translation_range": 0.013089591060337585
+    },
+    {
+      "width": 96,
+      "severe": 1,
+      "coverage_gain": 8.352119019995905,
+      "translation_range": 0.03565183570347661
+    },
+    {
+      "width": 128,
+      "severe": 0,
+      "coverage_gain": 6.163466188728628,
+      "translation_range": 0.021675313405830548
+    },
+    {
+      "width": 128,
+      "severe": 1,
+      "coverage_gain": 7.6520303836415495,
+      "translation_range": 0.02128577471926819
+    }
+  ],
+  "native_game_acceptance": false
+}

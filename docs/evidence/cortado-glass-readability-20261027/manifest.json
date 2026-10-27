@@ -1,0 +1,18 @@
+{
+  "README.md": "392a2c3d71f251bd07a66bf516eb04e1e90e1444e519acda8276e48c22bbff6f",
+  "acceptance.json": "a52aef96715c22964b2545d2e5a88756117fa088dc8d091486f4cae2f24afd24",
+  "accepted-milestones.txt": "0fabe5eb1eee284feb85073d2262bb3c6b03485502b491a16fbe98bdcedfd6b5",
+  "cleanup.json": "a0e765c2f857e819d0d8fa77d20ece7272f4e8c5d5532ffc802f7c93ed3e6c73",
+  "collision-audit.json": "4a5fc1b77963ef45fd976f8b4d1d844e35573bf32ff14561d8e07f56992bae3e",
+  "equipped-living-left-50.png": "4bf1b3eeb3dc24454d5bd9a38ad30efeed2838cb16020bd960d7b3f50b42e1af",
+  "equipped-windshield-50.png": "18b02f4fefb7cbb788a42c53cfc9127376b71df02c779736e4eb7574199bb071",
+  "opengl-checks.txt": "19d26d50508c5d9f0358ebd8234d0c956e162a38ce880b437259671a96ef0d88",
+  "preview-sync.txt": "aafd32f48855d5ad064a211e52f37be01900d14009ba3392e73254a2ae02f361",
+  "promotion.json": "d368ac65b418c4808e142ab63b600ae72ee6f8ca077c99125b9ee986e1649ebd",
+  "raster-checks.json": "a19b76d79fd60b6e64ce96895cbd40269814966c3ed3c338f063477e3c8caf66",
+  "shader-manifest.json": "427dccccd9de41d90abbd88931398c7840cb07d05c93685d9f21b54a152fa2e1",
+  "stock-both-living-removed.png": "e74846b729d6fe609c202e59b6352e629729127a94b8f724954871ccc25a4c86",
+  "stock-cab-door-open-50.png": "7b67916f360cd5fac697a19e15d46f7e31b484cabfdeab131d8a2fd80df8e41e",
+  "stock-living-left-50.png": "3c16bc5a01d5d526a5314b2a60bd04d10141c207aa55f500fac8cc4837b939b4",
+  "stock-living-right-20.png": "2abff5f5c796c0e773e2388404e4347e9aa55f6b7c0c5467e07fd1894424b7eb"
+}

@@ -1,0 +1,10 @@
+{
+  "normal_quit": true,
+  "native_console_changed_after_prepare": true,
+  "exact_payload_restored": true,
+  "exact_preferences_restored": true,
+  "enabled_lists_unchanged": true,
+  "source_save_unchanged": true,
+  "helper_removed": true,
+  "deck_access": false
+}

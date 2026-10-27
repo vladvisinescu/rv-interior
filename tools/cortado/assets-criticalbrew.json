@@ -9746,11 +9746,11 @@
     },
     {
       "path": "common/media/shaders/CortadoBody.frag",
-      "sha256": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767"
+      "sha256": "dbab73aa15758f188a1a710cdfd66f2c0d8031920191bda4229fb91301a6b3ce"
     },
     {
       "path": "common/media/shaders/CortadoBodyArmour.frag",
-      "sha256": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f"
+      "sha256": "9660158187fd18b20b7118e47b102c416893e01d4333fea2e13f67e25a0d9a6f"
     },
     {
       "path": "common/media/shaders/CortadoBodyArmour_static.vert",
@@ -9762,7 +9762,7 @@
     },
     {
       "path": "common/media/shaders/CortadoDriverDoor.frag",
-      "sha256": "4ef116dfcdc2e68d1b8d30590e56b1db40ff2b2f2af13d92c2e9f168715f2f55"
+      "sha256": "e94555f199a6d6ceae6e59e564510314d45e51f4ff6d6a1d1e22496b9373447a"
     },
     {
       "path": "common/media/shaders/CortadoDriverDoor.vert",
@@ -9770,7 +9770,7 @@
     },
     {
       "path": "common/media/shaders/CortadoFrontAssembly.frag",
-      "sha256": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418"
+      "sha256": "a180a4549bb6c9621ae6cb182c9675b17167ba34bc102117d75ab3fa5a3df780"
     },
     {
       "path": "common/media/shaders/CortadoFrontAssembly_static.vert",
@@ -9778,7 +9778,7 @@
     },
     {
       "path": "common/media/shaders/CortadoPassengerDoor.frag",
-      "sha256": "2d0da9c6a39d51ce92e63427156fe80160ca629cefe83dafe0a6cc3d1ae73961"
+      "sha256": "7097e39852e604ed1e2d432ef0ca03c4179043f555088ed2aa1fe24a812f3eb0"
     },
     {
       "path": "common/media/shaders/CortadoPassengerDoor.vert",
@@ -9786,7 +9786,7 @@
     },
     {
       "path": "common/media/shaders/CortadoRearBumper.frag",
-      "sha256": "52cbc1bbc433a38ab672980a3caa28f47dbc1c8667fa8fb974eddae6bd51f29f"
+      "sha256": "9660158187fd18b20b7118e47b102c416893e01d4333fea2e13f67e25a0d9a6f"
     },
     {
       "path": "common/media/shaders/CortadoRearBumper_static.vert",
@@ -9794,7 +9794,7 @@
     },
     {
       "path": "common/media/shaders/CortadoRearDoor.frag",
-      "sha256": "830d394b7ac538c859f45127681bdd378155b739d3c28675df965fab8617c56f"
+      "sha256": "617b4b63e73bdfe25f82bad379625e990b3087382143ab13d2cea43dca671419"
     },
     {
       "path": "common/media/shaders/CortadoRearDoor.vert",
@@ -9802,7 +9802,7 @@
     },
     {
       "path": "common/media/shaders/CortadoSatinBody.frag",
-      "sha256": "b91001a96fa3a742b2f2c8f2ecadc4ee3eb30ac33cc153d7541c8b058e42b767"
+      "sha256": "dbab73aa15758f188a1a710cdfd66f2c0d8031920191bda4229fb91301a6b3ce"
     },
     {
       "path": "common/media/shaders/CortadoSatinBody_static.vert",
@@ -9818,7 +9818,7 @@
     },
     {
       "path": "common/media/shaders/CortadoServicePanels.frag",
-      "sha256": "0471d405feffa17d1abb99055507f2b6ceeb864a62f68324f6b74ad932ee5418"
+      "sha256": "a180a4549bb6c9621ae6cb182c9675b17167ba34bc102117d75ab3fa5a3df780"
     },
     {
       "path": "common/media/shaders/CortadoServicePanels_static.vert",
@@ -10040,5 +10040,6 @@
       "split_vertices": 110
     }
   },
-  "damage_coordinate_revision": "source-space-from-B42-left-handed-import-20261027"
+  "damage_coordinate_revision": "source-space-from-B42-left-handed-import-20261027",
+  "glass_damage_revision": "readable-antialiased-cracks-20261027"
 }
