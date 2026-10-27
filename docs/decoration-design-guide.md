@@ -1,6 +1,6 @@
 # Nomad Wheels — living decoration and interior design guide
 
-Updated: **2026-10-25**. Scope: decoration exploration across this mod's interiors, including future new or revised layouts. This is the continuing record of the user's preferences, design ideas, asset findings and unresolved placement work. Keep it current as decisions are made; retain dated catalogs as historical evidence.
+Updated: **2026-10-27**. Scope: decoration exploration across this mod's interiors, including future new or revised layouts. This is the continuing record of the user's preferences, design ideas, asset findings and unresolved placement work. Keep it current as decisions are made; retain dated catalogs as historical evidence.
 
 ## Standing user preferences
 
@@ -65,5 +65,6 @@ The fixed compact review is `.local/motorhome-review-20261025-v3/Nomad_Block_Cam
 - **2026-10-24 — user direction:** one red lamp with colored light in every designed interior; shag where appropriate; mattresses for very small and selected small interiors; continue this chat as a broader mod decoration exploration and keep a living document.
 - **2026-10-25 — user direction:** remember the 1965 Clark Cortez as a separate side quest: a smaller cleanup-and-getaway camper, potentially furnished with a mattress and small weapon cabinet. Preserve the larger Brave-inspired motorhome as the main concept under discussion.
 - **2026-10-25 — main-concept additions:** retain the Travco 210/220 and 1973 GMC MotorHome as additional inspirations alongside the compact Brave; no final exterior selected.
+- **2026-10-27 — external model preferences:** retain Lionsharp Studios' GMC Motorhome as the preferred larger-space candidate and TheoClarke's VW T2 as a small-camper candidate for a proposed **2×2 interior**. The GMC room size remains open and the T2 layout needs fit/access checks. Continue exploring detailed camping equipment and tank/APC armour ideas. See the [dated model shortlist and source links](free-model-shortlist-20261027.md). These are additional candidates; existing approved Nomad/Cortado designs and fixed interiors remain unchanged.
 
 Keep original RV Interior attribution to Maxwelt and RobRendell and the additional credits in [UPSTREAM.md](../UPSTREAM.md). This guide applies to Nomad Wheels / RVInteriorRepair and does not introduce rules or dependencies for the user's other projects.
