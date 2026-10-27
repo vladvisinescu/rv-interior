@@ -1,0 +1,48 @@
+{
+  "study_date": "2026-10-27",
+  "inspection_scope": "Public creator previews and metadata only; no model archives, mesh extraction or runtime installation. Preview images viewed from temporary files; source URLs and hashes retained here.",
+  "sources": [
+    {
+      "name": "M113   Game-Ready",
+      "creator": "Pan_Ar4ik",
+      "creator_url": "https://sketchfab.com/rave.Ar4ik",
+      "model_url": "https://sketchfab.com/3d-models/m113-game-ready-6276ad2208b84c7988e31917ba9af5fa",
+      "metadata_url": "https://api.sketchfab.com/v3/models/6276ad2208b84c7988e31917ba9af5fa",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "listed_triangles": 23169,
+      "preview_url": "https://media.sketchfab.com/models/6276ad2208b84c7988e31917ba9af5fa/thumbnails/ae7e1c62cced4165b3c6a34b1b77b89b/d2b2f10b4dd1485d9cb005eec6f53fdb.jpeg",
+      "preview_width": 1920,
+      "preview_height": 1080,
+      "preview_sha256": "b45e3a508cc3ee436804d2700ad1e8b3beb002ab92885f015b3f82b5bf7ba76e",
+      "preview_bytes": 103213
+    },
+    {
+      "name": "FT-17 tank",
+      "creator": "\ud83e\udd64 Ceramic soda \ud83e\udd64",
+      "creator_url": "https://sketchfab.com/ceramicsoda",
+      "model_url": "https://sketchfab.com/3d-models/ft-17-tank-b8ba2d10f8ef403d9f40ca8280387905",
+      "metadata_url": "https://api.sketchfab.com/v3/models/b8ba2d10f8ef403d9f40ca8280387905",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "listed_triangles": 54446,
+      "preview_url": "https://media.sketchfab.com/models/b8ba2d10f8ef403d9f40ca8280387905/thumbnails/fac7344bbebe49748917efd7489f5b54/d5cd66d936684021b8f72b98d114deab.jpeg",
+      "preview_width": 1920,
+      "preview_height": 1080,
+      "preview_sha256": "e263c008665fcb2d52cb178ff0cdee93af3bd43156df61e851337fb31e836c4b",
+      "preview_bytes": 220407
+    }
+  ]
+}
