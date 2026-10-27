@@ -11,7 +11,10 @@ from png_rgba import rgba8_png
 for edition in ('Nightcap','Sunbrew','CriticalBrew'):
     expected=rc.reference()['editions'][edition];name='Cortado_'+edition
     faces,_=rc.assembly()['geometry'](ROOT/'common/media/models_X/vehicles'/(name+'.fbx'))
-    groups={o['owner']:faces[o['start']:o['start']+o['count']] for o in expected['models'][name]['owners']}
+    groups={}
+    for model,r in expected['models'].items():
+        part,_=rc.assembly()['geometry'](ROOT/'common/media/models_X/vehicles'/(model+'.fbx'))
+        for o in r['owners']:groups.setdefault(o['owner'],[]).extend(part[o['start']:o['start']+o['count']])
     assert sum(n.startswith('Roof lamps v4 | Bar standoff ') for n in groups)==2
     assert not any(n.startswith(('Shutter vertical wire','Shutter horizontal wire','Rear guard horizontal mesh','Rear guard vertical mesh')) for n in groups)
     for i,x in enumerate((-.86,-.43,0,.43,.86)):
@@ -30,8 +33,11 @@ for edition in ('Nightcap','Sunbrew','CriticalBrew'):
 before=rc.reference(appearance=False)
 for edition in rc.EDITIONS:
     if not edition.endswith('Stock'):continue
-    assert rc.reference()['editions'][edition]==before['editions'][edition]
+    assert rc.reference(bodywork=False)['editions'][edition]==before['editions'][edition]
+    # Bodywork splits the bare assembly into removable native parts. Every
+    # actual part is pinned; the immutable predecessor and atlas stay intact.
+    rc.check(edition)
     for rel,sha in before['editions'][edition]['files'].items():
-        directory='models_X/vehicles' if rel.startswith('models/') else 'textures/Vehicles'
-        assert rc.sha(ROOT/'common/media'/directory/Path(rel).name)==sha, 'Unrequested trim changed'
-print('Grey armour: five 207.4mm roof lamps, two supports, no fine window lattice, native bank masks, three untouched stock trims pass')
+        if not rel.startswith('textures/'):continue
+        assert rc.sha(ROOT/'common/media/textures/Vehicles'/Path(rel).name)==sha, 'Unrequested trim changed'
+print('Family armour: five 207.4mm roof lamps, two supports, no fine window lattice across any part, native bank masks, three preserved stock trims pass')

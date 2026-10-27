@@ -1,0 +1,1 @@
+PASS installed B42 ScriptParser and Fixing.Load: six stable vehicles, eleven learned/usable outputs, original heavy rear items, registered native models, seven usable repair definitions; runtime actions separate

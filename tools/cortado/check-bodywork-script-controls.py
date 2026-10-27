@@ -19,6 +19,9 @@ controls=[
  ('rejected old rear door','Cortado65Nightcap.txt',';Base.RearCarDoorDouble2','','Existing heavy rear item rejected'),
  ('free recipe','CortadoBodyworkRecipes.txt','NeedToBeLearn = True,','NeedToBeLearn = False,','Unlearned fabrication'),
  ('renamed saved vehicle','Cortado65Nightcap.txt','vehicle Cortado65Nightcap','vehicle Cortado65NotTheSameCar','Durable vehicle identities changed'),
+ ('legacy repair colon','CortadoBodyworkFixing.txt','Require = Base.CortadoFrontDoor,','Require : Base.CortadoFrontDoor,','Invalid native repair target'),
+ ('unqualified repair target','CortadoBodyworkFixing.txt','Require = Base.CortadoFrontDoor,','Require = CortadoFrontDoor,','Invalid native repair target'),
+ ('unqualified repair fuel','CortadoBodyworkFixing.txt','GlobalItem = Base.BlowTorch=4,','GlobalItem = BlowTorch=4,','Invalid native repair fuel'),
 ]
 passed=[]
 for label,filename,old,new,message in controls:

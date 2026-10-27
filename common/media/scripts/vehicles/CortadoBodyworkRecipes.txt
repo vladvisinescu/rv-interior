@@ -1,0 +1,240 @@
+module Base
+{
+    craftRecipe CortadoMakeFrontDoor
+    {
+        timedAction = Welding,
+        time = 240,
+        Tags = InHandCraft;Welding,
+        category = Mechanical,
+        xpAward = MetalWelding:20,
+        SkillRequired = MetalWelding:5,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 3 [Base.SheetMetal],
+            item 2 [Base.SmallSheetMetal],
+            item 6 [Base.Screws],
+            item 2 [Base.Hinge],
+            item 8 [Base.BlowTorch],
+            item 1 tags[base:weldingmask] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoFrontDoor,
+        }
+    }
+    craftRecipe CortadoMakeRearDoor
+    {
+        timedAction = Welding,
+        time = 240,
+        Tags = InHandCraft;Welding,
+        category = Mechanical,
+        xpAward = MetalWelding:20,
+        SkillRequired = MetalWelding:5,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 4 [Base.SheetMetal],
+            item 2 [Base.SmallSheetMetal],
+            item 6 [Base.Screws],
+            item 3 [Base.Hinge],
+            item 10 [Base.BlowTorch],
+            item 1 tags[base:weldingmask] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoRearDoor,
+        }
+    }
+    craftRecipe CortadoMakeServicePanels
+    {
+        timedAction = Welding,
+        time = 240,
+        Tags = InHandCraft;Welding,
+        category = Mechanical,
+        xpAward = MetalWelding:20,
+        SkillRequired = MetalWelding:4,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 3 [Base.SheetMetal],
+            item 2 [Base.SmallSheetMetal],
+            item 6 [Base.Screws],
+            item 2 [Base.Hinge],
+            item 6 [Base.BlowTorch],
+            item 1 tags[base:weldingmask] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoServicePanels,
+        }
+    }
+    craftRecipe CortadoMakeWindshield
+    {
+        timedAction = Making,
+        time = 180,
+        Tags = InHandCraft,
+        category = Mechanical,
+        xpAward = Mechanics:4,
+        SkillRequired = Mechanics:3,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 4 [Base.GlassPanel],
+            item 4 [Base.DuctTape],
+            item 1 tags[base:screwdriver] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoWindshield,
+        }
+    }
+    craftRecipe CortadoMakeRearWindshield
+    {
+        timedAction = Making,
+        time = 180,
+        Tags = InHandCraft,
+        category = Mechanical,
+        xpAward = Mechanics:4,
+        SkillRequired = Mechanics:3,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 2 [Base.GlassPanel],
+            item 2 [Base.DuctTape],
+            item 1 tags[base:screwdriver] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoRearWindshield,
+        }
+    }
+    craftRecipe CortadoMakeCabWindow
+    {
+        timedAction = Making,
+        time = 180,
+        Tags = InHandCraft,
+        category = Mechanical,
+        xpAward = Mechanics:4,
+        SkillRequired = Mechanics:3,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 2 [Base.GlassPanel],
+            item 2 [Base.DuctTape],
+            item 1 tags[base:screwdriver] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoCabWindow,
+        }
+    }
+    craftRecipe CortadoMakeLivingWindow
+    {
+        timedAction = Making,
+        time = 180,
+        Tags = InHandCraft,
+        category = Mechanical,
+        xpAward = Mechanics:4,
+        SkillRequired = Mechanics:3,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 3 [Base.GlassPanel],
+            item 3 [Base.DuctTape],
+            item 1 tags[base:screwdriver] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoLivingWindow,
+        }
+    }
+    craftRecipe CortadoMakeFrontBumper
+    {
+        timedAction = Welding,
+        time = 240,
+        Tags = InHandCraft;Welding,
+        category = Mechanical,
+        xpAward = MetalWelding:20,
+        SkillRequired = MetalWelding:4,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 4 [Base.SheetMetal],
+            item 2 [Base.SmallSheetMetal],
+            item 8 [Base.Screws],
+            item 8 [Base.BlowTorch],
+            item 1 tags[base:weldingmask] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoFrontBumper,
+        }
+    }
+    craftRecipe CortadoMakePlough
+    {
+        timedAction = Welding,
+        time = 240,
+        Tags = InHandCraft;Welding,
+        category = Mechanical,
+        xpAward = MetalWelding:20,
+        SkillRequired = MetalWelding:6,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 10 [Base.SheetMetal],
+            item 4 [Base.SmallSheetMetal],
+            item 12 [Base.Screws],
+            item 16 [Base.BlowTorch],
+            item 1 tags[base:weldingmask] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoPlough,
+        }
+    }
+    craftRecipe CortadoMakeRearBumper
+    {
+        timedAction = Welding,
+        time = 240,
+        Tags = InHandCraft;Welding,
+        category = Mechanical,
+        xpAward = MetalWelding:20,
+        SkillRequired = MetalWelding:4,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 3 [Base.SheetMetal],
+            item 2 [Base.SmallSheetMetal],
+            item 8 [Base.Screws],
+            item 6 [Base.BlowTorch],
+            item 1 tags[base:weldingmask] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoRearBumper,
+        }
+    }
+    craftRecipe CortadoMakeBodyArmour
+    {
+        timedAction = Welding,
+        time = 240,
+        Tags = InHandCraft;Welding,
+        category = Mechanical,
+        xpAward = MetalWelding:20,
+        SkillRequired = MetalWelding:6,
+        NeedToBeLearn = True,
+        inputs
+        {
+            item 8 [Base.SheetMetal],
+            item 4 [Base.SmallSheetMetal],
+            item 16 [Base.Screws],
+            item 14 [Base.BlowTorch],
+            item 1 tags[base:weldingmask] mode:keep flags[NoBrokenItems],
+        }
+        outputs
+        {
+            item 1 Base.CortadoBodyArmour,
+        }
+    }
+}

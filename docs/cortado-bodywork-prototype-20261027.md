@@ -1,5 +1,11 @@
 # Cortado damage and bodywork manual prototype — 27 October 2026
 
+**Historical staging record, superseded by the
+[native bodywork delivery](cortado-bodywork-delivery-20261027.md).** The later
+record establishes actual gameplay acceptance, corrected `payload-v8` book scale,
+source promotion, validation and Mac-only sync. The older unpromoted statements
+below describe the prototype at their recorded stage, not the current payload.
+
 **Unreleased prototype.** The user authorized both deferred features and the
 other equipped colours. Colour assets were committed separately as `a722598`.
 The damage/manual candidate remains under ignored `.local/`; it has not replaced
@@ -10,6 +16,58 @@ that the Mac was locked and required the user to unlock it manually. No game
 process started. Exact preferences, enabled lists and canonical Tour payload
 were restored. Do not count the previous chat's console as this trial's evidence.
 The Deck SSH retry also timed out before copying grey assets.
+
+The user subsequently deferred the Deck explicitly because it is sleeping.
+Do not retry, wake it or deploy while that instruction applies. Native Mac work
+resumed in `RVInteriorRepair_CortadoBodywork_20261027_Run47`; the temporary
+keep-awake assertion expires at 14:00 Europe/Madrid on 27 October, without
+changing authentication preferences.
+
+Run47 has established native registration of all eleven recipes and all thirteen
+equipped bodywork slots. The original manual taught eleven previously unknown
+recipes through a normal 1800-duration `ISReadABook` action. A complete native
+front-door craft retained its 900-duration action; the other ten crafts shortened
+only fixture action duration. All eleven produced full-condition real items
+and consumed exact recipe inputs, including torch/tape uses. Native rejection
+controls cover unknown knowledge, missing skills, tool, material and fuel.
+Crafting and fitting cheats stayed disabled. Existing Basic/Intermediate
+Mechanics requirements remain enforced and were learned from their vanilla
+magazines for the fitting trial.
+
+The first helper attempt produced a door but is excluded from clean consumption
+acceptance: `getCurrentUsesFloat()` is normalized by `getMaxUses()`, and the B42
+handcraft constructor tries to convert a nil manual-input table. The corrected
+fixture measures actual uses, passes an empty table to that constructor, then
+leaves native automatic selection enabled. It does not force crafting or grant
+Cortado recipes. A guarded helper reload avoids registering duplicate events.
+Plough removal visibly removes the model, and normal installation consumes the
+actual crafted item. The grey equipped vehicle subsequently passed all 25
+fitting steps across thirteen bodywork slots. Its three leaves passed ordinary
+open/close actions; the moving glazed rear leaf and clear aperture were inspected
+from the rear without replacing the fitted vehicle.
+
+A real B42 repair-loader failure was found and fixed before promotion. Repair
+definitions require `=` fields and qualified `Base.*` item types. Old colon
+fields leave a null required-item list and can break the global repair lookup.
+The native `Fixing.Load` check now rejects colon fields and unqualified repair
+target/fuel names. A normal repair restored the same crafted front-door item
+from 45 to 100 condition, consuming one sheet and four torch uses.
+
+Cold restart preserved all thirteen recorded part IDs/types/conditions, fourteen
+cargo items, the key, battery charge and eleven actually learned recipes. The
+deliberately removed plough and destroyed driver window stayed absent. They
+were then restored through normal fitting with real fabricated items. Recorded
+room ownership was unassigned; this is not an occupied-interior persistence
+claim.
+
+Native appearance review rejected the first repeated scratch pattern. Shader
+v6 uses short irregular marks, bounded scuffs and correct X/Z roof projection;
+a deliberate full-length-roof-stripe regression is rejected offscreen. A
+temporary cyan/magenta intact-versus-destroyed control confirmed the cab pane
+does disappear: the dark interior behind it had looked like retained glass.
+Diagnostic colours were restored before further testing. Regular bumper,
+remaining colour, manual-world and full delivery acceptance remain in progress;
+the candidate is still unpromoted.
 
 ## Implemented candidate
 
@@ -83,10 +141,11 @@ Working stages on this Mac:
 | Stage | Directory below `.local/cortado-bodywork-20261027/` |
 | --- | --- |
 | Checked part meshes and provenance | `parts-v3/` |
-| Manual/recipe/vehicle/loot scripts | `payload-v6/` |
-| Damage shaders | `shaders-v4/` |
+| Manual/recipe/vehicle/loot scripts, native repair syntax corrected | `payload-v7/` |
+| Damage shaders, native visual iteration and roof projection | `shaders-v6/` |
 | Original artwork and packed Blender book source | `manual-art/`, `manual-world-v2/` |
 | First prepared then cleaned, unused world | `runtime/` (Run46) |
+| Live native acceptance and cold restart | `runtime-2/` (Run47) |
 
 Builders and independent checks live in `tools/cortado/`, including
 `bodywork_catalogue.py`, `part_fbx.py`, `stage-bodywork-parts.py`,

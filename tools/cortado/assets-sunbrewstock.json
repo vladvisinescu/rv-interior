@@ -2082,28 +2082,164 @@
   ],
   "files": [
     {
+      "path": "common/media/lua/server/Items/CortadoBodyworkManualLoot.lua",
+      "sha256": "54044d96bb1ea40848d731bbae9548a11c68c134e06ff0d6036197b551ab22ae"
+    },
+    {
+      "path": "common/media/lua/shared/Translate/EN/IG_UI.json",
+      "sha256": "d207fe01fe56b29ddf28259cc4eca5130aba783b8761471039e474024200c83e"
+    },
+    {
+      "path": "common/media/lua/shared/Translate/EN/Recipes.json",
+      "sha256": "8bcdc110709d198d9e99f95b0eafc34e8be26dd62fef0b9606ce452fae9a08b6"
+    },
+    {
+      "path": "common/media/models_X/WorldItems/CortadoManual.fbx",
+      "sha256": "c0ab769ef78445cd9f6343f969e5ab7e08ff747d83544c22e37d2e9b0dd662be"
+    },
+    {
       "path": "common/media/models_X/vehicles/Cortado_SunbrewStock.fbx",
-      "sha256": "038ac31f2de235c9987d31bb916836bdc0b132e3b7230bbcbfc456ffffc89ae7"
+      "sha256": "194f656695809081f1750e61488cc118e2e752e39af9bad9a57d56a264c8d6c6"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_SunbrewStock_DriverDoor.fbx",
       "sha256": "e6c993724e943f63e951f11af22c53fcee2347ad53ab187dcb14b6e74e2df85f"
     },
     {
-      "path": "common/media/textures/Vehicles/Cortado_SunbrewStock.png",
-      "sha256": "0f96b03393cfe8455cd7a90410c6f3cce2659bce950e5a7c6f58fbafcc8d4909"
+      "path": "common/media/models_X/vehicles/Cortado_SunbrewStock_FrontAssembly.fbx",
+      "sha256": "f5d58c7115865844ed86d2b464424d206d886483b6fd64bf8eb07c2db82c8cd3"
     },
     {
-      "path": "common/media/textures/Vehicles/Cortado_SunbrewStock_Mask.png",
-      "sha256": "8dfe626aba735aa7b6b2493208dbb696f142dc16b9baf24004dc4b1e3e3388e8"
+      "path": "common/media/models_X/vehicles/Cortado_SunbrewStock_PassengerDoor.fbx",
+      "sha256": "fbb3e0c47caa5953d664baaa30e3fcc7a7af84839c21341bdf7d885b428ab039"
+    },
+    {
+      "path": "common/media/models_X/vehicles/Cortado_SunbrewStock_RearBumper.fbx",
+      "sha256": "b9c3e59e46d262fb473abdfd83aae5b70c7c7301cee6f0febc941585cbdc0294"
+    },
+    {
+      "path": "common/media/models_X/vehicles/Cortado_SunbrewStock_RearDoor.fbx",
+      "sha256": "a38189d451aabe279fe759f4f32c962768136221f7be87fe81d3a6cb80a90753"
+    },
+    {
+      "path": "common/media/models_X/vehicles/Cortado_SunbrewStock_ServicePanels.fbx",
+      "sha256": "82118153de58f58ff482fbd4ada65483d398d08165e8e612c7998661e32b664e"
+    },
+    {
+      "path": "common/media/scripts/vehicles/Cortado65SunbrewStock.txt",
+      "sha256": "4067e9932f3e5868b25a7d294c1e89f4a4c5f9ff7f9162c8033b3a1428e0f9b7"
+    },
+    {
+      "path": "common/media/scripts/vehicles/CortadoBodyworkFixing.txt",
+      "sha256": "fb1ffaa8e93c353fa52ab23fc1ed56143e0029268a0375ad8e61fc49aa413878"
+    },
+    {
+      "path": "common/media/scripts/vehicles/CortadoBodyworkItems.txt",
+      "sha256": "4e817a3579404be2039f544553adfa8547400819e53c7e53ef3f0056fff7c004"
+    },
+    {
+      "path": "common/media/scripts/vehicles/CortadoBodyworkRecipes.txt",
+      "sha256": "2c7546828bc59bf937ae7dff8d184235bd5fca248f37152555624cdfe2238281"
+    },
+    {
+      "path": "common/media/scripts/vehicles/CortadoManualWorld.txt",
+      "sha256": "19f14cd1084424ebf17cee17e7c120d86caeef5cf4109da16ce1ae95a3deb548"
+    },
+    {
+      "path": "common/media/shaders/CortadoBody.frag",
+      "sha256": "db0054b332df5b9d5aa82b77e5d512556c58f036d9a860c606880f3d00de872f"
+    },
+    {
+      "path": "common/media/shaders/CortadoBodyArmour.frag",
+      "sha256": "73148a10048aa966f2d91fa67135344c24816485349a7b1a49bd3cd08dc72811"
+    },
+    {
+      "path": "common/media/shaders/CortadoBodyArmour_static.vert",
+      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+    },
+    {
+      "path": "common/media/shaders/CortadoBody_static.vert",
+      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+    },
+    {
+      "path": "common/media/shaders/CortadoDriverDoor.frag",
+      "sha256": "500017366041608786b8b27397645b199fb78d971b01c42d5a6148a7a37bf16d"
+    },
+    {
+      "path": "common/media/shaders/CortadoDriverDoor.vert",
+      "sha256": "922298a75597d50d8d78fac64adac3ed9c3611eaf9b7e9a83875afa0dbe91873"
+    },
+    {
+      "path": "common/media/shaders/CortadoFrontAssembly.frag",
+      "sha256": "32c7312ee1078895e703c4070e34f320f90d527b4f89c7d4a11e947d9ed0e85e"
+    },
+    {
+      "path": "common/media/shaders/CortadoFrontAssembly_static.vert",
+      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+    },
+    {
+      "path": "common/media/shaders/CortadoPassengerDoor.frag",
+      "sha256": "626c19be8a86da290d5cdd3c5378489d55bc0722fc4afd19f147d19416d19c8d"
+    },
+    {
+      "path": "common/media/shaders/CortadoPassengerDoor.vert",
+      "sha256": "922298a75597d50d8d78fac64adac3ed9c3611eaf9b7e9a83875afa0dbe91873"
+    },
+    {
+      "path": "common/media/shaders/CortadoRearBumper.frag",
+      "sha256": "73148a10048aa966f2d91fa67135344c24816485349a7b1a49bd3cd08dc72811"
+    },
+    {
+      "path": "common/media/shaders/CortadoRearBumper_static.vert",
+      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+    },
+    {
+      "path": "common/media/shaders/CortadoRearDoor.frag",
+      "sha256": "8af080d379e5e76498f5b698aa9ca36dd9b0a2f914bac67843abfb3d771319dc"
+    },
+    {
+      "path": "common/media/shaders/CortadoRearDoor.vert",
+      "sha256": "922298a75597d50d8d78fac64adac3ed9c3611eaf9b7e9a83875afa0dbe91873"
+    },
+    {
+      "path": "common/media/shaders/CortadoSatinBody.frag",
+      "sha256": "db0054b332df5b9d5aa82b77e5d512556c58f036d9a860c606880f3d00de872f"
+    },
+    {
+      "path": "common/media/shaders/CortadoSatinBody_static.vert",
+      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+    },
+    {
+      "path": "common/media/shaders/CortadoServicePanels.frag",
+      "sha256": "32c7312ee1078895e703c4070e34f320f90d527b4f89c7d4a11e947d9ed0e85e"
+    },
+    {
+      "path": "common/media/shaders/CortadoServicePanels_static.vert",
+      "sha256": "bcb71672a38c36f67de1fa369c16294a65235240207b13eeecc04737dbe2a3a1"
+    },
+    {
+      "path": "common/media/textures/Item_CortadoBodyworkManual.png",
+      "sha256": "a80680f24cc86e068c4f8e07c69f4a7e597edc9cc622c4504322f7159b51d8de"
+    },
+    {
+      "path": "common/media/textures/Vehicles/Cortado_SunbrewStock.png",
+      "sha256": "0f96b03393cfe8455cd7a90410c6f3cce2659bce950e5a7c6f58fbafcc8d4909"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_SunbrewStock_Lights.png",
       "sha256": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0"
     },
     {
+      "path": "common/media/textures/Vehicles/Cortado_SunbrewStock_Mask.png",
+      "sha256": "8dfe626aba735aa7b6b2493208dbb696f142dc16b9baf24004dc4b1e3e3388e8"
+    },
+    {
       "path": "common/media/textures/Vehicles/Cortado_SunbrewStock_Surface.png",
       "sha256": "a12c7d08fd64706f98a023c90c9418f3e496274ea373f8d8bb07c52c20303ef2"
+    },
+    {
+      "path": "common/media/textures/WorldItems/CortadoManual.png",
+      "sha256": "0c7e18620d19c380d2ffc5c3b0a32f030b097a4f9fa010ff546b8812f02e030f"
     }
   ],
   "omitted_micro_details": [
@@ -2173,7 +2309,7 @@
     "Cortado_WheelPassenger"
   ],
   "shader_revision": "2026-10-26 native rigid driver door; approved contact/material response retained",
-  "runtime_status": "See docs/cortado-approved-game-check-20261026.md for exact native acceptance scope; source/host checks alone are not a game result",
+  "runtime_status": "Mac SP Run47: native learning/crafting/fitting/repair/reload and six identities; see bodywork delivery record. Deck deferred; MP unverified.",
   "omitted_cab_owners": [
     "Cab seat backrest",
     "Cab seat backrest.001",
@@ -2222,5 +2358,45 @@
   "acceptance_reference_sha256": "4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c",
   "previous_manifest": "tools/cortado/approved-review-20261026/legacy-assets-sunbrew.json",
   "previous_manifest_sha256": "f825ab2ac973122bd53f1d66c5c87271a45bfa18af0be77a5cbc8ccf27753b7a",
-  "wheel_shader": "CortadoSatinWheel"
+  "wheel_shader": "CortadoSatinWheel",
+  "bodywork_revision": "removable-bodywork-v1-20261027",
+  "bodywork_reference": "tools/cortado/approved-review-20261026/bodywork-v1-reference.json",
+  "bodywork_reference_sha256": "7bfc3fad4f6434d4c0c4a274c9cfa4860a5795f0c2800ce28b782d3f66338c5a",
+  "bodywork_assets": {
+    "Cortado_SunbrewStock": {
+      "polygons": 8915,
+      "triangles": 26704,
+      "split_vertices": 18080
+    },
+    "Cortado_SunbrewStock_DriverDoor": {
+      "polygons": 1425,
+      "triangles": 4344,
+      "split_vertices": 3385
+    },
+    "Cortado_SunbrewStock_PassengerDoor": {
+      "polygons": 1400,
+      "triangles": 4236,
+      "split_vertices": 3220
+    },
+    "Cortado_SunbrewStock_RearDoor": {
+      "polygons": 1062,
+      "triangles": 2994,
+      "split_vertices": 1789
+    },
+    "Cortado_SunbrewStock_FrontAssembly": {
+      "polygons": 236,
+      "triangles": 560,
+      "split_vertices": 405
+    },
+    "Cortado_SunbrewStock_ServicePanels": {
+      "polygons": 104,
+      "triangles": 176,
+      "split_vertices": 154
+    },
+    "Cortado_SunbrewStock_RearBumper": {
+      "polygons": 52,
+      "triangles": 88,
+      "split_vertices": 106
+    }
+  }
 }

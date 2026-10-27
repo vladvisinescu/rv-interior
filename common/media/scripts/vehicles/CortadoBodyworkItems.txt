@@ -1,0 +1,160 @@
+module Base
+{
+    item CortadoBodyworkManual
+    {
+        DisplayName = 1965 Cortado Bodywork and Armour Manual,
+        DisplayCategory = SkillBook,
+        ItemType = base:literature,
+        Weight = 0.5,
+        Icon = CortadoBodyworkManual,
+        BoredomChange = -15,
+        StressChange = -10,
+        LearnedRecipes = CortadoMakeFrontDoor;CortadoMakeRearDoor;CortadoMakeServicePanels;CortadoMakeWindshield;CortadoMakeRearWindshield;CortadoMakeCabWindow;CortadoMakeLivingWindow;CortadoMakeFrontBumper;CortadoMakePlough;CortadoMakeRearBumper;CortadoMakeBodyArmour,
+        StaticModel = Magazine,
+        WorldStaticModel = CortadoManualWorld,
+        Tags = base:magazine,
+    }
+    item CortadoFrontDoor
+    {
+        DisplayName = Cortado front door,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 10,
+        Icon = CarDoorFront,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarDoor,
+        Tags = base:hasmetal,
+    }
+    item CortadoRearDoor
+    {
+        DisplayName = Cortado rear entry door,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 10,
+        Icon = CarDoorRear,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarDoor,
+        Tags = base:hasmetal,
+    }
+    item CortadoServicePanels
+    {
+        DisplayName = Cortado service panel set,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 8,
+        Icon = EngineDoor,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarHood,
+        Tags = base:hasmetal,
+    }
+    item CortadoWindshield
+    {
+        DisplayName = Cortado split windshield set,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 8,
+        Icon = CarWindshield,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarWindshield,
+        Tags = base:glass,
+    }
+    item CortadoRearWindshield
+    {
+        DisplayName = Cortado rear door glazing,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 3,
+        Icon = SideWindow,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarWindow,
+        Tags = base:glass,
+    }
+    item CortadoCabWindow
+    {
+        DisplayName = Cortado cab window,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 3,
+        Icon = SideWindow,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarWindow,
+        Tags = base:glass,
+    }
+    item CortadoLivingWindow
+    {
+        DisplayName = Cortado living-area window,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 3,
+        Icon = SideWindow,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarWindow,
+        Tags = base:glass,
+    }
+    item CortadoFrontBumper
+    {
+        DisplayName = Cortado front bumper assembly,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 12,
+        Icon = EngineDoor,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarHood,
+        Tags = base:hasmetal,
+    }
+    item CortadoPlough
+    {
+        DisplayName = Cortado snowplough assembly,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 35,
+        Icon = EngineDoor,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarHood,
+        Tags = base:hasmetal,
+    }
+    item CortadoRearBumper
+    {
+        DisplayName = Cortado rear bumper set,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 8,
+        Icon = EngineDoor,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarHood,
+        Tags = base:hasmetal,
+    }
+    item CortadoBodyArmour
+    {
+        DisplayName = Cortado fixed armour and guard kit,
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 25,
+        Icon = EngineDoor,
+        VehicleType = 2,
+        ConditionMax = 100,
+        MechanicsItem = true,
+        WorldStaticModel = CarHood,
+        Tags = base:hasmetal,
+    }
+}

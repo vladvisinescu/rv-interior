@@ -45,4 +45,9 @@ with open(os.environ['TEST_TRANSPORT_LOG'],'a') as out:out.write(json.dumps(dict
     (root/EXPECTED[0]).write_text(EXPECTED[0])
     ssh.write_text('#!/bin/sh\nexit 7\n')
     assert run().returncode==7 and not log.exists(), 'Failed Deck process guard reached rsync'
-print('Grey sync: exact six files/checksum pass, no unrelated vehicle/deletion, corrupt source and failed Deck preflight rejected')
+    sshlog.unlink(missing_ok=True)
+    manifest=root/'tools/cortado/native-assets.json'
+    current=json.loads(manifest.read_text());current['bodywork_revision']='removable-bodywork-v1-20261027'
+    manifest.write_text(json.dumps(current))
+    assert run().returncode!=0 and not log.exists() and not sshlog.exists(), 'Incomplete grey-only bodywork deployment reached a transport'
+print('Grey sync: original six-file delivery protected; corrupt source, failed preflight and incomplete bodywork transfer rejected before transport')

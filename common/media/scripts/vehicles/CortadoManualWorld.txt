@@ -1,0 +1,10 @@
+module Base
+{
+    model CortadoManualWorld
+    {
+        mesh = WorldItems/CortadoManual|CortadoManual,
+        texture = WorldItems/CortadoManual,
+        static = true,
+        scale = 0.01,
+    }
+}

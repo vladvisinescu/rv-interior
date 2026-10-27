@@ -13,7 +13,9 @@ varying vec3 camperNormal;
 varying vec2 camperUV;
 varying vec2 camperSurfaceUV;
 varying vec3 camperView;
+varying vec3 camperLocal;
 void main() {
+    camperLocal = vertex.xyz;
     camperUV = uv;
     camperSurfaceUV = uv2;
     vec3 right = vec3(ModelViewProjection[0][0], ModelViewProjection[1][0], ModelViewProjection[2][0]);

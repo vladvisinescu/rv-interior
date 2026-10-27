@@ -42,10 +42,12 @@ if sys.argv[1]=='prepare':
     assert not WORK.exists() and not HELPER.exists()
     for name in ('NWNomadDoorTrial.lua','NWMotorhomeMaterialTrial.lua','CortadoGreyArmourSmoke.lua'):
         assert not (MOD/'common/media/lua/client'/name).exists(), 'Other fixture not cleaned: '+name
-    part_stage=BASE/'parts-v3';payload=BASE/'payload-v6';shaders=BASE/'shaders-v4'
+    part_stage=BASE/'parts-v3';payload=BASE/'payload-v9';shaders=BASE/'shaders-v6'
     assert 'PASS negative: incorrect native hinge rejected' in (part_stage/'native-verification.log').read_text()
-    assert 'PASS installed B42 ScriptParser' in (BASE/'script-check.log').read_text()
-    assert (BASE/'shader-check.log').read_text().count('PASS six independent glazing selectors')==9
+    assert 'PASS installed B42 ScriptParser and Fixing.Load' in (BASE/'script-check-v8.log').read_text()
+    shader_check=(BASE/'shader-check-v6.log').read_text()
+    assert shader_check.count('removal-isolation cases')==9
+    assert 'PASS negative: vehicle-long roof-stripe projection rejected' in shader_check
     assert (BASE/'native-coordinates.log').read_text().count('PASS native model-space glazing coordinates')==12
     source=DATA/'Saves/Sandbox/RVInteriorRepair_CortadoDetails_20261026_Run41';target=source.parent/WORLD
     assert source.is_dir() and not target.exists()
@@ -93,9 +95,12 @@ if sys.argv[1]=='prepare':
     (WORK/'session.json').write_text(json.dumps(record,indent=2)+'\n')
     print('Prepared',WORLD,len(copies),'candidate files; canonical payload and enabled lists unchanged; no launch')
 else:
+    assert not (WORK/'cleanup.json').exists(), 'Owned trial already cleaned; do not restore over a later session'
     record=json.loads((WORK/'session.json').read_text());assert record['world']==WORLD
     assert all(sha(p)==digest for p,digest in record['mod_lists'].items()), 'Enabled lists changed'
     if HELPER.exists():assert sha(HELPER)==record['helper_sha256'], 'Intervening helper edit'
+    followup=record.get('followup_helper')
+    if followup and Path(followup['path']).exists():assert sha(followup['path'])==followup['sha256'], 'Intervening followup helper edit'
     # Do not mislabel the previous chat's console as this trial's evidence when
     # a locked screen prevented launching the prepared session.
     started=(DATA/'console.txt').stat().st_mtime>(WORK/'session.json').stat().st_mtime
@@ -104,6 +109,11 @@ else:
     for name,digest in record['preferences'].items():
         path=WORK/'preferences'/name;assert sha(path)==digest;shutil.copy2(path,DATA/name);assert sha(DATA/name)==digest
     assert not HELPER.exists()
+    if followup:assert not Path(followup['path']).exists()
+    short=record.get('short_reload_helper')
+    if short and Path(short['path']).exists():
+        assert short['path']=='/private/tmp/cortado-Run47.lua' and sha(short['path'])==short['sha256']
+        Path(short['path']).unlink() # Exact generated copy is retained under WORK.
     (WORK/'cleanup.json').write_text(json.dumps(dict(game_closed=True,preferences_restored=True,enabled_lists_unchanged=True,
         temporary_helper_removed=True,payload_checksum_parity=True,native_console_changed_after_prepare=started,
         disposable_world_retained=WORLD),indent=2)+'\n')

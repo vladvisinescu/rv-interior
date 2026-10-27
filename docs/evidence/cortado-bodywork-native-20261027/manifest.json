@@ -1,0 +1,30 @@
+{
+  "world": "RVInteriorRepair_CortadoBodywork_20261027_Run47",
+  "scope": "Mac SP native-tested source promoted; standard Mac synced disabled; Deck explicitly deferred",
+  "files": {
+    "README.md": "4b5fedc63df655bed8c8f4278187418631d9522d8fa13bc98f6146e0c775654f",
+    "acceptance.json": "1433c180b3ad5347f74862e86b372501f91e9324d9ef7062d156ac9719199b6e",
+    "accepted-action-segments.txt": "0b0d7d29c9b65d491601f35e838a4c7b4591b4759ebe68b807a6185e7550a7d8",
+    "animated-shader-diagnostic-broken.png": "8b7da7230c18a36804a90cf98444003bf1f9d6546877df71c28b1f595736d3ad",
+    "animated-shader-diagnostic-intact.png": "bda5fc0fd5a4cb6f1abac87f8877eb5c9c757b893e235d61464fb22d3477a081",
+    "criticalbrew-native-day.png": "73f14398e17ddb01ea2ecd846ceb4300f40d61ada4d0af1be6e900bc8d636437",
+    "criticalbrew-stock-native.png": "5585c5b8a076d04dd5aa9568d3c489481f927f0db0bda92917438b93fe47a747",
+    "grey-native-damage50-v6.png": "bc42d3f91de20b4d2defc9ec54454af77382f09cd496170c8559ed58722addd0",
+    "grey-native-rear-open.png": "06bb2391bc89c24e54818abd67882279ed6af4e484f4f846dd846499bd8769e1",
+    "grey-stock-native.png": "1df9f5d8911ea6cf33069fb600524b88699563cf9a6e4a8f8c5b5afdb5543fee",
+    "host-validation.txt": "81cf1e3c2e306cd53617c9eafbb464504c896ea193cff46f0580227c3d348aa6",
+    "mac-sync.txt": "f8608f8eb204ffcb815216f8700e9a66ccb9cc02a5c1520248eadd0494f6e9cd",
+    "manual-world-scale-corrected.png": "0c265a17f21f80f252093e9d73a85452433147402a5b29f6ec4b8291eeb71009",
+    "native-after-reload.txt": "daade10760c533881b437895ed5db75b1779087c30d7f7b558d2724bb16dc309",
+    "native-before-reload.txt": "c56171a0554c696262eb9e8f16a1a86743f17bd29e80e5ee8c2734e436b1ca51",
+    "native-manual-dimensions.txt": "abc9b244293c42a91222fef2ae71c2dbfe970c2cb62e2d86348e2154960f6964",
+    "native-script-check.txt": "bf737d65f32cc3e6745b8ee1929fb9cd59ba75b21c44e5eacead1cf0890fb021",
+    "native-script-controls.json": "dcc05742d96d963a5ae4c09b2fdca7f9dd1cd1ec325a89cf7d0ff6bd7159d341",
+    "opengl-shaders-v6.txt": "462c380e47e28ceb799eb7c59e363c186e7a20f4df592dd1c593416faef6903e",
+    "sunbrew-native-day.png": "2477ac9fafe2ccf29109ea937057a5c8ae0f504825ddd8272bbef8997777dd08",
+    "sunbrew-native-lights.png": "d4e419aa6ec83a63aad03eef894c5d8c97e846223de70d28542be17fd09d6463",
+    "sunbrew-stock-native.png": "b12e6cad61bb1cab66ee11238869fb5d44de4fae83f4f3a92c32181352821d6c",
+    "tour-cleanup.json": "e2316be1f9161c899d52a3ea7bb7aed80a5db568955bc7a792172bfcda4aef62",
+    "translation-scope-fix.json": "e5fbc8090d3417308750c9fbd96f3efad000bbda3b9a81251731d019d8b885de"
+  }
+}

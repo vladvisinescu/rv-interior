@@ -24,6 +24,8 @@ COLOUR_ARMOUR_REFERENCES = {
     'Sunbrew': (REFERENCE.with_name('armour-v4-sunbrew-reference.json'), '9527d56f0df62e8b502bc747385687b4a303017ba4c27cf35a83925f43229b8c'),
     'CriticalBrew': (REFERENCE.with_name('armour-v4-criticalbrew-reference.json'), 'ab3f334efafc8f8a20940b5df1e59ac73377a03ef92de47d542249894eb75b5b'),
 }
+BODYWORK_REFERENCE = REFERENCE.with_name('bodywork-v1-reference.json')
+BODYWORK_REFERENCE_SHA = '7bfc3fad4f6434d4c0c4a274c9cfa4860a5795f0c2800ce28b782d3f66338c5a'
 
 
 def sha(path):
@@ -31,7 +33,7 @@ def sha(path):
 
 
 @lru_cache(None)
-def reference(revision=REVISION, appearance=True):
+def reference(revision=REVISION, appearance=True, bodywork=True):
     if revision == 'approved-audit-20261026':
         path = REFERENCE.with_name('accepted-reference.json')
         digest = '842c776eb2ddb282541fa3e4bc0f18507387a763e25e2a33ea6512720983808f'
@@ -85,6 +87,17 @@ def reference(revision=REVISION, appearance=True):
                 assert armour['appearance_revision']==pin['appearance_revision']
                 assert armour['predecessor_reference_sha256']==REFERENCE_SHA
                 value['editions'][edition]=armour
+            if bodywork and BODYWORK_REFERENCE_SHA:
+                assert sha(BODYWORK_REFERENCE)==BODYWORK_REFERENCE_SHA, 'Bodywork reference changed'
+                parts=json.loads(BODYWORK_REFERENCE.read_text())
+                assert parts['predecessors']==dict(six=REFERENCE_SHA,grey=ARMOUR_REFERENCE_SHA,
+                    **{e:d for e,(_,d) in COLOUR_ARMOUR_REFERENCES.items()})
+                for edition,entry in parts['editions'].items():
+                    old=value['editions'][edition]
+                    assert entry['predecessor_files']==old['files']
+                    assert entry['source_sha256']==old['source_sha256']
+                    old['models']=entry['models'];old['files']=entry['files']
+                    old['bodywork_revision']=parts['revision']
     return value
 
 

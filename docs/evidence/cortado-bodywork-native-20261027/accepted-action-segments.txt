@@ -1,0 +1,260 @@
+Accepted strict equipped segment (38 steps):
+CORTADO_REVIEW	BEGIN	1	OPEN
+LOG  : Lua          f:105948> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:105948> CORTADO_REVIEW	BEGIN	2	CLOSE
+LOG  : Lua          f:106189> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:106189> CORTADO_REVIEW	BEGIN	3	ENTER
+LOG  : Lua          f:106790> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65Nightcap	0
+LOG  : Lua          f:106790> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=true	window=false	at=10839.650390625,9938.2255859375
+LOG  : Lua          f:106790> CORTADO_REVIEW	BEGIN	4	EXIT
+LOG  : Lua          f:107391> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.8232421875,9938.1416015625
+LOG  : Lua          f:107391> CORTADO_REVIEW	BEGIN	5	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:107632> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:107632> CORTADO_REVIEW	BEGIN	6	LOCK_REJECTS_OPEN
+LOG  : Lua          f:107873> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65Nightcap	open=false	locked=true	item=true	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:107873> CORTADO_REVIEW	BEGIN	7	UNLOCK_OPEN
+LOG  : Lua          f:108114> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:108114> CORTADO_REVIEW	BEGIN	8	WINDOW_OPEN
+LOG  : Lua          f:108235> CORTADO_REVIEW	WINDOW	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=true	at=10838,9938
+LOG  : Lua          f:108235> CORTADO_REVIEW	BEGIN	9	WINDOW_CLOSE
+LOG  : Lua          f:108355> CORTADO_REVIEW	WINDOW	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:108355> CORTADO_REVIEW	BEGIN	10	REMOVE_DOOR
+LOG  : Lua          f:108476> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65Nightcap	open=true	locked=false	item=false	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:108476> CORTADO_REVIEW	BEGIN	11	RESTORE_DOOR
+LOG  : Lua          f:108597> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:108597> CORTADO_REVIEW	BEGIN	12	CLOSE_FINAL
+LOG  : Lua          f:108838> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838,9938
+LOG  : Lua          f:108838> CORTADO_REVIEW	BEGIN	13	FIXTURE_Sunbrew
+LOG  : Lua          f:108838> CORTADO_ARMOUR	FIXTURE	Base.Cortado65Sunbrew	physicsShapes=0	chassisCollision=true
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	DoorFrontLeft	Base.FrontCarDoor2	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	DoorFrontRight	Base.FrontCarDoor2	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	DoorRear	Base.RearCarDoor2	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	EngineDoor	Base.CortadoServicePanels	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	Windshield	Base.Windshield2	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	WindshieldRear	Base.CortadoRearWindshield	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	WindowFrontLeft	Base.FrontWindow2	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	WindowFrontRight	Base.FrontWindow2	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	WindowRearLeft	Base.RearWindow2	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	WindowRearRight	Base.RearWindow2	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	CortadoFrontAssembly	Base.CortadoPlough	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	CortadoRearBumper	Base.CortadoRearBumper	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	PART	Base.Cortado65Sunbrew	CortadoBodyArmour	Base.CortadoBodyArmour	100
+LOG  : Lua          f:108838> CORTADO_BODYWORK	REGISTRATION_PASS	Base.Cortado65Sunbrew	parts=13	recipes=11
+LOG  : Lua          f:109194> CORTADO_REVIEW	READY_Sunbrew	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:109194> CORTADO_REVIEW	BEGIN	14	OPEN
+LOG  : Lua          f:109435> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:109435> CORTADO_REVIEW	BEGIN	15	CLOSE
+LOG  : Lua          f:109676> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:109676> CORTADO_REVIEW	BEGIN	16	ENTER
+LOG  : Lua          f:110277> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65Sunbrew	0
+LOG  : Lua          f:110277> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=true	window=false	at=10870.853515625,9941.59375
+LOG  : Lua          f:110277> CORTADO_REVIEW	BEGIN	17	EXIT
+LOG  : Lua          f:110878> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10871.6669921875,9941.4404296875
+LOG  : Lua          f:110878> CORTADO_REVIEW	BEGIN	18	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:111119> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:111119> CORTADO_REVIEW	BEGIN	19	LOCK_REJECTS_OPEN
+LOG  : Lua          f:111359> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65Sunbrew	open=false	locked=true	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:111359> CORTADO_REVIEW	BEGIN	20	UNLOCK_OPEN
+LOG  : Lua          f:111599> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:111599> CORTADO_REVIEW	BEGIN	21	WINDOW_OPEN
+LOG  : Lua          f:111719> CORTADO_REVIEW	WINDOW	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=true	at=10871,9941
+LOG  : Lua          f:111719> CORTADO_REVIEW	BEGIN	22	WINDOW_CLOSE
+LOG  : Lua          f:111839> CORTADO_REVIEW	WINDOW	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:111839> CORTADO_REVIEW	BEGIN	23	REMOVE_DOOR
+LOG  : Lua          f:111959> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65Sunbrew	open=true	locked=false	item=false	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:111959> CORTADO_REVIEW	BEGIN	24	RESTORE_DOOR
+LOG  : Lua          f:112080> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65Sunbrew	open=true	locked=false	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:112080> CORTADO_REVIEW	BEGIN	25	CLOSE_FINAL
+LOG  : Lua          f:112321> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65Sunbrew	open=false	locked=false	item=true	seated=false	window=false	at=10871,9941
+LOG  : Lua          f:112321> CORTADO_REVIEW	BEGIN	26	FIXTURE_CriticalBrew
+LOG  : Lua          f:112321> CORTADO_ARMOUR	FIXTURE	Base.Cortado65CriticalBrew	physicsShapes=0	chassisCollision=true
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	DoorFrontLeft	Base.FrontCarDoor2	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	DoorFrontRight	Base.FrontCarDoor2	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	DoorRear	Base.RearCarDoor2	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	EngineDoor	Base.EngineDoor2	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	Windshield	Base.CortadoWindshield	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	WindshieldRear	Base.RearWindshield2	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	WindowFrontLeft	Base.FrontWindow2	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	WindowFrontRight	Base.FrontWindow2	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	WindowRearLeft	Base.CortadoLivingWindow	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	WindowRearRight	Base.CortadoLivingWindow	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	CortadoFrontAssembly	Base.CortadoPlough	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	CortadoRearBumper	Base.CortadoRearBumper	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrew	CortadoBodyArmour	Base.CortadoBodyArmour	100
+LOG  : Lua          f:112321> CORTADO_BODYWORK	REGISTRATION_PASS	Base.Cortado65CriticalBrew	parts=13	recipes=11
+LOG  : Lua          f:112677> CORTADO_REVIEW	READY_CriticalBrew	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:112677> CORTADO_REVIEW	BEGIN	27	OPEN
+LOG  : Lua          f:112918> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:112918> CORTADO_REVIEW	BEGIN	28	CLOSE
+LOG  : Lua          f:113158> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:113158> CORTADO_REVIEW	BEGIN	29	ENTER
+LOG  : Lua          f:113759> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65CriticalBrew	0
+LOG  : Lua          f:113759> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=true	window=false	at=10870.8232421875,9967.6103515625
+LOG  : Lua          f:113759> CORTADO_REVIEW	BEGIN	30	EXIT
+LOG  : Lua          f:114360> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10871.6357421875,9967.47265625
+LOG  : Lua          f:114360> CORTADO_REVIEW	BEGIN	31	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:114601> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:114601> CORTADO_REVIEW	BEGIN	32	LOCK_REJECTS_OPEN
+LOG  : Lua          f:114842> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65CriticalBrew	open=false	locked=true	item=true	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:114842> CORTADO_REVIEW	BEGIN	33	UNLOCK_OPEN
+LOG  : Lua          f:115083> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:115083> CORTADO_REVIEW	BEGIN	34	WINDOW_OPEN
+LOG  : Lua          f:115203> CORTADO_REVIEW	WINDOW	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=true	at=10871,9967
+LOG  : Lua          f:115203> CORTADO_REVIEW	BEGIN	35	WINDOW_CLOSE
+LOG  : Lua          f:115323> CORTADO_REVIEW	WINDOW	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:115323> CORTADO_REVIEW	BEGIN	36	REMOVE_DOOR
+LOG  : Lua          f:115444> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65CriticalBrew	open=true	locked=false	item=false	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:115444> CORTADO_REVIEW	BEGIN	37	RESTORE_DOOR
+LOG  : Lua          f:115564> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65CriticalBrew	open=true	locked=false	item=true	seated=false	window=false	at=10871,9967
+LOG  : Lua          f:115564> CORTADO_REVIEW	BEGIN	38	CLOSE_FINAL
+LOG  : Lua          f:115805> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrew	open=false	locked=false	item=true	seated=false	window=false	at=10871,9967
+Accepted clear-pad stock/return segment (41 steps):
+CORTADO_REVIEW	BEGIN	1	FIXTURE_NightcapStock
+LOG  : Lua          f:130881> CORTADO_ARMOUR	FIXTURE	Base.Cortado65NightcapStock	physicsShapes=0	chassisCollision=true
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	DoorFrontLeft	Base.CortadoFrontDoor	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	DoorFrontRight	Base.CortadoFrontDoor	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	DoorRear	Base.RearCarDoor2	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	EngineDoor	Base.CortadoServicePanels	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	Windshield	Base.Windshield2	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	WindshieldRear	Base.RearWindshield2	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	WindowFrontLeft	Base.CortadoCabWindow	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	WindowFrontRight	Base.CortadoCabWindow	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	WindowRearLeft	Base.CortadoLivingWindow	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	WindowRearRight	Base.CortadoLivingWindow	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	CortadoFrontAssembly	Base.CortadoFrontBumper	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	PART	Base.Cortado65NightcapStock	CortadoRearBumper	Base.CortadoRearBumper	100
+LOG  : Lua          f:130881> CORTADO_BODYWORK	REGISTRATION_PASS	Base.Cortado65NightcapStock	parts=12	recipes=11
+LOG  : Lua          f:131241> CORTADO_REVIEW	READY_NightcapStock	Base.Cortado65NightcapStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:131241> CORTADO_REVIEW	BEGIN	2	OPEN
+LOG  : Lua          f:131482> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65NightcapStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:131482> CORTADO_REVIEW	BEGIN	3	CLOSE
+LOG  : Lua          f:131723> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65NightcapStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:131723> CORTADO_REVIEW	BEGIN	4	ENTER
+LOG  : Lua          f:132324> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65NightcapStock	0
+LOG  : Lua          f:132324> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65NightcapStock	0
+LOG  : Lua          f:132324> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65NightcapStock	0
+LOG  : Lua          f:132324> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65NightcapStock	open=false	locked=false	item=true	seated=true	window=false	at=10810.7841796875,9941.6298828125
+LOG  : Lua          f:132324> CORTADO_REVIEW	BEGIN	5	EXIT
+LOG  : Lua          f:132925> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65NightcapStock	open=false	locked=false	item=true	seated=false	window=false	at=10811.5966796875,9941.49609375
+LOG  : Lua          f:132925> CORTADO_REVIEW	BEGIN	6	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:133166> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65NightcapStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:133166> CORTADO_REVIEW	BEGIN	7	LOCK_REJECTS_OPEN
+LOG  : Lua          f:133407> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65NightcapStock	open=false	locked=true	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:133407> CORTADO_REVIEW	BEGIN	8	UNLOCK_OPEN
+LOG  : Lua          f:133648> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65NightcapStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:133648> CORTADO_REVIEW	BEGIN	9	WINDOW_OPEN
+LOG  : Lua          f:133768> CORTADO_REVIEW	WINDOW	Base.Cortado65NightcapStock	open=true	locked=false	item=true	seated=false	window=true	at=10811,9941
+LOG  : Lua          f:133768> CORTADO_REVIEW	BEGIN	10	WINDOW_CLOSE
+LOG  : Lua          f:133889> CORTADO_REVIEW	WINDOW	Base.Cortado65NightcapStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:133889> CORTADO_REVIEW	BEGIN	11	REMOVE_DOOR
+LOG  : Lua          f:134010> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65NightcapStock	open=true	locked=false	item=false	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:134010> CORTADO_REVIEW	BEGIN	12	RESTORE_DOOR
+LOG  : Lua          f:134131> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65NightcapStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:134131> CORTADO_REVIEW	BEGIN	13	CLOSE_FINAL
+LOG  : Lua          f:134372> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65NightcapStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:134372> CORTADO_REVIEW	BEGIN	14	FIXTURE_SunbrewStock
+LOG  : Lua          f:134372> CORTADO_ARMOUR	FIXTURE	Base.Cortado65SunbrewStock	physicsShapes=0	chassisCollision=true
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	DoorFrontLeft	Base.CortadoFrontDoor	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	DoorFrontRight	Base.CortadoFrontDoor	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	DoorRear	Base.RearCarDoor2	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	EngineDoor	Base.CortadoServicePanels	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	Windshield	Base.Windshield2	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	WindshieldRear	Base.RearWindshield2	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	WindowFrontLeft	Base.CortadoCabWindow	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	WindowFrontRight	Base.CortadoCabWindow	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	WindowRearLeft	Base.RearWindow2	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	WindowRearRight	Base.RearWindow2	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	CortadoFrontAssembly	Base.CortadoFrontBumper	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	PART	Base.Cortado65SunbrewStock	CortadoRearBumper	Base.CortadoRearBumper	100
+LOG  : Lua          f:134372> CORTADO_BODYWORK	REGISTRATION_PASS	Base.Cortado65SunbrewStock	parts=12	recipes=11
+LOG  : Lua          f:134732> CORTADO_REVIEW	READY_SunbrewStock	Base.Cortado65SunbrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:134732> CORTADO_REVIEW	BEGIN	15	OPEN
+LOG  : Lua          f:134973> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65SunbrewStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:134973> CORTADO_REVIEW	BEGIN	16	CLOSE
+LOG  : Lua          f:135214> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65SunbrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:135214> CORTADO_REVIEW	BEGIN	17	ENTER
+LOG  : Lua          f:135814> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65SunbrewStock	0
+LOG  : Lua          f:135814> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65SunbrewStock	0
+LOG  : Lua          f:135814> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65SunbrewStock	0
+LOG  : Lua          f:135814> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65SunbrewStock	open=false	locked=false	item=true	seated=true	window=false	at=10810.7255859375,9941.65625
+LOG  : Lua          f:135814> CORTADO_REVIEW	BEGIN	18	EXIT
+LOG  : Lua          f:136415> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65SunbrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811.55078125,9941.5517578125
+LOG  : Lua          f:136415> CORTADO_REVIEW	BEGIN	19	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:136656> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65SunbrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:136656> CORTADO_REVIEW	BEGIN	20	LOCK_REJECTS_OPEN
+LOG  : Lua          f:136897> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65SunbrewStock	open=false	locked=true	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:136897> CORTADO_REVIEW	BEGIN	21	UNLOCK_OPEN
+LOG  : Lua          f:137138> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65SunbrewStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:137138> CORTADO_REVIEW	BEGIN	22	WINDOW_OPEN
+LOG  : Lua          f:137258> CORTADO_REVIEW	WINDOW	Base.Cortado65SunbrewStock	open=true	locked=false	item=true	seated=false	window=true	at=10811,9941
+LOG  : Lua          f:137258> CORTADO_REVIEW	BEGIN	23	WINDOW_CLOSE
+LOG  : Lua          f:137378> CORTADO_REVIEW	WINDOW	Base.Cortado65SunbrewStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:137378> CORTADO_REVIEW	BEGIN	24	REMOVE_DOOR
+LOG  : Lua          f:137499> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65SunbrewStock	open=true	locked=false	item=false	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:137499> CORTADO_REVIEW	BEGIN	25	RESTORE_DOOR
+LOG  : Lua          f:137619> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65SunbrewStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:137619> CORTADO_REVIEW	BEGIN	26	CLOSE_FINAL
+LOG  : Lua          f:137859> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65SunbrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:137859> CORTADO_REVIEW	BEGIN	27	FIXTURE_CriticalBrewStock
+LOG  : Lua          f:137859> CORTADO_ARMOUR	FIXTURE	Base.Cortado65CriticalBrewStock	physicsShapes=0	chassisCollision=true
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	DoorFrontLeft	Base.FrontCarDoor2	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	DoorFrontRight	Base.FrontCarDoor2	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	DoorRear	Base.RearCarDoor2	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	EngineDoor	Base.EngineDoor2	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	Windshield	Base.CortadoWindshield	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	WindshieldRear	Base.CortadoRearWindshield	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	WindowFrontLeft	Base.FrontWindow2	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	WindowFrontRight	Base.FrontWindow2	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	WindowRearLeft	Base.RearWindow2	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	WindowRearRight	Base.RearWindow2	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	CortadoFrontAssembly	Base.CortadoFrontBumper	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	PART	Base.Cortado65CriticalBrewStock	CortadoRearBumper	Base.CortadoRearBumper	100
+LOG  : Lua          f:137859> CORTADO_BODYWORK	REGISTRATION_PASS	Base.Cortado65CriticalBrewStock	parts=12	recipes=11
+LOG  : Lua          f:138220> CORTADO_REVIEW	READY_CriticalBrewStock	Base.Cortado65CriticalBrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:138220> CORTADO_REVIEW	BEGIN	28	OPEN
+LOG  : Lua          f:138461> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65CriticalBrewStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:138461> CORTADO_REVIEW	BEGIN	29	CLOSE
+LOG  : Lua          f:138702> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:138702> CORTADO_REVIEW	BEGIN	30	ENTER
+LOG  : Lua          f:139303> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65CriticalBrewStock	0
+LOG  : Lua          f:139303> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65CriticalBrewStock	0
+LOG  : Lua          f:139303> CORTADO_REVIEW	DRIVER_SEAT_PASS	Base.Cortado65CriticalBrewStock	0
+LOG  : Lua          f:139303> CORTADO_REVIEW	NATIVE_ENTRY	Base.Cortado65CriticalBrewStock	open=false	locked=false	item=true	seated=true	window=false	at=10810.59375,9941.7080078125
+LOG  : Lua          f:139303> CORTADO_REVIEW	BEGIN	31	EXIT
+LOG  : Lua          f:139904> CORTADO_REVIEW	NATIVE_EXIT	Base.Cortado65CriticalBrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811.4248046875,9941.67578125
+LOG  : Lua          f:139904> CORTADO_REVIEW	BEGIN	32	CLOSE_BEFORE_LOCK
+LOG  : Lua          f:140144> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:140144> CORTADO_REVIEW	BEGIN	33	LOCK_REJECTS_OPEN
+LOG  : Lua          f:140385> CORTADO_REVIEW	LOCKED_OPEN	Base.Cortado65CriticalBrewStock	open=false	locked=true	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:140385> CORTADO_REVIEW	BEGIN	34	UNLOCK_OPEN
+LOG  : Lua          f:140622> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65CriticalBrewStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:140622> CORTADO_REVIEW	BEGIN	35	WINDOW_OPEN
+LOG  : Lua          f:140742> CORTADO_REVIEW	WINDOW	Base.Cortado65CriticalBrewStock	open=true	locked=false	item=true	seated=false	window=true	at=10811,9941
+LOG  : Lua          f:140742> CORTADO_REVIEW	BEGIN	36	WINDOW_CLOSE
+LOG  : Lua          f:140862> CORTADO_REVIEW	WINDOW	Base.Cortado65CriticalBrewStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:140862> CORTADO_REVIEW	BEGIN	37	REMOVE_DOOR
+LOG  : Lua          f:140983> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65CriticalBrewStock	open=true	locked=false	item=false	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:140983> CORTADO_REVIEW	BEGIN	38	RESTORE_DOOR
+LOG  : Lua          f:141103> CORTADO_REVIEW	DOOR_ITEM	Base.Cortado65CriticalBrewStock	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:141103> CORTADO_REVIEW	BEGIN	39	CLOSE_FINAL
+LOG  : Lua          f:141344> CORTADO_REVIEW	NATIVE_CLOSE	Base.Cortado65CriticalBrewStock	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:141344> CORTADO_REVIEW	BEGIN	40	RETURN_NIGHTCAP
+LOG  : Lua          f:141344> CORTADO_ARMOUR	FIXTURE	Base.Cortado65Nightcap	physicsShapes=0	chassisCollision=true
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	DoorFrontLeft	Base.CortadoFrontDoor	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	DoorFrontRight	Base.CortadoFrontDoor	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	DoorRear	Base.CortadoRearDoor	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	EngineDoor	Base.CortadoServicePanels	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	Windshield	Base.Windshield2	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindshieldRear	Base.RearWindshield2	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindowFrontLeft	Base.FrontWindow2	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindowFrontRight	Base.FrontWindow2	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindowRearLeft	Base.RearWindow2	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindowRearRight	Base.RearWindow2	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	CortadoFrontAssembly	Base.CortadoPlough	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	CortadoRearBumper	Base.CortadoRearBumper	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	CortadoBodyArmour	Base.CortadoBodyArmour	100
+LOG  : Lua          f:141344> CORTADO_BODYWORK	REGISTRATION_PASS	Base.Cortado65Nightcap	parts=13	recipes=11
+LOG  : Lua          f:141705> CORTADO_REVIEW	READY_Nightcap	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:141705> CORTADO_REVIEW	BEGIN	41	SAVE_OPEN
+LOG  : Lua          f:141946> CORTADO_REVIEW	NATIVE_OPEN	Base.Cortado65Nightcap	open=true	locked=false	item=true	seated=false	window=false	at=10811,9941
+LOG  : Lua          f:141946> CORTADO_REVIEW	AUTO_COMPLETE

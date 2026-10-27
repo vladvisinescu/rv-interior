@@ -1,0 +1,139 @@
+module Base
+{
+    model Cortado_Nightcap_DriverDoor
+    {
+        mesh = vehicles/Cortado_Nightcap_DriverDoor|Cortado_Nightcap_DriverDoor,
+        texture = Vehicles/Cortado_Nightcap,
+        shader = CortadoDriverDoor,
+        static = false,
+        scale = 0.1,
+    }
+    model Cortado_Nightcap
+    {
+        mesh = vehicles/Cortado_Nightcap|Cortado_Nightcap,
+        texture = Vehicles/Cortado_Nightcap,
+        shader = CortadoBody,
+        static = TRUE,
+        scale = 0.1,
+    }
+    model Cortado_WheelDriver
+    {
+        mesh = vehicles/Cortado_WheelDriver|Cortado_WheelDriver,
+        texture = Vehicles/Cortado_Nightcap,
+        shader = CortadoWheel,
+        static = TRUE,
+        scale = 0.1,
+    }
+    model Cortado_WheelPassenger
+    {
+        mesh = vehicles/Cortado_WheelPassenger|Cortado_WheelPassenger,
+        texture = Vehicles/Cortado_Nightcap,
+        shader = CortadoWheel,
+        static = TRUE,
+        scale = 0.1,
+    }
+    vehicle Cortado65Nightcap
+    {
+        template! = StepVan,
+        template = PassengerSeat2,
+        forcedColor = 0 0 1,
+        textureRust = Vehicles/Cortado_Nightcap_Surface,
+        extents = 2.3368 2.25 5.45,
+        physicsChassisShape = 2.3368 2.25 5.45,
+        centerOfMassOffset = 0.0 1.0 0.0,
+        shadowExtents = 2.40 5.95,
+        shadowOffset = 0.0 0.0,
+        /* Retain StepVan-compatible suspension headroom for parts and cargo.
+           A 2300 base became 2573 loaded and grounded the native chassis. */
+        mass = 1160,
+        seats = 2,
+        wheel FrontLeft
+        {
+            front = true,
+            offset = 0.956 0.0 1.5867,
+            radius = 0.368,
+            width = 0.26,
+        }
+        wheel FrontRight
+        {
+            front = true,
+            offset = -0.956 0.0 1.5867,
+            radius = 0.368,
+            width = 0.26,
+        }
+        wheel RearLeft
+        {
+            front = false,
+            offset = 0.956 0.0 -1.4613,
+            radius = 0.368,
+            width = 0.26,
+        }
+        wheel RearRight
+        {
+            front = false,
+            offset = -0.956 0.0 -1.4613,
+            radius = 0.368,
+            width = 0.26,
+        }
+        /* Native wheel placement negates script X; outer rims must face outward. */
+        part TireFrontLeft
+        {
+            model InflatedTirePlusWheel { file = Cortado_WheelDriver, }
+        }
+        part TireFrontRight
+        {
+            model InflatedTirePlusWheel { file = Cortado_WheelPassenger, }
+        }
+        part TireRearLeft
+        {
+            model InflatedTirePlusWheel { file = Cortado_WheelDriver, }
+        }
+        part TireRearRight
+        {
+            model InflatedTirePlusWheel { file = Cortado_WheelPassenger, }
+        }
+        /* Native driver door: inherited locks, keys, sounds and seat access. */
+        part DoorFrontLeft
+        {
+            setAllModelsVisible = true,
+            model Default
+            {
+                file = Cortado_Nightcap_DriverDoor,
+                offset = 0.0 0.0 0.0,
+                rotate = 0.0 0.0 0.0,
+            }
+            anim Close { anim = CortadoDriverClosing, rate = 2.5, }
+            anim Open { anim = CortadoDriverClosing, reverse = true, rate = 2.0, }
+            anim Closed { anim = CortadoDriverClosing, reverse = true, animate = false, }
+            anim Opened { anim = CortadoDriverClosing, animate = false, }
+        }
+        passenger FrontLeft
+        {
+            showPassenger = true,
+            position inside { offset = 0.56 0.25 1.72, rotate = 0.0 0.0 0.0, }
+            position outside { offset = 1.65 -0.40 1.70, rotate = 0.0 0.0 0.0, area = SeatFrontLeft, }
+        }
+        passenger FrontRight
+        {
+            showPassenger = true,
+            position inside { offset = -0.56 0.25 1.72, rotate = 0.0 0.0 0.0, }
+            position outside { offset = -1.65 -0.40 1.70, rotate = 0.0 0.0 0.0, area = SeatFrontRight, }
+        }
+        area SeatFrontLeft { xywh = 1.60 1.70 0.70 0.67, }
+        area SeatFrontRight { xywh = -1.60 1.70 0.70 0.67, }
+        area Engine { xywh = 0.0 3.10 2.0 0.80, }
+        area TruckBed { xywh = 0.0 -3.10 1.0 0.80, }
+        area GasTank { xywh = -1.60 -1.0 0.70 0.70, }
+        area TireFrontLeft { xywh = 1.60 1.5867 0.70 0.75, }
+        area TireFrontRight { xywh = -1.60 1.5867 0.70 0.75, }
+        area TireRearLeft { xywh = 1.60 -1.4613 0.70 0.75, }
+        area TireRearRight { xywh = -1.60 -1.4613 0.70 0.75, }
+        attachment trailer { offset = 0.0 -0.25 -3.00, rotate = 0.0 0.0 0.0, zoffset = -1.0, }
+        attachment trailerfront { offset = 0.0 -0.25 3.00, rotate = 0.0 0.0 0.0, zoffset = 1.0, }
+
+        textureMask = Vehicles/Cortado_Nightcap_Mask,
+        textureLights = Vehicles/Cortado_Nightcap_Lights,
+        model { file = Cortado_Nightcap, scale = 1.0, offset = 0.0 0.0 0.0, }
+        skin { texture = Vehicles/Cortado_Nightcap, }
+    }
+}

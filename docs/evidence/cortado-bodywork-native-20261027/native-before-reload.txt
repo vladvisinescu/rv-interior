@@ -1,0 +1,238 @@
+LOG  : Lua          f:0> CORTADO_REVIEW	CONTROLS_REGISTERED	F2=performance Up=other-side Down=day/night F3=checks F4=console F5=open F6=close F7=enter F8=exit F9=window F10=item F12=edition
+LOG  : Lua          f:0> CORTADO_BODYWORK	REGISTERED	development-only bodywork fixture; no forced craft or learned recipes
+LOG  : Lua          f:120> CORTADO_REVIEW	PLACEMENT	1	10840	9940
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	DoorFrontLeft	Base.CortadoFrontDoor	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	DoorFrontRight	Base.CortadoFrontDoor	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	DoorRear	Base.RearCarDoor2	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	EngineDoor	Base.CortadoServicePanels	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	Windshield	Base.Windshield2	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindshieldRear	Base.CortadoRearWindshield	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindowFrontLeft	Base.FrontWindow2	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindowFrontRight	Base.FrontWindow2	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindowRearLeft	Base.CortadoLivingWindow	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	WindowRearRight	Base.CortadoLivingWindow	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	CortadoFrontAssembly	Base.CortadoPlough	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	CortadoRearBumper	Base.CortadoRearBumper	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	PART	Base.Cortado65Nightcap	CortadoBodyArmour	Base.CortadoBodyArmour	100
+LOG  : Lua          f:120> CORTADO_BODYWORK	REGISTRATION_PASS	Base.Cortado65Nightcap	parts=13	recipes=11
+LOG  : Lua          f:475> CORTADO_REVIEW	READY_Nightcap	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeFrontDoor	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeRearDoor	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeServicePanels	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeWindshield	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeRearWindshield	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeCabWindow	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeLivingWindow	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeFrontBumper	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakePlough	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeRearBumper	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	LEARNING	CortadoMakeBodyArmour	actual=false	available=true
+LOG  : Lua          f:1286> CORTADO_BODYWORK	INSPECT_PASS	world guarded; cheats disabled; native registration checked
+LOG  : Lua          f:1348> CORTADO_REVIEW	BODYWORK_INSPECT	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:1408> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontDoor	known=true	skills=true	possible=false
+LOG  : Lua          f:1408> CORTADO_BODYWORK	CRAFT_NEGATIVE_PASS	CortadoMakeFrontDoor	unknown	native_rejection=true
+LOG  : Lua          f:1469> CORTADO_REVIEW	CRAFT_NEGATIVE_unknown	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeFrontDoor	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeRearDoor	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeServicePanels	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeWindshield	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeRearWindshield	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeCabWindow	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeLivingWindow	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeFrontBumper	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakePlough	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeRearBumper	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	LEARNING	CortadoMakeBodyArmour	actual=false	available=true
+LOG  : Lua          f:1535> CORTADO_BODYWORK	INSPECT_PASS	world guarded; cheats disabled; native registration checked
+LOG  : Lua          f:1596> CORTADO_REVIEW	BODYWORK_INSPECT	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:1654> CORTADO_BODYWORK	READ_BEGIN	repeat=false	duration=1800
+LOG  : Lua          f:4656> CORTADO_REVIEW	MANUAL_READ	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:4656> CORTADO_BODYWORK	READ_PASS	recipes=11	repeat=false
+LOG  : Lua          f:4703> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontDoor	known=true	skills=true	possible=true
+LOG  : Lua          f:4703> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeFrontDoor	duration=900	duration_shortened=false
+LOG  : Lua          f:7705> CORTADO_REVIEW	CRAFT_CortadoMakeFrontDoor	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:7705> CORTADO_REVIEW	ASSERT_FAIL	wrong native consumption Base.BlowTorch expected 8 got 0.7999999970197678
+LOG  : Lua          f:11532> CORTADO_BODYWORK	HELPER_PATCH	actual recipe uses; safe native automatic-input constructor
+LOG  : Lua          f:12245> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontDoor	known=true	skills=true	possible=true
+LOG  : Lua          f:12245> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeFrontDoor	duration=900	duration_shortened=false
+LOG  : Lua          f:15247> CORTADO_REVIEW	CRAFT_CortadoMakeFrontDoor	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:15247> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeFrontDoor	Base.CortadoFrontDoor	exact_inputs=true	condition=100
+LOG  : Lua          f:15247> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeRearDoor	known=true	skills=true	possible=true
+LOG  : Lua          f:15247> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeRearDoor	duration=30	duration_shortened=true
+LOG  : Lua          f:15547> CORTADO_REVIEW	CRAFT_CortadoMakeRearDoor	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:15547> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeRearDoor	Base.CortadoRearDoor	exact_inputs=true	condition=100
+LOG  : Lua          f:15547> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeServicePanels	known=true	skills=true	possible=true
+LOG  : Lua          f:15547> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeServicePanels	duration=30	duration_shortened=true
+LOG  : Lua          f:15848> CORTADO_REVIEW	CRAFT_CortadoMakeServicePanels	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:15848> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeServicePanels	Base.CortadoServicePanels	exact_inputs=true	condition=100
+LOG  : Lua          f:15848> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeWindshield	known=true	skills=true	possible=true
+LOG  : Lua          f:15848> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeWindshield	duration=30	duration_shortened=true
+LOG  : Lua          f:16149> CORTADO_REVIEW	CRAFT_CortadoMakeWindshield	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:16149> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeWindshield	Base.CortadoWindshield	exact_inputs=true	condition=100
+LOG  : Lua          f:16149> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeRearWindshield	known=true	skills=true	possible=true
+LOG  : Lua          f:16149> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeRearWindshield	duration=30	duration_shortened=true
+LOG  : Lua          f:16450> CORTADO_REVIEW	CRAFT_CortadoMakeRearWindshield	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:16450> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeRearWindshield	Base.CortadoRearWindshield	exact_inputs=true	condition=100
+LOG  : Lua          f:16450> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeCabWindow	known=true	skills=true	possible=true
+LOG  : Lua          f:16450> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeCabWindow	duration=30	duration_shortened=true
+LOG  : Lua          f:16751> CORTADO_REVIEW	CRAFT_CortadoMakeCabWindow	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:16751> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeCabWindow	Base.CortadoCabWindow	exact_inputs=true	condition=100
+LOG  : Lua          f:16751> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeLivingWindow	known=true	skills=true	possible=true
+LOG  : Lua          f:16751> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeLivingWindow	duration=30	duration_shortened=true
+LOG  : Lua          f:17052> CORTADO_REVIEW	CRAFT_CortadoMakeLivingWindow	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:17052> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeLivingWindow	Base.CortadoLivingWindow	exact_inputs=true	condition=100
+LOG  : Lua          f:17052> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontBumper	known=true	skills=true	possible=true
+LOG  : Lua          f:17052> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeFrontBumper	duration=30	duration_shortened=true
+LOG  : Lua          f:17353> CORTADO_REVIEW	CRAFT_CortadoMakeFrontBumper	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:17353> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeFrontBumper	Base.CortadoFrontBumper	exact_inputs=true	condition=100
+LOG  : Lua          f:17353> CORTADO_BODYWORK	CRAFT_READY	CortadoMakePlough	known=true	skills=true	possible=true
+LOG  : Lua          f:17353> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakePlough	duration=30	duration_shortened=true
+LOG  : Lua          f:17654> CORTADO_REVIEW	CRAFT_CortadoMakePlough	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:17654> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakePlough	Base.CortadoPlough	exact_inputs=true	condition=100
+LOG  : Lua          f:17654> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeRearBumper	known=true	skills=true	possible=true
+LOG  : Lua          f:17654> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeRearBumper	duration=30	duration_shortened=true
+LOG  : Lua          f:17955> CORTADO_REVIEW	CRAFT_CortadoMakeRearBumper	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:17955> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeRearBumper	Base.CortadoRearBumper	exact_inputs=true	condition=100
+LOG  : Lua          f:17955> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeBodyArmour	known=true	skills=true	possible=true
+LOG  : Lua          f:17955> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeBodyArmour	duration=30	duration_shortened=true
+LOG  : Lua          f:18256> CORTADO_REVIEW	CRAFT_CortadoMakeBodyArmour	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:18256> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeBodyArmour	Base.CortadoBodyArmour	exact_inputs=true	condition=100
+LOG  : Lua          f:18318> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontDoor	known=true	skills=true	possible=true
+LOG  : Lua          f:18318> CORTADO_BODYWORK	CRAFT_NEGATIVE_PASS	CortadoMakeFrontDoor	skill	native_rejection=true
+LOG  : Lua          f:18318> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontDoor	known=true	skills=true	possible=true
+LOG  : Lua          f:18318> CORTADO_BODYWORK	CRAFT_NEGATIVE_PASS	CortadoMakeFrontDoor	tool	native_rejection=true
+LOG  : Lua          f:18318> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontDoor	known=true	skills=true	possible=true
+LOG  : Lua          f:18318> CORTADO_BODYWORK	CRAFT_NEGATIVE_PASS	CortadoMakeFrontDoor	materials	native_rejection=true
+LOG  : Lua          f:18318> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontDoor	known=true	skills=true	possible=true
+LOG  : Lua          f:18318> CORTADO_BODYWORK	CRAFT_NEGATIVE_PASS	CortadoMakeFrontDoor	fuel	native_rejection=true
+LOG  : Lua          f:18380> CORTADO_REVIEW	CRAFT_NEGATIVE_fuel	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:22505> CORTADO_REVIEW	BASIC_MECHANICS	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839,9943
+LOG  : Lua          f:23520> CORTADO_REVIEW	BODYWORK_UNINSTALL_CortadoFrontAssembly	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.53125,9943.8720703125
+LOG  : Lua          f:23520> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	CortadoFrontAssembly	Base.CortadoPlough	item_id=2009907985
+LOG  : Lua          f:23594> CORTADO_BODYWORK	HELPER_PATCH	native fitting plan; sibling crafted outputs
+LOG  : Lua          f:24130> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeFrontDoor	known=true	skills=true	possible=true
+LOG  : Lua          f:24130> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeFrontDoor	duration=30	duration_shortened=true
+LOG  : Lua          f:24432> CORTADO_REVIEW	CRAFT_CortadoMakeFrontDoor	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.53125,9943.8720703125
+LOG  : Lua          f:24432> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeFrontDoor	Base.CortadoFrontDoor	exact_inputs=true	condition=100
+LOG  : Lua          f:24432> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeCabWindow	known=true	skills=true	possible=true
+LOG  : Lua          f:24432> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeCabWindow	duration=30	duration_shortened=true
+LOG  : Lua          f:24733> CORTADO_REVIEW	CRAFT_CortadoMakeCabWindow	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.53125,9943.8720703125
+LOG  : Lua          f:24733> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeCabWindow	Base.CortadoCabWindow	exact_inputs=true	condition=100
+LOG  : Lua          f:24733> CORTADO_BODYWORK	CRAFT_READY	CortadoMakeLivingWindow	known=true	skills=true	possible=true
+LOG  : Lua          f:24733> CORTADO_BODYWORK	CRAFT_BEGIN	CortadoMakeLivingWindow	duration=30	duration_shortened=true
+LOG  : Lua          f:25034> CORTADO_REVIEW	CRAFT_CortadoMakeLivingWindow	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.53125,9943.8720703125
+LOG  : Lua          f:25034> CORTADO_BODYWORK	CRAFT_PASS	CortadoMakeLivingWindow	Base.CortadoLivingWindow	exact_inputs=true	condition=100
+LOG  : Lua          f:25110> CORTADO_BODYWORK	HELPER_PATCH	native fitting plan; sibling crafted outputs
+LOG  : Lua          f:26669> CORTADO_REVIEW	BODYWORK_INSTALL_CortadoFrontAssembly	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.53125,9943.8720703125
+LOG  : Lua          f:26669> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	CortadoFrontAssembly	Base.CortadoPlough	fabricated=true	item_id=1746737210
+LOG  : Lua          f:26669> CORTADO_REVIEW	ASSERT_FAIL	native uninstall prerequisites not satisfied WindowFrontLeft
+LOG  : Lua          f:27077> CORTADO_REVIEW	INTERMEDIATE_MECHANICS	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:27154> CORTADO_BODYWORK	HELPER_PATCH	native fitting plan; sibling crafted outputs
+LOG  : Lua          f:28712> CORTADO_REVIEW	BODYWORK_UNINSTALL_WindowFrontLeft	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841.3837890625,9941.8798828125
+LOG  : Lua          f:28712> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	WindowFrontLeft	Base.FrontWindow2	item_id=2070971385
+LOG  : Lua          f:29673> CORTADO_REVIEW	BODYWORK_UNINSTALL_DoorFrontLeft	Base.Cortado65Nightcap	open=false	locked=false	item=false	seated=false	window=false	at=10841.3837890625,9941.8798828125
+LOG  : Lua          f:29673> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	DoorFrontLeft	Base.CortadoFrontDoor	item_id=1327792786
+LOG  : Lua          f:30632> CORTADO_REVIEW	BODYWORK_INSTALL_DoorFrontLeft	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841.3837890625,9941.8798828125
+LOG  : Lua          f:30632> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	DoorFrontLeft	Base.CortadoFrontDoor	fabricated=true	item_id=1759467469
+LOG  : Lua          f:31593> CORTADO_REVIEW	BODYWORK_INSTALL_WindowFrontLeft	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841.3837890625,9941.8798828125
+LOG  : Lua          f:31593> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	WindowFrontLeft	Base.CortadoCabWindow	fabricated=true	item_id=1327333523
+LOG  : Lua          f:32552> CORTADO_REVIEW	BODYWORK_UNINSTALL_WindowFrontRight	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.20703125,9941.4951171875
+LOG  : Lua          f:32552> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	WindowFrontRight	Base.FrontWindow2	item_id=625154936
+LOG  : Lua          f:33513> CORTADO_REVIEW	BODYWORK_UNINSTALL_DoorFrontRight	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.20703125,9941.4951171875
+LOG  : Lua          f:33513> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	DoorFrontRight	Base.CortadoFrontDoor	item_id=764562975
+LOG  : Lua          f:34474> CORTADO_REVIEW	BODYWORK_INSTALL_DoorFrontRight	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.20703125,9941.4951171875
+LOG  : Lua          f:34474> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	DoorFrontRight	Base.CortadoFrontDoor	fabricated=true	item_id=499559143
+LOG  : Lua          f:35435> CORTADO_REVIEW	BODYWORK_INSTALL_WindowFrontRight	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.20703125,9941.4951171875
+LOG  : Lua          f:35435> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	WindowFrontRight	Base.CortadoCabWindow	fabricated=true	item_id=169142052
+LOG  : Lua          f:36393> CORTADO_REVIEW	BODYWORK_UNINSTALL_WindshieldRear	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10840.3720703125,9936.9228515625
+LOG  : Lua          f:36393> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	WindshieldRear	Base.CortadoRearWindshield	item_id=1719105770
+LOG  : Lua          f:37354> CORTADO_REVIEW	BODYWORK_UNINSTALL_DoorRear	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10840.3720703125,9936.9228515625
+LOG  : Lua          f:37354> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	DoorRear	Base.RearCarDoor2	item_id=1287364128
+LOG  : Lua          f:38315> CORTADO_REVIEW	BODYWORK_INSTALL_DoorRear	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10840.3720703125,9936.9228515625
+LOG  : Lua          f:38315> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	DoorRear	Base.CortadoRearDoor	fabricated=true	item_id=834147747
+LOG  : Lua          f:39276> CORTADO_REVIEW	BODYWORK_INSTALL_WindshieldRear	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10840.3720703125,9936.9228515625
+LOG  : Lua          f:39276> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	WindshieldRear	Base.CortadoRearWindshield	fabricated=true	item_id=474321719
+LOG  : Lua          f:40236> CORTADO_REVIEW	BODYWORK_UNINSTALL_Windshield	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.6279296875,9943.0771484375
+LOG  : Lua          f:40236> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	Windshield	Base.Windshield2	item_id=700755445
+LOG  : Lua          f:41197> CORTADO_REVIEW	BODYWORK_INSTALL_Windshield	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.6279296875,9943.0771484375
+LOG  : Lua          f:41197> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	Windshield	Base.CortadoWindshield	fabricated=true	item_id=649623347
+LOG  : Lua          f:42158> CORTADO_REVIEW	BODYWORK_UNINSTALL_EngineDoor	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.6279296875,9943.0771484375
+LOG  : Lua          f:42158> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	EngineDoor	Base.CortadoServicePanels	item_id=1524963325
+LOG  : Lua          f:43119> CORTADO_REVIEW	BODYWORK_INSTALL_EngineDoor	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.6279296875,9943.0771484375
+LOG  : Lua          f:43119> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	EngineDoor	Base.CortadoServicePanels	fabricated=true	item_id=500473016
+LOG  : Lua          f:44078> CORTADO_REVIEW	BODYWORK_UNINSTALL_WindowRearLeft	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841.6376953125,9940.1982421875
+LOG  : Lua          f:44078> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	WindowRearLeft	Base.CortadoLivingWindow	item_id=930561422
+LOG  : Lua          f:45039> CORTADO_REVIEW	BODYWORK_INSTALL_WindowRearLeft	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841.6376953125,9940.1982421875
+LOG  : Lua          f:45039> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	WindowRearLeft	Base.CortadoLivingWindow	fabricated=true	item_id=1827818589
+LOG  : Lua          f:46000> CORTADO_REVIEW	BODYWORK_UNINSTALL_WindowRearRight	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.3623046875,9939.8017578125
+LOG  : Lua          f:46000> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	WindowRearRight	Base.CortadoLivingWindow	item_id=1067097311
+LOG  : Lua          f:46961> CORTADO_REVIEW	BODYWORK_INSTALL_WindowRearRight	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.3623046875,9939.8017578125
+LOG  : Lua          f:46961> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	WindowRearRight	Base.CortadoLivingWindow	fabricated=true	item_id=1523167990
+LOG  : Lua          f:47919> CORTADO_REVIEW	BODYWORK_UNINSTALL_CortadoRearBumper	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10840.3720703125,9936.9228515625
+LOG  : Lua          f:47919> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	CortadoRearBumper	Base.CortadoRearBumper	item_id=1245072051
+LOG  : Lua          f:48880> CORTADO_REVIEW	BODYWORK_INSTALL_CortadoRearBumper	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10840.3720703125,9936.9228515625
+LOG  : Lua          f:48880> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	CortadoRearBumper	Base.CortadoRearBumper	fabricated=true	item_id=1349246968
+LOG  : Lua          f:49841> CORTADO_REVIEW	BODYWORK_UNINSTALL_CortadoBodyArmour	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.3623046875,9939.8017578125
+LOG  : Lua          f:49841> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	CortadoBodyArmour	Base.CortadoBodyArmour	item_id=1553259510
+LOG  : Lua          f:50802> CORTADO_REVIEW	BODYWORK_INSTALL_CortadoBodyArmour	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.3623046875,9939.8017578125
+LOG  : Lua          f:50802> CORTADO_BODYWORK	INSTALL_PASS	Base.Cortado65Nightcap	CortadoBodyArmour	Base.CortadoBodyArmour	fabricated=true	item_id=1971845343
+LOG  : Lua          f:50802> CORTADO_BODYWORK	FITTING_PLAN_PASS	steps=25
+LOG  : Lua          f:51029> CORTADO_REVIEW	BODYWORK_DAMAGE_50	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.3623046875,9939.8017578125
+LOG  : Lua          f:51029> CORTADO_BODYWORK	DAMAGE_STATE_PASS	Base.Cortado65Nightcap	50
+LOG  : Lua          f:52365> CORTADO_REVIEW	BODYWORK_DAMAGE_0	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.3623046875,9939.8017578125
+LOG  : Lua          f:52365> CORTADO_BODYWORK	DAMAGE_STATE_PASS	Base.Cortado65Nightcap	0
+LOG  : Lua          f:76212> CORTADO_REVIEW	SHADER_V5_VIEW	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10838.3623046875,9939.8017578125
+LOG  : Lua          f:76480> CORTADO_REVIEW	SCENE	Base.Cortado65Nightcap	12	true	0.8414937853813171	0	false
+LOG  : Lua          f:76481> CORTADO_REVIEW	DAMAGE_DAYLIGHT	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10842,9941
+LOG  : Lua          f:76481> CORTADO_BODYWORK	HELPER_PATCH	native fitting plan; sibling crafted outputs
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_PART	WindowFrontLeft	item=nil	condition=0
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_MODELS	WindowFrontLeft	nil
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_PART	WindowFrontRight	item=nil	condition=0
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_MODELS	WindowFrontRight	nil
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_PART	DoorFrontLeft	item=Base.CortadoFrontDoor:zombie.inventory.types.ComboItem@55ed4a0d	condition=0
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_MODELS	DoorFrontLeft	[zombie.scripting.objects.VehicleScript$Model@72a53a11]
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_MODEL	DoorFrontLeft	Default	Cortado_Nightcap_DriverDoor
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_PART	Windshield	item=nil	condition=0
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_MODELS	Windshield	nil
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_ROOT	zombie.core.skinnedmodel.model.VehicleModelInstance@24a1ff1d
+LOG  : Lua          f:76481> CORTADO_BODYWORK	RENDER_INSTANCE	root	zombie.core.skinnedmodel.model.VehicleModelInstance@24a1ff1d	static=nil	shader=nil
+LOG  : Lua          f:76543> CORTADO_REVIEW	RENDER_INSPECTION	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10842,9941
+LOG  : Lua          f:76615> CORTADO_BODYWORK	HELPER_PATCH	native fitting plan; sibling crafted outputs
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_PART	WindowFrontLeft	item=nil	condition=0
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_MODELS	WindowFrontLeft	nil
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_PART	WindowFrontRight	item=nil	condition=0
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_MODELS	WindowFrontRight	nil
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_PART	DoorFrontLeft	item=Base.CortadoFrontDoor:zombie.inventory.types.ComboItem@55ed4a0d	condition=0
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_MODELS	DoorFrontLeft	[zombie.scripting.objects.VehicleScript$Model@72a53a11]
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_MODEL	DoorFrontLeft	Default	Cortado_Nightcap_DriverDoor
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_PART	Windshield	item=nil	condition=0
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_MODELS	Windshield	nil
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_ROOT	zombie.core.skinnedmodel.model.VehicleModelInstance@24a1ff1d
+LOG  : Lua          f:77280> CORTADO_BODYWORK	RENDER_INSTANCE	root	zombie.core.skinnedmodel.model.VehicleModelInstance@24a1ff1d	static=nil	shader=nil
+LOG  : Lua          f:77341> CORTADO_REVIEW	RENDER_INSPECTION	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10842,9941
+LOG  : Lua          f:77637> CORTADO_REVIEW	ANIMATED_SHADER_PROBE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10842,9941
+LOG  : Lua          f:77868> CORTADO_REVIEW	BODYWORK_RESTORED	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10842,9941
+LOG  : Lua          f:77868> CORTADO_BODYWORK	RESTORE_PASS	Base.Cortado65Nightcap
+LOG  : Lua          f:94669> BAD_FIXING	Weld Cortado snowplough assembly
+LOG  : Lua          f:94669> BAD_FIXING	Weld Cortado rear entry door
+LOG  : Lua          f:94669> BAD_FIXING	Weld Cortado front door
+LOG  : Lua          f:94669> BAD_FIXING	Weld Cortado fixed armour and guard kit
+LOG  : Lua          f:94669> BAD_FIXING	Weld Cortado service panel set
+LOG  : Lua          f:94669> BAD_FIXING	Weld Cortado rear bumper set
+LOG  : Lua          f:94669> BAD_FIXING	Weld Cortado front bumper assembly
+LOG  : Lua          f:94730> CORTADO_REVIEW	FIXING_AUDIT	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10842,9941
+LOG  : Lua          f:94867> CORTADO_REVIEW	REPAIR_RELOAD	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10842,9941
+LOG  : Lua          f:94936> CORTADO_BODYWORK	HELPER_PATCH	native fitting plan; sibling crafted outputs
+LOG  : Lua          f:96192> CORTADO_REVIEW	BODYWORK_REPAIR_DoorFrontLeft	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:96192> CORTADO_BODYWORK	REPAIR_PASS	Base.Cortado65Nightcap	DoorFrontLeft	before=45	after=100	sheet=1	torch_uses=4	item_id=1759467469
+LOG  : Lua          f:96266> CORTADO_BODYWORK	HELPER_PATCH	native fitting plan; sibling crafted outputs
+LOG  : Lua          f:97414> CORTADO_REVIEW	BODYWORK_DAMAGE_50	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:97414> CORTADO_BODYWORK	DAMAGE_STATE_PASS	Base.Cortado65Nightcap	50
+LOG  : Lua          f:97646> CORTADO_REVIEW	BODYWORK_DAMAGE_30	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:97646> CORTADO_BODYWORK	DAMAGE_STATE_PASS	Base.Cortado65Nightcap	30
+LOG  : Lua          f:97879> CORTADO_REVIEW	BODYWORK_RESTORED	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10841,9941
+LOG  : Lua          f:97879> CORTADO_BODYWORK	RESTORE_PASS	Base.Cortado65Nightcap
+LOG  : Lua          f:98891> CORTADO_REVIEW	BODYWORK_UNINSTALL_CortadoFrontAssembly	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.53125,9943.8720703125
+LOG  : Lua          f:98891> CORTADO_BODYWORK	UNINSTALL_PASS	Base.Cortado65Nightcap	CortadoFrontAssembly	Base.CortadoPlough	item_id=1746737210
+LOG  : Lua          f:98970> CORTADO_BODYWORK	SAVE_BASELINE	Base.Cortado65Nightcap	key=10243979	cargo_items=14	battery=1	room=false
+LOG  : Lua          f:99032> CORTADO_REVIEW	BODYWORK_SAVE_BASELINE	Base.Cortado65Nightcap	open=false	locked=false	item=true	seated=false	window=false	at=10839.53125,9943.8720703125

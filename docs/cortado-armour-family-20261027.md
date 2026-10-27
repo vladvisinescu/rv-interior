@@ -1,5 +1,10 @@
 # Cortado other-colour armour checkpoint — 27 October 2026
 
+This is the historical colour-export checkpoint. The later
+[native bodywork delivery](cortado-bodywork-delivery-20261027.md) records game
+appearance, native light/access checks and Mac-only promotion for all six IDs.
+The Deck is now explicitly deferred by the user; do not retry its earlier timeout.
+
 The user selected all remaining work: other equipped colours, damage/glass, and
 a complete usable manual. This checkpoint covers colour exports only. KI5's
 installed Step-Van remains a read-only reference; its assets and DAMN dependency

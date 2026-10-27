@@ -244,6 +244,15 @@ changes; keep transient window/world state in the dated family record.
 
 ## Cortado checkpoint and choices that stay specific
 
+The latest installed Cortado checkpoint is the
+[27 October bodywork/damage/manual delivery](cortado-bodywork-delivery-20261027.md):
+six stable equipped/stock IDs, 45 removable native meshes, all three animated
+leaves, native condition/broken-glass visuals and one eleven-recipe manual.
+Run47 verifies actual learning/crafting/fitting/repair/cold state and all six
+driver-seat/access cases. The Mac preview was synced with its enabled list
+unchanged; the user explicitly deferred the sleeping Deck. Earlier records below
+are historical. Preserve their approved Blender design and immutable references.
+
 For the current Blender armour/plough and roof-light work, read the
 [Cortado armour handoff](cortado-armour-handoff.md). Its latest source and
 acceptance scope are separate from the installed six-variant payload below.
@@ -262,5 +271,6 @@ assuming this checkpoint is current.
 Cortado's opaque glazing, omitted decorative cab furniture, hidden front hinges,
 Pewter paint, frame removal and six-trim policy were specific user choices.
 Preserve other families' approved transparency, furnished cabs, graphics,
-accessories, colors and variant counts. Equipment/armour appearance does not
-supply protection, removable parts, crafting, solar power or a new mapped room.
+accessories, colors and variant counts. Appearance alone does not supply gameplay
+systems. Cortado's later native bodywork/manual implementation is explicit; it
+does not establish new armour protection, solar power or a mapped room.

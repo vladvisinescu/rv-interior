@@ -7,6 +7,7 @@ from pathlib import Path
 import json,re,sys
 import review_contract as rc
 from bodywork_catalogue import PARTS,bindings
+from bodywork_source import source_file
 
 parts=Path(sys.argv[1]).resolve();out=Path(sys.argv[2]).resolve();assert not out.exists()
 scripts=out/'scripts/vehicles';scripts.mkdir(parents=True)
@@ -35,7 +36,7 @@ recipes+='}\n';(scripts/'CortadoBodyworkRecipes.txt').write_text(recipes)
 fixing='module Base\n{\n'
 for p in PARTS:
     if p.get('glass'):continue # Replace broken glazing; preserve native repair rules.
-    fixing+='    fixing Weld '+p['label']+'\n    {\n        Require : '+p['item']+',\n        GlobalItem : BlowTorch=4,\n        ConditionModifier : 1.2,\n        Fixer : SheetMetal; MetalWelding=3; Mechanics=2,\n        Fixer : SmallSheetMetal=2; MetalWelding=3; Mechanics=2,\n    }\n'
+    fixing+='    fixing Weld '+p['label']+'\n    {\n        Require = Base.'+p['item']+',\n        GlobalItem = Base.BlowTorch=4,\n        ConditionModifier = 1.2,\n        Fixer = Base.SheetMetal; MetalWelding=3; Mechanics=2,\n        Fixer = Base.SmallSheetMetal=2; MetalWelding=3; Mechanics=2,\n    }\n'
 fixing+='}\n';(scripts/'CortadoBodyworkFixing.txt').write_text(fixing)
 
 def work_table(action,tool,complete):
@@ -44,7 +45,7 @@ def work_table(action,tool,complete):
 for edition in rc.EDITIONS:
     equipped=not edition.endswith('Stock');prefix='Cortado_'+edition
     m=json.loads((parts/edition/'manifest.json').read_text());b=bindings(equipped)
-    original=(rc.ROOT/'common/media/scripts/vehicles'/('Cortado65'+edition+'.txt')).read_text()
+    original=source_file('scripts/Cortado65'+edition+'.txt').read_text()
     assert 'Cortado bodywork bindings v1' not in original
     definitions=''
     for name in m['models']:
@@ -88,8 +89,11 @@ for edition in rc.EDITIONS:
 translations=out/'lua/shared/Translate/EN';translations.mkdir(parents=True)
 (translations/'Recipes.json').write_text(json.dumps(names,indent=2)+'\n')
 ui=json.loads((rc.ROOT/'common/media/lua/shared/Translate/EN/IG_UI.json').read_text())
-ui.update(IGUI_VehiclePartWindowRearLeft='Living-area window (left)',IGUI_VehiclePartWindowRearRight='Living-area window (right)',
-    IGUI_VehiclePartCortadoFrontAssembly='Front bumper / plough',IGUI_VehiclePartCortadoRearBumper='Rear bumper',IGUI_VehiclePartCortadoBodyArmour='Body armour and guards')
+# WindowRearLeft/Right are shared vanilla IDs. Do not rename every sedan's
+# rear windows to living-area windows. Remove only our earlier staged wording.
+for key,owned in (('IGUI_VehiclePartWindowRearLeft','Living-area window (left)'),('IGUI_VehiclePartWindowRearRight','Living-area window (right)')):
+    if ui.get(key)==owned:ui.pop(key)
+ui.update(IGUI_VehiclePartCortadoFrontAssembly='Front bumper / plough',IGUI_VehiclePartCortadoRearBumper='Rear bumper',IGUI_VehiclePartCortadoBodyArmour='Body armour and guards')
 (translations/'IG_UI.json').write_text(json.dumps(ui,indent=2,ensure_ascii=False)+'\n')
 loot=out/'lua/server/Items';loot.mkdir(parents=True)
 (loot/'CortadoBodyworkManualLoot.lua').write_text('''-- Original Cortado manual: future procedural loot only, using vanilla tables.
@@ -118,7 +122,7 @@ end
         mesh = WorldItems/CortadoManual|CortadoManual,
         texture = WorldItems/CortadoManual,
         static = true,
-        scale = 1.0,
+        scale = 0.01,
     }
 }
 ''')

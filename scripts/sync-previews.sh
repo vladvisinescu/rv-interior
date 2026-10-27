@@ -26,6 +26,7 @@ from pathlib import Path
 import hashlib,json,sys
 root=Path(sys.argv[1]);m=json.loads((root/'tools/cortado/native-assets.json').read_text())
 assert m['appearance_revision']=='pewter-armour-v4-20261027'
+assert not m.get('bodywork_revision'), 'Removable Cortado bodywork requires a complete common/42 sync; a six-file grey transfer would leave missing parts/scripts'
 paths=['common/media/models_X/vehicles/Cortado_Nightcap'+s+'.fbx' for s in ('','_DriverDoor')]
 paths+=['common/media/textures/Vehicles/Cortado_Nightcap'+s+'.png' for s in ('','_Mask','_Lights','_Surface')]
 recorded={f['path']:f['sha256'] for f in m['files']}

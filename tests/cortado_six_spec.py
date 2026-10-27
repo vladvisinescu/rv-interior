@@ -17,7 +17,7 @@ for edition in EDITIONS:
     m=json.loads(path.read_text())
     assert m['vehicle']=='Base.Cortado65'+edition and m['edition']==edition
     rc.check(edition,manifest=m)
-    for suffix in ('_FixedShell','_PassengerDoor','_RearDoor'):
+    for suffix in ('_FixedShell',):
         assert not (ROOT/'common/media/models_X/vehicles'/(name+suffix+'.fbx')).exists(), 'Unbound optional model shipped'
     expected=contract['editions'][edition]
     owners={o['owner']:o for v in expected['models'].values() for o in v['owners']}
@@ -26,10 +26,12 @@ for edition in EDITIONS:
               'Rear entry door','Cab revision | central floor pan','Cab revision | rear inner bulkhead'):
         assert n in owners, 'Essential bodywork omitted: '+n
     script=(ROOT/'common/media/scripts/vehicles'/('Cortado65'+edition+'.txt')).read_text()
-    # The stock model changes visual trim, never physics, seats or door behavior.
+    # The stock model changes visual trim, never physics, seats or wheel contacts.
     if edition.endswith('Stock'):
-        sun=(ROOT/'common/media/scripts/vehicles/Cortado65Sunbrew.txt').read_text()
-        assert script.replace(edition,'Sunbrew')==sun
+        # Native bodywork legitimately adds distinct bare/equipped bumper and
+        # armour slots. Protect the unchanged inherited mechanical prefix.
+        sun=(ROOT/'common/media/scripts/vehicles/Cortado65SunbrewStock.txt').read_text()
+        assert script.replace(edition,'SunbrewStock')==sun
         # Stock retains its original factory vents/bodywork while grey equipped
         # gains the reviewed coarse guards and folded armour. Compare stock's
         # exact original omission policy to the immutable six-variant master.

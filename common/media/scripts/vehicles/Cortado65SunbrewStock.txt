@@ -32,6 +32,46 @@ module Base
         static = TRUE,
         scale = 0.1,
     }
+    model Cortado_SunbrewStock_PassengerDoor
+    {
+        mesh = vehicles/Cortado_SunbrewStock_PassengerDoor|Cortado_SunbrewStock_PassengerDoor,
+        texture = Vehicles/Cortado_SunbrewStock,
+        shader = CortadoPassengerDoor,
+        static = false,
+        scale = 0.1,
+    }
+    model Cortado_SunbrewStock_RearDoor
+    {
+        mesh = vehicles/Cortado_SunbrewStock_RearDoor|Cortado_SunbrewStock_RearDoor,
+        texture = Vehicles/Cortado_SunbrewStock,
+        shader = CortadoRearDoor,
+        static = false,
+        scale = 0.1,
+    }
+    model Cortado_SunbrewStock_FrontAssembly
+    {
+        mesh = vehicles/Cortado_SunbrewStock_FrontAssembly|Cortado_SunbrewStock_FrontAssembly,
+        texture = Vehicles/Cortado_SunbrewStock,
+        shader = CortadoFrontAssembly,
+        static = true,
+        scale = 0.1,
+    }
+    model Cortado_SunbrewStock_ServicePanels
+    {
+        mesh = vehicles/Cortado_SunbrewStock_ServicePanels|Cortado_SunbrewStock_ServicePanels,
+        texture = Vehicles/Cortado_SunbrewStock,
+        shader = CortadoServicePanels,
+        static = true,
+        scale = 0.1,
+    }
+    model Cortado_SunbrewStock_RearBumper
+    {
+        mesh = vehicles/Cortado_SunbrewStock_RearBumper|Cortado_SunbrewStock_RearBumper,
+        texture = Vehicles/Cortado_SunbrewStock,
+        shader = CortadoRearBumper,
+        static = true,
+        scale = 0.1,
+    }
     vehicle Cortado65SunbrewStock
     {
         template! = StepVan,
@@ -95,6 +135,8 @@ module Base
         /* Native driver door: inherited locks, keys, sounds and seat access. */
         part DoorFrontLeft
         {
+            specificItem = false,
+            itemType = Base.CortadoFrontDoor;Base.FrontCarDoor2,
             setAllModelsVisible = true,
             model Default
             {
@@ -135,5 +177,208 @@ module Base
         textureLights = Vehicles/Cortado_SunbrewStock_Lights,
         model { file = Cortado_SunbrewStock, scale = 1.0, offset = 0.0 0.0 0.0, }
         skin { texture = Vehicles/Cortado_SunbrewStock, }
+
+        /* Cortado bodywork bindings v1: native authority/lifecycle. */
+        part DoorFrontRight
+        {
+            specificItem = false,
+            itemType = Base.CortadoFrontDoor;Base.FrontCarDoor2,
+            setAllModelsVisible = true,
+            model Default { file = Cortado_SunbrewStock_PassengerDoor, }
+            anim Close { anim = CortadoPassengerClosing, rate = 2.5, }
+            anim Open { anim = CortadoPassengerClosing, reverse = true, rate = 2, }
+            anim Closed { anim = CortadoPassengerClosing, reverse = true, animate = false, }
+            anim Opened { anim = CortadoPassengerClosing, animate = false, }
+        }
+        part DoorRear
+        {
+            specificItem = false,
+            itemType = Base.CortadoRearDoor;Base.RearCarDoorDouble2;Base.RearCarDoor2,
+            setAllModelsVisible = true,
+            model Default { file = Cortado_SunbrewStock_RearDoor, }
+            anim Close { anim = CortadoRearClosing, rate = 2.5, }
+            anim Open { anim = CortadoRearClosing, reverse = true, rate = 2, }
+            anim Closed { anim = CortadoRearClosing, reverse = true, animate = false, }
+            anim Opened { anim = CortadoRearClosing, animate = false, }
+        }
+        part EngineDoor
+        {
+            specificItem = false,
+            itemType = Base.CortadoServicePanels;Base.EngineDoor2,
+            setAllModelsVisible = true,
+            model Default { file = Cortado_SunbrewStock_ServicePanels, }
+        }
+        part Windshield
+        {
+            specificItem = false,
+            itemType = Base.CortadoWindshield;Base.Windshield2,
+        }
+        part WindshieldRear
+        {
+            specificItem = false,
+            itemType = Base.CortadoRearWindshield;Base.RearWindshield2,
+            parent = DoorRear,
+        }
+        part WindowFrontLeft
+        {
+            specificItem = false,
+            itemType = Base.CortadoCabWindow;Base.FrontWindow2,
+        }
+        part WindowFrontRight
+        {
+            specificItem = false,
+            itemType = Base.CortadoCabWindow;Base.FrontWindow2,
+        }
+        part WindowRearLeft
+        {
+            specificItem = false,
+            itemType = Base.CortadoLivingWindow;Base.RearWindow2,
+            area = CortadoLivingLeft,
+            mechanicArea = Left,
+            category = bodywork,
+            mechanicRequireKey = true,
+            durability = 2,
+            window { openable = false, }
+            table install
+            {
+                items
+                {
+                    1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, }
+                }
+                time = 300,
+                skills = Mechanics:3,
+                recipes = Basic Mechanics,
+                test = Vehicles.InstallTest.Default,
+                complete = Vehicles.InstallComplete.Window,
+            }
+            table uninstall
+            {
+                items
+                {
+                    1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, }
+                }
+                time = 300,
+                skills = Mechanics:3,
+                recipes = Basic Mechanics,
+                test = Vehicles.UninstallTest.Default,
+                complete = Vehicles.UninstallComplete.Default,
+            }
+            lua { create = Vehicles.Create.Window, init = Vehicles.Init.Window, }
+        }
+        part WindowRearRight
+        {
+            specificItem = false,
+            itemType = Base.CortadoLivingWindow;Base.RearWindow2,
+            area = CortadoLivingRight,
+            mechanicArea = Right,
+            category = bodywork,
+            mechanicRequireKey = true,
+            durability = 2,
+            window { openable = false, }
+            table install
+            {
+                items
+                {
+                    1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, }
+                }
+                time = 300,
+                skills = Mechanics:3,
+                recipes = Basic Mechanics,
+                test = Vehicles.InstallTest.Default,
+                complete = Vehicles.InstallComplete.Window,
+            }
+            table uninstall
+            {
+                items
+                {
+                    1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, }
+                }
+                time = 300,
+                skills = Mechanics:3,
+                recipes = Basic Mechanics,
+                test = Vehicles.UninstallTest.Default,
+                complete = Vehicles.UninstallComplete.Default,
+            }
+            lua { create = Vehicles.Create.Window, init = Vehicles.Init.Window, }
+        }
+        part CortadoFrontAssembly
+        {
+            specificItem = false,
+            itemType = Base.CortadoFrontBumper,
+            area = CortadoFrontAssembly,
+            mechanicArea = Engine,
+            category = bodywork,
+            mechanicRequireKey = true,
+            repairMechanic = true,
+            durability = 5,
+            setAllModelsVisible = true,
+            model Default { file = Cortado_SunbrewStock_FrontAssembly, }
+            table install
+            {
+                items
+                {
+                    1 { tags = base:wrench, count = 1, keep = true, equip = primary, }
+                }
+                time = 300,
+                skills = Mechanics:3,
+                recipes = Basic Mechanics,
+                test = Vehicles.InstallTest.Default,
+                complete = Vehicles.InstallComplete.Default,
+            }
+            table uninstall
+            {
+                items
+                {
+                    1 { tags = base:wrench, count = 1, keep = true, equip = primary, }
+                }
+                time = 300,
+                skills = Mechanics:3,
+                recipes = Basic Mechanics,
+                test = Vehicles.UninstallTest.Default,
+                complete = Vehicles.UninstallComplete.Default,
+            }
+            lua { create = Vehicles.Create.Default, }
+        }
+        part CortadoRearBumper
+        {
+            specificItem = false,
+            itemType = Base.CortadoRearBumper,
+            area = TruckBed,
+            mechanicArea = Back,
+            category = bodywork,
+            mechanicRequireKey = true,
+            repairMechanic = true,
+            durability = 5,
+            setAllModelsVisible = true,
+            model Default { file = Cortado_SunbrewStock_RearBumper, }
+            table install
+            {
+                items
+                {
+                    1 { tags = base:wrench, count = 1, keep = true, equip = primary, }
+                }
+                time = 300,
+                skills = Mechanics:3,
+                recipes = Basic Mechanics,
+                test = Vehicles.InstallTest.Default,
+                complete = Vehicles.InstallComplete.Default,
+            }
+            table uninstall
+            {
+                items
+                {
+                    1 { tags = base:wrench, count = 1, keep = true, equip = primary, }
+                }
+                time = 300,
+                skills = Mechanics:3,
+                recipes = Basic Mechanics,
+                test = Vehicles.UninstallTest.Default,
+                complete = Vehicles.UninstallComplete.Default,
+            }
+            lua { create = Vehicles.Create.Default, }
+        }
+        area CortadoLivingLeft { xywh = 1.65 0.0 0.70 1.20, }
+        area CortadoLivingRight { xywh = -1.65 0.0 0.70 1.20, }
+        area CortadoFrontAssembly { xywh = 0.0 3.90 2.00 0.80, }
     }
 }

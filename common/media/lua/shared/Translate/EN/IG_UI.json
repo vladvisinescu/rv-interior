@@ -19,5 +19,8 @@
   "IGUI_VehicleNameCortado65CriticalBrew": "65 Cortado Critical Brew (Equipped)",
   "IGUI_VehicleNameCortado65NightcapStock": "65 Cortado Pewter (Stock)",
   "IGUI_VehicleNameCortado65SunbrewStock": "65 Cortado Sunbrew (Stock)",
-  "IGUI_VehicleNameCortado65CriticalBrewStock": "65 Cortado Critical Brew (Stock)"
+  "IGUI_VehicleNameCortado65CriticalBrewStock": "65 Cortado Critical Brew (Stock)",
+  "IGUI_VehiclePartCortadoFrontAssembly": "Front bumper / plough",
+  "IGUI_VehiclePartCortadoRearBumper": "Rear bumper",
+  "IGUI_VehiclePartCortadoBodyArmour": "Body armour and guards"
 }

@@ -27,10 +27,12 @@ function D.report(label)
   local e=D.expected
   if e.open~=nil then assert(part:getDoor():isOpen()==e.open,label..': open state') end
   if e.seated~=nil then assert((p:getVehicle()==v)==e.seated,label..': seat state') end
+  if e.seat~=nil then assert(v:getSeat(p)==e.seat,label..': exact seat') end
   if e.locked~=nil then assert(part:getDoor():isLocked()==e.locked,label..': lock state') end
   if e.item~=nil then assert((part:getInventoryItem()~=nil)==e.item,label..': item state') end
   if e.window~=nil then assert(win:isOpen()==e.window,label..': window state') end
  end
+ if label=='NATIVE_ENTRY' and D.expected and D.expected.seat==0 then log('DRIVER_SEAT_PASS',v:getScriptName(),v:getSeat(p)) end
  log(label,v:getScriptName(),'open='..tostring(part:getDoor():isOpen()),'locked='..tostring(part:getDoor():isLocked()),'item='..tostring(part:getInventoryItem()~=nil),'seated='..tostring(p:getVehicle()==v),'window='..tostring(win:isOpen()),'at='..p:getX()..','..p:getY())
 end
 function D.wait(label,seconds)
@@ -57,14 +59,14 @@ function D.action(open)
  guard();local p,v=outside();local part=assert(v:getPartById('DoorFrontLeft'))
  require 'Vehicles/ISUI/ISVehicleMenu'
  if open then part:getDoor():setLocked(false);ISVehicleMenu.onOpenDoor(p,part) else ISVehicleMenu.onCloseDoor(p,part) end
- D.wait(open and 'NATIVE_OPEN' or 'NATIVE_CLOSE',8)
+ D.wait(open and 'NATIVE_OPEN' or 'NATIVE_CLOSE',4)
 end
 function D.enter()
- guard();local p,v=outside();require 'Vehicles/ISUI/ISVehicleMenu';ISVehicleMenu.onEnter(p,v,0);D.wait('NATIVE_ENTRY',16)
+ guard();local p,v=outside();require 'Vehicles/ISUI/ISVehicleMenu';ISVehicleMenu.onEnter(p,v,0);D.wait('NATIVE_ENTRY',10)
 end
 function D.exit()
  guard();local p=getPlayer();assert(p:getVehicle()==D.vehicle,'not in fixture')
- require 'Vehicles/ISUI/ISVehicleMenu';ISVehicleMenu.onExit(p,0);D.wait('NATIVE_EXIT',16)
+ require 'Vehicles/ISUI/ISVehicleMenu';ISVehicleMenu.onExit(p,D.vehicle:getSeat(p));D.wait('NATIVE_EXIT',10)
 end
 function D.fixture(index)
  guard();assert(not getPlayer():getVehicle(),'exit before changing fixture');D.edition=index
@@ -76,12 +78,22 @@ function D.fixture(index)
   D.vehicle:getModData().cortadoReviewFixture=true;D.vehicle:repair();D.vehicle:setRust(0);D.vehicle:setTrunkLocked(false)
   local part=D.vehicle:getPartById('DoorFrontLeft');part:getDoor():setLocked(false);part:getDoor():setOpen(false)
  end
+ -- A fence can block a door even when every occupied floor square is free.
+ -- Rotate only this owned diagnostic fixture, preserving its fitted items.
+ if D.vehicle:isEnterBlocked(getPlayer(),0) then
+  local v=D.vehicle;v:setPhysicsActive(false,false);v:setAngles(v:getAngleX(),v:getAngleY()+180,v:getAngleZ());v:setPhysicsActive(true,true)
+  log('CLEAR_DRIVER_HEADING',script)
+ end
  outside();getGameTime():setTimeOfDay(12);D.wait('READY_'..editions[index])
 end
 function D.placementProblem(x,y)
- for dx=-2,2 do for dy=-4,4 do
+ for dx=-3,3 do for dy=-4,4 do
   local sq=getSquare(x+dx,y+dy,0)
   if not sq or not sq:isOutside() or not sq:isFree(false) then return 'footprint blocked at '..(x+dx)..','..(y+dy) end
+  for _,offset in ipairs({{1,0},{0,1}}) do
+   local adjacent=getSquare(x+dx+offset[1],y+dy+offset[2],0)
+   if not adjacent or sq:isBlockedTo(adjacent) or sq:isWindowTo(adjacent) then return 'door clearance crosses a blocked edge' end
+  end
  end end
  for _,v in ipairs(RVInterior.getLoadedVehicles()) do
   if not v:getModData().cortadoReviewRetired and (v:getX()-x)^2+(v:getY()-y)^2<=100 then
@@ -93,11 +105,57 @@ function D.assertPlacement(x,y)
  local problem=D.placementProblem(x,y);assert(not problem,problem)
 end
 function D.findSlot(index)
- local y=9940+(index-1)*13
- for _,x in ipairs({10840,10855,10825,10870,10810}) do
+ -- A six-edition family can extend beyond loaded squares. Keep the original
+ -- preferred row, then try bounded nearby rows; every complete footprint and
+ -- vehicle clearance still has to pass the same native checks.
+ local rows={9940+(index-1)*13,9940,9953,9966,9979,9992,10005}
+ for _,y in ipairs(rows) do for _,x in ipairs({10870,10885,10855,10840,10825,10810}) do
   if not D.placementProblem(x,y) then log('PLACEMENT',index,x,y);return x,y end
- end
+ end end
  error('No clear loaded fixture slot')
+end
+function D.useActionPad(x,y)
+ guard();assert(not getPlayer():getVehicle() and not D.actionPad,'action pad already active or player seated')
+ local function retireFactory(v)
+  assert(v:getModData().cortadoReviewFixture,'only an owned diagnostic fixture may be retired')
+  for n=0,v:getPartCount()-1 do
+   local part=v:getPartByIndex(n);local item=part:getInventoryItem()
+   assert(not item or not item:getModData().cortadoBodyworkFabricated,'never retire a fitted crafted item')
+   local cargo=part:getItemContainer();local list=cargo and cargo:getItems()
+   if list then for i=0,list:size()-1 do assert(not list:get(i):getModData().cortadoBodyworkFabricated,'never retire crafted cargo') end end
+  end
+  v:getModData().cortadoReviewRetired=true;v:getModData().cortadoReviewFixture=false;v:permanentlyRemove()
+ end
+ if D.vehicle and math.floor(D.vehicle:getX())==x and math.floor(D.vehicle:getY())==y then
+  retireFactory(D.vehicle);D.vehicle=nil
+ end
+ D.assertPlacement(x,y);D.actionPad={x=x,y=y}
+ local previousFixture,previousFindSlot=D.fixture,D.findSlot
+ D.findSlot=function(index)
+  if not D.automatic then return previousFindSlot(index) end
+  D.assertPlacement(x,y);return x,y
+ end
+ D.fixture=function(index)
+  if D.automatic then
+   assert(not getPlayer():getVehicle(),'exit before replacing a diagnostic factory vehicle')
+   local old=D.vehicle
+   if old and old:getModData().cortadoReviewActionPadOwned then
+    retireFactory(old)
+   end
+   -- Keep prior fitting/persistence fixtures in the disposable world. They
+   -- must not be silently reused beside a fence for this access-only trial.
+   local script='Base.Cortado65'..editions[index]
+   for _,v in ipairs(RVInterior.getLoadedVehicles()) do
+    if v:getModData().cortadoReviewFixture and v:getScriptName()==script then
+     v:getModData().cortadoReviewFixture=false
+    end
+   end
+   D.vehicle=nil
+  end
+  previousFixture(index)
+  if D.automatic then D.vehicle:getModData().cortadoReviewActionPadOwned=true end
+ end
+ log('ACTION_PAD',x,y,'only new factory access fixtures are replaced; prior fitted vehicles retained')
 end
 D.keys=function(key)
  if getWorld():getWorld()~=WORLD then return end
@@ -114,15 +172,15 @@ D.keys=function(key)
   elseif key==65 then D.enter()
   elseif key==66 then D.exit()
   elseif key==67 then
-   local v=assert(D.vehicle);local part=v:getPartById('WindowFrontLeft');local win=part:getWindow();win:setOpen(not win:isOpen());v:transmitPartWindow(part);D.wait('WINDOW')
+   local v=assert(D.vehicle);local part=v:getPartById('WindowFrontLeft');local win=part:getWindow();win:setOpen(not win:isOpen());v:transmitPartWindow(part);D.wait('WINDOW',2)
   elseif key==68 then
    local part=assert(D.vehicle):getPartById('DoorFrontLeft')
    if part:getInventoryItem() then D.removedDoor=part:getInventoryItem();part:setInventoryItem(nil)
    else part:setInventoryItem(assert(D.removedDoor));D.removedDoor=nil end
-   D.wait('DOOR_ITEM')
+   D.wait('DOOR_ITEM',2)
   elseif key==87 then
    local p,v=outside();local part=v:getPartById('DoorFrontLeft');assert(not part:getDoor():isOpen(),'close before lock test');part:getDoor():setLocked(true)
-   require 'Vehicles/ISUI/ISVehicleMenu';ISTimedActionQueue.add(ISOpenVehicleDoor:new(p,v,part));D.wait('LOCKED_OPEN',8)
+   require 'Vehicles/ISUI/ISVehicleMenu';ISTimedActionQueue.add(ISOpenVehicleDoor:new(p,v,part));D.wait('LOCKED_OPEN',4)
   elseif key==88 then D.fixture(D.edition%3+1) end
  end)
  if not ok then log('ERROR',tostring(err));setGameSpeed(0) end
@@ -160,7 +218,7 @@ function D.runChecks(first)
   if index>1 then add('FIXTURE_'..editions[index],{open=false,seated=false},function() D.fixture(fixtureIndex) end) end
   key('OPEN',63,{open=true,seated=false,locked=false,item=true})
   key('CLOSE',64,{open=false,seated=false})
-  key('ENTER',65,{open=false,seated=true})
+  key('ENTER',65,{open=false,seated=true,seat=0})
   key('EXIT',66,{seated=false})
   key('CLOSE_BEFORE_LOCK',64,{open=false,seated=false})
   key('LOCK_REJECTS_OPEN',87,{open=false,seated=false,locked=true})

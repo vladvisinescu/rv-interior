@@ -1,0 +1,10 @@
+{
+  "scope": "Only remove two Cortado-owned labels for shared native window IDs; restore vanilla fallback across other vehicles",
+  "removed": {
+    "IGUI_VehiclePartWindowRearLeft": "Living-area window (left)",
+    "IGUI_VehiclePartWindowRearRight": "Living-area window (right)"
+  },
+  "native_sha256": "e4b3ad95297b74c72df6ed7265629c96f017ad083de2cd28c97339003cf87c19",
+  "installed_sha256": "d207fe01fe56b29ddf28259cc4eca5130aba783b8761471039e474024200c83e",
+  "other_78_native_files_unchanged": true
+}

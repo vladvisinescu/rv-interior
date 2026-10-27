@@ -717,7 +717,27 @@ def script_contract(path):
     for window in blocks('part', 'WindowFrontLeft', vehicle):
         require(not blocks('model', 'Default', window), 'Window Default suppresses native uninstall bit')
     for part in ('DoorFrontRight', 'DoorRear'):
-        require(not blocks('part', part, vehicle), 'Unrelated original door binding changed')
+        if 'Cortado bodywork bindings v1' not in Path(path).read_text():
+            require(not blocks('part', part, vehicle), 'Unrelated original door binding changed')
+        else:
+            # Explicit native bodywork revision: each added leaf has its own
+            # model, rigid clip and matching open/closed endpoints.
+            side = 'Passenger' if part == 'DoorFrontRight' else 'Rear'
+            leaf = only('part', part, vehicle)
+            bound = 'Cortado_'+edition+'_'+side+'Door'
+            require(values(only('model', 'Default', leaf)).get('file') == bound,
+                    'Added leaf lost its native part binding')
+            definition = values(only('model', bound))
+            require(definition.get('mesh') == 'vehicles/'+bound+'|'+bound and
+                    definition.get('shader') == 'Cortado'+side+'Door' and
+                    not truth(definition, 'static', True), 'Added leaf model/rig mismatch')
+            for state, reverse, animate in (('Close', False, True), ('Open', True, True),
+                                           ('Closed', True, False), ('Opened', False, False)):
+                anim = values(only('anim', state, leaf))
+                require(anim.get('anim') == 'Cortado'+side+'Closing' and
+                        truth(anim, 'reverse', False) == reverse and
+                        truth(anim, 'animate', True) == animate and not truth(anim, 'loop', False),
+                        'Incorrect added leaf endpoint/transition')
     require(values(vehicle).get('textureRust') == 'Vehicles/Cortado_'+edition+'_Surface', 'Native contact texture binding lost')
     return edition
 

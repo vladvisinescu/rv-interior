@@ -3,11 +3,12 @@
 import java.nio.file.*;
 import java.util.*;
 import zombie.scripting.ScriptParser;
+import zombie.scripting.objects.Fixing;
 public class CheckBodyworkScripts {
  static String value(ScriptParser.Block b,String key){var v=b.getValue(key);return v==null?"":v.getValue().trim();}
  public static void main(String[] args)throws Exception{
   Map<String,ScriptParser.Block> items=new HashMap<>(),recipes=new HashMap<>(),models=new HashMap<>();
-  List<ScriptParser.Block> vehicles=new ArrayList<>();Set<String> ids=new HashSet<>();int repairs=0;
+  List<ScriptParser.Block> vehicles=new ArrayList<>(),repairs=new ArrayList<>();Set<String> ids=new HashSet<>();
   try(var files=Files.list(Path.of(args[0]))){for(Path path:files.filter(p->p.toString().endsWith(".txt")).sorted().toList()){
    var parsed=ScriptParser.parse(ScriptParser.stripComments(Files.readString(path)));if(parsed.children.size()!=1)throw new AssertionError(path);
    var module=parsed.children.get(0);if(!"module".equals(module.type)||!"Base".equals(module.id))throw new AssertionError("Module");
@@ -17,12 +18,30 @@ public class CheckBodyworkScripts {
      case "craftRecipe":if(recipes.put(b.id,b)!=null)throw new AssertionError("Duplicate recipe");break;
      case "model":if(models.put(b.id,b)!=null)throw new AssertionError("Duplicate model");break;
      case "vehicle":if(!ids.add(b.id))throw new AssertionError("Duplicate vehicle");vehicles.add(b);break;
-     case "fixing":repairs++;break;
+     case "fixing":repairs.add(b);break;
      default:throw new AssertionError("Unexpected declaration "+b.type);
     }
    }
   }}
-  if(items.size()!=12||recipes.size()!=11||vehicles.size()!=6||repairs!=7)throw new AssertionError("Incomplete catalogue");
+  if(items.size()!=12||recipes.size()!=11||vehicles.size()!=6||repairs.size()!=7)throw new AssertionError("Incomplete catalogue");
+  Set<String> repairedItems=new HashSet<>();
+  for(var b:repairs){
+   // Generic ScriptParser acceptance does not prove the actual Fixing loader
+   // understood an old colon-style field. A malformed entry can break the
+   // global FixingManager.getFixes() lookup for unrelated inventory items.
+   var fixing=new Fixing();
+   fixing.Load(b.id,"{"+String.join(",",b.values.stream().map(v->v.string.trim()).toList())+",}");
+   var required=fixing.getRequiredItem();
+   if(required==null||required.size()!=1||!required.get(0).startsWith("Base.Cortado"))throw new AssertionError("Invalid native repair target");
+   String target=required.get(0).substring(5);
+   if(!items.containsKey(target)||!repairedItems.add(target))throw new AssertionError("Unknown/repeated repair target");
+   var tool=fixing.getGlobalItem();
+   if(tool==null||!tool.getFixerName().equals("Base.BlowTorch")||tool.getNumberOfUse()!=4)throw new AssertionError("Invalid native repair fuel");
+   if(fixing.getFixers().size()!=2||!fixing.getFixers().get(0).getFixerName().equals("Base.SheetMetal")||
+      fixing.getFixers().get(0).getNumberOfUse()!=1||!fixing.getFixers().get(1).getFixerName().equals("Base.SmallSheetMetal")||
+      fixing.getFixers().get(1).getNumberOfUse()!=2)throw new AssertionError("Invalid native repair materials");
+   if(Math.abs(fixing.getConditionModifier()-1.2f)>.0001)throw new AssertionError("Invalid native repair modifier");
+  }
   if(!ids.equals(Set.of("Cortado65Nightcap","Cortado65Sunbrew","Cortado65CriticalBrew","Cortado65NightcapStock","Cortado65SunbrewStock","Cortado65CriticalBrewStock")))throw new AssertionError("Durable vehicle identities changed");
   var magazine=items.get("CortadoBodyworkManual");
   var learned=new HashSet<>(Arrays.asList(value(magazine,"LearnedRecipes").split(";")));
@@ -53,6 +72,6 @@ public class CheckBodyworkScripts {
    for(String side:List.of("Driver","Passenger","Rear"))if(!models.containsKey(prefix+"_"+side+"Door"))throw new AssertionError("Missing door");
   }
   if(!usable.equals(outputs))throw new AssertionError("Fabricated item lacks a native part slot: "+outputs+" / "+usable);
-  System.out.println("PASS installed B42 ScriptParser: six stable vehicles, eleven learned/usable outputs, original heavy rear items, registered native models, seven repair definitions; runtime resolution pending");
+  System.out.println("PASS installed B42 ScriptParser and Fixing.Load: six stable vehicles, eleven learned/usable outputs, original heavy rear items, registered native models, seven usable repair definitions; runtime actions separate");
  }
 }

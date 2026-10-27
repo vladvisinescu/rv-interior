@@ -1,0 +1,2 @@
+PASS native manual dimensions including script scale: [0.20999999530613422, 0.01400000064074991, 0.2899999935179949] metres; 24 vertices, cover UV and normals
+PASS negative: oversized scale-1 world model rejected

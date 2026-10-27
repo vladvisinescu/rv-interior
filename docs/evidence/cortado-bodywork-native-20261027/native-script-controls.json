@@ -1,0 +1,15 @@
+{
+  "native_parser_pass": true,
+  "rejected_controls": [
+    "orphan output",
+    "unlearnable recipe",
+    "unknown model",
+    "rejected old rear door",
+    "free recipe",
+    "renamed saved vehicle",
+    "legacy repair colon",
+    "unqualified repair target",
+    "unqualified repair fuel"
+  ],
+  "native_game_acceptance": false
+}

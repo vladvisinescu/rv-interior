@@ -31,15 +31,15 @@ for edition in rc.EDITIONS:
     partition=json.loads((source/'partitions.json').read_text());owners=json.loads((source/'reference/face-owners.json').read_text())
     fullpath=source/'reference'/(prefix+'_CompleteBody.fbx');full,_=rc.assembly()['geometry'](fullpath)
     assert len(full)==len(owners)==len(partition['components'])
-    previous=rc.reference()['editions'][edition]
+    previous=rc.reference(bodywork=False)['editions'][edition]
     # Reject stale/tampered complete sources against CURRENT immutable native
     # contracts, rather than merely trusting a local manifest or Blender file.
     for name in (prefix,prefix+'_DriverDoor'):
         ids=partition['parts'][name];faces=[full[i] for i in ids]
-        installed=rc.ROOT/'common/media/models_X/vehicles'/(name+'.fbx')
-        current,_=rc.assembly()['geometry'](installed);rc.check_mesh(current,previous['models'][name])
+        predecessor=source/'models'/(name+'.fbx')
+        current,_=rc.assembly()['geometry'](predecessor);rc.check_mesh(current,previous['models'][name])
         checks.corresponding(current,faces)
-        assert rc.sha(source/'models'/(name+'.fbx'))==rc.sha(installed), 'Stale predecessor rig/body'
+        assert rc.sha(predecessor)==previous['files']['models/'+name+'.fbx'], 'Stale predecessor rig/body'
         named=[o['owner'] for o in previous['models'][name]['owners'] for _ in range(o['count'])]
         assert [owners[i] for i in ids]==named, 'Owner provenance changed'
     target=out/edition;(target/'models').mkdir(parents=True)

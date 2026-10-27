@@ -1,0 +1,18 @@
+{
+  "baseline_commit": "3cb9d8e",
+  "purpose": "Immutable custom Cortado pre-bodywork builder inputs; development source only",
+  "files": {
+    "scripts/Cortado65Nightcap.txt": "4b04c50c8a08994efd6ad6b5c52cf91f95c6615fd0655e0d4e4964c68f8e301b",
+    "scripts/Cortado65Sunbrew.txt": "769884555617288c72b51ffcdbcaf1324895692567c57fe8eb244d0cdfd18256",
+    "scripts/Cortado65CriticalBrew.txt": "590f8ec282421288a8553794e2d594831190e3a96ddd6b2d22a6bfcbcdf76c96",
+    "scripts/Cortado65NightcapStock.txt": "ff84d00c9f08d94660b69bd8eab87961386dbb281ed5ee69cc4d8f6d0f7de2f2",
+    "scripts/Cortado65SunbrewStock.txt": "8853f48b4c5b95ade1dff581dbcab720e6fd57ad958928bfd9244d0a08684d49",
+    "scripts/Cortado65CriticalBrewStock.txt": "3b7cb7b89e6f83c5542175430a5b92e02094df0c32e0c6a6e7104da43205beeb",
+    "shaders/CortadoBody.frag": "1c05b1f11ba255cec75582b0eebaa360fb52403eba5df439c3f7de80b40f3afa",
+    "shaders/CortadoBody_static.vert": "c158693ebd58a3bedd708d52514b64c1073acb74121ef0c7e8d7b5c1e269f692",
+    "shaders/CortadoSatinBody.frag": "1c05b1f11ba255cec75582b0eebaa360fb52403eba5df439c3f7de80b40f3afa",
+    "shaders/CortadoSatinBody_static.vert": "c158693ebd58a3bedd708d52514b64c1073acb74121ef0c7e8d7b5c1e269f692",
+    "shaders/CortadoDriverDoor.frag": "2f7149f25ddb195816a3d275d3491245c10d93ce0f2e596e271aab6342c60088",
+    "shaders/CortadoDriverDoor.vert": "1314e1117580d731ba6f6f821dcc970b75220d5b013a38151f8654e88a5f733e"
+  }
+}

@@ -1,0 +1,59 @@
+module Base
+{
+    fixing Weld Cortado front door
+    {
+        Require = Base.CortadoFrontDoor,
+        GlobalItem = Base.BlowTorch=4,
+        ConditionModifier = 1.2,
+        Fixer = Base.SheetMetal; MetalWelding=3; Mechanics=2,
+        Fixer = Base.SmallSheetMetal=2; MetalWelding=3; Mechanics=2,
+    }
+    fixing Weld Cortado rear entry door
+    {
+        Require = Base.CortadoRearDoor,
+        GlobalItem = Base.BlowTorch=4,
+        ConditionModifier = 1.2,
+        Fixer = Base.SheetMetal; MetalWelding=3; Mechanics=2,
+        Fixer = Base.SmallSheetMetal=2; MetalWelding=3; Mechanics=2,
+    }
+    fixing Weld Cortado service panel set
+    {
+        Require = Base.CortadoServicePanels,
+        GlobalItem = Base.BlowTorch=4,
+        ConditionModifier = 1.2,
+        Fixer = Base.SheetMetal; MetalWelding=3; Mechanics=2,
+        Fixer = Base.SmallSheetMetal=2; MetalWelding=3; Mechanics=2,
+    }
+    fixing Weld Cortado front bumper assembly
+    {
+        Require = Base.CortadoFrontBumper,
+        GlobalItem = Base.BlowTorch=4,
+        ConditionModifier = 1.2,
+        Fixer = Base.SheetMetal; MetalWelding=3; Mechanics=2,
+        Fixer = Base.SmallSheetMetal=2; MetalWelding=3; Mechanics=2,
+    }
+    fixing Weld Cortado snowplough assembly
+    {
+        Require = Base.CortadoPlough,
+        GlobalItem = Base.BlowTorch=4,
+        ConditionModifier = 1.2,
+        Fixer = Base.SheetMetal; MetalWelding=3; Mechanics=2,
+        Fixer = Base.SmallSheetMetal=2; MetalWelding=3; Mechanics=2,
+    }
+    fixing Weld Cortado rear bumper set
+    {
+        Require = Base.CortadoRearBumper,
+        GlobalItem = Base.BlowTorch=4,
+        ConditionModifier = 1.2,
+        Fixer = Base.SheetMetal; MetalWelding=3; Mechanics=2,
+        Fixer = Base.SmallSheetMetal=2; MetalWelding=3; Mechanics=2,
+    }
+    fixing Weld Cortado fixed armour and guard kit
+    {
+        Require = Base.CortadoBodyArmour,
+        GlobalItem = Base.BlowTorch=4,
+        ConditionModifier = 1.2,
+        Fixer = Base.SheetMetal; MetalWelding=3; Mechanics=2,
+        Fixer = Base.SmallSheetMetal=2; MetalWelding=3; Mechanics=2,
+    }
+}

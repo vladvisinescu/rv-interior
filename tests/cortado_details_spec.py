@@ -56,7 +56,10 @@ for edition in ('Nightcap','Sunbrew','CriticalBrew'):
     name='Cortado_'+edition;expected=rc.reference()['editions'][edition]
     faces,_=rc.assembly()['geometry'](ROOT/'common/media/models_X/vehicles'/(name+'.fbx'))
     owners=expected['models'][name]['owners']
-    groups={o['owner']:faces[o['start']:o['start']+o['count']] for o in owners}
+    groups={}
+    for model,r in expected['models'].items():
+        part,_=rc.assembly()['geometry'](ROOT/'common/media/models_X/vehicles'/(model+'.fbx'))
+        for o in r['owners']:groups.setdefault(o['owner'],[]).extend(part[o['start']:o['start']+o['count']])
     assert mounts(groups)==16
     broken=copy.deepcopy(groups)
     key='Detail fix | Ladder outer upper fitted body shoe'
