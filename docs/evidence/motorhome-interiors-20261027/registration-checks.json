@@ -1,0 +1,12 @@
+{
+  "scope": "host Lua contract; native ownership/access/save acceptance pending",
+  "checked_ids": 8,
+  "independent_pools": 2,
+  "repeat_boot": true,
+  "slot25": true,
+  "all_rear_flags": true,
+  "existing_allocations_and_cargo_preserved": true,
+  "coordinate_generator_remap_negative_controls": 6,
+  "source": "tools/motorhome/interiors/check-registration.lua",
+  "reproducible_stage_v4_v5_payload_hashes": 55
+}
