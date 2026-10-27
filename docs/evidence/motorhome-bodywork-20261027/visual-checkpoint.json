@@ -1,0 +1,29 @@
+{
+  "payload_manifest_sha256": "3b496f709605621db5dc6d2bd2f6adf379d533f8b61fa4fcdcb9bd8ca962134e",
+  "scope": "bounded native visual sweep; cab fracture contrast remains pending; no canonical promotion",
+  "world": "RVInteriorRepair_NomadBodywork_20261027_Run48",
+  "variants": 8,
+  "living_bundle_removal_and_same_item_refit": [
+    {
+      "fixture": 1,
+      "family": "compact",
+      "side": "Right"
+    },
+    {
+      "fixture": 5,
+      "family": "large",
+      "side": "Right"
+    }
+  ],
+  "native_handedness_correction": true,
+  "all_8_cold_baselines": true,
+  "console_sha256": "97189db2fa08ae5c2adb2e5dc7162b0f241cdfdfef101b75c2437c30f99b01de",
+  "helper_sha256": "caefc2fe1a270890c197dfacc9f54fd2b5b37f863f8066d1666bb8be24866a6b",
+  "limits": [
+    "Cab fracture readability needs another iteration.",
+    "Requested headings were not numeric pose acceptance; zero-heading Euler ambiguity requires a future fixture correction.",
+    "Fixture damage is not a weapon/collision result.",
+    "No interior, driving, night, controller, performance or independent MP acceptance."
+  ],
+  "progress_screenshots": "ignored .local/motorhome-progress-20261027; delivered to chat, not staged"
+}

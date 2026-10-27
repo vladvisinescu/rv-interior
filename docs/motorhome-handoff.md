@@ -4,7 +4,14 @@ Scope: compact + larger Nomads, ivory/forest, base/armored (eight). COD-97 and
 COD-123 remain In Progress. User now requests exclusive focus on these two
 families, substantial reviewable chunks, and Mac-only testing/deployment.
 
-Latest tested prototype: [door fit, self-contact and native Run45](motorhome-door-fit-20261027.md).
+Latest work: [native bodywork/glazing and new room prototypes](motorhome-bodywork-prototype-20261027.md).
+Run48 passes ordinary part/lock/replacement/cold workflows for eight 37-part
+Nomads. Native individual removal exposed and then verified a B42 import-Z
+correction; cab fracture contrast remains open. No canonical promotion. Tour
+has been restored exactly and handed to the Cortado chat for Run50; coordinate
+before reusing the game. New room maps remain offline stages only.
+
+Earlier tested prototype: [door fit, self-contact and native Run45](motorhome-door-fit-20261027.md).
 It remains separate from the installed payload. Installed rendering checkpoint:
 [contact shading and Run44 evidence](motorhome-contact-20261027.md),
 following [shell/cab refinement](motorhome-refinement-20261027.md).

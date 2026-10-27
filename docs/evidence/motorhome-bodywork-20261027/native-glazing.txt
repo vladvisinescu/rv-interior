@@ -1,0 +1,16 @@
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedCompactIvoryBase.fbx, corners=152
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedCompactIvoryBase_RearDoor.fbx, corners=24
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedCompactForestBase.fbx, corners=152
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedCompactForestBase_RearDoor.fbx, corners=24
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedCompactIvoryArmored.fbx, corners=72
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedCompactIvoryArmored_RearDoor.fbx, corners=8
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedCompactForestArmored.fbx, corners=72
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedCompactForestArmored_RearDoor.fbx, corners=8
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedMotorhomeIvoryBase.fbx, corners=152
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedMotorhomeIvoryBase_RearDoor.fbx, corners=24
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedMotorhomeForestBase.fbx, corners=152
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedMotorhomeForestBase_RearDoor.fbx, corners=24
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedMotorhomeIvoryArmored.fbx, corners=72
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedMotorhomeIvoryArmored_RearDoor.fbx, corners=8
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedMotorhomeForestArmored.fbx, corners=72
+PASS B42 imported glass XYZ=(source X,Y,-Z): NW_FinishedMotorhomeForestArmored_RearDoor.fbx, corners=8

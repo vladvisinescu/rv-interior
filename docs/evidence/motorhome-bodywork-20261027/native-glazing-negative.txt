@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.AssertionError: B42 handedness/source corner mismatch: /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-bodywork-20261027/payload-v8/common/media/models_X/vehicles/NW_FinishedCompactIvoryBase.fbx [-10.970012664794922, 11.90000057220459, -24.198572158813477]
+	at CheckNomadGlazing.main(CheckNomadGlazing.java:32)

@@ -1,0 +1,846 @@
+{
+  "source_commit": "7f1816e",
+  "scope": "immutable source bounds; actual fragment matrix behavior is checked by OpenGL and native review",
+  "assets": [
+    {
+      "name": "NW_FinishedCompactIvoryBase",
+      "pane_owners": {
+        "Original living area window": {
+          "min": [
+            -10.950000762939453,
+            12.5,
+            -3.1999998092651367
+          ],
+          "max": [
+            -10.789999961853027,
+            19.100000381469727,
+            9.199999809265137
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window"
+        },
+        "Original living area window.001": {
+          "min": [
+            -10.950000762939453,
+            12.5,
+            14.199999809265137
+          ],
+          "max": [
+            -10.789999961853027,
+            19.100000381469727,
+            22.0
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.001"
+        },
+        "Original living area window.002": {
+          "min": [
+            10.789999961853027,
+            12.5,
+            -3.1999998092651367
+          ],
+          "max": [
+            10.950000762939453,
+            19.100000381469727,
+            9.199999809265137
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.002"
+        },
+        "Original living area window.003": {
+          "min": [
+            10.789999961853027,
+            12.5,
+            14.199999809265137
+          ],
+          "max": [
+            10.950000762939453,
+            19.100000381469727,
+            22.0
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.003"
+        },
+        "Rear window": {
+          "min": [
+            -7.400000095367432,
+            12.84999942779541,
+            27.155000686645508
+          ],
+          "max": [
+            -4.0,
+            18.950000762939453,
+            27.404998779296875
+          ],
+          "group": "fixed",
+          "source_owner": "Rear window"
+        },
+        "Rear window.001": {
+          "min": [
+            -2.1500000953674316,
+            12.84999942779541,
+            27.455001831054688
+          ],
+          "max": [
+            2.1499996185302734,
+            18.950000762939453,
+            27.704999923706055
+          ],
+          "group": "rear",
+          "source_owner": "Rear window.001"
+        },
+        "Rear window.002": {
+          "min": [
+            4.0,
+            12.84999942779541,
+            27.155000686645508
+          ],
+          "max": [
+            7.400000095367432,
+            18.950000762939453,
+            27.404998779296875
+          ],
+          "group": "fixed",
+          "source_owner": "Rear window.002"
+        },
+        "Single continuous wraparound windshield": {
+          "min": [
+            -10.970012664794922,
+            11.90000057220459,
+            -27.010009765625
+          ],
+          "max": [
+            10.970012664794922,
+            20.100000381469727,
+            -14.5
+          ],
+          "group": "fixed",
+          "source_owner": "Single continuous wraparound windshield"
+        }
+      },
+      "checked_anchors": 10,
+      "negative_z_living_edges": 2
+    },
+    {
+      "name": "NW_FinishedCompactForestBase",
+      "pane_owners": {
+        "Original living area window": {
+          "min": [
+            -10.950000762939453,
+            12.5,
+            -3.1999998092651367
+          ],
+          "max": [
+            -10.789999961853027,
+            19.100000381469727,
+            9.199999809265137
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.004"
+        },
+        "Original living area window.001": {
+          "min": [
+            -10.950000762939453,
+            12.5,
+            14.199999809265137
+          ],
+          "max": [
+            -10.789999961853027,
+            19.100000381469727,
+            22.0
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.005"
+        },
+        "Original living area window.002": {
+          "min": [
+            10.789999961853027,
+            12.5,
+            -3.1999998092651367
+          ],
+          "max": [
+            10.950000762939453,
+            19.100000381469727,
+            9.199999809265137
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.006"
+        },
+        "Original living area window.003": {
+          "min": [
+            10.789999961853027,
+            12.5,
+            14.199999809265137
+          ],
+          "max": [
+            10.950000762939453,
+            19.100000381469727,
+            22.0
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.007"
+        },
+        "Rear window": {
+          "min": [
+            -7.400000095367432,
+            12.84999942779541,
+            27.155000686645508
+          ],
+          "max": [
+            -4.0,
+            18.950000762939453,
+            27.404998779296875
+          ],
+          "group": "fixed",
+          "source_owner": "Rear window.003"
+        },
+        "Rear window.001": {
+          "min": [
+            -2.1500000953674316,
+            12.84999942779541,
+            27.455001831054688
+          ],
+          "max": [
+            2.1499996185302734,
+            18.950000762939453,
+            27.704999923706055
+          ],
+          "group": "rear",
+          "source_owner": "Rear window.004"
+        },
+        "Rear window.002": {
+          "min": [
+            4.0,
+            12.84999942779541,
+            27.155000686645508
+          ],
+          "max": [
+            7.400000095367432,
+            18.950000762939453,
+            27.404998779296875
+          ],
+          "group": "fixed",
+          "source_owner": "Rear window.005"
+        },
+        "Single continuous wraparound windshield": {
+          "min": [
+            -10.970012664794922,
+            11.90000057220459,
+            -27.010009765625
+          ],
+          "max": [
+            10.970012664794922,
+            20.100000381469727,
+            -14.5
+          ],
+          "group": "fixed",
+          "source_owner": "Single continuous wraparound windshield.001"
+        }
+      },
+      "checked_anchors": 10,
+      "negative_z_living_edges": 2
+    },
+    {
+      "name": "NW_FinishedCompactIvoryArmored",
+      "pane_owners": {
+        "Living glazing behind barricade": {
+          "min": [
+            -10.559999465942383,
+            12.699999809265137,
+            -3.0999999046325684
+          ],
+          "max": [
+            -10.479999542236328,
+            18.899999618530273,
+            9.100000381469727
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade"
+        },
+        "Living glazing behind barricade.001": {
+          "min": [
+            -10.559999465942383,
+            12.699999809265137,
+            14.299999237060547
+          ],
+          "max": [
+            -10.479999542236328,
+            18.899999618530273,
+            21.900001525878906
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.001"
+        },
+        "Living glazing behind barricade.002": {
+          "min": [
+            10.479999542236328,
+            12.699999809265137,
+            -3.0999999046325684
+          ],
+          "max": [
+            10.559999465942383,
+            18.899999618530273,
+            9.100000381469727
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.002"
+        },
+        "Living glazing behind barricade.003": {
+          "min": [
+            10.479999542236328,
+            12.699999809265137,
+            14.299999237060547
+          ],
+          "max": [
+            10.559999465942383,
+            18.899999618530273,
+            21.900001525878906
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.003"
+        },
+        "Rear door glazing behind barricade": {
+          "min": [
+            -2.049999952316284,
+            12.950000762939453,
+            27.439998626708984
+          ],
+          "max": [
+            2.049999713897705,
+            18.850000381469727,
+            27.5
+          ],
+          "group": "rear",
+          "source_owner": "Rear door glazing behind barricade"
+        },
+        "Single continuous wraparound windshield": {
+          "min": [
+            -10.970012664794922,
+            11.90000057220459,
+            -27.010009765625
+          ],
+          "max": [
+            10.970012664794922,
+            20.100000381469727,
+            -14.5
+          ],
+          "group": "fixed",
+          "source_owner": "Single continuous wraparound windshield.002"
+        }
+      },
+      "checked_anchors": 8,
+      "negative_z_living_edges": 2
+    },
+    {
+      "name": "NW_FinishedCompactForestArmored",
+      "pane_owners": {
+        "Living glazing behind barricade": {
+          "min": [
+            -10.559999465942383,
+            12.699999809265137,
+            -3.0999999046325684
+          ],
+          "max": [
+            -10.479999542236328,
+            18.899999618530273,
+            9.100000381469727
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.004"
+        },
+        "Living glazing behind barricade.001": {
+          "min": [
+            -10.559999465942383,
+            12.699999809265137,
+            14.299999237060547
+          ],
+          "max": [
+            -10.479999542236328,
+            18.899999618530273,
+            21.900001525878906
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.005"
+        },
+        "Living glazing behind barricade.002": {
+          "min": [
+            10.479999542236328,
+            12.699999809265137,
+            -3.0999999046325684
+          ],
+          "max": [
+            10.559999465942383,
+            18.899999618530273,
+            9.100000381469727
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.006"
+        },
+        "Living glazing behind barricade.003": {
+          "min": [
+            10.479999542236328,
+            12.699999809265137,
+            14.299999237060547
+          ],
+          "max": [
+            10.559999465942383,
+            18.899999618530273,
+            21.900001525878906
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.007"
+        },
+        "Rear door glazing behind barricade": {
+          "min": [
+            -2.049999952316284,
+            12.950000762939453,
+            27.439998626708984
+          ],
+          "max": [
+            2.049999713897705,
+            18.850000381469727,
+            27.5
+          ],
+          "group": "rear",
+          "source_owner": "Rear door glazing behind barricade.001"
+        },
+        "Single continuous wraparound windshield": {
+          "min": [
+            -10.970012664794922,
+            11.90000057220459,
+            -27.010009765625
+          ],
+          "max": [
+            10.970012664794922,
+            20.100000381469727,
+            -14.5
+          ],
+          "group": "fixed",
+          "source_owner": "Single continuous wraparound windshield.003"
+        }
+      },
+      "checked_anchors": 8,
+      "negative_z_living_edges": 2
+    },
+    {
+      "name": "NW_FinishedMotorhomeIvoryBase",
+      "pane_owners": {
+        "Original living area window": {
+          "min": [
+            -10.950000762939453,
+            12.5,
+            -3.7759997844696045
+          ],
+          "max": [
+            -10.789999961853027,
+            19.100000381469727,
+            10.855999946594238
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window"
+        },
+        "Original living area window.001": {
+          "min": [
+            -10.950000762939453,
+            12.5,
+            16.755998611450195
+          ],
+          "max": [
+            -10.789999961853027,
+            19.100000381469727,
+            25.959999084472656
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.001"
+        },
+        "Original living area window.002": {
+          "min": [
+            10.789999961853027,
+            12.5,
+            -3.7759997844696045
+          ],
+          "max": [
+            10.950000762939453,
+            19.100000381469727,
+            10.855999946594238
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.002"
+        },
+        "Original living area window.003": {
+          "min": [
+            10.789999961853027,
+            12.5,
+            16.755998611450195
+          ],
+          "max": [
+            10.950000762939453,
+            19.100000381469727,
+            25.959999084472656
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.003"
+        },
+        "Rear window": {
+          "min": [
+            -7.400000095367432,
+            12.84999942779541,
+            32.04290008544922
+          ],
+          "max": [
+            -4.0,
+            18.950000762939453,
+            32.33789825439453
+          ],
+          "group": "fixed",
+          "source_owner": "Rear window"
+        },
+        "Rear window.001": {
+          "min": [
+            -2.1500000953674316,
+            12.84999942779541,
+            32.39690017700195
+          ],
+          "max": [
+            2.1499996185302734,
+            18.950000762939453,
+            32.691898345947266
+          ],
+          "group": "rear",
+          "source_owner": "Rear window.001"
+        },
+        "Rear window.002": {
+          "min": [
+            4.0,
+            12.84999942779541,
+            32.04290008544922
+          ],
+          "max": [
+            7.400000095367432,
+            18.950000762939453,
+            32.33789825439453
+          ],
+          "group": "fixed",
+          "source_owner": "Rear window.002"
+        },
+        "Single continuous wraparound windshield": {
+          "min": [
+            -10.970012664794922,
+            11.90000057220459,
+            -31.871810913085938
+          ],
+          "max": [
+            10.970012664794922,
+            20.100000381469727,
+            -17.110000610351562
+          ],
+          "group": "fixed",
+          "source_owner": "Single continuous wraparound windshield"
+        }
+      },
+      "checked_anchors": 10,
+      "negative_z_living_edges": 2
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestBase",
+      "pane_owners": {
+        "Original living area window": {
+          "min": [
+            -10.950000762939453,
+            12.5,
+            -3.7759997844696045
+          ],
+          "max": [
+            -10.789999961853027,
+            19.100000381469727,
+            10.855999946594238
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.004"
+        },
+        "Original living area window.001": {
+          "min": [
+            -10.950000762939453,
+            12.5,
+            16.755998611450195
+          ],
+          "max": [
+            -10.789999961853027,
+            19.100000381469727,
+            25.959999084472656
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.005"
+        },
+        "Original living area window.002": {
+          "min": [
+            10.789999961853027,
+            12.5,
+            -3.7759997844696045
+          ],
+          "max": [
+            10.950000762939453,
+            19.100000381469727,
+            10.855999946594238
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.006"
+        },
+        "Original living area window.003": {
+          "min": [
+            10.789999961853027,
+            12.5,
+            16.755998611450195
+          ],
+          "max": [
+            10.950000762939453,
+            19.100000381469727,
+            25.959999084472656
+          ],
+          "group": "fixed",
+          "source_owner": "Original living area window.007"
+        },
+        "Rear window": {
+          "min": [
+            -7.400000095367432,
+            12.84999942779541,
+            32.04290008544922
+          ],
+          "max": [
+            -4.0,
+            18.950000762939453,
+            32.33789825439453
+          ],
+          "group": "fixed",
+          "source_owner": "Rear window.003"
+        },
+        "Rear window.001": {
+          "min": [
+            -2.1500000953674316,
+            12.84999942779541,
+            32.39690017700195
+          ],
+          "max": [
+            2.1499996185302734,
+            18.950000762939453,
+            32.691898345947266
+          ],
+          "group": "rear",
+          "source_owner": "Rear window.004"
+        },
+        "Rear window.002": {
+          "min": [
+            4.0,
+            12.84999942779541,
+            32.04290008544922
+          ],
+          "max": [
+            7.400000095367432,
+            18.950000762939453,
+            32.33789825439453
+          ],
+          "group": "fixed",
+          "source_owner": "Rear window.005"
+        },
+        "Single continuous wraparound windshield": {
+          "min": [
+            -10.970012664794922,
+            11.90000057220459,
+            -31.871810913085938
+          ],
+          "max": [
+            10.970012664794922,
+            20.100000381469727,
+            -17.110000610351562
+          ],
+          "group": "fixed",
+          "source_owner": "Single continuous wraparound windshield.001"
+        }
+      },
+      "checked_anchors": 10,
+      "negative_z_living_edges": 2
+    },
+    {
+      "name": "NW_FinishedMotorhomeIvoryArmored",
+      "pane_owners": {
+        "Living glazing behind barricade": {
+          "min": [
+            -10.559999465942383,
+            12.699999809265137,
+            -3.6579999923706055
+          ],
+          "max": [
+            -10.479999542236328,
+            18.899999618530273,
+            10.73799991607666
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade"
+        },
+        "Living glazing behind barricade.001": {
+          "min": [
+            -10.559999465942383,
+            12.699999809265137,
+            16.874000549316406
+          ],
+          "max": [
+            -10.479999542236328,
+            18.899999618530273,
+            25.841999053955078
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.001"
+        },
+        "Living glazing behind barricade.002": {
+          "min": [
+            10.479999542236328,
+            12.699999809265137,
+            -3.6579999923706055
+          ],
+          "max": [
+            10.559999465942383,
+            18.899999618530273,
+            10.73799991607666
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.002"
+        },
+        "Living glazing behind barricade.003": {
+          "min": [
+            10.479999542236328,
+            12.699999809265137,
+            16.874000549316406
+          ],
+          "max": [
+            10.559999465942383,
+            18.899999618530273,
+            25.841999053955078
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.003"
+        },
+        "Rear door glazing behind barricade": {
+          "min": [
+            -2.049999952316284,
+            12.950000762939453,
+            32.37919998168945
+          ],
+          "max": [
+            2.049999713897705,
+            18.850000381469727,
+            32.44999694824219
+          ],
+          "group": "rear",
+          "source_owner": "Rear door glazing behind barricade"
+        },
+        "Single continuous wraparound windshield": {
+          "min": [
+            -10.970012664794922,
+            11.90000057220459,
+            -31.871810913085938
+          ],
+          "max": [
+            10.970012664794922,
+            20.100000381469727,
+            -17.110000610351562
+          ],
+          "group": "fixed",
+          "source_owner": "Single continuous wraparound windshield.002"
+        }
+      },
+      "checked_anchors": 8,
+      "negative_z_living_edges": 2
+    },
+    {
+      "name": "NW_FinishedMotorhomeForestArmored",
+      "pane_owners": {
+        "Living glazing behind barricade": {
+          "min": [
+            -10.559999465942383,
+            12.699999809265137,
+            -3.6579999923706055
+          ],
+          "max": [
+            -10.479999542236328,
+            18.899999618530273,
+            10.73799991607666
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.004"
+        },
+        "Living glazing behind barricade.001": {
+          "min": [
+            -10.559999465942383,
+            12.699999809265137,
+            16.874000549316406
+          ],
+          "max": [
+            -10.479999542236328,
+            18.899999618530273,
+            25.841999053955078
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.005"
+        },
+        "Living glazing behind barricade.002": {
+          "min": [
+            10.479999542236328,
+            12.699999809265137,
+            -3.6579999923706055
+          ],
+          "max": [
+            10.559999465942383,
+            18.899999618530273,
+            10.73799991607666
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.006"
+        },
+        "Living glazing behind barricade.003": {
+          "min": [
+            10.479999542236328,
+            12.699999809265137,
+            16.874000549316406
+          ],
+          "max": [
+            10.559999465942383,
+            18.899999618530273,
+            25.841999053955078
+          ],
+          "group": "fixed",
+          "source_owner": "Living glazing behind barricade.007"
+        },
+        "Rear door glazing behind barricade": {
+          "min": [
+            -2.049999952316284,
+            12.950000762939453,
+            32.37919998168945
+          ],
+          "max": [
+            2.049999713897705,
+            18.850000381469727,
+            32.44999694824219
+          ],
+          "group": "rear",
+          "source_owner": "Rear door glazing behind barricade.001"
+        },
+        "Single continuous wraparound windshield": {
+          "min": [
+            -10.970012664794922,
+            11.90000057220459,
+            -31.871810913085938
+          ],
+          "max": [
+            10.970012664794922,
+            20.100000381469727,
+            -17.110000610351562
+          ],
+          "group": "fixed",
+          "source_owner": "Single continuous wraparound windshield.003"
+        }
+      },
+      "checked_anchors": 8,
+      "negative_z_living_edges": 2
+    }
+  ]
+}

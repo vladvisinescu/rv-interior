@@ -101,6 +101,14 @@ Use the actual isolated game's bundled importer and compare original corners.
 * Cortado's static FBX is Y-up, ten mesh units/metre, with its own origin offset;
   this is a family convention, not a universal transform for other models.
   Verify body, rigid leaf, normals, wheel handedness and script scale together.
+* Match the actual game's FBX postprocessing flags before using source XYZ in
+  procedural shaders. B42 `FileTask_LoadMesh` includes `MAKE_LEFT_HANDED`, reversing
+  source Z. Nomad individual-pane testing exposed wrong glazing ownership when
+  raw Assimp defaults/source-space probes concealed that difference. Recover
+  source coordinates only for the procedural classifier; preserve rendered
+  positions, normal transforms and poses. `tools/motorhome/check-native-glazing.py`
+  checks the actual flags/corners, and its shader harness rejects omitted Z
+  recovery. See [the Nomad bodywork record](motorhome-bodywork-prototype-20261027.md).
 * Keep each model below the established 65,000 imported/split-vertex guard.
   UV/material/hard-normal seams increase native vertices. Count evaluated
   triangles, native vertices, complete vehicle cost including repeated wheels,
