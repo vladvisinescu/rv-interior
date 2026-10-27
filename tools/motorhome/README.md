@@ -1,5 +1,10 @@
 # Motorhome exterior prototypes, 2026-10-25
 
+Current user review: [all eight latest editable Nomads in one Blender scene](../../docs/motorhome-gallery-20261027.md).
+`stage-all-variants.py` builds the separate gallery from pinned compact/larger
+DoorFit masters, with named collections, labels and an overview camera. The
+saved gallery is left open for the user; coordinate before replacing it.
+
 Latest prototype: [door fit/self-contact and native Run45](../../docs/motorhome-door-fit-20261027.md).
 The installed closed-body payload remains the earlier Run44 checkpoint. Current
 editable sources/stages and pending native gates are in the [handoff](../../docs/motorhome-handoff.md).
