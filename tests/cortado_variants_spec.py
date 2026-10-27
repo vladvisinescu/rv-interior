@@ -33,7 +33,8 @@ for key in ('Sunbrew','CriticalBrew'):
     else:
         assert set(assets)=={'Cortado_'+key}
     if m.get('revision')==REVISION:
-        assert m['source_master_sha256']==baseline['source_master_sha256'] and m['geometry_source_shared_across_editions']
+        assert m['source_master_sha256']==baseline['source_master_sha256']
+        assert m['geometry_source_shared_across_editions']==(not bool(m.get('appearance_revision')))
     else:
         assert m['source_sha256']!=baseline['source_sha256']
     for record in m['files']:

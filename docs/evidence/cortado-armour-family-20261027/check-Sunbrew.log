@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "edition": "Sunbrew",
+  "source_sha256": "4cef7c6a49f95c798ce6e3f660afacdfcd418b7153baec60357d6db6391c9db1",
+  "appearance_revision": "armour-family-v4-20261027",
+  "export": {
+    "edition": "Sunbrew",
+    "models": [
+      {
+        "model": "Cortado_Sunbrew",
+        "split_corner_values": 62553,
+        "triangles": 89578,
+        "max_corner_error": 7.724761962890625e-05
+      },
+      {
+        "model": "Cortado_Sunbrew_FixedShell",
+        "split_corner_values": 56162,
+        "triangles": 80608,
+        "max_corner_error": 4.8082321882247925e-05
+      },
+      {
+        "model": "Cortado_Sunbrew_DriverDoor",
+        "split_corner_values": 4192,
+        "triangles": 5410,
+        "max_corner_error": 0
+      },
+      {
+        "model": "Cortado_Sunbrew_PassengerDoor",
+        "split_corner_values": 4042,
+        "triangles": 5302,
+        "max_corner_error": 0
+      },
+      {
+        "model": "Cortado_Sunbrew_RearDoor",
+        "split_corner_values": 2325,
+        "triangles": 3668,
+        "max_corner_error": 0
+      }
+    ],
+    "paint_sample": "c4875d"
+  },
+  "retained_owners": 705,
+  "replaced_owners": 382,
+  "new_owners": 292,
+  "maximum_retained_corner_error": 0,
+  "roof_lamps": 5,
+  "shared_wheel_tiles": [
+    0,
+    5,
+    27,
+    29
+  ],
+  "negative_controls": [
+    "moved retained bodywork rejected",
+    "wrong roof lamp bank rejected"
+  ],
+  "native_game_acceptance": false
+}

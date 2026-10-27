@@ -78,11 +78,14 @@ The original v4 authoring checkpoint was Blender-only. The subsequent grey
 delivery now has native exports, light switch/beam/bulb/power checks, driver
 actions, a short move/brake and cold-load evidence in the linked delivery record.
 The standard Mac preview is synced and disabled; Deck copy is pending while
-unreachable. Other five trims retain their original payloads. No protective
+unreachable. All three stock trims retain their original payloads. The other
+equipped colours have independently checked native exports; see the
+[colour checkpoint](cortado-armour-family-20261027.md) for preservation,
+Critical Brew's hidden-reflector LOD and pending game acceptance. No protective
 armour or plough-specific collision mechanics are claimed.
 
-Further work includes mechanical/service part integration and propagation to
-the other equipped colours while preserving stock. Damage and broken/removable glass remain
+Further work includes mechanical/service part integration and native acceptance
+of the other equipped colours. Damage and broken/removable glass remain
 [COD-116](https://piurel.atlassian.net/browse/COD-116); the complete manual,
 recipe/item/part chain remains [COD-175](https://piurel.atlassian.net/browse/COD-175).
 Preserve all six script identities, room ownership and inventory through later

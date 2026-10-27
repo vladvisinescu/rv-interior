@@ -76,11 +76,12 @@ for edition in ('Nightcap','Sunbrew','CriticalBrew'):
     shroud=groups['Loadout study | Vintage A/C shroud']
     assert all((int(c['uv'][0][0]*8),int(c['uv'][0][1]*16))==(tile%8,tile//8) for f in shroud for c in f)
     old=rc.reference(rc.PREVIOUS_REVISION)['editions'][edition]
-    # Pewter adds four paint roles; the other two retain their approved atlas.
-    if edition != 'Nightcap':
-        assert expected['materials']==old['materials'], 'Atlas roles or stable slots changed'
-        for suffix in ('_Mask','_Lights'):
-            assert expected['files']['textures/'+name+suffix+'.png']==old['files']['textures/'+name+suffix+'.png']
+    # New armour roles may fill unused slots; all surviving original roles
+    # retain the complete original material contract.
+    original={m['alias']:m for m in rc.reference(appearance=False)['editions'][edition]['materials']}
+    for material in expected['materials']:
+        if material['alias'] in original:
+            assert material==original[material['alias']], 'Original material changed'
     old_slots={m['alias']:m['tile'] for m in old['materials']}
     for alias in ('Nightcap | Aged ivory stripe','Nightcap | Bright worn metal','Nightcap | Rubber','Nightcap | Satin dark steel'):
         assert tiles[alias]==old_slots[alias], 'Shared wheel atlas slot moved'

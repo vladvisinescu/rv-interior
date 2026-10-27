@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "edition": "CriticalBrew",
+  "source_sha256": "066d21d7e16e3f1ea41a37ebe5d159ccd67497a20d00ac0119daf6e7a44bd2f6",
+  "appearance_revision": "armour-family-v4-20261027",
+  "export": {
+    "edition": "CriticalBrew",
+    "models": [
+      {
+        "model": "Cortado_CriticalBrew",
+        "split_corner_values": 64895,
+        "triangles": 89674,
+        "max_corner_error": 7.724761962890625e-05
+      },
+      {
+        "model": "Cortado_CriticalBrew_FixedShell",
+        "split_corner_values": 58504,
+        "triangles": 80704,
+        "max_corner_error": 4.8082321882247925e-05
+      },
+      {
+        "model": "Cortado_CriticalBrew_DriverDoor",
+        "split_corner_values": 4192,
+        "triangles": 5410,
+        "max_corner_error": 0
+      },
+      {
+        "model": "Cortado_CriticalBrew_PassengerDoor",
+        "split_corner_values": 4042,
+        "triangles": 5302,
+        "max_corner_error": 0
+      },
+      {
+        "model": "Cortado_CriticalBrew_RearDoor",
+        "split_corner_values": 2325,
+        "triangles": 3668,
+        "max_corner_error": 0
+      }
+    ],
+    "paint_sample": "35696c"
+  },
+  "retained_owners": 1473,
+  "replaced_owners": 382,
+  "new_owners": 287,
+  "maximum_retained_corner_error": 0,
+  "roof_lamps": 5,
+  "shared_wheel_tiles": [
+    0,
+    5,
+    27,
+    29
+  ],
+  "negative_controls": [
+    "moved retained bodywork rejected",
+    "wrong roof lamp bank rejected"
+  ],
+  "native_game_acceptance": false,
+  "opaque_lens_internals_omitted": [
+    "Roof lamps v4 | Reflector bowl 0",
+    "Roof lamps v4 | Reflector bowl 1",
+    "Roof lamps v4 | Reflector bowl 2",
+    "Roof lamps v4 | Reflector bowl 3",
+    "Roof lamps v4 | Reflector bowl 4"
+  ]
+}

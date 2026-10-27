@@ -20,6 +20,10 @@ REFERENCE_SHA = '4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91
 PREVIOUS_REVISION = 'fitted-ladder-roof-v2-20261026'
 ARMOUR_REFERENCE = REFERENCE.with_name('pewter-armour-v4-reference.json')
 ARMOUR_REFERENCE_SHA = '7b125ab0dda64eda450f13e18f292ca23174680709bd267aeab332956968f0ac'
+COLOUR_ARMOUR_REFERENCES = {
+    'Sunbrew': (REFERENCE.with_name('armour-v4-sunbrew-reference.json'), '9527d56f0df62e8b502bc747385687b4a303017ba4c27cf35a83925f43229b8c'),
+    'CriticalBrew': (REFERENCE.with_name('armour-v4-criticalbrew-reference.json'), 'ab3f334efafc8f8a20940b5df1e59ac73377a03ef92de47d542249894eb75b5b'),
+}
 
 
 def sha(path):
@@ -70,6 +74,17 @@ def reference(revision=REVISION, appearance=True):
             assert armour['appearance_revision']==pin['appearance_revision']
             assert armour['predecessor_reference_sha256']==REFERENCE_SHA
             value['editions']['Nightcap']=armour
+            for edition,(path,digest) in COLOUR_ARMOUR_REFERENCES.items():
+                assert sha(path)==digest, 'Colour armour reference changed'
+                armour=json.loads(path.read_text())
+                pin_path=ROOT/'tools/cortado/armour-family-sources.json'
+                assert sha(pin_path)==armour['source_pin_sha256']
+                pin=json.loads(pin_path.read_text())['editions'][edition]
+                assert armour['edition']==pin['edition']==edition
+                assert armour['source_sha256']==pin['source_sha256']
+                assert armour['appearance_revision']==pin['appearance_revision']
+                assert armour['predecessor_reference_sha256']==REFERENCE_SHA
+                value['editions'][edition]=armour
     return value
 
 

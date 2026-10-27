@@ -30,15 +30,17 @@ from cab_contents import CAB_CONTENT_OWNERS
 
 args=sys.argv[sys.argv.index('--')+1:]
 OUT=Path(args[0]).resolve();EDITION=args[1]
-armour='--pewter-armour' in args[2:]
-armour_pin=json.loads((ROOT/'tools/cortado/pewter-armour-delivery-source.json').read_text()) if armour else None
+family_armour='--family-armour' in args[2:]
+armour='--pewter-armour' in args[2:] or family_armour
+armour_pin=(json.loads((ROOT/'tools/cortado/armour-family-sources.json').read_text())['editions'][EDITION] if family_armour else
+            json.loads((ROOT/'tools/cortado/pewter-armour-delivery-source.json').read_text()) if armour else None)
 from six_variants import EDITIONS as SIX_EDITIONS, REVISION as SIX_REVISION, MASTER_SHA
 source_pins=json.loads((ROOT/'tools/cortado/six-source-manifest.json').read_text())
 assert EDITION in SIX_EDITIONS and not OUT.exists()
 assert bpy.app.background
 SOURCE=Path(bpy.data.filepath)
 source_hash=hashlib.sha256(SOURCE.read_bytes()).hexdigest()
-if armour:assert EDITION=='Nightcap' and source_hash==armour_pin['source_sha256']
+if armour:assert EDITION==armour_pin['edition'] and source_hash==armour_pin['source_sha256']
 DETAIL_SHA='327531f3b7ab1187ee8f19820eb0b8a45deddf1c86ace559f8ade5e11c0d2973'
 DETAIL_V2_SHA='446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74'
 SOURCE_REVISIONS={
@@ -65,7 +67,7 @@ def canonical(name):
     if name=='Nightcap preview | deepest plum roof':return 'Nightcap | Lavender roof'
     if 'Nightcap | ' in name:return name[name.index('Nightcap | '):]
     return name
-if prepared:
+if prepared or family_armour:
     assert scene['cortado_edition']==EDITION and scene['cortado_master_sha256']==MASTER_SHA
 elif EDITION!='Nightcap':apply_edition(scene,root,EDITION)
 if source_hash in (DETAIL_SHA,DETAIL_V2_SHA):
@@ -122,7 +124,7 @@ if armour:
     # old side-ribbon slots and the unused atlas tail can receive new aliases.
     predecessor=ROOT/'tools/cortado/approved-review-20261026/six-reference.json'
     assert hashlib.sha256(predecessor.read_bytes()).hexdigest()=='4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c'
-    slots={t['alias']:t['tile'] for t in json.loads(predecessor.read_text())['editions']['Nightcap']['materials']}
+    slots={t['alias']:t['tile'] for t in json.loads(predecessor.read_text())['editions'][EDITION]['materials']}
     free=iter(sorted(set(range(64))-set(slots.values())))
 for alias in aliases:
     if alias not in slots:slots[alias]=next(free) if armour else max(slots.values())+1
@@ -196,7 +198,7 @@ for o in objects:
             if 'tire tread' in o.name or max(o.dimensions)<.12:mod.show_viewport=False;mod.show_render=False
     if o.type=='CURVE':o.data.bevel_resolution=0;o.data.resolution_u=2
     if o.type=='FONT':o.data.resolution_u=1;o.data.bevel_resolution=0
-    if semantic(o).startswith(('Lens optical flute','Wound steel recovery cable')) or 'silver bus' in semantic(o):
+    if semantic(o).startswith(('Lens optical flute','Wound steel recovery cable')) or 'silver bus' in semantic(o) or (family_armour and EDITION=='CriticalBrew' and semantic(o).startswith('Roof lamps v4 | Reflector bowl ')):
         omitted.append(o.name)
 deps=bpy.context.evaluated_depsgraph_get()
 stage=bpy.data.scenes.new('Cortado game export')
@@ -341,5 +343,7 @@ if armour:
     manifest['appearance_revision']=armour_pin['appearance_revision']
     manifest['roof_lamp_banks']=armour_pin['lamp_banks']
     manifest['source_visibility_filtered']=True
+    if family_armour and EDITION=='CriticalBrew':
+        manifest['native_lod']['opaque_roof_lamp_internals']='Five reflector bowls omitted behind fully opaque native lens faces; visible lamp/plate geometry and Blender source unchanged'
 (OUT/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print('APPROVED_REVIEW_EXPORTED',EDITION,OUT,flush=True)

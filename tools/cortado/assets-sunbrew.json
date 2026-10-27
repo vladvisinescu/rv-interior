@@ -1,6 +1,6 @@
 {
-  "source_sha256": "75628559f0be7735b3a702540e02918c52f5fa2f8bbc195ae1a5cd843bf84953",
-  "source_name": "Cortado_Sunbrew_READY.blend",
+  "source_sha256": "4cef7c6a49f95c798ce6e3f660afacdfcd418b7153baec60357d6db6391c9db1",
+  "source_name": "Cortado_Sunbrew_ARMOUR_v4.blend",
   "vehicle": "Base.Cortado65Sunbrew",
   "atlas_size": 1024,
   "materials": [
@@ -55,6 +55,71 @@
       ],
       "material_kind": "paint",
       "roughness": 0.78
+    },
+    {
+      "alias": "Armour v1 | Graphite armour",
+      "tile": 7,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.6600000262260437
+    },
+    {
+      "alias": "Armour v1 | Pewter armour edges",
+      "tile": 18,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.6499999761581421
+    },
+    {
+      "alias": "Armour v1 | Recess and brackets",
+      "tile": 52,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.699999988079071
+    },
+    {
+      "alias": "Armour v1 | Wear steel",
+      "tile": 53,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.47999998927116394
+    },
+    {
+      "alias": "Armour v1 | Zinc fasteners",
+      "tile": 54,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.47999998927116394
     },
     {
       "alias": "Door concept | brushed hinge pin",
@@ -263,19 +328,6 @@
       ],
       "material_kind": "glass",
       "roughness": 0.24
-    },
-    {
-      "alias": "Nightcap | Dark plum armor",
-      "tile": 11,
-      "lamp": null,
-      "surface": null,
-      "mask_rgb": [
-        0.125,
-        0.75,
-        0.875
-      ],
-      "material_kind": "metal",
-      "roughness": 0.64
     },
     {
       "alias": "Nightcap | Faded plum paint",
@@ -499,6 +551,71 @@
       "roughness": 0.64
     },
     {
+      "alias": "Roof lamps v3 | Graphite housings",
+      "tile": 55,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.550000011920929
+    },
+    {
+      "alias": "Roof lamps v3 | Satin silver rims",
+      "tile": 56,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.125,
+        0.75,
+        0.875
+      ],
+      "material_kind": "metal",
+      "roughness": 0.3199999928474426
+    },
+    {
+      "alias": "Roof lamps v3 | Seals and cable",
+      "tile": 57,
+      "lamp": null,
+      "surface": null,
+      "mask_rgb": [
+        0.375,
+        0.875,
+        0.125
+      ],
+      "material_kind": "rubber",
+      "roughness": 0.800000011920929
+    },
+    {
+      "alias": "Roof lamps v3 | Warm clear lenses [headLeft]",
+      "tile": 58,
+      "lamp": "headLeft",
+      "surface": null,
+      "mask_rgb": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
+      "alias": "Roof lamps v3 | Warm clear lenses [headRight]",
+      "tile": 59,
+      "lamp": "headRight",
+      "surface": null,
+      "mask_rgb": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "material_kind": "glass",
+      "roughness": 0.25
+    },
+    {
       "alias": "Solar study | LCD glass",
       "tile": 40,
       "lamp": null,
@@ -658,11 +775,11 @@
   "assets": [
     {
       "name": "Cortado_Sunbrew",
-      "vertices": 44154,
-      "triangles": 82488,
-      "split_vertices": 58031,
-      "sha256": "a0f51391697a1c861b8215a90f4795a40e8ff1d65370c0fb0d2a32d6b287ee78",
-      "faces": 30315,
+      "vertices": 47029,
+      "triangles": 89578,
+      "split_vertices": 62553,
+      "sha256": "2cfd17113aebc130199ab65bb1bc344cc33d7ed8e371c1ea77696ed1ba5f5c89",
+      "faces": 33162,
       "surface_bake": {
         "texture_size": [
           2048,
@@ -674,8 +791,8 @@
         ],
         "distance_m": 0.45,
         "samples": 32,
-        "receiving_faces": 13073,
-        "excluded_faces": 19073,
+        "receiving_faces": 14387,
+        "excluded_faces": 20650,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -684,6 +801,1211 @@
         "lighting": "ambient only; no baked sun"
       },
       "objects": [
+        {
+          "object": "Armour v1 | Blade mount upright -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Blade mount upright 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.001",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.002",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.003",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.004",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.005",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.006",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.007",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.008",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.009",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.010",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.011",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.012",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.013",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.014",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.015",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.016",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.017",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.018",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.019",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.020",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.021",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.022",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.023",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.024",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.025",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.026",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.027",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.028",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.029",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.030",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.031",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.032",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.033",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.034",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.035",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.036",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.037",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.038",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.039",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.040",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.041",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.042",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.043",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.044",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.045",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.046",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.047",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.048",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.049",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.050",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.051",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.052",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.053",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.054",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.055",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.056",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.057",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.058",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.059",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.060",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.061",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.062",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.063",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.064",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.065",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.066",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.067",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.068",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Body plate fixing Armor countersunk bolt.069",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Central spine",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Chassis extension -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Chassis extension 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent HVAC front cooling louver 0",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Coarse vent HVAC front cooling louver 1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Coarse vent HVAC front cooling louver 2",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Coarse vent HVAC front cooling louver 3",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Coarse vent HVAC front cooling louver 4",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Coarse vent HVAC front cooling louver 5",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Coarse vent HVAC front cooling louver 6",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Coarse vent Nightcap vent | angled louver 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Nightcap vent | angled louver 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Nightcap vent | angled louver 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Nightcap vent | angled louver 3",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Passenger service louver 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Passenger service louver 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Passenger service louver 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Passenger service louver 3",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Passenger service louver 4",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Coarse vent Passenger service louver 5",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Curved shallow V blade",
+          "before_faces": 170,
+          "after_faces": 60
+        },
+        {
+          "object": "Armour v1 | Folded Driver armor panel 1",
+          "before_faces": 150,
+          "after_faces": 136
+        },
+        {
+          "object": "Armour v1 | Folded Driver armor panel 2",
+          "before_faces": 283,
+          "after_faces": 170
+        },
+        {
+          "object": "Armour v1 | Folded Driver armor panel 3",
+          "before_faces": 188,
+          "after_faces": 143
+        },
+        {
+          "object": "Armour v1 | Folded Driver armor panel 4",
+          "before_faces": 150,
+          "after_faces": 134
+        },
+        {
+          "object": "Armour v1 | Folded Driver armor panel 5",
+          "before_faces": 150,
+          "after_faces": 134
+        },
+        {
+          "object": "Armour v1 | Folded Driver armor panel 6",
+          "before_faces": 268,
+          "after_faces": 170
+        },
+        {
+          "object": "Armour v1 | Folded Driver armor panel 7",
+          "before_faces": 208,
+          "after_faces": 150
+        },
+        {
+          "object": "Armour v1 | Folded Passenger armor panel 1",
+          "before_faces": 150,
+          "after_faces": 136
+        },
+        {
+          "object": "Armour v1 | Folded Passenger armor panel 2",
+          "before_faces": 283,
+          "after_faces": 170
+        },
+        {
+          "object": "Armour v1 | Folded Passenger armor panel 3",
+          "before_faces": 188,
+          "after_faces": 143
+        },
+        {
+          "object": "Armour v1 | Folded Passenger armor panel 4",
+          "before_faces": 150,
+          "after_faces": 134
+        },
+        {
+          "object": "Armour v1 | Folded Passenger armor panel 5",
+          "before_faces": 150,
+          "after_faces": 134
+        },
+        {
+          "object": "Armour v1 | Folded Passenger armor panel 6",
+          "before_faces": 268,
+          "after_faces": 169
+        },
+        {
+          "object": "Armour v1 | Folded Passenger armor panel 7",
+          "before_faces": 208,
+          "after_faces": 150
+        },
+        {
+          "object": "Armour v1 | Headlamp guard crossbar",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Armour v1 | Headlamp guard crossbar.001",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Armour v1 | Headlamp guard crossbar.002",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Armour v1 | Headlamp guard crossbar.003",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Armour v1 | Headlamp protective hoop",
+          "before_faces": 208,
+          "after_faces": 85
+        },
+        {
+          "object": "Armour v1 | Headlamp protective hoop.001",
+          "before_faces": 208,
+          "after_faces": 87
+        },
+        {
+          "object": "Armour v1 | Left blade end plate",
+          "before_faces": 38,
+          "after_faces": 36
+        },
+        {
+          "object": "Armour v1 | Living guard fixing -1 0 1.64",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing -1 0 1.96",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing -1 1 1.64",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing -1 1 1.96",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing -1 2 1.64",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing -1 2 1.96",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing 1 0 1.64",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing 1 0 1.96",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing 1 1 1.64",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing 1 1 1.96",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing 1 2 1.64",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living guard fixing 1 2 1.96",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living louvre -1 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living louvre -1 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living louvre -1 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living louvre 1 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living louvre 1 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living louvre 1 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living lower armour -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living lower armour 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 -0.5 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 -0.5 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 -1.0 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 -1.0 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 0 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 0 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 0.5 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 0.5 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 1.0 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing -1 1.0 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 -0.5 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 -0.5 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 -1.0 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 -1.0 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 0 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 0 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 0.5 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 0.5 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 1.0 1.33",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living plate fixing 1 1.0 1.57",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Living shutter outer frame",
+          "before_faces": 208,
+          "after_faces": 80
+        },
+        {
+          "object": "Armour v1 | Living shutter outer frame.001",
+          "before_faces": 208,
+          "after_faces": 80
+        },
+        {
+          "object": "Armour v1 | Living vertical rib -1 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living vertical rib -1 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living vertical rib -1 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living vertical rib 1 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living vertical rib 1 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Living vertical rib 1 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Mount pin -1",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Mount pin 1",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Panel bearing Driver armor panel 1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Driver armor panel 2",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Driver armor panel 3",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Driver armor panel 4",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Driver armor panel 5",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Driver armor panel 6",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Driver armor panel 7",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Passenger armor panel 1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Passenger armor panel 2",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Passenger armor panel 3",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Passenger armor panel 4",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Passenger armor panel 5",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Passenger armor panel 6",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel bearing Passenger armor panel 7",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Armour v1 | Panel upper return Driver armor panel 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Driver armor panel 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Driver armor panel 3",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Driver armor panel 4",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Driver armor panel 5",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Driver armor panel 6",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Driver armor panel 7",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Passenger armor panel 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Passenger armor panel 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Passenger armor panel 3",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Passenger armor panel 4",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Passenger armor panel 5",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Passenger armor panel 6",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Panel upper return Passenger armor panel 7",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Pinned mounting lug -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Pinned mounting lug 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator coarse vertical 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator coarse vertical 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator coarse vertical 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator coarse vertical 3",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator coarse vertical 4",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator coarse vertical 5",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator coarse vertical 6",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator perimeter 0.52",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Radiator perimeter 0.84",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Rear blade formed rib 0",
+          "before_faces": 50,
+          "after_faces": 46
+        },
+        {
+          "object": "Armour v1 | Rear blade formed rib 1",
+          "before_faces": 50,
+          "after_faces": 46
+        },
+        {
+          "object": "Armour v1 | Rear blade formed rib 2",
+          "before_faces": 50,
+          "after_faces": 46
+        },
+        {
+          "object": "Armour v1 | Rear blade formed rib 3",
+          "before_faces": 50,
+          "after_faces": 46
+        },
+        {
+          "object": "Armour v1 | Rear blade formed rib 4",
+          "before_faces": 50,
+          "after_faces": 46
+        },
+        {
+          "object": "Armour v1 | Rear door plate fixing -0.53 0.49",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Rear door plate fixing -0.53 0.79",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Rear door plate fixing 0.07 0.49",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Rear door plate fixing 0.07 0.79",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Rear door reinforced lower plate",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Rear door window guard",
+          "before_faces": 208,
+          "after_faces": 87
+        },
+        {
+          "object": "Armour v1 | Rear window centre rib",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Rear window louvre 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Rear window louvre 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Rear window louvre 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Replaceable wear edge -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Replaceable wear edge 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Right blade end plate",
+          "before_faces": 38,
+          "after_faces": 36
+        },
+        {
+          "object": "Armour v1 | Rolled upper rail -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Rolled upper rail 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Upper diagonal brace -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Upper diagonal brace 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener -1 0",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener -1 1",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener -1 2",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener -1 3",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener -1 4",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener 1 0",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener 1 1",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener 1 2",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener 1 3",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Wear edge fastener 1 4",
+          "before_faces": 8,
+          "after_faces": 8
+        },
+        {
+          "object": "Armour v1 | Windscreen guard frame",
+          "before_faces": 208,
+          "after_faces": 96
+        },
+        {
+          "object": "Armour v1 | Windscreen guard frame.001",
+          "before_faces": 208,
+          "after_faces": 96
+        },
+        {
+          "object": "Armour v1 | Windscreen horizontal guard",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Armour v1 | Windscreen horizontal guard.001",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Armour v1 | Windscreen horizontal guard.002",
+          "before_faces": 4,
+          "after_faces": 4
+        },
+        {
+          "object": "Armour v1 | Windscreen horizontal guard.003",
+          "before_faces": 4,
+          "after_faces": 4
+        },
         {
           "object": "Audit fix | Added output loom saddle",
           "before_faces": 6,
@@ -1675,6 +2997,26 @@
           "after_faces": 84
         },
         {
+          "object": "Ladder top fix | 0 fitted roof foot",
+          "before_faces": 16,
+          "after_faces": 6
+        },
+        {
+          "object": "Ladder top fix | 0 roof return",
+          "before_faces": 16,
+          "after_faces": 14
+        },
+        {
+          "object": "Ladder top fix | 1 fitted roof foot",
+          "before_faces": 16,
+          "after_faces": 6
+        },
+        {
+          "object": "Ladder top fix | 1 roof return",
+          "before_faces": 16,
+          "after_faces": 14
+        },
+        {
           "object": "Amber turn lamp bezel",
           "before_faces": 66,
           "after_faces": 38
@@ -1693,426 +3035,6 @@
           "object": "Amber turn lamp lens.001",
           "before_faces": 66,
           "after_faces": 38
-        },
-        {
-          "object": "Armor countersunk bolt",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.001",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.002",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.003",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.004",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.005",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.006",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.007",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.008",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.009",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.010",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.011",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.012",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.013",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.014",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.015",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.016",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.017",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.018",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.019",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.020",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.021",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.022",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.023",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.024",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.025",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.026",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.027",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.028",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.029",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.030",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.031",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.032",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.033",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.034",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.035",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.036",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.037",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.038",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.039",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.040",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.041",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.042",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.043",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.044",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.045",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.046",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.047",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.048",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.049",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.050",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.051",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.052",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.053",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.054",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.055",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.056",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.057",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.058",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.059",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.060",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.061",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.062",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.063",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.064",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.065",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.066",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.067",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.068",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor countersunk bolt.069",
-          "before_faces": 8,
-          "after_faces": 8
-        },
-        {
-          "object": "Armor upper return",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.009",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.010",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.011",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.012",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Armor upper return.013",
-          "before_faces": 4,
-          "after_faces": 4
         },
         {
           "object": "Axle and brake assembly",
@@ -2190,41 +3112,6 @@
           "after_faces": 522,
           "crown_height_m": 2.2200000286102295,
           "dissolve_degrees": 0.5
-        },
-        {
-          "object": "Driver armor panel 1",
-          "before_faces": 150,
-          "after_faces": 150
-        },
-        {
-          "object": "Driver armor panel 2",
-          "before_faces": 215,
-          "after_faces": 168
-        },
-        {
-          "object": "Driver armor panel 3",
-          "before_faces": 158,
-          "after_faces": 145
-        },
-        {
-          "object": "Driver armor panel 4",
-          "before_faces": 150,
-          "after_faces": 150
-        },
-        {
-          "object": "Driver armor panel 5",
-          "before_faces": 150,
-          "after_faces": 150
-        },
-        {
-          "object": "Driver armor panel 6",
-          "before_faces": 206,
-          "after_faces": 163
-        },
-        {
-          "object": "Driver armor panel 7",
-          "before_faces": 170,
-          "after_faces": 146
         },
         {
           "object": "Driver cab door metal trim",
@@ -2362,36 +3249,6 @@
           "after_faces": 6
         },
         {
-          "object": "Headlamp guard crossbar",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Headlamp guard crossbar.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Headlamp guard crossbar.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Headlamp guard crossbar.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Headlamp protective hoop",
-          "before_faces": 208,
-          "after_faces": 88
-        },
-        {
-          "object": "Headlamp protective hoop.001",
-          "before_faces": 208,
-          "after_faces": 88
-        },
-        {
           "object": "Headlight glass lens",
           "before_faces": 98,
           "after_faces": 33
@@ -2477,26 +3334,6 @@
           "after_faces": 26
         },
         {
-          "object": "Living shutter lower plate",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Living shutter lower plate.001",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Living shutter outer frame",
-          "before_faces": 208,
-          "after_faces": 80
-        },
-        {
-          "object": "Living shutter outer frame.001",
-          "before_faces": 208,
-          "after_faces": 80
-        },
-        {
           "object": "Living sliding divider",
           "before_faces": 26,
           "after_faces": 26
@@ -2505,41 +3342,6 @@
           "object": "Living sliding divider.001",
           "before_faces": 26,
           "after_faces": 26
-        },
-        {
-          "object": "Passenger armor panel 1",
-          "before_faces": 150,
-          "after_faces": 150
-        },
-        {
-          "object": "Passenger armor panel 2",
-          "before_faces": 215,
-          "after_faces": 168
-        },
-        {
-          "object": "Passenger armor panel 3",
-          "before_faces": 158,
-          "after_faces": 145
-        },
-        {
-          "object": "Passenger armor panel 4",
-          "before_faces": 150,
-          "after_faces": 150
-        },
-        {
-          "object": "Passenger armor panel 5",
-          "before_faces": 150,
-          "after_faces": 150
-        },
-        {
-          "object": "Passenger armor panel 6",
-          "before_faces": 206,
-          "after_faces": 162
-        },
-        {
-          "object": "Passenger armor panel 7",
-          "before_faces": 170,
-          "after_faces": 146
         },
         {
           "object": "Passenger cab door metal trim",
@@ -2597,76 +3399,6 @@
           "after_faces": 286
         },
         {
-          "object": "Passenger service louver",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.001",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.002",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.003",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.004",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.005",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.006",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.007",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.008",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.009",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.010",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.011",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.012",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Passenger service louver.013",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
           "object": "Passenger sill groove",
           "before_faces": 150,
           "after_faces": 86
@@ -2717,279 +3449,9 @@
           "after_faces": 86
         },
         {
-          "object": "Radiator horizontal mesh",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.009",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.010",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.011",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.012",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.013",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator horizontal mesh.014",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
           "object": "Radiator recess",
           "before_faces": 26,
           "after_faces": 26
-        },
-        {
-          "object": "Radiator vertical mesh",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.009",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.010",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.011",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.012",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.013",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.014",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.015",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.016",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.017",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.018",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.019",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.020",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.021",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.022",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.023",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.024",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.025",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.026",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.027",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.028",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.029",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.030",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.031",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.032",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.033",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.034",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.035",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.036",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.037",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Radiator vertical mesh.038",
-          "before_faces": 4,
-          "after_faces": 4
         },
         {
           "object": "Raised marque panel",
@@ -3032,11 +3494,6 @@
           "after_faces": 88
         },
         {
-          "object": "Rear door lower armor",
-          "before_faces": 26,
-          "after_faces": 18
-        },
-        {
           "object": "Rear door shutter lower plate",
           "before_faces": 26,
           "after_faces": 26
@@ -3047,154 +3504,9 @@
           "after_faces": 26
         },
         {
-          "object": "Rear door window guard",
-          "before_faces": 208,
-          "after_faces": 87
-        },
-        {
           "object": "Rear entry door",
           "before_faces": 172,
           "after_faces": 172
-        },
-        {
-          "object": "Rear guard horizontal mesh",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.009",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.010",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard horizontal mesh.011",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.009",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.010",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.011",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.012",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.013",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.014",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Rear guard vertical mesh.015",
-          "before_faces": 4,
-          "after_faces": 4
         },
         {
           "object": "Rear ladder rail",
@@ -3457,116 +3769,6 @@
           "after_faces": 34
         },
         {
-          "object": "Shutter horizontal wire",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.009",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.010",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.011",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.012",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.013",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.014",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.015",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.016",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.017",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.018",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.019",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.020",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter horizontal wire.021",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
           "object": "Shutter latch bolt",
           "before_faces": 8,
           "after_faces": 8
@@ -3645,636 +3847,6 @@
           "object": "Shutter mounting bolt.007",
           "before_faces": 8,
           "after_faces": 8
-        },
-        {
-          "object": "Shutter vertical wire",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.004",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.005",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.006",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.007",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.008",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.009",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.010",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.011",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.012",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.013",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.014",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.015",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.016",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.017",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.018",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.019",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.020",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.021",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.022",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.023",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.024",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.025",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.026",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.027",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.028",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.029",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.030",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.031",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.032",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.033",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.034",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.035",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.036",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.037",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.038",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.039",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.040",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.041",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.042",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.043",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.044",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.045",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.046",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.047",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.048",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.049",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.050",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.051",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.052",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.053",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.054",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.055",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.056",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.057",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.058",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.059",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.060",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.061",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.062",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.063",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.064",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.065",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.066",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.067",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.068",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.069",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.070",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.071",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.072",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.073",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.074",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.075",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.076",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.077",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.078",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.079",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.080",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.081",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.082",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.083",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.084",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.085",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.086",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.087",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.088",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.089",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.090",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.091",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.092",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.093",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.094",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.095",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.096",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.097",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.098",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.099",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.100",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.101",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.102",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.103",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.104",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.105",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.106",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.107",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.108",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.109",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.110",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.111",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.112",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.113",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.114",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.115",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.116",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.117",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.118",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.119",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.120",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.121",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.122",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.123",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.124",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Shutter vertical wire.125",
-          "before_faces": 4,
-          "after_faces": 4
         },
         {
           "object": "Spare mounting cradle",
@@ -4387,36 +3959,6 @@
           "after_faces": 8
         },
         {
-          "object": "Windscreen guard frame",
-          "before_faces": 208,
-          "after_faces": 96
-        },
-        {
-          "object": "Windscreen guard frame.001",
-          "before_faces": 208,
-          "after_faces": 96
-        },
-        {
-          "object": "Windscreen horizontal guard",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Windscreen horizontal guard.001",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Windscreen horizontal guard.002",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
-          "object": "Windscreen horizontal guard.003",
-          "before_faces": 4,
-          "after_faces": 4
-        },
-        {
           "object": "Wiper articulated arm",
           "before_faces": 4,
           "after_faces": 4
@@ -4435,46 +3977,6 @@
           "object": "Wiper rubber blade.001",
           "before_faces": 4,
           "after_faces": 4
-        },
-        {
-          "object": "Nightcap vent | angled louver",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Nightcap vent | angled louver.001",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Nightcap vent | angled louver.002",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Nightcap vent | angled louver.003",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Nightcap vent | angled louver.004",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Nightcap vent | angled louver.005",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Nightcap vent | angled louver.006",
-          "before_faces": 26,
-          "after_faces": 26
-        },
-        {
-          "object": "Nightcap vent | angled louver.007",
-          "before_faces": 26,
-          "after_faces": 26
         },
         {
           "object": "Nightcap vent | captive frame screw",
@@ -4515,6 +4017,241 @@
           "object": "Nightcap vent | short mounting curb",
           "before_faces": 26,
           "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Bar standoff 0",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Roof lamps v4 | Bar standoff 1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Roof lamps v4 | Continuous mounting rail",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp housing 0",
+          "before_faces": 144,
+          "after_faces": 87
+        },
+        {
+          "object": "Roof lamps v4 | Lamp housing 1",
+          "before_faces": 144,
+          "after_faces": 87
+        },
+        {
+          "object": "Roof lamps v4 | Lamp housing 2",
+          "before_faces": 144,
+          "after_faces": 87
+        },
+        {
+          "object": "Roof lamps v4 | Lamp housing 3",
+          "before_faces": 144,
+          "after_faces": 87
+        },
+        {
+          "object": "Roof lamps v4 | Lamp housing 4",
+          "before_faces": 144,
+          "after_faces": 87
+        },
+        {
+          "object": "Roof lamps v4 | Lamp lens 0",
+          "before_faces": 72,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp lens 1",
+          "before_faces": 72,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp lens 2",
+          "before_faces": 72,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp lens 3",
+          "before_faces": 72,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp lens 4",
+          "before_faces": 72,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp saddle 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp saddle 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp saddle 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp saddle 3",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp saddle 4",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 0 -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 0 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 1 -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 1 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 2 -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 2 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 3 -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 3 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 4 -1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lamp yoke 4 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lens guard 0",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lens guard 1",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lens guard 2",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lens guard 3",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Lens guard 4",
+          "before_faces": 26,
+          "after_faces": 26
+        },
+        {
+          "object": "Roof lamps v4 | Reflector bowl 0",
+          "before_faces": 168,
+          "after_faces": 130
+        },
+        {
+          "object": "Roof lamps v4 | Reflector bowl 1",
+          "before_faces": 168,
+          "after_faces": 131
+        },
+        {
+          "object": "Roof lamps v4 | Reflector bowl 2",
+          "before_faces": 168,
+          "after_faces": 131
+        },
+        {
+          "object": "Roof lamps v4 | Reflector bowl 3",
+          "before_faces": 168,
+          "after_faces": 131
+        },
+        {
+          "object": "Roof lamps v4 | Reflector bowl 4",
+          "before_faces": 168,
+          "after_faces": 131
+        },
+        {
+          "object": "Roof lamps v4 | Roof bearing pad 0",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Roof lamps v4 | Roof bearing pad 1",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Roof lamps v4 | Sealed cable gland",
+          "before_faces": 6,
+          "after_faces": 6
+        },
+        {
+          "object": "Roof lamps v4 | Silver retaining ring 0",
+          "before_faces": 96,
+          "after_faces": 52
+        },
+        {
+          "object": "Roof lamps v4 | Silver retaining ring 1",
+          "before_faces": 96,
+          "after_faces": 52
+        },
+        {
+          "object": "Roof lamps v4 | Silver retaining ring 2",
+          "before_faces": 96,
+          "after_faces": 52
+        },
+        {
+          "object": "Roof lamps v4 | Silver retaining ring 3",
+          "before_faces": 96,
+          "after_faces": 52
+        },
+        {
+          "object": "Roof lamps v4 | Silver retaining ring 4",
+          "before_faces": 96,
+          "after_faces": 52
+        },
+        {
+          "object": "Roof lamps v4 | Weatherproof feed",
+          "before_faces": 12,
+          "after_faces": 10
         },
         {
           "object": "Sunbrew broad ivory sweep",
@@ -4875,76 +4612,6 @@
           "object": "Loadout study | HVAC curb",
           "before_faces": 26,
           "after_faces": 26
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.001",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.002",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.003",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.004",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.005",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.006",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.007",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.008",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.009",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.010",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.011",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.012",
-          "before_faces": 6,
-          "after_faces": 6
-        },
-        {
-          "object": "Loadout study | HVAC front cooling louver.013",
-          "before_faces": 6,
-          "after_faces": 6
         },
         {
           "object": "Loadout study | HVAC side vent",
@@ -6125,10 +5792,10 @@
     },
     {
       "name": "Cortado_Sunbrew_DriverDoor",
-      "vertices": 2718,
-      "triangles": 5268,
-      "split_vertices": 4076,
-      "sha256": "1a88d6f746988201b5b2ed1981fbbaec1edc413d74b927c1540f5251e39a2ba5",
+      "vertices": 2789,
+      "triangles": 5410,
+      "split_vertices": 4192,
+      "sha256": "f6303554a6e49f27065669cef36dc9293b28a5326275780b81cefdd8e2c442d4",
       "part": "DoorFrontLeft",
       "clip": "CortadoDriverClosing",
       "hinge": "CortadoDriverHinge",
@@ -6143,7 +5810,7 @@
         5.0500000476837155,
         -26.400001049041748
       ],
-      "faces": 1831,
+      "faces": 1875,
       "surface_bake": {
         "texture_size": [
           2048,
@@ -6155,8 +5822,8 @@
         ],
         "distance_m": 0.45,
         "samples": 32,
-        "receiving_faces": 13073,
-        "excluded_faces": 19073,
+        "receiving_faces": 14387,
+        "excluded_faces": 20650,
         "mirrored_v": true,
         "small_fitting_uv": [
           -1,
@@ -6198,27 +5865,27 @@
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew.fbx",
-      "sha256": "a0f51391697a1c861b8215a90f4795a40e8ff1d65370c0fb0d2a32d6b287ee78"
+      "sha256": "2cfd17113aebc130199ab65bb1bc344cc33d7ed8e371c1ea77696ed1ba5f5c89"
     },
     {
       "path": "common/media/models_X/vehicles/Cortado_Sunbrew_DriverDoor.fbx",
-      "sha256": "1a88d6f746988201b5b2ed1981fbbaec1edc413d74b927c1540f5251e39a2ba5"
+      "sha256": "f6303554a6e49f27065669cef36dc9293b28a5326275780b81cefdd8e2c442d4"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew.png",
-      "sha256": "ff5a37b6203c7ec73d34c06056eec650c00fcd18534b3673eb4b6f56f52f3c9f"
+      "sha256": "c586a800f36552c458c85d55ec90e32782a32084556e484d184dacb6c7869cbb"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew_Mask.png",
-      "sha256": "fe54222765db0473985c8a2980a1a9c9b58d8608b3740cad0bb067db25d34417"
+      "sha256": "78bdbb064446989420a05631764805be3c7365f191e120a3d47c93188e29067e"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew_Lights.png",
-      "sha256": "26e17db93c4dc3facf203103267f3d378c4aa3ad4ad70f8c37a11ad742292ce0"
+      "sha256": "9d87b55712669e7259402ba5cf07665e6084eb22cc3691f72ebeeff7ebba6150"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_Sunbrew_Surface.png",
-      "sha256": "ea8bbc4403316bd242449883851db430054ae61c6e14dd373aad3f816d760aec"
+      "sha256": "086d3df064349f9d41cff2c82f3c830b6aa74f7259d4df4d179931b2921c9555"
     }
   ],
   "omitted_micro_details": [
@@ -6299,7 +5966,7 @@
     "Cortado_WheelPassenger"
   ],
   "shader_revision": "2026-10-26 native rigid driver door; approved contact/material response retained",
-  "runtime_status": "See docs/cortado-approved-game-check-20261026.md for exact native acceptance scope; source/host checks alone are not a game result",
+  "runtime_status": "Armour family staging: Blender/export/native importer checked; see family delivery record for gameplay acceptance",
   "omitted_cab_owners": [
     "Cab seat backrest",
     "Cab seat backrest.001",
@@ -6343,9 +6010,22 @@
   "edition": "Sunbrew",
   "source_master_sha256": "e0401c4b59277723391333edad986b921168c78f53eb8b4a150ec4bff3eb59e7",
   "trim": "equipped",
-  "geometry_source_shared_across_editions": true,
-  "acceptance_reference": "tools/cortado/approved-review-20261026/six-reference.json",
-  "acceptance_reference_sha256": "4f463c4d2e9a69c46697baa81fa55d1a0c82243954f496521422504850adb91c",
+  "geometry_source_shared_across_editions": false,
+  "acceptance_reference": "tools/cortado/approved-review-20261026/armour-v4-sunbrew-reference.json",
+  "acceptance_reference_sha256": "9527d56f0df62e8b502bc747385687b4a303017ba4c27cf35a83925f43229b8c",
   "previous_manifest": "tools/cortado/approved-review-20261026/legacy-assets-sunbrew.json",
-  "previous_manifest_sha256": "f825ab2ac973122bd53f1d66c5c87271a45bfa18af0be77a5cbc8ccf27753b7a"
+  "previous_manifest_sha256": "f825ab2ac973122bd53f1d66c5c87271a45bfa18af0be77a5cbc8ccf27753b7a",
+  "appearance_revision": "armour-family-v4-20261027",
+  "roof_lamp_banks": {
+    "headRight": [
+      0,
+      1
+    ],
+    "headLeft": [
+      2,
+      3,
+      4
+    ]
+  },
+  "source_visibility_filtered": true
 }
