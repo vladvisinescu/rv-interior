@@ -12,6 +12,8 @@ These preferences do not replace the existing Nomad or Cortado designs or
 authorize their modification, and introduce no Camper Van UI dependency here.
 
 Further research: [antennas generator dishes survival details wheels and general materials](survival-hardware-materials-20261027.md).
+The user supplied the actual T2 archive on 28 October: see its separate
+[Blender development handoff, survival proposal and future integration requirements](vw-t2-development-handoff-20261028.md).
 The user clarified that the material search covers textures across the mod,
 not only wheel textures. The existing roof-cargo and armour preferences below
 remain in effect.

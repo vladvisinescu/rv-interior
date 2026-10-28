@@ -1,0 +1,191 @@
+# VW T2 — separate vehicle project, Blender review
+
+Date: 28 October 2026. This is an **offline exterior proposal**, staged alongside
+the earlier research. It is not an RVInteriorRepair vehicle or runtime dependency.
+The user wants a drivable T2 intended for Camper Van UI, **no mapped interior**,
+creative liberties with the survival look, and Blender review before any game work.
+No T2 runtime payload, game export, mod-list change, deployment or game test exists.
+
+## Current editable review
+
+Local workspace: `.local/vw-t2-20261028/`.
+
+- Untouched acquisition: `source/`, with `source-manifest.json` beside it.
+- Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
+- Current proposal: `survival-review-v4/T2_Survival_Review.blend`.
+- Actual Cycles renders: `survival-review-v4/front.png` and `rear.png`.
+- Source/cost verification: `survival-review-v4/source-checks.json`.
+- Review placement/contact inventory: `survival-review-v4/review-manifest.json`.
+- Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
+  `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
+
+These are fresh revisions; v1–v3 remain historical. The previous clean Nomad
+gallery was preserved before opening the T2 review. Check the actual active file
+and unsaved state before further live Blender changes. Do not overwrite user edits
+with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
+
+The earlier generated two-view image is concept art, not mesh evidence. Actual
+review renders below come from the user's supplied FBX and added editable parts.
+
+![Actual Blender Cycles front render, proposal v4](evidence/vw-t2-blender-20261028/front-v4.png)
+![Actual Blender Cycles rear render, proposal v4](evidence/vw-t2-blender-20261028/rear-v4.png)
+
+The [saved validation and provenance](evidence/vw-t2-blender-20261028/validation.json)
+records exact source conservation, a rejected 1 mm body edit, 33 packed texture
+images and **144,029 evaluated authoring triangles / 89,184 vertices across 234
+mesh objects**, excluding the studio. This is a detailed review source; it is
+not the runtime cost target. Full repository validation passed upstream hashes,
+52 Lua files, 16 translation tables, 27 Lua and 28 Python host specs. No payload
+sync or game testing followed these host checks.
+
+## Acquired source and actual inspection
+
+[Volkswagen T2 Campervan by TheoClarke](https://sketchfab.com/3d-models/volkswagen-t2-campervan-96ec638bcdbd44a08be3197d9dece5d5),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Retain creator/source/license and identify modifications when distributing an adaptation.
+
+User-provided archive: `/Users/visinescu/Downloads/volkswagen-t2-campervan.zip`.
+SHA-256: `6384afc6f1a0a34da4bcb319efc940499317e10b183432212150bbbf7b8577b8`.
+Five files: `source/VWvan.fbx` plus four PNG textures for diffuse, normal,
+metallic and roughness. Each texture is **4096×4096**. No license text or rig is
+included in that ZIP; the creator listing identifies the license.
+
+The FBX imports as **one mesh, 34,839 vertices, 68,922 triangles, 34,692 polygons**,
+with custom normals, `map1` and `lightmap` UV sets, and 26 topological islands.
+The four wheels are disconnected islands; the main shell contains most bodywork,
+doors and window surfaces. Independent animated doors are not supplied by this
+import. Do not infer usable native door/glass removal or transparency from the
+appearance. An existing second UV set is not proof of a valid contact-bake chart.
+
+Imported world bounds, including mirrors, are about **1.97×4.28×1.93 m**.
+Front faces negative Y; Z is up. This is a Blender coordinate observation, not
+a native PZ axis/scale contract. Current review retains source wheels, source
+geometry, UVs, corner normals, transforms and original texture content.
+
+## Survival proposal and research carried forward
+
+The visual goal is a compact, improvised survival camper with readable original
+T2 curves and its blue/ivory identity. The following fittings are proposals for
+feedback, not final accepted placement or protection/utility mechanics.
+
+| Topic | Current Blender proposal and provenance |
+| --- | --- |
+| Armour | Separate short blue steel plates with substantial fasteners; broad M113-inspired surfaces and FT-17-inspired hardware/wear. Original geometry, rather than tank-mesh extraction. Avoid wheel arches and visible handles; door animation is still unimplemented. |
+| Window bars | Separate perimeter frames and three coarse horizontal bars per living-side window. Original adaptation of the guard research. Main windshield is kept clear. Frame/stand-off points are ray-fitted; full moving-door/guard clearance remains pending. |
+| Plow | Original compact curved blade, lower rusty cutting strip, fasteners, two supports and mounting plates, informed by DT-75 study. No tractor mesh was imported. Mechanical strength, collision shape and clearing behavior are unverified. |
+| Roof rack | Original rails, crossbars, foot pads, source-contacting feet, trays and restraints. The rack fits over the rounded source roof; exact height/profile remains a review choice. |
+| Medical box | Actual [Poly Haven Medical Box](https://polyhaven.com/a/medical_box), mounted on a rear side panel with separate brackets. Upright lettering and close body stand-off corrected in v3. |
+| Power/camping props | Actual CC0 [generator](https://polyhaven.com/a/portable_generator), [green jerrycan](https://polyhaven.com/a/metal_jerrycan_green) and [small LPG tank](https://polyhaven.com/a/small_lpg_tank), with 2K source textures. Roof props have separate trays/restraints. Decorative only in this review. |
+| Cooler/stowage | An original rounded olive case with lid, clasps, reinforcement and straps. It is not the shortlisted Sketchfab cooler mesh. |
+| Compact antenna | Original editable square-base/tubular proposal informed by the selected compact antenna. The EmrysRyan archive has not been acquired or extracted. |
+| Awning | Stowed cylindrical cloth roll with retention straps and brackets. Uses the selected heavy-fabric material; not a deployment animation or waterproof-fabric claim. |
+| Wheels | Original T2 wheels retained. PaperDiCE R15 remains the preferred alternative; actual archive, fit, handedness and cost need inspection before replacement. |
+| Satellite dish | Still unselected; no dish added to the actual mesh review. Keep Parabol and Old Scifi alternatives available. |
+
+Selected [Blue Metal Plate](https://polyhaven.com/a/blue_metal_plate),
+[Rust Coarse 01](https://polyhaven.com/a/rust_coarse_01),
+[Denim Fabric 06](https://polyhaven.com/a/denim_fabric_06) and
+[Rubber Tiles](https://polyhaven.com/a/rubber_tiles) are acquired CC0 materials.
+Use painted steel on added plates/blade, rust on the cutting strip, fabric on the
+rolled awning and rubber on contact pads. These Blender materials use original
+color/roughness plus real scalar displacement as subtle bump; tangent-space RGB
+normal maps are not treated as height. Projection and wear remain subject to review.
+
+The [complete camping/armour shortlist](free-model-shortlist-20261027.md),
+[hardware/material/dish research](survival-hardware-materials-20261027.md) and
+[window/plow study](window-protection-plow-references-20261027.md) remain the
+reference library. The stove, folded chair, lantern, alternative cooler, toolbox,
+searchlight, radio details, leather/wood and Centurion/Osório accessories are
+retained candidates, not silently fitted substitutes. Do not pile every candidate
+onto the T2 or import fine detail that only reads in a close-up.
+
+## Transfer the mod's verified lessons
+
+Start with [Cortado's development handoff](cortado-development-handoff.md), the
+[motorhome transfer findings](motorhome-cortado-transfer-20261026.md) and current
+[motorhome handoff](motorhome-handoff.md). COD-97/123 and latest COD-123 comments
+were consulted; their existing designs and native acceptance do not certify this T2.
+
+1. Preserve the detailed editable source, exact corners/normals/UVs and semantic
+   part ownership. Simplify a derived runtime copy after measuring each component.
+   A global decimate pass can damage the rounded roof, arch lips and window trim.
+2. Count evaluated triangles, complete repeated wheel/prop cost, imported split
+   vertices and decoded texture memory separately. Respect the existing 65,000
+   imported-vertex guard per mesh. A 34,839-vertex authoring mesh is not native
+   importer evidence. Four unmodified R15 sources alone would add 55,520 triangles
+   before subtracting old wheels; source wheels must be removed on a derived copy.
+3. Verify FBX normals and axis/handedness through the actual bundled importer
+   later. Cortado's normal repair and Nomad's supported encoding differ; blindly
+   copying either family transform would be unsafe.
+4. Blender's PBR material graph does not become PZ's shader. Preserve source maps,
+   then plan runtime atlases/material roles, lamp/damage/glass masks and rust
+   ownership deliberately. One 4K RGBA8 image is 64 MiB decoded before mipmaps;
+   these four source maps alone are 256 MiB, not a proposed native texture budget.
+5. Keep steel, paint, cloth/rubber, optics and lamps distinct. Preserve native
+   light/mask/tint/fade state. Avoid unsupported reflection samplers on Mac's
+   OpenGL21/reflections-off path and avoid baking view-dependent highlights as
+   a substitute for valid normal/illumination handling.
+6. Fit actual curved surfaces and supports; check door/steering/suspension sweeps,
+   ground clearance and body contact. Recorded source-contact rays are discrete
+   art checks, not structural or collision certification. Judge coarse bars and
+   weave at normal zoom/1280×800 later to catch shimmer.
+7. Keep static cab/enclosure needs separate from walkable interiors. This vehicle
+   gets no room/map/teleport system; any visible cab backing needed by later open
+   doors is exterior-model work. Preserve native seats/keys/parts and authoritative
+   access rather than inventing parallel persistent door state.
+
+## Future drivable vehicle and Camper Van UI contract
+
+**Plan only; not implemented.** Package a separate base vehicle mod and a separate
+optional Camper Van UI compatibility addon. The base T2 should drive without
+RVInteriorRepair or Camper Van UI. Do not patch this repair's interior pools.
+
+Driving work will need four separate native wheel bindings, script scale/axes,
+model and collision extents, loaded mass/center of mass, suspension, steering,
+engine/gearing/braking values, native doors/windows/lights, passenger positions,
+mechanics access and a deliberate spawn policy. Use T2 measurements and actual
+service layout, not inherited Step-Van offsets. Modest blade/roof masses still
+need native checks when the user authorizes game work.
+
+The local owning source currently exposes `CamperVanUIAPI.registerProfile` in
+`/Users/visinescu/Zomboid/mods/CamperVanUI/common/media/lua/shared/CamperVanUI_API.lua`;
+see that project's `docs/API.md`. Recheck its current contract before implementation.
+
+- Registration runs at `OnGameBoot`, identically on clients/server, with a unique
+  namespaced registration ID and exact full vehicle script name.
+- The vehicle/addon must already supply a real cargo container, access area and
+  native door, and at least one rear/camper passenger with inside/outside positions.
+  Driver index zero stays untouched. A fixed camper seat is not an interior map.
+- Current API requires all eight existing equipment mounts: bed, microwave,
+  generator, two camper batteries, water, solar and rain. Mount availability is
+  different from installed equipment; users do not receive free appliances.
+- Mounts require `CamperVanUIParts.create/init`; generator also needs `update`.
+  The microwave needs its real food container. Empty named script parts alone fail
+  live profile validation. Supply static addon parts before registration rather
+  than relying on the built-in profile patcher to create missing mounts afterward.
+- Present provisional reservations total **115 cargo units** if every applicable
+  van module is installed; water reserves zero space but retains item/fluid mass.
+  T2 cargo capacity is not selected. Support does not mean all equipment fits at
+  once, and changing Camper Van UI balance belongs to its owning project.
+- Roof generators/boxes/awnings and future dishes are visual objects here. Any
+  correspondence with installed equipment must be explicitly state-bound later;
+  decorative fuel cans, blades and communication hardware add no automatic behavior.
+
+API checks, cargo/weight accounting, door locks/access, rear occupancy, installation
+and removal, native sleep, save/reload, movement restrictions and independent MP
+all need their own eventual acceptance. This Blender delivery performs none of them.
+
+## Reproduce and verify offline
+
+See [tool instructions](../tools/vw-t2/README.md). Import into a fresh source review,
+build into a fresh proposal directory, then run the independent comparison. The
+checker loads the baseline into a temporary evaluated collection, compares original
+positions/topology/two UV layers/corner normals/transforms exactly, checks packed
+images, rejects a deliberate 1 mm body edit, and reports evaluated authoring cost.
+It never saves either source or proposal. The source acquisition manifest retains
+all original file hashes; CC0 acquisition checks published MD5 and stores SHA-256.
+
+**Next:** review proportions, guard/plate coverage, rack height, roof arrangement
+and blade shape in Blender. Continue from the current editable review, preserve
+manual edits and add the selected R15/dish only after acquiring their sources.
+Game export/testing remains deferred until the user asks.

@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-28",
+  "scope": "Blender authoring proposal only; no game/export/deployment",
+  "review_blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v4/T2_Survival_Review.blend",
+  "review_blend_sha256": "df90d7903034aab9731c75fc84bd0f76a1e4831631eb7501876963cfde292d7e",
+  "review_blend_bytes": 79618779,
+  "source_conservation": "PASS exact positions/topology/two UV sets/corner normals/world transform; rejected 1 mm edit",
+  "packed_images": 33,
+  "authoring_triangles": 144029,
+  "authoring_vertices": 89184,
+  "full_repository_validation": {
+    "upstream_hashes": "PASS",
+    "parsed_lua_files": 52,
+    "translation_tables": 16,
+    "lua_host_specs": 27,
+    "python_host_specs": 28
+  },
+  "remaining": [
+    "User visual feedback",
+    "R15 source acquisition and wheel fit",
+    "Satellite dish selection",
+    "Runtime mesh and texture optimization",
+    "Separate vehicle scripts and optional Camper Van UI addon",
+    "All game acceptance"
+  ],
+  "game_testing": false,
+  "runtime_payload_changed": false,
+  "deployment": false,
+  "credits": [
+    "TheoClarke \u2014 Volkswagen T2 Campervan, CC BY 4.0; source geometry/textures retained, survival hardware added",
+    "Poly Haven \u2014 CC0 medical box, generator, jerrycan, LPG tank and four selected surface materials",
+    "Original adaptation geometry \u2014 plates, bars, rack/mounts, stowed awning, blade, case and compact antenna"
+  ]
+}
