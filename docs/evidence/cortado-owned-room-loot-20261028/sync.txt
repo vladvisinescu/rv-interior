@@ -1,0 +1,38 @@
+[RVInteriorRepair] Return loading timed out; stopped searching for the vehicle.
+[RVInteriorRepair] Return loading timed out; stopped searching for the vehicle.
+[RVInteriorRepair] Return loading timed out; stopped searching for the vehicle.
+[RVInteriorRepair] Return loading timed out; stopped searching for the vehicle.
+[RVInteriorRepair] Ford supplies tools: 141 items, weight 60.0/60, missing=, overflow=
+[RVInteriorRepair] Ford supplies nails: 27 items, weight 52.5/60, missing=, overflow=
+[RVInteriorRepair] Ford supplies magazines: 65 items, weight 6.4999999999999929/60, missing=, overflow=
+[RVInteriorRepair] Ford supplies kitchen: 32 items, weight 8.6000000000000014/50, missing=, overflow=
+[RVInteriorRepair] Ford supplies pantry: 44 items, weight 46.799999999999976/50, missing=, overflow=
+[RVInteriorRepair] Ford supplies emergency: 16 items, weight 12.999999999999989/60, missing=, overflow=
+[RVInteriorRepair] Ford supplies medicine: 52 items, weight 5.1999999999999975/10, missing=, overflow=
+[RVInteriorRepair] Ford supplies clothes: 15 items, weight 1.5000000000000002/25, missing=, overflow=
+[RVInteriorRepair] Ford supplies protection: 45 items, weight 14.299999999999986/25, missing=, overflow=
+[RVInteriorRepair] Ford supplies magazines: 65 items, weight 6.4999999999999929/60, missing=, overflow=
+[RVInteriorRepair] Ford supplies medicine: 2 items, weight 0.2/0.25, missing=, overflow=Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,Disinfectant,Disinfectant,AlcoholWipes,AlcoholWipes,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,Tweezers,SutureNeedle,SutureNeedle,SutureNeedle,SutureNeedle,SutureNeedleHolder,Scissors,Antibiotics,Antibiotics,Pills,Pills,PillsVitamins,Gloves_Surgical,Gloves_Surgical
+[RVInteriorRepair] Ford supplies armoryA: 0 items, weight 0/25, missing=, overflow=
+[RVInteriorRepair] Ford supplies armoryB: 0 items, weight 0/25, missing=, overflow=
+[RVInteriorRepair] Ford supplies armoryA: 2 items, weight 49.985980000000005/50, missing=, overflow=
+[RVInteriorRepair] Ford supplies emergency: 16 items, weight 6.3999999999999959/60, missing=, overflow=backpack:WaterBottle,backpack:WaterBottle,backpack:CannedCornedBeef,backpack:CannedCornedBeef,backpack:TunaTin,backpack:TunaTin,backpack:TinOpener,backpack:Bandage,backpack:Bandage,backpack:Bandage,backpack:Bandage,backpack:Disinfectant,backpack:Pills,backpack:HandTorch,backpack:Battery,backpack:Battery,backpack:Battery,backpack:Battery,backpack:Lighter,backpack:Matches,backpack:Crowbar
+[RVInteriorRepair] Step-Van supplies reading: 79 items, weight 58.5/60, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies clothes: 13 items, weight 13/25, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies armory: 0 items, weight 0/50, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies pantry: 72 items, weight 58.400000000000041/60, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies tools: 35 items, weight 59.7/60, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies medicine: 52 items, weight 7.699999999999994/10, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies emergency: 85 items, weight 59.299999999999976/60, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies repair: 44 items, weight 16.019999999999982/25, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies cleaning: 15 items, weight 9.2/50, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies nails: 33 items, weight 59.5/60, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies kitchen: 55 items, weight 59.800000000000004/60, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies reading: 79 items, weight 58.5/60, missing=, overflow=
+[RVInteriorRepair] Step-Van supplies medicine: 2 items, weight 0.2/0.25, missing=, overflow=Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,Bandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,AlcoholBandage,Disinfectant,Disinfectant,AlcoholWipes,AlcoholWipes,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,CottonBalls,Tweezers,SutureNeedle,SutureNeedle,SutureNeedle,SutureNeedle,SutureNeedleHolder,Scissors,Antibiotics,Antibiotics,Pills,Pills,PillsVitamins,Gloves_Surgical,Gloves_Surgical
+[RVInteriorRepair] Upstream hashes verified; 52 Lua files parsed; 16 translation tables parsed; 26 Lua and 28 Python host specs passed. Native checks remain separate.
+[RVInteriorRepair deploy] Verified /Users/visinescu/Applications/PZ Testing/UserData/mods/RVInteriorRepair/common/
+[RVInteriorRepair deploy] Verified /Users/visinescu/Applications/PZ Testing/UserData/mods/RVInteriorRepair/42/
+[RVInteriorRepair deploy] Mac preview disabled in default.txt; no configuration changed.
+[RVInteriorRepair deploy] Validating Steam Deck Steam/Proton paths.
+ssh: connect to host 192.168.1.70 port 22: Operation timed out

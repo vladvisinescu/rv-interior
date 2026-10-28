@@ -164,3 +164,18 @@ Track feature review in [COD-174](https://piurel.atlassian.net/browse/COD-174),
 [COD-175](https://piurel.atlassian.net/browse/COD-175), and the Cortado portion of
 [COD-116](https://piurel.atlassian.net/browse/COD-116). Broader family acceptance
 and MP/controller work remain separate.
+
+## 28 October: occupied-room and native loot follow-up
+
+[Run69 evidence and qualifications](cortado-owned-room-loot-20261028.md) confirm
+that an occupied cold restart retained the same assigned room, all 29 original
+room items, 40 vehicle parts, two cargo items, key and usable battery/power.
+Strict whole-container checks encountered native freezer/glovebox additions;
+the qualified audit is not a clean full-suite or interior-rendering pass.
+
+Eight candidate shop/post footprints yielded no natural manual, leaving that
+acceptance open. A real B42 nested-container event crashed the shared supply
+hooks; both now reject nonphysical loot definitions before calling `getParent`.
+Host regressions and a native event replay cover this fix. Deck driving feel
+remains user-accepted; controller manual/mechanics UI remains separate, and
+multiplayer is explicitly deferred.

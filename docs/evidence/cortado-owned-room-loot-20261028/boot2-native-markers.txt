@@ -1,0 +1,125 @@
+LOG  : Lua          f:0> CORTADO_ACCEPT	CONTROLS	native grave console; T=CortadoAcceptance; T.enter(); restart inside; T.checkInside(); T.leave(); T.locations(); T.travel(n); T.fillLoot(); never hot-reload
+LOG  : Lua          f:0> CORTADO_ACCEPT	RELOADED_PHASE	inside_cold_ready	22501.462890625	12004.49609375
+LOG  : Lua          f:1705> ACCEPT_SQUARE	zombie.iso.IsoGridSquare@4d0f4b42	3
+LOG  : Lua          f:2333> ACCEPT_OBJECT	0	location_hospitality_sunstarmotel_01_57	0
+LOG  : Lua          f:2333> ACCEPT_OBJECT	1	f_rvinterior1_56	0
+LOG  : Lua          f:2333> ACCEPT_OBJECT	2	appliances_refrigeration_01_24	2
+LOG  : Lua          f:3706> ACCEPT_FRIDGE	0	fridge	8
+LOG  : Lua          f:3706> ACCEPT_FRIDGE	1	freezer	0
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12002,0:furniture_shelving_01_33:0	1003339307	Base.ComicBook_Retail	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12002,0:furniture_shelving_01_33:0	648779963	Base.VHS_Retail	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12002,0:furniture_shelving_01_33:0	785489257	Base.VHS_Retail	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12002,0:furniture_shelving_01_33:0	1697256187	Base.Disc_Retail	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12002,0:furniture_shelving_01_33:0	685845540	Base.BookBlacksmith3	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12003,0:location_trailer_02_23:0	831268421	Base.CannedFruitCocktail	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12003,0:location_trailer_02_23:0	2012305376	Base.TinnedSoup	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12003,0:location_trailer_02_19:0	1444190154	Base.Fork	3
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12003,0:location_trailer_02_19:0	251011099	Base.Mugl	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_23:0	361039811	Base.GlassTumbler	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_23:0	1697504280	Base.GlassTumbler	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_23:0	1394365332	Base.DrinkingGlass	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_23:0	8245923	Base.PlasticCup	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_23:0	1680070220	Base.BottleOpener	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_23:0	1818412836	Base.DishCloth	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_23:0	381172939	Base.Pop2	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_17:0	976348376	Base.Strewberrie	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_17:0	297830358	Base.JuiceBoxFruitpunch	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_17:1	625898772	Base.Bacon	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_17:1	1402109070	Base.BunsHotdog	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_17:1	917178808	Base.Ham	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_17:1	1988001303	Base.MeatPatty	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_17:1	1134046989	Base.MincedMeat	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12004,0:location_trailer_02_17:1	1960216549	Base.TVDinner	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12005,0:appliances_refrigeration_01_24:0	1638939390	Base.Pen	2
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12005,0:appliances_refrigeration_01_24:0	1324433959	Base.RPGmanual	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12005,0:appliances_refrigeration_01_24:0	106687053	Base.TVMagazine	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12005,0:appliances_refrigeration_01_24:0	1219340108	Base.Disc_Retail	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12005,0:appliances_refrigeration_01_24:0	1159842682	Base.ComicBook	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12005,0:appliances_refrigeration_01_24:0	681973302	Base.Paperback	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12005,0:appliances_refrigeration_01_24:0	722932054	Base.Bandage	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22500,12005,0:appliances_refrigeration_01_24:0	420979197	Base.Hammer	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22501,12002,0:furniture_shelving_01_33:0	1063868983	Base.VHS_Retail	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22501,12002,0:furniture_shelving_01_33:0	1964592806	Base.VHS_Retail	10
+LOG  : Lua          f:8911> ROOM_CURRENT	22501,12002,0:furniture_shelving_01_33:0	1603651030	Base.ComicBook	10
+LOG  : Lua          f:11679> ORIGINAL_ROOM_ITEMS_PASS	29
+LOG  : Lua          f:14094> COLD_ROOM_POWER	loaded	100
+LOG  : Lua          f:14830> COLD_QUALIFIED_PASS	29	original items; added native freezer compartment excluded
+LOG  : Lua          f:14838> CORTADO_ACCEPT	RETURN_EVENT	exited	255	10630	9943
+LOG  : Lua          f:14839> CORTADO_ACCEPT	CHECK_FAILED	OWNED_RETURN	Exterior state changed
+LOG  : Lua          f:14839> RETURN_IDENTITY	Base.Cortado65Nightcap	30332772	0.9997999668121338	1
+LOG  : Lua          f:14839> PART_CURRENT	TruckBed	190629221	Base.BigTrunk2	100
+LOG  : Lua          f:14839> PART_CURRENT	SeatFrontLeft	537686349	Base.NormalCarSeat2	100
+LOG  : Lua          f:14839> PART_CURRENT	SeatFrontRight	703312040	Base.NormalCarSeat2	100
+LOG  : Lua          f:14839> PART_CURRENT	GloveBox	1297488930	Base.GloveBox2	100
+LOG  : Lua          f:14839> PART_CURRENT	GasTank	1384089222	Base.NormalGasTank2	100
+LOG  : Lua          f:14839> PART_CURRENT	Battery	441335025	Base.CarBattery2	100
+LOG  : Lua          f:14839> PART_CURRENT	Engine	false	false	100
+LOG  : Lua          f:14839> PART_CURRENT	Muffler	1271493175	Base.NormalCarMuffler2	100
+LOG  : Lua          f:14839> PART_CURRENT	EngineDoor	1386060641	Base.CortadoServicePanels	100
+LOG  : Lua          f:14839> PART_CURRENT	Heater	false	false	100
+LOG  : Lua          f:14839> PART_CURRENT	Windshield	1175814243	Base.CortadoWindshield	100
+LOG  : Lua          f:14839> PART_CURRENT	WindshieldRear	8955005	Base.CortadoRearWindshield	100
+LOG  : Lua          f:14839> PART_CURRENT	WindowFrontLeft	1021207231	Base.FrontWindow2	100
+LOG  : Lua          f:14839> PART_CURRENT	WindowFrontRight	1471372948	Base.FrontWindow2	100
+LOG  : Lua          f:14839> PART_CURRENT	DoorFrontLeft	122333745	Base.CortadoFrontDoor	100
+LOG  : Lua          f:14839> PART_CURRENT	DoorFrontRight	1824622370	Base.CortadoFrontDoor	100
+LOG  : Lua          f:14839> PART_CURRENT	DoorRear	319684729	Base.CortadoRearDoor	100
+LOG  : Lua          f:14839> PART_CURRENT	TireFrontLeft	1401619930	Base.OldTire2	100
+LOG  : Lua          f:14839> PART_CURRENT	TireFrontRight	582895116	Base.OldTire2	100
+LOG  : Lua          f:14839> PART_CURRENT	TireRearLeft	1268925990	Base.OldTire2	100
+LOG  : Lua          f:14839> PART_CURRENT	TireRearRight	816732416	Base.OldTire2	100
+LOG  : Lua          f:14839> PART_CURRENT	BrakeFrontLeft	1278952989	Base.NormalBrake2	100
+LOG  : Lua          f:14839> PART_CURRENT	BrakeFrontRight	633412942	Base.NormalBrake2	100
+LOG  : Lua          f:14839> PART_CURRENT	BrakeRearLeft	1128334630	Base.NormalBrake2	100
+LOG  : Lua          f:14839> PART_CURRENT	BrakeRearRight	1598164887	Base.NormalBrake2	100
+LOG  : Lua          f:14839> PART_CURRENT	SuspensionFrontLeft	833268979	Base.NormalSuspension2	100
+LOG  : Lua          f:14839> PART_CURRENT	SuspensionFrontRight	1944484938	Base.NormalSuspension2	100
+LOG  : Lua          f:14839> PART_CURRENT	SuspensionRearLeft	1463588866	Base.NormalSuspension2	100
+LOG  : Lua          f:14839> PART_CURRENT	SuspensionRearRight	1827093278	Base.NormalSuspension2	100
+LOG  : Lua          f:14839> PART_CURRENT	Radio	541935537	Base.RadioRed	100
+LOG  : Lua          f:14839> PART_CURRENT	HeadlightLeft	627069025	Base.LightBulb	100
+LOG  : Lua          f:14839> PART_CURRENT	HeadlightRight	81313098	Base.LightBulb	100
+LOG  : Lua          f:14839> PART_CURRENT	HeadlightRearLeft	2005515232	Base.LightBulb	100
+LOG  : Lua          f:14839> PART_CURRENT	HeadlightRearRight	1901366877	Base.LightBulb	100
+LOG  : Lua          f:14839> PART_CURRENT	PassengerCompartment	false	false	100
+LOG  : Lua          f:14839> PART_CURRENT	WindowRearLeft	460942375	Base.RearWindow2	100
+LOG  : Lua          f:14839> PART_CURRENT	WindowRearRight	1662432435	Base.RearWindow2	100
+LOG  : Lua          f:14839> PART_CURRENT	CortadoFrontAssembly	2045185979	Base.CortadoPlough	100
+LOG  : Lua          f:14839> PART_CURRENT	CortadoRearBumper	141580576	Base.CortadoRearBumper	100
+LOG  : Lua          f:14839> PART_CURRENT	CortadoBodyArmour	794712060	Base.CortadoBodyArmour	100
+LOG  : Lua          f:14839> ROOM_CURRENT	VEHICLE:TruckBed	282705536	Base.Bandage	10
+LOG  : Lua          f:14839> ROOM_CURRENT	VEHICLE:TruckBed	1743777427	Base.Hammer	10
+LOG  : Lua          f:14839> ROOM_CURRENT	VEHICLE:GloveBox	1838097198	Base.CarKey	10
+LOG  : Lua          f:14839> RETURN_KEY	Base.CarKey:zombie.inventory.types.Key@3e27326e	RETURN_SAFE	true
+LOG  : Lua          f:14839> RETURN_QUALIFIED_PASS	40 parts; 2 original cargo; native spare key added
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	1	mechanic	10759	10354	7	5
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	2	bookstore	10604	10367	13	8
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	3	mechanic	10605	9402	8	12
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	4	mechanic	10177	10930	15	20
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	5	mechanic	8234	11233	14	14
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	6	mechanic	8239	11247	9	3
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	7	mechanic	8234	11250	14	9
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	8	post	10099	12709	19	12
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	9	mechanic	8054	11117	2	5
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	10	mechanic	8148	11316	15	20
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	11	mechanic	8046	11115	5	7
+LOG  : Lua          f:16593> CORTADO_ACCEPT	LOOT_LOCATION	12	post	8131	11292	12	10
+LOG  : Lua          f:17046> CORTADO_ACCEPT	LOOT_ROOM_READY	2	bookstore	10604	10367
+LOG  : Lua          f:17046> CORTADO_ACCEPT	LOOT_SURVEY	0	NOT_OBSERVED
+LOG  : Lua          f:17511> CORTADO_ACCEPT	LOOT_ROOM_READY	1	mechanic	10759	10354
+LOG  : Lua          f:17511> CORTADO_ACCEPT	LOOT_SURVEY	0	NOT_OBSERVED
+LOG  : Lua          f:17511> LOOT_READ_COUNT	11
+LOG  : Lua          f:17970> CORTADO_ACCEPT	LOOT_ROOM_READY	3	mechanic	10605	9402
+LOG  : Lua          f:17970> CORTADO_ACCEPT	LOOT_SURVEY	0	NOT_OBSERVED
+LOG  : Lua          f:17970> LOOT_READ_COUNT	16
+LOG  : Lua          f:18441> CORTADO_ACCEPT	LOOT_ROOM_READY	4	mechanic	10177	10930
+LOG  : Lua          f:18441> CORTADO_ACCEPT	LOOT_SURVEY	0	NOT_OBSERVED
+LOG  : Lua          f:18441> LOOT_READ_COUNT	28
+LOG  : Lua          f:18913> CORTADO_ACCEPT	LOOT_ROOM_READY	8	post	10099	12709
+LOG  : Lua          f:18913> CORTADO_ACCEPT	LOOT_SURVEY	0	NOT_OBSERVED
+LOG  : Lua          f:18913> LOOT_READ_COUNT	42
+LOG  : Lua          f:18913> NATIVE_MANUAL_WEIGHT	0.5
+LOG  : Lua          f:19377> CORTADO_ACCEPT	LOOT_ROOM_READY	5	mechanic	8234	11233
+LOG  : Lua          f:19377> CORTADO_ACCEPT	LOOT_SURVEY	0	NOT_OBSERVED
+LOG  : Lua          f:19377> LOOT_READ_COUNT	76
+LOG  : Lua          f:19394> CORTADO_ACCEPT	CHECK_FAILED	LOOT_ROOM_STREAMING	wall timeout

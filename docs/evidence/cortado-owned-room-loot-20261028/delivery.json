@@ -1,0 +1,18 @@
+{
+  "mac_checksum_sync": true,
+  "mac_preview_default_enabled": false,
+  "enabled_lists_changed": false,
+  "deck_checksum_sync": false,
+  "deck_failure": "SSH connection timed out; no game launch or alternate path attempted",
+  "launcher_session_notified": true,
+  "launcher_thread": "01a17f86-f8c3-7b61-b84e-fe7bcb883853",
+  "native_replay": "real ItemPickerContainer diagnostic event returned without exception",
+  "host_specs": {
+    "lua": 26,
+    "python": 28
+  },
+  "changed_payload_sha256": {
+    "common/media/lua/server/rvInteriorFordSupplies.lua": "e0e1459807234381c33b4152b562e2e13a3e9d2af53f3c1d4363264ebffcf285",
+    "common/media/lua/server/rvInteriorStepVanSupplies.lua": "99f47ecb155a164d987eee0f2f27ea9c80ecd1683a682fa0cd9ded6ae5ee4139"
+  }
+}

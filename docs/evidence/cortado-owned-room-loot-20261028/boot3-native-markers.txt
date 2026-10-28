@@ -1,0 +1,22 @@
+LOG  : Lua          f:0> CORTADO_ACCEPT	CONTROLS	native grave console; T=CortadoAcceptance; T.enter(); restart inside; T.checkInside(); T.leave(); T.locations(); T.travel(n); T.fillLoot(); never hot-reload
+LOG  : Lua          f:0> CORTADO_ACCEPT	RELOADED_PHASE	returned	8243	11248
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	1	mechanic	10759	10354	7	5
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	2	bookstore	10604	10367	13	8
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	3	mechanic	10605	9402	8	12
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	4	mechanic	10177	10930	15	20
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	5	mechanic	8234	11233	14	14
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	6	mechanic	8239	11247	9	3
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	7	mechanic	8234	11250	14	9
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	8	post	10099	12709	19	12
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	9	mechanic	8054	11117	2	5
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	10	mechanic	8148	11316	15	20
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	11	mechanic	8046	11115	5	7
+LOG  : Lua          f:0> CORTADO_ACCEPT	LOOT_LOCATION	12	post	8131	11292	12	10
+LOG  : Lua          f:423> CORTADO_ACCEPT	LOOT_ROOM_READY	10	mechanic	8148	11316
+LOG  : Lua          f:423> LOOT_READ_COUNT	12
+LOG  : Lua          f:885> CORTADO_ACCEPT	LOOT_ROOM_READY	12	post	8131	11292
+LOG  : Lua          f:885> LOOT_READ_COUNT	37
+LOG  : Lua          f:885> REAL_LOOT_DEFINITION	zombie.inventory.ItemPickerJava$ItemPickerContainer@72455f1c	false
+LOG  : Lua          f:885> NONPHYSICAL_EVENT_IGNORED	Container	ProduceBox_Medium	zombie.inventory.ItemPickerJava$ItemPickerContainer@72455f1c
+LOG  : Lua          f:885> NONPHYSICAL_EVENT_IGNORED	Container	ProduceBox_Medium	zombie.inventory.ItemPickerJava$ItemPickerContainer@72455f1c
+LOG  : Lua          f:885> NATIVE_LOOT_GUARD_REPLAY_PASS	real ItemPickerContainer; callbacks returned

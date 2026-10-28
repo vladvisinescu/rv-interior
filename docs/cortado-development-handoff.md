@@ -332,3 +332,22 @@ Preserve other families' approved transparency, furnished cabs, graphics,
 accessories, colors and variant counts. Appearance alone does not supply gameplay
 systems. Cortado's later native bodywork/manual implementation is explicit; it
 does not establish new armour protection, solar power or a mapped room.
+
+## 28 October native acceptance additions
+
+[Run69 occupied-room/loot audit](cortado-owned-room-loot-20261028.md) records
+qualified cold persistence of every original item/part, native first-load
+freezer/glovebox additions, an unresolved black room view, and an eight-site
+negative manual-loot sample. Read its qualifications before calling it accepted.
+
+B42 `OnFillContainer` can receive either a physical `ItemContainer` or an
+`ItemPickerJava$ItemPickerContainer` loot definition as its third argument.
+The latter can throw even when probing an unknown method, so use native
+`instanceof(value, "ItemContainer")` before `getParent` or room-target tests.
+The bundled `doRollItemInternal` branches at lines 1405/1416 establish the
+distinction; the native getter `ItemPickerJava.getItemContainer(room, container,
+proceduralName, false)` supplies a real definition for diagnostic event replay.
+The native map returned by `getItemPickerContainers()` does not expose `:get`
+to Lua in this installed build. A helper that scans only empty/unexplored
+containers misses stock the engine already populated during streaming; read
+existing inventories separately, without resetting/rerolling or injecting loot.
