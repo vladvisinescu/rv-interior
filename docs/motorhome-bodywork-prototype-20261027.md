@@ -1,5 +1,7 @@
 # Nomad bodywork prototype — 27 October 2026
 
+Latest delivery: [combined eight-variant integration, Mac acceptance and Deck sync](motorhome-integrated-20261027.md). The dated prototype results and pending states below describe this earlier checkpoint.
+
 Native part actions and cold persistence have passed for all eight Nomads.
 The damage shader still needs visual acceptance. **The canonical Nomad payload
 has not been promoted:** its installed predecessor remains `7f1816e`.

@@ -1,5 +1,7 @@
 # Armored Nomad windshield bars
 
+Latest delivery: [combined eight-variant integration, Mac acceptance and Deck sync](motorhome-integrated-20261027.md). The dated prototype results and pending states below describe this earlier checkpoint.
+
 User-requested Blender review on 27 October: steel bars over the windshields of
 the compact/larger Ivory/Forest armored variants in the eight-vehicle gallery.
 

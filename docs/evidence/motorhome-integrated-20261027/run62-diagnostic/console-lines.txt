@@ -1,0 +1,13 @@
+LOG  : Lua          f:7> NWBODY	INTEGRATED_LOADED	1	Base.NWNomadCompactIvory	37
+LOG  : Lua          f:7> NWBODY	INTEGRATED_LOADED	2	Base.NWNomadCompactForest	37
+LOG  : Lua          f:7> NWBODY	INTEGRATED_LOADED	3	Base.NWNomadCompactIvoryArmored	37
+LOG  : Lua          f:7> NWBODY	INTEGRATED_LOADED	4	Base.NWNomadCompactForestArmored	37
+LOG  : Lua          f:7> NWBODY	INTEGRATED_LOADED	5	Base.NWNomadMotorhomeIvory	37
+LOG  : Lua          f:7> NWBODY	INTEGRATED_LOADED	6	Base.NWNomadMotorhomeForest	37
+LOG  : Lua          f:7> NWBODY	INTEGRATED_LOADED	7	Base.NWNomadMotorhomeIvoryArmored	37
+LOG  : Lua          f:7> NWBODY	INTEGRATED_LOADED	8	Base.NWNomadMotorhomeForestArmored	37
+LOG  : Lua          f:7> NWBODY	INTEGRATED_READY	Existing owned fixtures/keys/tools/skills only; no new repair, stock or cargo
+LOG  : Lua          f:7> NWBODY	REVIEW_HEADING	1	0
+LOG  : Lua          f:187> NWBODY	PASS	HEADING_SETTLED
+LOG  : Lua          f:187> NWBODY	VIEW	1	Base.NWNomadCompactIvory
+LOG  : General      f:188> GameThread exited.

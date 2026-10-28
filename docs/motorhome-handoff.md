@@ -1,8 +1,40 @@
-# Motorhome handoff — 27 October 2026
+# Motorhome handoff — 28 October 2026
 
 Scope: compact + larger Nomads, ivory/forest, base/armored (eight). COD-97 and
 COD-123 remain In Progress. User now requests exclusive focus on these two
 families, substantial reviewable chunks, and Mac-only runtime testing.
+
+**Current integration:** the user explicitly requests combining the latest rooms,
+bodywork and windshield guards, testing on Mac, then syncing all eight to Deck.
+[Combined record and pilot evidence](motorhome-integrated-20261027.md).
+Promoted body: `.local/motorhome-integrated-20261027/payload-v4`; paired rooms:
+`.local/motorhome-interiors-20261027/stage-v5`. All 34 actual native imports,
+guard/source conservation, native glass/guard coordinates, parser and OpenGL
+checks pass. Export/validation tooling checkpoint `10d6146` is pushed; final
+integration commit/deployment receipt follows in the combined record.
+
+Tour is **closed, cleaned and explicitly released to the Cortado chat** after
+Run64. Combined Run61 passed both complete eight-room warm/cold phases (184
+ordinary storage round trips), 48 door actions and 24 original-item glass
+removal/refits. Final Run64 independently reviewed all eight native daylight
+front/side views, native cab conditions 12/45, and four fixed three-crossbar guards.
+Run58 is an interrupted cold pilot exposing verified native Moveable type
+normalization; Run60 is a startup-only helper timer pilot. Both normally quit and
+exactly restored fresh backups. Run61 fixes snapshot identity and timer ownership,
+and includes separate native door/guard removal/refit inspection. Run62/63
+diagnostics isolated pale cab albedo versus pale fracture tone; a cab-only darker
+fracture now passes actual-atlas GPU probes and rejects the old tone. Diagnostic
+colors never enter delivery. Canonical common/42 now contains the combined build;
+full validation/checksum sync passed on Mac and Deck (52 Lua files, 16 translation
+tables, 23 Lua/28 Python specs). Mac stays disabled and Deck enabled; neither
+list changed, and no Deck game launched. Blender's clean review-v3 gallery is
+preserved. Latest fresh cleanup/session:
+`.local/motorhome-interiors-20261027/runtime-run64/`. Never restore an earlier
+backup over a subsequent owner's state. Physical controller, driving/night,
+Sleep, performance and independent MP acceptance remain separate open scopes.
+
+**Earlier dated checkpoints follow; their installed/pending/session statements
+describe those earlier deliveries. The current integration above supersedes them.**
 
 Latest work: [native bodywork/glazing and new room prototypes](motorhome-bodywork-prototype-20261027.md).
 Run48 passes ordinary part/lock/replacement/cold workflows for eight 37-part

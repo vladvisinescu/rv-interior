@@ -1,5 +1,15 @@
 # Motorhome exterior prototypes, 2026-10-25
 
+Current work: [combined eight-variant room/bodywork/guard integration](../../docs/motorhome-integrated-20261027.md).
+`export-windshield-guards.py` and `stage-integrated.py` conserve the immutable
+body/leaf source while appending fixed armored guards. `install-integrated.py`
+requires actual combined warm/cold room and native door/glass receipts, fresh
+cleanup and native import/source checks. Combined Run61 warm/cold and native
+mechanics pass; Run64 adds all-eight visual acceptance of a strictly five-fragment
+contrast correction, with no mesh/map/script changes. The canonical combined
+build is promoted; deployment status is in the dated record. The [handoff](../../docs/motorhome-handoff.md) owns
+current session state; historical prototype statements below are dated scopes.
+
 Current user review: [all eight latest editable Nomads in one Blender scene](../../docs/motorhome-gallery-20261027.md).
 `stage-all-variants.py` builds the separate gallery from pinned compact/larger
 DoorFit masters, with named collections, labels and an overview camera. The

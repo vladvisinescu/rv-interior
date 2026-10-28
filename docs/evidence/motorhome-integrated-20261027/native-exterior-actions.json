@@ -1,0 +1,22 @@
+{
+  "world": "RVInteriorRepair_NomadLiving_20261027_Run61",
+  "native_door_actions": 48,
+  "native_glass_remove_refit_actions": 24,
+  "original_item_identity_preserved": true,
+  "source_stages": [
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-integrated-20261027/payload-v3",
+      "manifest_sha256": "6c31f116b8fa9313c6e688457047eef8095751707c854a0a7893374c40fbb391"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-interiors-20261027/stage-v5",
+      "manifest_sha256": "fbc9ed9d58f0b9f845b210648d42c08b78bfd9cd8654e6f9649a6b7031b00313"
+    }
+  ],
+  "evidence": {
+    ".local/motorhome-interiors-20261027/runtime-run61/session.json": "d771c46ae856a7b0a4107cb9b4f960602614cbb7d487a2022234d4e6a5661f94",
+    ".local/motorhome-interiors-20261027/runtime-run61/helper-used.lua": "db33b6fe5a5a25fa82fec0756a85918313eb613ee7d3f1152a098a38f50c0896",
+    ".local/motorhome-interiors-20261027/runtime-run61/console.txt": "b1224959dd5ab9d35e31f25fc8cd80d2fbe72c04ea5c4881bc7e36d0a741beec"
+  },
+  "scope": "Ordinary actions on the combined build; rendered guard/glass appearance is separately observed, not inferred from these events"
+}

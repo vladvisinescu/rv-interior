@@ -1,0 +1,439 @@
+{
+  "pools": [
+    {
+      "family": "compact",
+      "layout_sha256": "c88e25a697e92476c3932638bbc3bbcdd45b67f3d9ed7fc30091506edefda5ab",
+      "size": [
+        3,
+        5
+      ],
+      "instances": 25,
+      "origin": [
+        27396,
+        13825
+      ],
+      "entry": [
+        27397,
+        13825,
+        0
+      ],
+      "generator_offset": [
+        3,
+        7,
+        0
+      ],
+      "files": [
+        "106_53.lotheader",
+        "106_54.lotheader",
+        "106_55.lotheader",
+        "107_53.lotheader",
+        "107_54.lotheader",
+        "107_55.lotheader",
+        "108_53.lotheader",
+        "108_54.lotheader",
+        "108_55.lotheader",
+        "chunkdata_106_53.bin",
+        "chunkdata_106_54.bin",
+        "chunkdata_106_55.bin",
+        "chunkdata_107_53.bin",
+        "chunkdata_107_54.bin",
+        "chunkdata_107_55.bin",
+        "chunkdata_108_53.bin",
+        "chunkdata_108_54.bin",
+        "chunkdata_108_55.bin",
+        "world_106_53.lotpack",
+        "world_106_54.lotpack",
+        "world_106_55.lotpack",
+        "world_107_53.lotpack",
+        "world_107_54.lotpack",
+        "world_107_55.lotpack",
+        "world_108_53.lotpack",
+        "world_108_54.lotpack",
+        "world_108_55.lotpack"
+      ]
+    },
+    {
+      "family": "large",
+      "layout_sha256": "392ae84834b1f9a4a7bd529f50c408312cf0cd266c14e3fd42b2cc8ab4cf5c2e",
+      "size": [
+        3,
+        8
+      ],
+      "instances": 25,
+      "origin": [
+        28420,
+        13825
+      ],
+      "entry": [
+        28421,
+        13825,
+        0
+      ],
+      "generator_offset": [
+        3,
+        10,
+        0
+      ],
+      "files": [
+        "110_53.lotheader",
+        "110_54.lotheader",
+        "110_55.lotheader",
+        "111_53.lotheader",
+        "111_54.lotheader",
+        "111_55.lotheader",
+        "112_53.lotheader",
+        "112_54.lotheader",
+        "112_55.lotheader",
+        "chunkdata_110_53.bin",
+        "chunkdata_110_54.bin",
+        "chunkdata_110_55.bin",
+        "chunkdata_111_53.bin",
+        "chunkdata_111_54.bin",
+        "chunkdata_111_55.bin",
+        "chunkdata_112_53.bin",
+        "chunkdata_112_54.bin",
+        "chunkdata_112_55.bin",
+        "world_110_53.lotpack",
+        "world_110_54.lotpack",
+        "world_110_55.lotpack",
+        "world_111_53.lotpack",
+        "world_111_54.lotpack",
+        "world_111_55.lotpack",
+        "world_112_53.lotpack",
+        "world_112_54.lotpack",
+        "world_112_55.lotpack"
+      ]
+    }
+  ],
+  "payload_files": {
+    "common/media/maps/vehicle_interior/world_112_55.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_111_53.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/107_55.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/106_53.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/112_55.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/world_106_54.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/world_107_53.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_111_54.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_106_55.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_111_55.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_112_54.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/112_53.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/107_53.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/106_55.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/world_111_53.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_107_55.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_110_55.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_107_54.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/107_54.lotheader": "9ad5d8854a53f5c4009ab9e5565028d628d8cc5943b7e9785af45af8bd654b32",
+    "common/media/maps/vehicle_interior/112_54.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/chunkdata_107_53.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_110_54.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/world_108_53.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/106_54.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/world_106_53.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_112_55.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/chunkdata_112_54.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/108_55.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/world_107_55.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/111_54.lotheader": "f05ec21b99eb56e09075d1fc1e6daacead56b7d21d8680ae24a2c2719449237a",
+    "common/media/maps/vehicle_interior/chunkdata_110_53.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/108_53.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/chunkdata_112_53.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_112_53.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_110_55.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/110_54.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/chunkdata_110_54.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_107_54.lotpack": "f4f0cfc254f198964fa3a61dafe2812a3ea188d225c38456e52667b5900314f1",
+    "common/media/maps/vehicle_interior/108_54.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/chunkdata_108_53.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_108_55.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/110_53.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/111_55.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/chunkdata_106_54.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/chunkdata_106_55.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_111_54.lotpack": "0a412c13c5f9e35a373972edda5ba4c1ba29eeb8caac796fa7c6249404722187",
+    "common/media/maps/vehicle_interior/world_108_54.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/world_110_53.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_108_54.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/chunkdata_108_55.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/world_111_55.lotpack": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c",
+    "common/media/maps/vehicle_interior/chunkdata_106_53.bin": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256",
+    "common/media/maps/vehicle_interior/110_55.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/maps/vehicle_interior/111_53.lotheader": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc",
+    "common/media/lua/shared/rvInteriorNomadLiving.lua": "81c8d38b261bcc44befc44ae92d884dee2b10b420ff3759c8df6916b4026975c"
+  },
+  "files": [
+    {
+      "path": "world_112_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_111_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "107_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "106_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "112_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "world_106_54.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_107_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_111_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_106_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_111_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_112_54.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "112_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "107_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "106_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "world_111_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_107_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_110_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_107_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "107_54.lotheader",
+      "bytes": 2816,
+      "sha256": "9ad5d8854a53f5c4009ab9e5565028d628d8cc5943b7e9785af45af8bd654b32"
+    },
+    {
+      "path": "112_54.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "chunkdata_107_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_110_54.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_108_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "106_54.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "world_106_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_112_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_112_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "108_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "world_107_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "111_54.lotheader",
+      "bytes": 2906,
+      "sha256": "f05ec21b99eb56e09075d1fc1e6daacead56b7d21d8680ae24a2c2719449237a"
+    },
+    {
+      "path": "chunkdata_110_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "108_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "chunkdata_112_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_112_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_110_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "110_54.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "chunkdata_110_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_107_54.lotpack",
+      "bytes": 812036,
+      "sha256": "f4f0cfc254f198964fa3a61dafe2812a3ea188d225c38456e52667b5900314f1"
+    },
+    {
+      "path": "108_54.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "chunkdata_108_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_108_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "110_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "111_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "chunkdata_106_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_106_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_111_54.lotpack",
+      "bytes": 816848,
+      "sha256": "0a412c13c5f9e35a373972edda5ba4c1ba29eeb8caac796fa7c6249404722187"
+    },
+    {
+      "path": "world_108_54.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "world_110_53.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_108_54.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "chunkdata_108_55.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "world_111_55.lotpack",
+      "bytes": 802828,
+      "sha256": "4aff5a746a1b533c9dc34321af2d96bda9750dda2d28ff8b7859422b26afc39c"
+    },
+    {
+      "path": "chunkdata_106_53.bin",
+      "bytes": 1026,
+      "sha256": "5e2d8bd2247f04440aace59349c8d5af5f7ecf01f7f8325538714c0c357a8256"
+    },
+    {
+      "path": "110_55.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    },
+    {
+      "path": "111_53.lotheader",
+      "bytes": 1076,
+      "sha256": "08eeb0e4c9ba1fe52f19f55d1f547b5004090992354a62a69b7e2f3e31d1d6fc"
+    }
+  ],
+  "native_evidence": "docs/evidence/motorhome-integrated-20261027/native-warm-cold.json",
+  "scope": "Two new independent Nomad pools; existing pool coordinates/allocations unchanged"
+}

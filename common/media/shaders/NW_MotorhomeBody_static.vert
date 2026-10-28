@@ -11,7 +11,9 @@ varying vec3 camperNormal;
 varying vec2 camperUV;
 varying vec2 camperContactUV;
 varying vec3 camperView;
+varying vec3 nomadLocal;
 void main() {
+    nomadLocal = vec3(vertex.x, vertex.y, -vertex.z);
     camperUV = uv;
     camperContactUV = uv2;
     camperNormal = (transform * vec4(normal.xyz, 0.0)).xyz;

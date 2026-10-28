@@ -87,7 +87,7 @@ if __name__=='__main__':
     require(sha(helper)==session['helper_sha256'],'Exact installed helper differs from the session record')
     require(world in helper.read_text() and 'ground_beside_selected_bed' in helper.read_text(),'Corrected guarded native helper required')
     require(sha(warm)!=sha(cold),'Same transcript supplied as warm and cold')
-    a,rows=verify(warm,world,False);b,_=verify(cold,world,True)
+    a,rows=verify(warm,world,False);b,cold_rows=verify(cold,world,True)
     for warm_row,cold_row in zip(a,b):
         require({k:v for k,v in warm_row.items() if k not in ('rest_modes','return_locations')}=={k:v for k,v in cold_row.items() if k not in ('rest_modes','return_locations')},
             'Assigned rooms, keys or native roles changed across cold restart')
@@ -95,5 +95,6 @@ if __name__=='__main__':
     receipt=dict(scope='complete recorded disposable Mac SP native room workflows; Sleep/MP/controller/performance remain separate',
         world=world,fixtures=a,cold_rest_modes={r['fixture']:r['rest_modes'] for r in b},cold_return_locations={r['fixture']:r['return_locations'] for r in b},container_round_trips_per_phase=sum(r['containers'] for r in a),
         unrelated_pools=int(baselines[0][1]),unrelated_records=int(baselines[0][2]),
+        native_moveable_alias_observations={phase:sorted({tuple(r[1:]) for r in records if r[0]=='NATIVE_MOVEABLE_TYPE_ALIAS'}) for phase,records in [('warm',rows),('cold',cold_rows)]},
         evidence={str(p):sha(p) for p in (session_path,helper,warm,cold)})
     out.write_text(json.dumps(receipt,indent=2)+'\n');print('PASS eight native room owners, normal actions/returns and cold identity/cargo preservation')

@@ -8,6 +8,7 @@ require 'TimedActions/ISTimedActionQueue'
 require 'TimedActions/WalkToTimedAction'
 require 'ISUI/ISInventoryPaneContextMenu'
 -- INSERT_LAYOUTS
+-- INSERT_ITEM_IDENTITY
 local N={index=1,vehicles={}}
 local names={'NWNomadCompactIvory','NWNomadCompactForest','NWNomadCompactIvoryArmored','NWNomadCompactForestArmored',
  'NWNomadMotorhomeIvory','NWNomadMotorhomeForest','NWNomadMotorhomeIvoryArmored','NWNomadMotorhomeForestArmored'}
@@ -72,10 +73,29 @@ local function currentVehicle()
  findVehicles();local v=assert(N.vehicles[N.index],'Owned exterior fixture not loaded')
  assert(v:getScriptName()=='Base.'..names[N.index]);return v
 end
+local moveableCustomField
+local function customMoveableItem(item)
+ if not moveableCustomField then
+  -- An unattached native prototype supplies the base class's field even for
+  -- Radio subclasses. It enters no inventory/world and is never persisted.
+  local prototype=assert(instanceItem('Moveables.Moveable'))
+  for fieldIndex=0,getNumClassFields(prototype)-1 do local field=getClassField(prototype,fieldIndex)
+   if field:getName()=='customItem' then moveableCustomField=field;break end
+  end
+  assert(moveableCustomField,'Cannot verify native Moveable.customItem load policy')
+ end
+ return getClassFieldVal(item,moveableCustomField)
+end
 local function itemSnapshot(container)
  local out={}
  for i=0,container:getItems():size()-1 do local item=container:getItems():get(i)
-  local row={kind=item:getFullType(),condition=item:getCondition()}
+  local kind=item:getFullType();local moveable=instanceof(item,'Moveable')
+  local sprite=moveable and item:getWorldSprite() or nil
+  local customItem
+  if moveable and sprite and sprite:find('%S') then customItem=customMoveableItem(item) end
+  local stable,flag=stableItemKind(kind,sprite,moveable,customItem)
+  local row={kind=stable,condition=item:getCondition()}
+  if flag then row.world_sprite=sprite;log('NATIVE_MOVEABLE_TYPE_ALIAS',N.index,item:getID(),kind,stable,sprite) end
   if instanceof(item,'InventoryContainer') then row.contents=itemSnapshot(item:getInventory()) end
   local fluid=item:getFluidContainer();if fluid then row.fluid=fluid:getAmount() end
   out[tostring(item:getID())]=row

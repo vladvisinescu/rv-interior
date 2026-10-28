@@ -44,6 +44,25 @@ extra=r'''
           v3(p,"AmbientColour",1,1,1);state[cells[at]]=0;glUniformMatrix4fv(glGetUniformLocation(p,"TextureDamage1Enables1"),1,GL_TRUE,state);
         }
         printf("pane=%d changed=%d\n",at,changed); require(changed>20,"moderate window damage must produce readable crack coverage");cracked+=changed;
+        if(at==0){
+          // Measured endpoints of the shipped cab-glass atlas, with its native
+          // 0.55 alpha: the old pale fracture passes a dark synthetic texel but
+          // disappears on these actual pale surfaces.
+          const float cab[][3]={{165/255.0,184/255.0,186/255.0},{183/255.0,203/255.0,204/255.0}};
+          for(int material=0;material<2;material++){
+            tex(p,0,"Texture0",cab[material][0],cab[material][1],cab[material][2],1);int readable=0;
+            for(int x=0;x<32;x++)for(int y=0;y<32;y++){
+              nomadProbe(p,-10+x*.64,12+y*.24,points[at][2]*lengthScale);
+              sample(p,pixel);int healthy=pixel[0];state[10]=1;
+              glUniformMatrix4fv(glGetUniformLocation(p,"TextureDamage1Enables1"),1,GL_TRUE,state);sample(p,pixel);
+              if(abs((int)pixel[0]-healthy)*.55>10)readable++;
+              state[10]=0;glUniformMatrix4fv(glGetUniformLocation(p,"TextureDamage1Enables1"),1,GL_TRUE,state);
+            }
+            require(readable>20,"actual pale cab atlas fracture contrast through native alpha");
+            printf("cab material=%d readable=%d\n",material,readable);
+          }
+          tex(p,0,"Texture0",.055,.075,.085,1);
+        }
       }
       if(!door){
         int expected=strstr(argv[2],"LargeBody")?2:10;
@@ -100,7 +119,8 @@ for name in ('NW_MotorhomeBody','NW_MotorhomeLargeBody','NW_MotorhomeDriverDoor'
     assert result.returncode==0,logs[-1]
 for name,old,new,reason in [('NW_MotorhomeBody','return state[2][2];','return state[0][0];','window removal isolation'),
                            ('NW_MotorhomeBody','nomadLocal.z < -9.0','nomadLocal.z < 0.0','window removal isolation'),
-                           ('NW_MotorhomeDriverDoor','return first[1][0];','return 0.0;','native panel condition progressive scuffs')]:
+                           ('NW_MotorhomeDriverDoor','return first[1][0];','return 0.0;','native panel condition progressive scuffs'),
+                           ('NW_MotorhomeBody','vec3(0.30,0.34,0.35)','vec3(0.77,0.80,0.81)','actual pale cab atlas fracture contrast')]:
     fragment=(stage/(name+'.frag')).read_text();assert old in fragment
     wrong=work/(name+'-corrupt.frag');wrong.write_text(fragment.replace(old,new,1))
     result=subprocess.run([str(exe),str(work/(name+'.vert')),str(wrong),'--door' if 'Door' in name else '--contact'],capture_output=True,text=True)

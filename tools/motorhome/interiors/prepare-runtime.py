@@ -39,6 +39,8 @@ def helper_code():
         rows=['{'+','.join((str(r['x']),str(r['y']),json.dumps(r['sprite'])))+'}' for r in layout['furniture']+layout['floor_overlays']]
         config.append(f'{family}={{length={layout["size"][1]},room={json.dumps(layout["room_name"])},objects={{'+','.join(rows)+'}}')
     code=(HERE/'native-trial.lua').read_text().replace('-- INSERT_LAYOUTS', 'local layouts={'+','.join(config)+'}')
+    identity=(HERE/'item_identity.lua').read_text()
+    code=code.replace('-- INSERT_ITEM_IDENTITY','local stableItemKind=(function()\n'+identity+'\nend)()')
     code=code.replace('RVInteriorRepair_NomadLiving_20261027_Run51',WORLD)
     if '--bodywork-inspection' in sys.argv:
         # Reuse the already accepted ordinary mechanics/action implementation,

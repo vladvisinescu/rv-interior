@@ -61,7 +61,12 @@ vec3 nomadDamage(vec3 paint, vec3 mask) {
         float secondary=(1.0-smoothstep(coverage*0.3,coverage*0.7,abs(sin(angle*7.0-r*11.0))*r/7.0));
         secondary*=1.0-smoothstep(0.65,0.95,r);
         crack=clamp((crack+0.7*severe*secondary)*max(moderate,severe),0.0,1.0);
-        return mix(paint,vec3(0.77,0.80,0.81),crack*0.9);
+        // The actual cab atlas is pale blue-grey (roughly 0.70/0.79/0.79),
+        // unlike the darker living panes. Pale fractures disappear against it.
+        // Use a darker fracture on the cab only; healthy glass stays exact.
+        vec3 fractureTone = nomadLocal.z < -9.0
+            ? vec3(0.30,0.34,0.35) : vec3(0.77,0.80,0.81);
+        return mix(paint,fractureTone,crack*0.9);
     }
     float lamps=lampZone(mask,vec3(0.25,0,0))+lampZone(mask,vec3(0.75,0,0))
         +lampZone(mask,vec3(0,0.75,0))+lampZone(mask,vec3(0,0.25,0))

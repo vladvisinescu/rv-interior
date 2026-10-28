@@ -323,7 +323,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "0ed2badaafbdf7910b0947344c206dc7d830a42d88a86cac89cb7a66046a7cd9",
-        "mask": "ddb329105ac3e399ca8ff1ecb59505dc2904ad498934fe40a87c8c030d47e7e4",
+        "mask": "88240128d5a77e7d2e0985cea2234c70156ea2f6817f84899cd0091d1b556b5b",
         "lights": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
       },
       "triangles": 21308,
@@ -523,7 +523,7 @@
       ],
       "ownership_file": "NW_FinishedCompactIvoryBase-owners.json",
       "ownership_sha256": "ec1d0a1a4d0b0eadcbbb5fc8f9645bab561ae91eaea8a403c44615c7c3a9e419",
-      "fbx_sha256": "4f0ab0db136002b8513187effe7268d915f0b9c24683765b749629a634dc698a",
+      "fbx_sha256": "ee58384c5e0aabdb4db7363073b9a328741b516d287f212acec35e89efd081a2",
       "surface": {
         "revision": "mask-alpha-contact-v1",
         "source_fbx_sha256": "c6c15c87b37e7682d244483e0b97cfd535c3c454c20824120fca8706e2fb0b62",
@@ -552,28 +552,112 @@
         "visibility_max": 255,
         "ambient_only": true
       },
-      "native_imported_vertices": 41530,
+      "native_imported_vertices": 34458,
       "ownership_path": "tools/motorhome/owners/NW_FinishedCompactIvoryBase-owners.json",
       "files": [
-        {
-          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryBase.fbx",
-          "sha256": "4f0ab0db136002b8513187effe7268d915f0b9c24683765b749629a634dc698a"
-        },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase.png",
           "sha256": "0ed2badaafbdf7910b0947344c206dc7d830a42d88a86cac89cb7a66046a7cd9"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase_Mask.png",
-          "sha256": "ddb329105ac3e399ca8ff1ecb59505dc2904ad498934fe40a87c8c030d47e7e4"
+          "sha256": "88240128d5a77e7d2e0985cea2234c70156ea2f6817f84899cd0091d1b556b5b"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryBase_Lights.png",
           "sha256": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryBase.fbx",
+          "sha256": "ee58384c5e0aabdb4db7363073b9a328741b516d287f212acec35e89efd081a2"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryBase_DriverDoor.fbx",
+          "sha256": "39c8a3bb4d263abe8343e7cabad33b24905abefe29b4fd58afa4ac7f3ad1176a"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryBase_PassengerDoor.fbx",
+          "sha256": "8b9bfbff0d1b53149fa7230e8ffcae761fb095272c238b8ecd21c3771be82477"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryBase_RearDoor.fbx",
+          "sha256": "570fdc0b1899347bbfa81168607a081f4bdde5287f8ebab6ba8afe99c7a8c116"
         }
       ],
       "source_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
-      "vehicle": "Base.NWNomadCompactIvory"
+      "vehicle": "Base.NWNomadCompactIvory",
+      "parts": [
+        {
+          "name": "NW_FinishedCompactIvoryBase",
+          "group": "fixed",
+          "sha256": "ee58384c5e0aabdb4db7363073b9a328741b516d287f212acec35e89efd081a2",
+          "faces": 8350,
+          "native_corners": 34480,
+          "imported_vertices": 34458,
+          "triangles": 17780
+        },
+        {
+          "name": "NW_FinishedCompactIvoryBase_DriverDoor",
+          "group": "left_cab",
+          "sha256": "39c8a3bb4d263abe8343e7cabad33b24905abefe29b4fd58afa4ac7f3ad1176a",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadCompactDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2464,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedCompactIvoryBase_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "8b9bfbff0d1b53149fa7230e8ffcae761fb095272c238b8ecd21c3771be82477",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadCompactPassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2464,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedCompactIvoryBase_RearDoor",
+          "group": "rear",
+          "sha256": "570fdc0b1899347bbfa81168607a081f4bdde5287f8ebab6ba8afe99c7a8c116",
+          "faces": 536,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            27.42000102996826
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadCompactRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "native_corners": 2144,
+          "imported_vertices": 2144,
+          "triangles": 1072
+        }
+      ],
+      "native_parts": 37,
+      "windshield_guard": null,
+      "editable_master_sha256": "7f82e64dd79d924d1cdc659e592ebbebf1d731eea75c4ba4f064c251f1caffca",
+      "source_fused_fbx_sha256": "4f0ab0db136002b8513187effe7268d915f0b9c24683765b749629a634dc698a",
+      "assembly_triangles_excluding_road_wheels": 21308,
+      "assembly_imported_vertices_excluding_road_wheels": 41530,
+      "original_owner_certificate_scope": "Complete predecessor surface; fixed/leaf partition conserves it, then appends separately certified guards"
     },
     {
       "name": "NW_FinishedCompactForestBase",
@@ -878,7 +962,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "d9500389ba381d14612207fb5e625851ecacbe8ade09e1637d657a7865a8502b",
-        "mask": "66290c2a9940da2fecf9bfde54f55fc4a4f033c4d564e3f0385e0bc9a84ac0cf",
+        "mask": "77426b6e2614ee15774b9df2d1f2be74834f6589cb6f54efac37401b7e098ccb",
         "lights": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
       },
       "triangles": 21308,
@@ -1078,7 +1162,7 @@
       ],
       "ownership_file": "NW_FinishedCompactForestBase-owners.json",
       "ownership_sha256": "1fc67f19e14f7638ef10c8a9f1eaed78a07b8823764ace8b75abbd433a199b9d",
-      "fbx_sha256": "d3af56b1a5f7d538c44d9c6a26ec243826c9bf8b79e6a13550753f2d5e90b0e8",
+      "fbx_sha256": "bffee8015c3558d6e5639f0b599d37d06b0144796bdd968717cfefc46738bb77",
       "surface": {
         "revision": "mask-alpha-contact-v1",
         "source_fbx_sha256": "d6d93af73a1091cd7c732056f48a007514cb274f474f5e8d68f15b67aa0949cf",
@@ -1107,28 +1191,112 @@
         "visibility_max": 255,
         "ambient_only": true
       },
-      "native_imported_vertices": 41530,
+      "native_imported_vertices": 34458,
       "ownership_path": "tools/motorhome/owners/NW_FinishedCompactForestBase-owners.json",
       "files": [
-        {
-          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestBase.fbx",
-          "sha256": "d3af56b1a5f7d538c44d9c6a26ec243826c9bf8b79e6a13550753f2d5e90b0e8"
-        },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase.png",
           "sha256": "d9500389ba381d14612207fb5e625851ecacbe8ade09e1637d657a7865a8502b"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase_Mask.png",
-          "sha256": "66290c2a9940da2fecf9bfde54f55fc4a4f033c4d564e3f0385e0bc9a84ac0cf"
+          "sha256": "77426b6e2614ee15774b9df2d1f2be74834f6589cb6f54efac37401b7e098ccb"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestBase_Lights.png",
           "sha256": "8ac11731c5e4c77ff5c78b87c7bbc583680e33ee31d4528f81bb12f41bfd074b"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestBase.fbx",
+          "sha256": "bffee8015c3558d6e5639f0b599d37d06b0144796bdd968717cfefc46738bb77"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestBase_DriverDoor.fbx",
+          "sha256": "784ab42cc9d4f8508238db5d18a1ba86bb23f57f8007ebaed75c002e98bc6fc9"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestBase_PassengerDoor.fbx",
+          "sha256": "4cf0da1ef222aa7ca5f5f78db87b23709a615eac3183827e60a303ad6b7a454a"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestBase_RearDoor.fbx",
+          "sha256": "da911c8908d49db101a99eb0853f8a6c1af1be22e1e22d81f59bc1d58f5978cb"
         }
       ],
       "source_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
-      "vehicle": "Base.NWNomadCompactForest"
+      "vehicle": "Base.NWNomadCompactForest",
+      "parts": [
+        {
+          "name": "NW_FinishedCompactForestBase",
+          "group": "fixed",
+          "sha256": "bffee8015c3558d6e5639f0b599d37d06b0144796bdd968717cfefc46738bb77",
+          "faces": 8350,
+          "native_corners": 34480,
+          "imported_vertices": 34458,
+          "triangles": 17780
+        },
+        {
+          "name": "NW_FinishedCompactForestBase_DriverDoor",
+          "group": "left_cab",
+          "sha256": "784ab42cc9d4f8508238db5d18a1ba86bb23f57f8007ebaed75c002e98bc6fc9",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadCompactDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2464,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedCompactForestBase_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "4cf0da1ef222aa7ca5f5f78db87b23709a615eac3183827e60a303ad6b7a454a",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadCompactPassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2464,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedCompactForestBase_RearDoor",
+          "group": "rear",
+          "sha256": "da911c8908d49db101a99eb0853f8a6c1af1be22e1e22d81f59bc1d58f5978cb",
+          "faces": 536,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            27.42000102996826
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadCompactRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "native_corners": 2144,
+          "imported_vertices": 2144,
+          "triangles": 1072
+        }
+      ],
+      "native_parts": 37,
+      "windshield_guard": null,
+      "editable_master_sha256": "7f82e64dd79d924d1cdc659e592ebbebf1d731eea75c4ba4f064c251f1caffca",
+      "source_fused_fbx_sha256": "d3af56b1a5f7d538c44d9c6a26ec243826c9bf8b79e6a13550753f2d5e90b0e8",
+      "assembly_triangles_excluding_road_wheels": 21308,
+      "assembly_imported_vertices_excluding_road_wheels": 41530,
+      "original_owner_certificate_scope": "Complete predecessor surface; fixed/leaf partition conserves it, then appends separately certified guards"
     },
     {
       "name": "NW_FinishedCompactIvoryArmored",
@@ -1543,7 +1711,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429",
-        "mask": "d7efd2f8c5e71831242bebd10a91355f851e9b747e698ce6ba1cd0275278b5c1",
+        "mask": "ecf7d33f7732570334c95d711059e0d8265f104fe62784e7ae56c28fca498e16",
         "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
       },
       "triangles": 28220,
@@ -1743,7 +1911,7 @@
       ],
       "ownership_file": "NW_FinishedCompactIvoryArmored-owners.json",
       "ownership_sha256": "366cc93af013b591f7a1ed4cc7c55b9d9f6503949e3d825ae355658a82554f69",
-      "fbx_sha256": "fe8514cbd2ed246da67f09b5039fe1ee7454fb794d2f2c7a5a38366d24b4db18",
+      "fbx_sha256": "7c6106d94dce63b9c17d255a739de1ef422732cf8527a948ddb7e093be4eb62d",
       "surface": {
         "revision": "mask-alpha-contact-v1",
         "source_fbx_sha256": "8dd2c536b6c3989988e75f6403256da0f03723fbc3f1fd4a1fb95af57c30682d",
@@ -1772,28 +1940,123 @@
         "visibility_max": 255,
         "ambient_only": true
       },
-      "native_imported_vertices": 55065,
+      "native_imported_vertices": 58201,
       "ownership_path": "tools/motorhome/owners/NW_FinishedCompactIvoryArmored-owners.json",
       "files": [
-        {
-          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored.fbx",
-          "sha256": "fe8514cbd2ed246da67f09b5039fe1ee7454fb794d2f2c7a5a38366d24b4db18"
-        },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored.png",
           "sha256": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored_Mask.png",
-          "sha256": "d7efd2f8c5e71831242bebd10a91355f851e9b747e698ce6ba1cd0275278b5c1"
+          "sha256": "ecf7d33f7732570334c95d711059e0d8265f104fe62784e7ae56c28fca498e16"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactIvoryArmored_Lights.png",
           "sha256": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored.fbx",
+          "sha256": "7c6106d94dce63b9c17d255a739de1ef422732cf8527a948ddb7e093be4eb62d"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored_DriverDoor.fbx",
+          "sha256": "70ba82f495705ce2898f62a0f819178917ac32c26632ad93623356a789f9281d"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored_PassengerDoor.fbx",
+          "sha256": "4bee1f77f6eb6027af2ed63bea06b69f8f2e249a31751c9db572bca794b772cb"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactIvoryArmored_RearDoor.fbx",
+          "sha256": "98027b33dc9fafc7e777b4d43ab2ca726ef523c3f2d7a958337a2849f494e268"
         }
       ],
       "source_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
-      "vehicle": "Base.NWNomadCompactIvoryArmored"
+      "vehicle": "Base.NWNomadCompactIvoryArmored",
+      "parts": [
+        {
+          "name": "NW_FinishedCompactIvoryArmored",
+          "group": "fixed",
+          "sha256": "7c6106d94dce63b9c17d255a739de1ef422732cf8527a948ddb7e093be4eb62d",
+          "faces": 11638,
+          "native_corners": 58220,
+          "imported_vertices": 58201,
+          "triangles": 29832
+        },
+        {
+          "name": "NW_FinishedCompactIvoryArmored_DriverDoor",
+          "group": "left_cab",
+          "sha256": "70ba82f495705ce2898f62a0f819178917ac32c26632ad93623356a789f9281d",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadCompactDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2468,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedCompactIvoryArmored_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "4bee1f77f6eb6027af2ed63bea06b69f8f2e249a31751c9db572bca794b772cb",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadCompactPassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2468,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedCompactIvoryArmored_RearDoor",
+          "group": "rear",
+          "sha256": "98027b33dc9fafc7e777b4d43ab2ca726ef523c3f2d7a958337a2849f494e268",
+          "faces": 554,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            27.42000102996826
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadCompactRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "native_corners": 2216,
+          "imported_vertices": 2216,
+          "triangles": 1108
+        }
+      ],
+      "native_parts": 37,
+      "windshield_guard": {
+        "name": "NW_FinishedCompactIvoryArmored",
+        "file": "NW_FinishedCompactIvoryArmored.json",
+        "sha256": "8fef0da0e11317cc335b70c510933fb4b7d244a0d1018f5b52a493415f2050f7",
+        "faces": 2556,
+        "corners": 10288,
+        "triangles": 5176,
+        "corner_signature": "d2fb0b60ac2168c63da322742ea946e5e951c894ff6d5765a14ac48d274c841d",
+        "source_gallery_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+        "fixed_owner": true,
+        "contact_excluded": true
+      },
+      "editable_master_sha256": "7f82e64dd79d924d1cdc659e592ebbebf1d731eea75c4ba4f064c251f1caffca",
+      "source_fused_fbx_sha256": "fe8514cbd2ed246da67f09b5039fe1ee7454fb794d2f2c7a5a38366d24b4db18",
+      "assembly_triangles_excluding_road_wheels": 33396,
+      "assembly_imported_vertices_excluding_road_wheels": 65353,
+      "original_owner_certificate_scope": "Complete predecessor surface; fixed/leaf partition conserves it, then appends separately certified guards"
     },
     {
       "name": "NW_FinishedCompactForestArmored",
@@ -2208,7 +2471,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f",
-        "mask": "3038ac5eebd5ac2288a9d9484cf5e84dafe656d47a82e49426ef54cce6e34b53",
+        "mask": "2da436f1b43b199b62b3654425cedd1f21ba4f361df7a0170300104e9290e855",
         "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
       },
       "triangles": 28220,
@@ -2408,7 +2671,7 @@
       ],
       "ownership_file": "NW_FinishedCompactForestArmored-owners.json",
       "ownership_sha256": "44afa99999e06df63a8e4a596a9272725b84ac96566f9d65bf207f0c3cc4a923",
-      "fbx_sha256": "db67fea96cc8ca82ac6bda36f21e7b4c1a6fbb59157bbfd51b9fe87fa9d71301",
+      "fbx_sha256": "e0475687e0c6323ceed7ef7d3171ac63b54a8a8c19a585b905ef6ba9da7cd700",
       "surface": {
         "revision": "mask-alpha-contact-v1",
         "source_fbx_sha256": "d1604f73ad845eb73807958acfcde9a5c66a6f3a9b8616fe073f02ef901f962a",
@@ -2437,28 +2700,123 @@
         "visibility_max": 255,
         "ambient_only": true
       },
-      "native_imported_vertices": 55065,
+      "native_imported_vertices": 58201,
       "ownership_path": "tools/motorhome/owners/NW_FinishedCompactForestArmored-owners.json",
       "files": [
-        {
-          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestArmored.fbx",
-          "sha256": "db67fea96cc8ca82ac6bda36f21e7b4c1a6fbb59157bbfd51b9fe87fa9d71301"
-        },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored.png",
           "sha256": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored_Mask.png",
-          "sha256": "3038ac5eebd5ac2288a9d9484cf5e84dafe656d47a82e49426ef54cce6e34b53"
+          "sha256": "2da436f1b43b199b62b3654425cedd1f21ba4f361df7a0170300104e9290e855"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedCompactForestArmored_Lights.png",
           "sha256": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestArmored.fbx",
+          "sha256": "e0475687e0c6323ceed7ef7d3171ac63b54a8a8c19a585b905ef6ba9da7cd700"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestArmored_DriverDoor.fbx",
+          "sha256": "228f093498a409117054e3eecc7661bffa49a53eaeafed420c897cca7a89e780"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestArmored_PassengerDoor.fbx",
+          "sha256": "1fb611c45aa5d34f00148afdace2222e51936912c0027d923a32d83ded648a41"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedCompactForestArmored_RearDoor.fbx",
+          "sha256": "202f626d7a78f415567be2326eec5115917d26a4a7216549c6c8916687f1cf9d"
         }
       ],
       "source_sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2",
-      "vehicle": "Base.NWNomadCompactForestArmored"
+      "vehicle": "Base.NWNomadCompactForestArmored",
+      "parts": [
+        {
+          "name": "NW_FinishedCompactForestArmored",
+          "group": "fixed",
+          "sha256": "e0475687e0c6323ceed7ef7d3171ac63b54a8a8c19a585b905ef6ba9da7cd700",
+          "faces": 11638,
+          "native_corners": 58220,
+          "imported_vertices": 58201,
+          "triangles": 29832
+        },
+        {
+          "name": "NW_FinishedCompactForestArmored_DriverDoor",
+          "group": "left_cab",
+          "sha256": "228f093498a409117054e3eecc7661bffa49a53eaeafed420c897cca7a89e780",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadCompactDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2468,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedCompactForestArmored_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "1fb611c45aa5d34f00148afdace2222e51936912c0027d923a32d83ded648a41",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -10.770000219345093
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadCompactPassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2468,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedCompactForestArmored_RearDoor",
+          "group": "rear",
+          "sha256": "202f626d7a78f415567be2326eec5115917d26a4a7216549c6c8916687f1cf9d",
+          "faces": 554,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            27.42000102996826
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadCompactRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "native_corners": 2216,
+          "imported_vertices": 2216,
+          "triangles": 1108
+        }
+      ],
+      "native_parts": 37,
+      "windshield_guard": {
+        "name": "NW_FinishedCompactForestArmored",
+        "file": "NW_FinishedCompactForestArmored.json",
+        "sha256": "0eff6d78f4ca1b8536c11d77ea9a42ff51b6fae434b9ab9147f1f7f6743f5a3c",
+        "faces": 2556,
+        "corners": 10288,
+        "triangles": 5176,
+        "corner_signature": "d2fb0b60ac2168c63da322742ea946e5e951c894ff6d5765a14ac48d274c841d",
+        "source_gallery_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+        "fixed_owner": true,
+        "contact_excluded": true
+      },
+      "editable_master_sha256": "7f82e64dd79d924d1cdc659e592ebbebf1d731eea75c4ba4f064c251f1caffca",
+      "source_fused_fbx_sha256": "db67fea96cc8ca82ac6bda36f21e7b4c1a6fbb59157bbfd51b9fe87fa9d71301",
+      "assembly_triangles_excluding_road_wheels": 33396,
+      "assembly_imported_vertices_excluding_road_wheels": 65353,
+      "original_owner_certificate_scope": "Complete predecessor surface; fixed/leaf partition conserves it, then appends separately certified guards"
     },
     {
       "name": "NW_FinishedMotorhomeIvoryBase",
@@ -2785,7 +3143,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "2d1dc09c1abe595345fdc667af0e028858cb41d27084e48f7081c13ff5cf2254",
-        "mask": "b18b2966283acf9d4be80537baf3d059edf29a872e78b63969f6b32c6522000e",
+        "mask": "6c08c3b92baebf7cdf26257d82c0ca4486d7607090bd8b64c75059f5e59d713c",
         "lights": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
       },
       "triangles": 23284,
@@ -2985,7 +3343,7 @@
       ],
       "ownership_file": "NW_FinishedMotorhomeIvoryBase-owners.json",
       "ownership_sha256": "1d1c5b5ec4afbd687baa938f6477a49596a2ae1aca846fff8ad6ee399b050c5b",
-      "fbx_sha256": "838bf3b797a687c347cb58ccfe1c2c290d0efe6da70fe108f0238afc423511bd",
+      "fbx_sha256": "4ada9aab55ad5421d43a393905d6cd44ecbe35003e7cf9381b1a98e611eaf2a2",
       "surface": {
         "revision": "mask-alpha-contact-v1",
         "source_fbx_sha256": "235ce55d0a03489eada260cbe790b39c8336aec157c74d86d782bad72216e88d",
@@ -3014,28 +3372,112 @@
         "visibility_max": 255,
         "ambient_only": true
       },
-      "native_imported_vertices": 45185,
+      "native_imported_vertices": 38105,
       "ownership_path": "tools/motorhome/owners/NW_FinishedMotorhomeIvoryBase-owners.json",
       "files": [
-        {
-          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase.fbx",
-          "sha256": "838bf3b797a687c347cb58ccfe1c2c290d0efe6da70fe108f0238afc423511bd"
-        },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase.png",
           "sha256": "2d1dc09c1abe595345fdc667af0e028858cb41d27084e48f7081c13ff5cf2254"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase_Mask.png",
-          "sha256": "b18b2966283acf9d4be80537baf3d059edf29a872e78b63969f6b32c6522000e"
+          "sha256": "6c08c3b92baebf7cdf26257d82c0ca4486d7607090bd8b64c75059f5e59d713c"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryBase_Lights.png",
           "sha256": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase.fbx",
+          "sha256": "4ada9aab55ad5421d43a393905d6cd44ecbe35003e7cf9381b1a98e611eaf2a2"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase_DriverDoor.fbx",
+          "sha256": "bc1749f9ca538ea30a30afa6636423b4df21364aa34e6fabf1858b5b6d78790a"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase_PassengerDoor.fbx",
+          "sha256": "8dde0ce120ab586a1af27906f729e1d1d9042122097a4842057a72721001c258"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryBase_RearDoor.fbx",
+          "sha256": "287a5f3057ef45ac760f0349e9397e0cce2a35a9b76b7614bdda4cf1d8d24836"
         }
       ],
       "source_sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6",
-      "vehicle": "Base.NWNomadMotorhomeIvory"
+      "vehicle": "Base.NWNomadMotorhomeIvory",
+      "parts": [
+        {
+          "name": "NW_FinishedMotorhomeIvoryBase",
+          "group": "fixed",
+          "sha256": "4ada9aab55ad5421d43a393905d6cd44ecbe35003e7cf9381b1a98e611eaf2a2",
+          "faces": 9186,
+          "native_corners": 38128,
+          "imported_vertices": 38105,
+          "triangles": 19756
+        },
+        {
+          "name": "NW_FinishedMotorhomeIvoryBase_DriverDoor",
+          "group": "left_cab",
+          "sha256": "bc1749f9ca538ea30a30afa6636423b4df21364aa34e6fabf1858b5b6d78790a",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -12.70859956741333
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadMotorhomeDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2468,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedMotorhomeIvoryBase_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "8dde0ce120ab586a1af27906f729e1d1d9042122097a4842057a72721001c258",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -12.70859956741333
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadMotorhomePassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2468,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedMotorhomeIvoryBase_RearDoor",
+          "group": "rear",
+          "sha256": "287a5f3057ef45ac760f0349e9397e0cce2a35a9b76b7614bdda4cf1d8d24836",
+          "faces": 536,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            32.35559940338135
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadMotorhomeRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "native_corners": 2144,
+          "imported_vertices": 2144,
+          "triangles": 1072
+        }
+      ],
+      "native_parts": 37,
+      "windshield_guard": null,
+      "editable_master_sha256": "741e257ed087353b593299147d83889c2ec35808b120be89da489bd7784ab347",
+      "source_fused_fbx_sha256": "838bf3b797a687c347cb58ccfe1c2c290d0efe6da70fe108f0238afc423511bd",
+      "assembly_triangles_excluding_road_wheels": 23284,
+      "assembly_imported_vertices_excluding_road_wheels": 45185,
+      "original_owner_certificate_scope": "Complete predecessor surface; fixed/leaf partition conserves it, then appends separately certified guards"
     },
     {
       "name": "NW_FinishedMotorhomeForestBase",
@@ -3362,7 +3804,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "33f72068169868c6e333929983565a2d11ecf651549513baf36baa377ca34c55",
-        "mask": "7a9ec5e1393cc3cc20902e58aa1307e4ccc04d46b35cbffcb85e4f1fc06e6275",
+        "mask": "a3dcdedc61ca55d71eaa6721264b67bf2e9779ec144c16fead749bc6cb68f1f0",
         "lights": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
       },
       "triangles": 23284,
@@ -3562,7 +4004,7 @@
       ],
       "ownership_file": "NW_FinishedMotorhomeForestBase-owners.json",
       "ownership_sha256": "a1bf0940bc522da3c6f53c4858f1b5d327ed54ebefc9c0b195027508a4e668dd",
-      "fbx_sha256": "234db44b8bf5896b805050eaee0340fbf408c4727f9b52da993610cba837dc64",
+      "fbx_sha256": "85b68a6d77d10986b5573a27e7cf7454e94757873e7cb4f2976abfadecb58eec",
       "surface": {
         "revision": "mask-alpha-contact-v1",
         "source_fbx_sha256": "e8ac8bd53220f8d4c793c9558f74e56646894ca5986e253b3f998de989a46b0e",
@@ -3591,28 +4033,112 @@
         "visibility_max": 255,
         "ambient_only": true
       },
-      "native_imported_vertices": 45185,
+      "native_imported_vertices": 38105,
       "ownership_path": "tools/motorhome/owners/NW_FinishedMotorhomeForestBase-owners.json",
       "files": [
-        {
-          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase.fbx",
-          "sha256": "234db44b8bf5896b805050eaee0340fbf408c4727f9b52da993610cba837dc64"
-        },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase.png",
           "sha256": "33f72068169868c6e333929983565a2d11ecf651549513baf36baa377ca34c55"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase_Mask.png",
-          "sha256": "7a9ec5e1393cc3cc20902e58aa1307e4ccc04d46b35cbffcb85e4f1fc06e6275"
+          "sha256": "a3dcdedc61ca55d71eaa6721264b67bf2e9779ec144c16fead749bc6cb68f1f0"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestBase_Lights.png",
           "sha256": "5d66decf471aef28c1d1121a08eb8e787fda6d556a234859fa5112420cd7e2c5"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase.fbx",
+          "sha256": "85b68a6d77d10986b5573a27e7cf7454e94757873e7cb4f2976abfadecb58eec"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase_DriverDoor.fbx",
+          "sha256": "790132dd254250d7bc517c82ba85efc1d4ec73f512411032d14af347fc6657e4"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase_PassengerDoor.fbx",
+          "sha256": "803fe549fe1480a6bdbcac9e6c00781e4befafc85a79f58596d372844e8b8b91"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestBase_RearDoor.fbx",
+          "sha256": "b6b903180063938cebf0cf669879a094569f93274c6bf084f064b6314703e8cc"
         }
       ],
       "source_sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6",
-      "vehicle": "Base.NWNomadMotorhomeForest"
+      "vehicle": "Base.NWNomadMotorhomeForest",
+      "parts": [
+        {
+          "name": "NW_FinishedMotorhomeForestBase",
+          "group": "fixed",
+          "sha256": "85b68a6d77d10986b5573a27e7cf7454e94757873e7cb4f2976abfadecb58eec",
+          "faces": 9186,
+          "native_corners": 38128,
+          "imported_vertices": 38105,
+          "triangles": 19756
+        },
+        {
+          "name": "NW_FinishedMotorhomeForestBase_DriverDoor",
+          "group": "left_cab",
+          "sha256": "790132dd254250d7bc517c82ba85efc1d4ec73f512411032d14af347fc6657e4",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -12.70859956741333
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadMotorhomeDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2468,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedMotorhomeForestBase_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "803fe549fe1480a6bdbcac9e6c00781e4befafc85a79f58596d372844e8b8b91",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -12.70859956741333
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadMotorhomePassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2468,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedMotorhomeForestBase_RearDoor",
+          "group": "rear",
+          "sha256": "b6b903180063938cebf0cf669879a094569f93274c6bf084f064b6314703e8cc",
+          "faces": 536,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            32.35559940338135
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadMotorhomeRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "native_corners": 2144,
+          "imported_vertices": 2144,
+          "triangles": 1072
+        }
+      ],
+      "native_parts": 37,
+      "windshield_guard": null,
+      "editable_master_sha256": "741e257ed087353b593299147d83889c2ec35808b120be89da489bd7784ab347",
+      "source_fused_fbx_sha256": "234db44b8bf5896b805050eaee0340fbf408c4727f9b52da993610cba837dc64",
+      "assembly_triangles_excluding_road_wheels": 23284,
+      "assembly_imported_vertices_excluding_road_wheels": 45185,
+      "original_owner_certificate_scope": "Complete predecessor surface; fixed/leaf partition conserves it, then appends separately certified guards"
     },
     {
       "name": "NW_FinishedMotorhomeIvoryArmored",
@@ -4027,7 +4553,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429",
-        "mask": "c06a7e23fff55d75019a64de839c34ec4ccce043213e1ea2903f5384a47264cc",
+        "mask": "953ea9fec4453539353d5794d9e091e40d5ae138c19900648725a3c4937b83b0",
         "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
       },
       "triangles": 30196,
@@ -4227,7 +4753,7 @@
       ],
       "ownership_file": "NW_FinishedMotorhomeIvoryArmored-owners.json",
       "ownership_sha256": "419355df84449c1d5b1e74c6f199e8d7e8d14777e91a65efefd97b48f577529d",
-      "fbx_sha256": "b096ab6ac8301be1d62ef4e71d834dce33f84f8b50d0f588c5f6695801074738",
+      "fbx_sha256": "27a7c51b961eb1c81ec4b360db34809061484e1854cf89386b330bca22a41291",
       "surface": {
         "revision": "mask-alpha-contact-v1",
         "source_fbx_sha256": "3e9bb8862bf985c4a52c45478fab6dfd970840f9adbe3d4812549e5cd1240ad1",
@@ -4256,28 +4782,123 @@
         "visibility_max": 255,
         "ambient_only": true
       },
-      "native_imported_vertices": 58706,
+      "native_imported_vertices": 61848,
       "ownership_path": "tools/motorhome/owners/NW_FinishedMotorhomeIvoryArmored-owners.json",
       "files": [
-        {
-          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored.fbx",
-          "sha256": "b096ab6ac8301be1d62ef4e71d834dce33f84f8b50d0f588c5f6695801074738"
-        },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored.png",
           "sha256": "9c61d4d8645d9d0fd2cad877e82859234b1b806018179c681ba6dff29da39429"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored_Mask.png",
-          "sha256": "c06a7e23fff55d75019a64de839c34ec4ccce043213e1ea2903f5384a47264cc"
+          "sha256": "953ea9fec4453539353d5794d9e091e40d5ae138c19900648725a3c4937b83b0"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeIvoryArmored_Lights.png",
           "sha256": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored.fbx",
+          "sha256": "27a7c51b961eb1c81ec4b360db34809061484e1854cf89386b330bca22a41291"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored_DriverDoor.fbx",
+          "sha256": "200eb462b6999fda74415ed7cef9c1dd5ee0f81c02ad47c025fbdbaaf806c74f"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored_PassengerDoor.fbx",
+          "sha256": "110683b49b5ec48e27640aed953eb884016ce5c75b545d197272cd2e82c97eab"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeIvoryArmored_RearDoor.fbx",
+          "sha256": "41e55a447106d3ce8adb54adb882fc4d5e969661018d9b5eca774f5b172d4781"
         }
       ],
       "source_sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6",
-      "vehicle": "Base.NWNomadMotorhomeIvoryArmored"
+      "vehicle": "Base.NWNomadMotorhomeIvoryArmored",
+      "parts": [
+        {
+          "name": "NW_FinishedMotorhomeIvoryArmored",
+          "group": "fixed",
+          "sha256": "27a7c51b961eb1c81ec4b360db34809061484e1854cf89386b330bca22a41291",
+          "faces": 12474,
+          "native_corners": 61868,
+          "imported_vertices": 61848,
+          "triangles": 31808
+        },
+        {
+          "name": "NW_FinishedMotorhomeIvoryArmored_DriverDoor",
+          "group": "left_cab",
+          "sha256": "200eb462b6999fda74415ed7cef9c1dd5ee0f81c02ad47c025fbdbaaf806c74f",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -12.70859956741333
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadMotorhomeDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2465,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedMotorhomeIvoryArmored_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "110683b49b5ec48e27640aed953eb884016ce5c75b545d197272cd2e82c97eab",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -12.70859956741333
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadMotorhomePassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2465,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedMotorhomeIvoryArmored_RearDoor",
+          "group": "rear",
+          "sha256": "41e55a447106d3ce8adb54adb882fc4d5e969661018d9b5eca774f5b172d4781",
+          "faces": 554,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            32.35559940338135
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadMotorhomeRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "native_corners": 2216,
+          "imported_vertices": 2216,
+          "triangles": 1108
+        }
+      ],
+      "native_parts": 37,
+      "windshield_guard": {
+        "name": "NW_FinishedMotorhomeIvoryArmored",
+        "file": "NW_FinishedMotorhomeIvoryArmored.json",
+        "sha256": "db2a75451884e1564ab17f23ef6daf94bd9f0a2d5a963ba50cc4dcd25a6f32c6",
+        "faces": 2556,
+        "corners": 10288,
+        "triangles": 5176,
+        "corner_signature": "05d0681c46dc3df349600526dd5aa79e3e3d316037e720f5bf237899a84e8045",
+        "source_gallery_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+        "fixed_owner": true,
+        "contact_excluded": true
+      },
+      "editable_master_sha256": "741e257ed087353b593299147d83889c2ec35808b120be89da489bd7784ab347",
+      "source_fused_fbx_sha256": "b096ab6ac8301be1d62ef4e71d834dce33f84f8b50d0f588c5f6695801074738",
+      "assembly_triangles_excluding_road_wheels": 35372,
+      "assembly_imported_vertices_excluding_road_wheels": 68994,
+      "original_owner_certificate_scope": "Complete predecessor surface; fixed/leaf partition conserves it, then appends separately certified guards"
     },
     {
       "name": "NW_FinishedMotorhomeForestArmored",
@@ -4692,7 +5313,7 @@
       "physics_wheels": 4,
       "texture_sha256": {
         "texture": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f",
-        "mask": "b3ff72572e7f1bc406b308d52881e6c0672d058448143e7d1b4eec63fd8a8d1c",
+        "mask": "2ffbf3130fe2baae708d266187dd11d607b9bca7582b42325b755e24cc5c9359",
         "lights": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
       },
       "triangles": 30196,
@@ -4892,7 +5513,7 @@
       ],
       "ownership_file": "NW_FinishedMotorhomeForestArmored-owners.json",
       "ownership_sha256": "1c18ffbf8e6d4e9147748ce962d0c66a84f4717c0f72203f3294495802925ab1",
-      "fbx_sha256": "fd99858bb5fd943ff63dcdd4febf4b606060a68b1a7a4ee7116be4c57b59ad7a",
+      "fbx_sha256": "7021e01117c689293e529a3faa96cf5cf4dad3e2d4cc2b3158ea7531cfa0b5b3",
       "surface": {
         "revision": "mask-alpha-contact-v1",
         "source_fbx_sha256": "a303e8fa36e8ce9d862202818a53f1fea5c437353fe6a0b76913a5dbcdcfff9e",
@@ -4921,43 +5542,171 @@
         "visibility_max": 255,
         "ambient_only": true
       },
-      "native_imported_vertices": 58706,
+      "native_imported_vertices": 61848,
       "ownership_path": "tools/motorhome/owners/NW_FinishedMotorhomeForestArmored-owners.json",
       "files": [
-        {
-          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored.fbx",
-          "sha256": "fd99858bb5fd943ff63dcdd4febf4b606060a68b1a7a4ee7116be4c57b59ad7a"
-        },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored.png",
           "sha256": "b479d8899737ae2ba85e1eb90a15fd8f0a9cf4536724307be2db00123e1fef1f"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored_Mask.png",
-          "sha256": "b3ff72572e7f1bc406b308d52881e6c0672d058448143e7d1b4eec63fd8a8d1c"
+          "sha256": "2ffbf3130fe2baae708d266187dd11d607b9bca7582b42325b755e24cc5c9359"
         },
         {
           "path": "common/media/textures/Vehicles/NW_FinishedMotorhomeForestArmored_Lights.png",
           "sha256": "168f20a57a54b517618717e713db5d732247b5f2283fdd2ced42d166399494d1"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored.fbx",
+          "sha256": "7021e01117c689293e529a3faa96cf5cf4dad3e2d4cc2b3158ea7531cfa0b5b3"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored_DriverDoor.fbx",
+          "sha256": "070e61d53d79c5209ac64d945c162a15117ff2b26adda41e0d76fb934487de13"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored_PassengerDoor.fbx",
+          "sha256": "aeb8f88b1c6803d566c49d354d5a7fb64bda468dbb82fca6bdf4768131a32e91"
+        },
+        {
+          "path": "common/media/models_X/vehicles/NW_FinishedMotorhomeForestArmored_RearDoor.fbx",
+          "sha256": "6eef7cde0e814e65d9dc6a54be97eba514677927f5254dd56f4a09984e205037"
         }
       ],
       "source_sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6",
-      "vehicle": "Base.NWNomadMotorhomeForestArmored"
+      "vehicle": "Base.NWNomadMotorhomeForestArmored",
+      "parts": [
+        {
+          "name": "NW_FinishedMotorhomeForestArmored",
+          "group": "fixed",
+          "sha256": "7021e01117c689293e529a3faa96cf5cf4dad3e2d4cc2b3158ea7531cfa0b5b3",
+          "faces": 12474,
+          "native_corners": 61868,
+          "imported_vertices": 61848,
+          "triangles": 31808
+        },
+        {
+          "name": "NW_FinishedMotorhomeForestArmored_DriverDoor",
+          "group": "left_cab",
+          "sha256": "070e61d53d79c5209ac64d945c162a15117ff2b26adda41e0d76fb934487de13",
+          "faces": 626,
+          "pivot_fbx": [
+            -11.169999837875366,
+            10.09999966621399,
+            -12.70859956741333
+          ],
+          "open_degrees": -75,
+          "side": "Driver",
+          "clip": "NWNomadMotorhomeDriverClosing",
+          "hinge_bone": "NWNomadDriverHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2465,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedMotorhomeForestArmored_PassengerDoor",
+          "group": "right_cab",
+          "sha256": "aeb8f88b1c6803d566c49d354d5a7fb64bda468dbb82fca6bdf4768131a32e91",
+          "faces": 626,
+          "pivot_fbx": [
+            11.169999837875366,
+            10.09999966621399,
+            -12.70859956741333
+          ],
+          "open_degrees": 75,
+          "side": "Passenger",
+          "clip": "NWNomadMotorhomePassengerClosing",
+          "hinge_bone": "NWNomadPassengerHinge",
+          "native_corners": 2480,
+          "imported_vertices": 2465,
+          "triangles": 1228
+        },
+        {
+          "name": "NW_FinishedMotorhomeForestArmored_RearDoor",
+          "group": "rear",
+          "sha256": "6eef7cde0e814e65d9dc6a54be97eba514677927f5254dd56f4a09984e205037",
+          "faces": 554,
+          "pivot_fbx": [
+            -3.3300000429153442,
+            10.600000381469727,
+            32.35559940338135
+          ],
+          "open_degrees": -80,
+          "side": "Rear",
+          "clip": "NWNomadMotorhomeRearClosing",
+          "hinge_bone": "NWNomadRearHinge",
+          "native_corners": 2216,
+          "imported_vertices": 2216,
+          "triangles": 1108
+        }
+      ],
+      "native_parts": 37,
+      "windshield_guard": {
+        "name": "NW_FinishedMotorhomeForestArmored",
+        "file": "NW_FinishedMotorhomeForestArmored.json",
+        "sha256": "8b594d53eb5e17942f23b4fe265fed219ef2bb236059fad1c34ccd793925808f",
+        "faces": 2556,
+        "corners": 10288,
+        "triangles": 5176,
+        "corner_signature": "05d0681c46dc3df349600526dd5aa79e3e3d316037e720f5bf237899a84e8045",
+        "source_gallery_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+        "fixed_owner": true,
+        "contact_excluded": true
+      },
+      "editable_master_sha256": "741e257ed087353b593299147d83889c2ec35808b120be89da489bd7784ab347",
+      "source_fused_fbx_sha256": "fd99858bb5fd943ff63dcdd4febf4b606060a68b1a7a4ee7116be4c57b59ad7a",
+      "assembly_triangles_excluding_road_wheels": 35372,
+      "assembly_imported_vertices_excluding_road_wheels": 68994,
+      "original_owner_certificate_scope": "Complete predecessor surface; fixed/leaf partition conserves it, then appends separately certified guards"
     }
   ],
   "rendering": {
-    "native_acceptance": "pending for each delivery; consult dated evidence for scoped native results",
+    "native_acceptance": "Run64: all eight native daylight front/side views; moderate/severe cab fracture contrast; four fixed guards with three intermediate horizontal bars",
     "evidence": "docs/motorhome-cortado-transfer-20261026.md",
     "shader_files": [
       {
+        "path": "common/media/shaders/NW_MotorhomeRearDoor.frag",
+        "sha256": "e1e19ad075e5422c0d363020978e3972c92c19155d05ceb71ef49af73f4473d8"
+      },
+      {
+        "path": "common/media/shaders/NW_MotorhomePassengerDoor.vert",
+        "sha256": "399283fded3ab10a1944f6cc2fb1583681234f4509d4ced089c6019c9595e390"
+      },
+      {
+        "path": "common/media/shaders/NW_MotorhomeLargeBody_static.vert",
+        "sha256": "accbd6a8adc3072907b447ba8ac87cdbf809c425b03cd774e9e78541aaf13e0c"
+      },
+      {
+        "path": "common/media/shaders/NW_MotorhomeDriverDoor.vert",
+        "sha256": "399283fded3ab10a1944f6cc2fb1583681234f4509d4ced089c6019c9595e390"
+      },
+      {
+        "path": "common/media/shaders/NW_MotorhomePassengerDoor.frag",
+        "sha256": "455398a5345991000412ad6d949b1a2e693b9c9ae093443f6d717744eb7e46d1"
+      },
+      {
         "path": "common/media/shaders/NW_MotorhomeBody.frag",
-        "sha256": "14cbbfcaceb70736af4dd8c4a90c660543684665099310662e741005a81d4ebf"
+        "sha256": "c04aa0d4411bec599149908b8fb41eaff85a95532fe225b5ecf53a94f558fe1b"
+      },
+      {
+        "path": "common/media/shaders/NW_MotorhomeLargeBody.frag",
+        "sha256": "fcdf61cf1705aa01dddc096f41c1102b7c0baa604f7662714262bdaa1fd2154a"
+      },
+      {
+        "path": "common/media/shaders/NW_MotorhomeRearDoor.vert",
+        "sha256": "399283fded3ab10a1944f6cc2fb1583681234f4509d4ced089c6019c9595e390"
       },
       {
         "path": "common/media/shaders/NW_MotorhomeBody_static.vert",
-        "sha256": "33498971eed391379fe3f598147df69bc1166d8f95fd5fa701c47d743c2e3b4f"
+        "sha256": "accbd6a8adc3072907b447ba8ac87cdbf809c425b03cd774e9e78541aaf13e0c"
+      },
+      {
+        "path": "common/media/shaders/NW_MotorhomeDriverDoor.frag",
+        "sha256": "7a8d8cd840888434b388b550d2a7dd217d6142d51364cd90f77fbf3dfaba563c"
       }
-    ]
+    ],
+    "native_evidence": "docs/evidence/motorhome-integrated-20261027/native-visual-revalidation.json"
   },
   "refinement": {
     "revision": "shell-cab-v1",
@@ -4968,5 +5717,52 @@
     "revision": "mask-alpha-contact-v1",
     "evidence": "docs/motorhome-contact-20261027.md",
     "scope": "protected primary data and native contact UV checked; runtime acceptance scoped by dated evidence"
+  },
+  "assembly": {
+    "revision": "nomad-integrated-v1",
+    "original_predecessor": "7f1816e",
+    "rig_certificate": "09fdbba",
+    "guards": {
+      "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-windshield-bars-20261027/review-v3/Nomad_All_Eight_Windshield_Bars.blend",
+      "source_sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c",
+      "assets": [
+        {
+          "name": "NW_FinishedCompactIvoryArmored",
+          "file": "NW_FinishedCompactIvoryArmored.json",
+          "sha256": "8fef0da0e11317cc335b70c510933fb4b7d244a0d1018f5b52a493415f2050f7",
+          "faces": 2556,
+          "corners": 10288,
+          "triangles": 5176
+        },
+        {
+          "name": "NW_FinishedCompactForestArmored",
+          "file": "NW_FinishedCompactForestArmored.json",
+          "sha256": "0eff6d78f4ca1b8536c11d77ea9a42ff51b6fae434b9ab9147f1f7f6743f5a3c",
+          "faces": 2556,
+          "corners": 10288,
+          "triangles": 5176
+        },
+        {
+          "name": "NW_FinishedMotorhomeIvoryArmored",
+          "file": "NW_FinishedMotorhomeIvoryArmored.json",
+          "sha256": "db2a75451884e1564ab17f23ef6daf94bd9f0a2d5a963ba50cc4dcd25a6f32c6",
+          "faces": 2556,
+          "corners": 10288,
+          "triangles": 5176
+        },
+        {
+          "name": "NW_FinishedMotorhomeForestArmored",
+          "file": "NW_FinishedMotorhomeForestArmored.json",
+          "sha256": "8b594d53eb5e17942f23b4fe265fed219ef2bb236059fad1c34ccd793925808f",
+          "faces": 2556,
+          "corners": 10288,
+          "triangles": 5176
+        }
+      ]
+    },
+    "native_acceptance": "combined Mac SP warm/cold rooms; exterior visual/action scope in dated integration record",
+    "native_room_evidence": "docs/evidence/motorhome-integrated-20261027/native-warm-cold.json",
+    "native_doors": "24 rigged native leaves; fixed cab glazing; rear leaf owns central rear glass",
+    "native_exterior_evidence": "docs/evidence/motorhome-integrated-20261027/native-exterior-actions.json"
   }
 }

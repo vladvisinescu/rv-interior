@@ -1,5 +1,7 @@
 # Nomad interior prototype — 27 October 2026
 
+Latest delivery: [combined eight-variant integration, Mac acceptance and Deck sync](motorhome-integrated-20261027.md). The dated prototype results and pending states below describe this earlier checkpoint.
+
 Run55 completes bounded isolated-Mac singleplayer warm/cold acceptance on all
 eight variants. No canonical room promotion or saved-world migration.
 COD-117–119/122 remain open. The new 3×5 compact and 3×8 larger
