@@ -1,11 +1,15 @@
 # Free model shortlist for RVs camping equipment and armour
 
-Research date: 27 October 2026. The GMC Motorhome and TheoClarke's VW T2 are
-the user's preferred external vehicle candidates so far. Retain the GMC for
-a larger living space and the T2 for a proposed **2×2 mapped interior**. The
-GMC's room size remains open; the T2's 2×2 access and furnishing fit need a
-layout check. These preferences do not replace the existing Nomad or Cortado
-designs or authorize their modification.
+Research date: 27 October 2026; vehicle scope updated 28 October 2026. Retain
+Lionsharp Studios' GMC Motorhome as the preferred larger-space candidate for
+this mod; its room size remains open. TheoClarke's VW T2 is now being strongly
+considered for a **separate drivable-vehicle project outside RVInteriorRepair**,
+intended for use with **Camper Van UI**. The user's reduced-size assessment
+supersedes the earlier proposed 2×2 mapped interior: **no interior is requested
+for the T2**. Its scope is driving in Project Zomboid and a polished exterior.
+Camper Van UI compatibility remains to be checked in that separate project.
+These preferences do not replace the existing Nomad or Cortado designs or
+authorize their modification, and introduce no Camper Van UI dependency here.
 
 Further research: [antennas generator dishes survival details wheels and general materials](survival-hardware-materials-20261027.md).
 The user clarified that the material search covers textures across the mod,
@@ -17,7 +21,7 @@ remain in effect.
 | Model and creator | Listing details | Intended role |
 | --- | --- | --- |
 | [FREE GMC Motorhome reimagined low poly — Lionsharp Studios](https://sketchfab.com/3d-models/free-gmc-motorhome-reimagined-low-poly-6hiH0iyDqXqtdD9wbqSbyLLhKmz) | 43.4k triangles; CC Attribution. Creator permits commercial use with credit; describes pre-PBR textures and a redesigned front. | Preferred larger motorhome candidate. Preserve creator attribution and inspect liveries and supplied texture rights before reuse. |
-| [Volkswagen T2 Campervan — TheoClarke](https://sketchfab.com/3d-models/volkswagen-t2-campervan-96ec638bcdbd44a08be3197d9dece5d5) | 68.9k triangles, 34.8k vertices; CC Attribution. Creator lists diffuse, roughness, normal and metallic maps for the 1970s bay-window model. | Preferred small camper candidate for a proposed 2×2 room. Exterior detail and map footprint are separate decisions. |
+| [Volkswagen T2 Campervan — TheoClarke](https://sketchfab.com/3d-models/volkswagen-t2-campervan-96ec638bcdbd44a08be3197d9dece5d5) | 68.9k triangles, 34.8k vertices; CC Attribution. Creator lists diffuse, roughness, normal and metallic maps for the 1970s bay-window model. | Strongly considered for a separate drivable vehicle with a polished exterior, for intended use with Camper Van UI. No interior; previous 2×2 proposal superseded on 28 October 2026. Compatibility and native driving remain unverified. |
 
 ## Detailed camping equipment candidates
 
@@ -78,7 +82,7 @@ hashes are retained in the [source manifest](evidence/asset-reference-study-2026
 
 | Visible detail | RV adaptation to explore |
 | --- | --- |
-| M113: broad uninterrupted side, angled upper shoulder and visibly beveled silhouette edges. | Keep primary protection panels broad and readable. Fit derived panels to the GMC's curved body with deliberate stand-offs; retain the T2's recognizable shape. Break panels at actual door/service boundaries. |
+| M113: broad uninterrupted side, angled upper shoulder and visibly beveled silhouette edges. | Keep primary protection panels broad and readable. Fit derived panels to the GMC's curved body with deliberate stand-offs. Break panels at actual door/service boundaries. The T2's separate project has no selected armour treatment. |
 | M113: front service cover with raised rounded perimeter, grab handle and a hinge-like upper crosspiece. | Explore raised access-cover rims, substantial pull handles and visible hinge hardware on removable service panels. Keep the leaf and its hardware together when it opens. |
 | M113: paired lamps recessed beneath projecting angular covers. | Explore compact lamp hoods or guards with broad openings. Verify headlamp visibility, beam clearance and native lamp ownership before fitting. |
 | FT-17: domed fastener rows follow plate edges; larger round fasteners punctuate the side support structure. | Use sparse, deliberate edge rows and larger bracket bolts. Show plausible fastener positions around panel corners and joins. Geometry versus baked detail should follow gameplay-scale readability. |
