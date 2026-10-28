@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-28",
+  "scope": "Offline Blender exterior finish",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v11/T2_Survival_Review.blend",
+  "blend_sha256": "97fdbf91b5f7ed36ad0fcff50842b4e326e83ce26252c0a9bf4f803ca76e0015",
+  "changes": [
+    "84 armor washers on actual evaluated plate surface",
+    "14 sparse conforming coarse-rust stains",
+    "Exposed cut steel on six armor rims only",
+    "Two faded red front recovery shackles attached to existing bumper mounts",
+    "Rear rack work lamp, protective bars, secured cable and sealed solid-roof entry"
+  ],
+  "prior_meshes_exact": 401,
+  "prior_count_includes_studio_floor": true,
+  "authoring_cost": {
+    "objects": 431,
+    "vertices": 125490,
+    "triangles": 215347
+  },
+  "packed_images": 37,
+  "checks": [
+    "Saved mesh records and original T2 geometry/UV/normals/transforms preserved exactly",
+    "Actual washer contact positions, shackle mount overlap, roof entry and non-degenerate new mesh faces",
+    "New details clear windows and all 135 awning frames",
+    "Three actual Cycles renders inspected",
+    "Python syntax, documentation links and whitespace"
+  ],
+  "build_notes": "Body contacts use copied world-space evaluated BVHs; do not retain evaluated ray-cast handles across scene edits.",
+  "game_testing": false,
+  "runtime_payload_changes": false,
+  "deployment": false
+}

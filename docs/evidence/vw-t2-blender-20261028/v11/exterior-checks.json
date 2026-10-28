@@ -1,0 +1,16 @@
+{
+  "scope": "Saved Blender art checks only",
+  "prior_mesh_records_exact": 401,
+  "original_t2_and_all_prior_hardware_unchanged": true,
+  "washers_seated": 84,
+  "max_washer_contact_error_m": 2.457562461863554e-07,
+  "local_rust_decals": 14,
+  "recovery_lugs_contact_existing_mounts": true,
+  "new_meshes_non_degenerate": true,
+  "new_details_above_280mm": true,
+  "roof_cable_entry_verified": true,
+  "work_lamp_unlit": true,
+  "window_clearance": true,
+  "awning_frames_clear": 135,
+  "game_testing": false
+}

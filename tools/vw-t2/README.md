@@ -120,7 +120,7 @@ the handoff. No functional electrical parts or native vehicle script is added.
 
 ## Connected conduit ends
 
-Current review v10 starts from the complete saved v9 live checkpoint.
+Conduit review v10 starts from the complete saved v9 live checkpoint.
 `connect-conduits.py -- FRESH_OUTPUT` bends all six exposed electrical ends into
 the actual side plating, adds joint sleeves and rubber entry seals, and reuses
 source pipe atlas sectors. Only the bottom terminal rings of four lower stems
@@ -134,3 +134,25 @@ mesh records remain exact. Also run `check-review.py` against the untouched T2
 baseline. Renders and reports are retained with the v10 handoff evidence.
 The historical v9 source-exact electrical checker applies before these deliberate
 terminal edits. No game import/testing or functional wiring is implemented.
+
+## Exterior finish pass
+
+`refine-exterior.py -- ASSETS FRESH_OUTPUT` starts from the complete saved v10
+live checkpoint. It preserves every prior mesh record, adds armor backing
+washers and sparse conforming coarse-rust decals, assigns steel only to the
+existing solidified plate rims, adds two front shackles, and mounts an unlit
+rear work lamp with a clipped cable and verified solid-roof gland. Source maps
+are packed; no original broad material or runtime payload is replaced.
+
+Plate contact queries use immutable world-space BVHs copied from evaluated
+meshes before material/object mutations. Retaining evaluated-object ray handles
+across dependency-graph changes crashed Blender 5.1.2 in an isolated pilot.
+Weathering avoids body ends and handle apertures; the builder fails unsupported
+surface hits rather than creating floating decals.
+
+Run `check-exterior.py -- INPUT_V10.blend exterior-manifest.json OUTPUT.json`
+on the saved v11 file, plus `check-review.py` against the untouched T2 baseline.
+The finish checker compares all prior geometry/UVs/normals/poses, tests washer
+seating, bumper-mount overlap, roof entry, non-degenerate new faces, and clearance
+from window guards and all 135 awning frames. Actual front/rear/detail Cycles
+renders are saved for visual inspection. These are art checks, not game tests.

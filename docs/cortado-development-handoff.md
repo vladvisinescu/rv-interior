@@ -46,6 +46,11 @@ Python; inspect an error rather than assuming `open`, `pathlib` or arbitrary
 file loading is allowed. Use separate background Blender processes for pinned
 source inspection, exports and CPU Cycles bakes. The Cortado baker explicitly
 refuses live use. Never save an export/bake operation over the approved master.
+For repeated contact queries during scene edits, copy evaluated geometry into
+world-space `BVHTree` snapshots before mutations and clear temporary meshes.
+A retained evaluated-object ray-cast handle crashed Blender 5.1.2 after material
+edits in the [T2 finish pass](vw-t2-development-handoff-20261028.md); stable copied
+surface trees passed the same contact work.
 
 A background operation normally has this shape; use the family's documented
 arguments and a fresh output directory:

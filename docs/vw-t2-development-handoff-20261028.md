@@ -12,14 +12,14 @@ Local workspace: `.local/vw-t2-20261028/`.
 
 - Untouched acquisition: `source/`, with `source-manifest.json` beside it.
 - Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
-- Current proposal: `survival-review-v10/T2_Survival_Review.blend`.
-- Actual Cycles renders: `survival-review-v10/front.png` and `conduit-detail.png`.
-- Source/cost verification: `survival-review-v10/source-checks.json`.
+- Current proposal: `survival-review-v11/T2_Survival_Review.blend`.
+- Actual Cycles renders: `survival-review-v11/{front,rear,finish-detail}.png`.
+- Source/cost verification: `survival-review-v11/source-checks.json`.
 - Roof/awning inventory: `survival-review-v6/roof-awning-manifest.json`; inherited side/guard inventory remains in v5.
 - Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
   `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
 
-These are fresh revisions; v1–v9 remain historical. The previous clean Nomad
+These are fresh revisions; v1–v10 remain historical. The previous clean Nomad
 gallery was preserved before opening the T2 review. Check the actual active file
 and unsaved state before further live Blender changes. Do not overwrite user edits
 with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
@@ -27,10 +27,48 @@ with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
 The earlier generated two-view image is concept art, not mesh evidence. Actual
 review renders below come from the user's supplied FBX and added editable parts.
 
-![Actual Blender Cycles overall render, proposal v10](evidence/vw-t2-blender-20261028/v10/front.png)
-![Actual Blender Cycles conduit detail, proposal v10](evidence/vw-t2-blender-20261028/v10/conduit-detail.png)
+![Actual Blender Cycles overall render, proposal v11](evidence/vw-t2-blender-20261028/v11/front.png)
+![Actual Blender Cycles rear hardware render, proposal v11](evidence/vw-t2-blender-20261028/v11/rear.png)
 
-The [current v10 validation](evidence/vw-t2-blender-20261028/v10/validation.json)
+### Exterior finish v11
+
+The user authorized another exterior refinement pass with creative survival
+liberties. V11 retains the established layout and adds:
+
+- Eighty-four steel backing washers seated on the evaluated armor surface,
+  including its existing 8 mm thickness; exposed cut-steel material on the six
+  plate rims only. Broad blue faces and handle/arch apertures remain unchanged.
+- Fourteen small coarse-rust bleeds around selected fixings. These are conforming
+  weathering decals with faded boundaries, using the already acquired CC0 rust
+  color/roughness/scalar-height maps. They avoid handles, panel ends and openings.
+- Two faded oxide-red bow shackles with cross pins and steel mounting lugs.
+  The lugs overlap the existing front bumper mounts. Decorative recovery art
+  does not establish a tow action or structural capacity.
+- A compact rear rack work lamp with eight unlit optics, visor and two protective
+  bars. A clipped cable follows the rear rail, reaches a small supported saddle,
+  and enters a sealed gland on the source's verified solid-roof region. It adds
+  no native lamp, power consumption or electrical behavior.
+
+[Saved finish checks](evidence/vw-t2-blender-20261028/v11/exterior-checks.json)
+preserve all 401 prior mesh records exactly (including the studio floor), check
+new hardware contacts/non-degenerate faces, and verify window clearance plus
+all 135 awning frames. The original T2 comparison and packed-image checks pass.
+Current evaluated vehicle authoring cost is **215,347 triangles / 125,490 vertices
+across 431 mesh objects**, excluding the studio, with 37 used packed images.
+The three extra images are the acquired coarse-rust inputs. Native budgets and
+performance remain untested. See the [finish detail render](evidence/vw-t2-blender-20261028/v11/finish-detail.png)
+and [v11 validation](evidence/vw-t2-blender-20261028/v11/validation.json).
+
+Live input was preserved as `exterior-v11-input.blend`; the new review is a fresh
+file and is open at frame 1. Tools refuse an existing output directory. During
+a background-only pilot, Blender 5.1.2 crashed while querying an evaluated object
+after material edits. The successful builder copies evaluated plate geometry
+into world-space BVHs before mutations, so later contact rays use stable snapshots.
+No live input, original archive or runtime payload was changed by the failed pilot.
+
+### Conduit revision v10 retained
+
+The [earlier v10 validation](evidence/vw-t2-blender-20261028/v10/validation.json)
 records **six conduit returns into the side plating**, with joint sleeves and
 rubber entry seals. Four lower source stems are shortened only at their bottom
 12-vertex rings so their bends enter above the sill. The upper outside conduit
@@ -43,13 +81,13 @@ the studio floor), all prior topology/UVs/transforms, and all untouched normals.
 Shortened cylinders have only floating-point normal recalculation (maximum
 vector difference 0.000009). All six returns overlap their original joints by
 2 mm and extend 12 mm behind the actual steel surface; seals follow the wall
-normals. The original T2 body/wheels remain exact. Current evaluated art cost is
+normals. The original T2 body/wheels remain exact. V10 evaluated art cost was
 **200,039 triangles / 117,652 vertices across 400 vehicle mesh objects**, excluding
 the studio; 34 used images remain packed. This is an authoring source, not a
 native runtime budget. V9 retains the exact original 16 electrical meshes for
 comparison; v10 intentionally adapts the four lower terminal rings.
 
-**Latest placement direction:** use the two models shown in the user's screenshot
+**Electrical placement retained:** use the two models shown in the user's screenshot
 from `electrical-boxes.zip`, on the left side toward the back, before the medkit.
 The small square junction box with two bent conduits sits ahead of the tall cabinet
 with three lower conduits, both ahead of the existing medical box. The source
@@ -58,7 +96,7 @@ assemblies retain their proportions and original 2K PBR textures, uniformly scal
 small box mounts and conduit clips. Pipes stay above the lower body edge and ahead
 of the rear wheel arch. T2 forward is −Y and its left flank is +X in this source.
 
-**Latest support direction:** bring the rack supports symmetrically toward the
+**Rack support direction retained:** bring the rack supports symmetrically toward the
 longitudinal centreline. All six roof contacts and upper support ends now use
 **x=±0.50 m**, moved inward from ±0.66 m. The three longitudinal support stations
 are retained; three new transverse bearers connect them to the existing rack
@@ -194,8 +232,8 @@ Selected [Blue Metal Plate](https://polyhaven.com/a/blue_metal_plate),
 [Denim Fabric 06](https://polyhaven.com/a/denim_fabric_06) and
 [Rubber Tiles](https://polyhaven.com/a/rubber_tiles) are acquired CC0 materials.
 Use painted steel on the side plates, fabric on the rolled awning and rubber
-on contact pads. Coarse rust remains acquired for later local wear; its earlier
-cutting strip was removed with the plow. These Blender materials use original
+on contact pads. Coarse rust now supplies the sparse v11 fixing stains; its earlier cutting
+strip was removed with the plow. These Blender materials use original
 color/roughness plus real scalar displacement as subtle bump; tangent-space RGB
 normal maps are not treated as height. Projection and wear remain subject to review.
 
@@ -316,7 +354,7 @@ images, rejects a deliberate 1 mm body edit, and reports evaluated authoring cos
 It never saves either source or proposal. The source acquisition manifest retains
 all original file hashes; CC0 acquisition checks published MD5 and stores SHA-256.
 
-**Next:** review the electrical-box grouping and inset symmetric rack supports in Blender;
+**Next:** review the v11 exterior finish in Blender;
 awning frames 1/50/135 remain available. Continue from the current editable review, preserve
 manual edits and add the selected R15/dish only after acquiring their sources.
 Game export/testing remains deferred until the user asks.
