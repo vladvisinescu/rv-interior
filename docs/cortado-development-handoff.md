@@ -294,6 +294,11 @@ constraints and clears fitted items. The user chose on 28 October to keep the
 plough removable and defer the extra collider. Preserve the shipped chassis;
 COD-185 is Backlog and does not block the accepted removable-plough delivery.
 
+The [Run67 stronger-impact follow-up](cortado-crash-visuals-20261028.md) contains
+offline-only preparation to test visible crash damage after Run66's minor
+condition loss. It has not been installed or launched; shared input focus must
+be available before native driving. Its host checks do not expand acceptance.
+
 For the current Blender armour/plough and roof-light work, read the
 [Cortado armour handoff](cortado-armour-handoff.md). Its latest source and
 acceptance scope are separate from the installed six-variant payload below.
