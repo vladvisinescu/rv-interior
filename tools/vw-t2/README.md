@@ -220,3 +220,11 @@ a fresh report basename; existing reports are not overwritten.
 whitelisted portable ZIP, preserves the accepted HD master and provenance, then
 verifies every member hash. It excludes bake/audit blends, logs and native classes.
 Do not publish the package; electrical-box attribution remains unresolved.
+
+## Quiet tense wallpaper
+
+The separate [wallpaper scene record](../../docs/vw-t2-wallpaper-20261029.md)
+describes `ExtractWallpaperActors.java`, `build-wallpaper-scene.py` and
+`render-wallpaper.py`. These create private Blender artwork from the prepared van,
+read-only game character assets and an imagegen cloud plate. The packed scene and
+final PNG stay local; game assets are not part of the vehicle integration package.

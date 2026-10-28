@@ -1,0 +1,31 @@
+{
+  "source_van": "T2_Game_Source_READY.blend",
+  "clouds": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/clouds-imagen.png",
+  "game_assets_read_only": [
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Body/F_ZedBody03_level2.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Body/M_ZedBody01_level2.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Body/M_ZedBody03_level2.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Body/M_ZedBody04_level2.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/CoatArmy.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/Jacket_Leather_Black.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/Jacket_NavyBlue.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Trousers_DenimLightBlue.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/puddles_hm.png"
+  ],
+  "game_character_meshes": [
+    "Skinned/MaleBody.x",
+    "Skinned/FemaleBody.x",
+    "Skinned/Clothes/M_Jacket.x",
+    "Skinned/Clothes/M_Trousers.x",
+    "Skinned/Clothes/M_ShoesFancy.x",
+    "Skinned/Hair/M_Hair_Short.x"
+  ],
+  "animation": "anims_X/Zombie/Zombie_Walk.x",
+  "zombies": 16,
+  "resolution": [
+    1206,
+    2622
+  ],
+  "camera": "orthographic isometric, van front southwest",
+  "render": "Blender Cycles CPU; generated clouds only"
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "Offline Blender wallpaper, no game launch or runtime acceptance",
+  "dimensions": [
+    1206,
+    2622
+  ],
+  "renderer": "Blender 5.1.2 Cycles CPU",
+  "samples": 192,
+  "van_closed_frame": 51,
+  "van_front_camera_vector": [
+    -0.707106769,
+    -0.408248335,
+    0.577350199
+  ],
+  "front_southwest": true,
+  "van_parts": 20,
+  "zombie_groups": 16,
+  "packed_images": 14,
+  "external_unpacked_images": [],
+  "clouds_only_generated": true,
+  "accepted_master_preserved": true,
+  "ready_source_preserved": true,
+  "files": [
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/final-v2/T2_Quiet_Tense_iPhone17Pro_1206x2622.png",
+      "sha256": "6d256227a0222d9dbb6748c6b944e7e1a7582cdc66038a70ed9bd09cda7d4554",
+      "bytes": 3484841
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/final-v2/T2_Quiet_Tense_Wallpaper.blend",
+      "sha256": "95ecaf732dfe08b1ec24464b88680800072e96f31429926ba4d02d3e7eda5216",
+      "bytes": 31118900
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/clouds-imagen.png",
+      "sha256": "9592d1b2db81ae560cd4a931faa905ffb38f1dabb49d829bca2c0db4e33f0cf1",
+      "bytes": 1415297
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/pz-actors.json",
+      "sha256": "e2d9b41a3c38decd9b663c6b7aa18a89e063e27aefb847f0d3a8ab3df1746d5a",
+      "bytes": 3286470
+    }
+  ],
+  "actor_uv_space": "Assimp converted: Blender bottom-left",
+  "game_actor_uv_corrected": true
+}
