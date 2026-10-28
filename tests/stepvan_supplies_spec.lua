@@ -1,3 +1,8 @@
+-- ItemPickerContainer is native userdata whose field indexing can throw.
+function instanceof(value, name)
+    assert(name == 'ItemContainer')
+    return type(value) == 'table' and getmetatable(value) == nil
+end
 -- Independent durable grants, native limits, nested emergency kit and SP authority.
 local client,server=false,false
 function isClient() return client end
@@ -107,7 +112,13 @@ local original={
     kitchen={Bowl=8,Pot=2,Pan=2,Saucepan=1,WaterBottle=4,Matches=2},
     emergency={Bag_ALICEpack_Army=1,Extinguisher=1,HandTorch=2,Battery=12},
 }
-load();assert(Distributions[1].rvstepvanhome.fridge.native)
+load()
+local lootDefinition=setmetatable({}, {__index=function() error('loot definition must not be indexed') end})
+hook('Container','ProduceBox_Medium',lootDefinition)
+hook('Container','Bag_Schoolbag',lootDefinition)
+hook('mechanic','shelves',nil)
+assert(next(durable)==nil,'Nonphysical loot event wrote the durable supply ledger')
+assert(Distributions[1].rvstepvanhome.fridge.native)
 for role in pairs(targets) do
     local c,items,data=fixture(role);fill(c)
     assert(data.rvInteriorStepVanSupplies==role and c:getContentsWeight()<=c:getCapacity())

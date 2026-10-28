@@ -1,3 +1,8 @@
+-- ItemPickerContainer is native userdata whose field indexing can throw.
+function instanceof(value, name)
+    assert(name == 'ItemContainer')
+    return type(value) == 'table' and getmetatable(value) == nil
+end
 -- First-loot authority, physical stack identity, capacity and durable non-refill.
 local client, server = false, false
 function isClient() return client end
@@ -38,6 +43,11 @@ local function load()
     return handler
 end
 load()
+local lootDefinition=setmetatable({}, {__index=function() error('loot definition must not be indexed') end})
+handler('Container','ProduceBox_Medium',lootDefinition)
+handler('Container','Bag_Schoolbag',lootDefinition)
+handler('mechanic','shelves',nil)
+assert(next(durable)==nil,'Nonphysical loot event wrote the durable supply ledger')
 assert(Distributions[1].rvfordhome.fridge == inherited.fridge)
 assert(Distributions[1].rvfordhome.crate.rolls == 0)
 local function fixture(role, opts)

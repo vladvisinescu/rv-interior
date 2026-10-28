@@ -129,7 +129,9 @@ local function target(container)
 end
 
 local function fill(_, _, container)
-    if isClient() or not container then return end
+    -- B42 also emits loot definitions here for newly rolled bags/boxes.
+    -- Only physical ItemContainers have parents and room-owned stock.
+    if isClient() or not container or not instanceof(container, "ItemContainer") then return end
     local role, object, square = target(container)
     if not role then return end
     local ledger = ModData.getOrCreate('rvInteriorFordSupplies')
