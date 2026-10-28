@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-28",
+  "scope": "Offline Blender camp-side refinement",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v12/T2_Survival_Review.blend",
+  "blend_sha256": "4195064bae39f7c62d05b73651e69b98c090d13fc97aa85bb44a40c4cdc06036",
+  "changes": [
+    "Original compact shovel behind right rear wheel arch, two padded body mounts",
+    "Closed decorative water filler below the right rear window",
+    "Three cargo ratchets with drums, levers and folded strap tails",
+    "Pull loop and two rubber caps parented to existing moving awning rail"
+  ],
+  "prior_mesh_records_exact": 432,
+  "prior_count_includes_studio_floor": true,
+  "authoring_cost": {
+    "objects": 479,
+    "vertices": 127460,
+    "triangles": 219095
+  },
+  "added_triangles_since_v11": 3748,
+  "packed_images": 37,
+  "checks": [
+    "Prior source and hardware mesh records exact",
+    "Actual plate contacts and ratchet backing overlaps",
+    "New faces non-degenerate",
+    "Window and full 135-frame awning clearance",
+    "Pull loop follows existing rail, 1.655 m lateral and 0.11 m vertical travel",
+    "Three actual Cycles renders inspected",
+    "Python syntax and documentation links"
+  ],
+  "live_review_frame": 50,
+  "saved_file_frame": 1,
+  "game_testing": false,
+  "runtime_payload_changes": false,
+  "deployment": false
+}

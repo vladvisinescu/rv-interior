@@ -12,14 +12,14 @@ Local workspace: `.local/vw-t2-20261028/`.
 
 - Untouched acquisition: `source/`, with `source-manifest.json` beside it.
 - Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
-- Current proposal: `survival-review-v11/T2_Survival_Review.blend`.
-- Actual Cycles renders: `survival-review-v11/{front,rear,finish-detail}.png`.
-- Source/cost verification: `survival-review-v11/source-checks.json`.
+- Current proposal: `survival-review-v12/T2_Survival_Review.blend`.
+- Actual Cycles renders: `survival-review-v12/{camp-stowed,camp-extended,camp-detail}.png`.
+- Source/cost verification: `survival-review-v12/source-checks.json`.
 - Roof/awning inventory: `survival-review-v6/roof-awning-manifest.json`; inherited side/guard inventory remains in v5.
 - Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
   `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
 
-These are fresh revisions; v1–v10 remain historical. The previous clean Nomad
+These are fresh revisions; v1–v11 remain historical. The previous clean Nomad
 gallery was preserved before opening the T2 review. Check the actual active file
 and unsaved state before further live Blender changes. Do not overwrite user edits
 with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
@@ -27,10 +27,47 @@ with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
 The earlier generated two-view image is concept art, not mesh evidence. Actual
 review renders below come from the user's supplied FBX and added editable parts.
 
-![Actual Blender Cycles overall render, proposal v11](evidence/vw-t2-blender-20261028/v11/front.png)
-![Actual Blender Cycles rear hardware render, proposal v11](evidence/vw-t2-blender-20261028/v11/rear.png)
+![Actual Blender Cycles camp-side render, proposal v12](evidence/vw-t2-blender-20261028/v12/camp-stowed.png)
+![Actual Blender Cycles extended-awning render, proposal v12](evidence/vw-t2-blender-20261028/v12/camp-extended.png)
 
-### Exterior finish v11
+### Camp-side finish v12
+
+A further user-authorized Blender pass adds a few practical details to the right
+(camping/awning) flank, **negative X**, opposite the electrical boxes and medkit:
+
+- An original compact shovel with cupped steel blade, worn cutting lip, timber
+  shaft, rubber D grip and two lined retaining clamps. Two padded mounts and
+  steel stand-offs seat on the actual rear-quarter plating at y=1.79 m, behind
+  the rear wheel arch. This is decorative equipment, not an inventory tool.
+- A closed blue water-fill fitting at y=0.85 m, z=1.075 m, with flange, seal,
+  hinge, key slot and screws. It sits below the rear side window. No water tank,
+  fluid system, new hole or native equipment part is implemented.
+- Three detailed ratchets sit on two existing case clasp plates and one jerrycan
+  belt. They add side cheeks, strap drums, folded levers and short loose webbing
+  tails; the original cargo and restraints retain their shapes and placements.
+- A small webbing pull loop, rail clip and two rubber end caps are parented to
+  the existing moving outer awning rail. They follow its animation without new
+  drivers or changes to the cloth/arms/control.
+
+[Saved camp-side checks](evidence/vw-t2-blender-20261028/v12/camp-checks.json)
+preserve all 432 prior mesh records exactly (including the studio floor), verify
+body contacts and ratchet backing overlap, reject degenerate new faces, and check
+clearance from window guards and the full 135-frame awning motion. The pull loop
+travels 1.655 m laterally and 0.11 m down with the rail. Original T2 geometry,
+UVs, corner normals, transforms and packed-image checks pass.
+
+Current evaluated vehicle authoring cost is **219,095 triangles / 127,460 vertices
+across 479 mesh objects**, excluding the studio: this pass adds 3,748 triangles
+and no texture images. Thirty-seven used images remain packed. This is an art
+cost, not native importer/performance acceptance. See the [detail render](evidence/vw-t2-blender-20261028/v12/camp-detail.png)
+and [v12 validation](evidence/vw-t2-blender-20261028/v12/validation.json).
+
+The complete live input is preserved at `camp-v12-input.blend`. The saved new
+file starts at frame 1; the live Blender review is left at **frame 50, extended**.
+Frame 1 stows it. Earlier v11 front/rear protection, armor finish, electrical
+returns and work lamp remain unchanged. No game export, launch or deployment.
+
+### Exterior finish v11 retained
 
 The user authorized another exterior refinement pass with creative survival
 liberties. V11 retains the established layout and adds:
@@ -53,7 +90,7 @@ liberties. V11 retains the established layout and adds:
 preserve all 401 prior mesh records exactly (including the studio floor), check
 new hardware contacts/non-degenerate faces, and verify window clearance plus
 all 135 awning frames. The original T2 comparison and packed-image checks pass.
-Current evaluated vehicle authoring cost is **215,347 triangles / 125,490 vertices
+V11 evaluated vehicle authoring cost was **215,347 triangles / 125,490 vertices
 across 431 mesh objects**, excluding the studio, with 37 used packed images.
 The three extra images are the acquired coarse-rust inputs. Native budgets and
 performance remain untested. See the [finish detail render](evidence/vw-t2-blender-20261028/v11/finish-detail.png)
@@ -354,7 +391,7 @@ images, rejects a deliberate 1 mm body edit, and reports evaluated authoring cos
 It never saves either source or proposal. The source acquisition manifest retains
 all original file hashes; CC0 acquisition checks published MD5 and stores SHA-256.
 
-**Next:** review the v11 exterior finish in Blender;
+**Next:** review the v12 camping side and awning details in Blender;
 awning frames 1/50/135 remain available. Continue from the current editable review, preserve
 manual edits and add the selected R15/dish only after acquiring their sources.
 Game export/testing remains deferred until the user asks.

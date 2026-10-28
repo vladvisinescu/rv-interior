@@ -1,0 +1,105 @@
+{
+  "scope": "Blender-only original decorative equipment; no functional shovel/water/cargo interaction",
+  "input": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/camp-v12-input.blend",
+  "protected_prior_meshes": 432,
+  "shovel_mounts": [
+    {
+      "pad": "Camp shovel | rubber body pad",
+      "stand_off": "Camp shovel | steel stand-off",
+      "point": [
+        -0.858698844909668,
+        1.7899999618530273,
+        0.7799999713897705
+      ],
+      "normal": [
+        -0.9998355507850647,
+        7.676741006434895e-06,
+        0.018132805824279785
+      ],
+      "plate": "Side -1 | continuous steel section 3"
+    },
+    {
+      "pad": "Camp shovel | rubber body pad.001",
+      "stand_off": "Camp shovel | steel stand-off.001",
+      "point": [
+        -0.8543963432312012,
+        1.7899999618530273,
+        0.9950000047683716
+      ],
+      "normal": [
+        -0.9997773170471191,
+        7.0964206315693446e-06,
+        0.02110331505537033
+      ],
+      "plate": "Side -1 | continuous steel section 3"
+    }
+  ],
+  "water_filler": {
+    "point": [
+      -0.8523635864257812,
+      0.8500000238418579,
+      1.0750000476837158
+    ],
+    "normal": [
+      -0.9993577003479004,
+      -1.3559713806898799e-05,
+      0.035836417227983475
+    ],
+    "plate": "Side -1 | continuous steel section 3",
+    "closed": true,
+    "decorative": true
+  },
+  "cargo_ratchets": [
+    {
+      "source": "Case | metal clasp.001",
+      "backing": "Cargo ratchet | backed mounting plate",
+      "center": [
+        -0.3400000035762787,
+        0.6620000004768372,
+        2.309999942779541
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "source": "Case | metal clasp.003",
+      "backing": "Cargo ratchet | backed mounting plate.001",
+      "center": [
+        0.3400000333786011,
+        0.6620000004768372,
+        2.309999942779541
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "source": "Jerrycan | retaining belt.002",
+      "backing": "Cargo ratchet | backed mounting plate.002",
+      "center": [
+        -0.5085728168487549,
+        1.3000000715255737,
+        2.3000001907348633
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "awning_details": [
+    "Awning detail | moving rail rubber cap",
+    "Awning detail | moving rail rubber cap.001",
+    "Awning detail | webbing pull loop",
+    "Awning detail | pull-loop rail clip"
+  ],
+  "moving_parent": "Awning | moving outer rail",
+  "original_rig_unchanged": true,
+  "game_testing": false
+}

@@ -156,3 +156,20 @@ The finish checker compares all prior geometry/UVs/normals/poses, tests washer
 seating, bumper-mount overlap, roof entry, non-degenerate new faces, and clearance
 from window guards and all 135 awning frames. Actual front/rear/detail Cycles
 renders are saved for visual inspection. These are art checks, not game tests.
+
+## Camp-side tools, filler and moving details
+
+`refine-camp-side.py -- FRESH_OUTPUT` takes the complete v11 live checkpoint and
+adds original decorative shovel/water-service art, three ratchets on existing
+cargo restraints, and an awning pull loop/end caps. The new moving details are
+children of the existing moving rail; no drivers or old geometry are replaced.
+Plate contacts use copied evaluated BVHs. The shaft uses a new procedural wood
+material, so this pass needs no new texture downloads or source-license claim.
+
+Run `check-camp-side.py -- INPUT_V11.blend camp-manifest.json OUTPUT.json` on the
+saved v12 file, plus the original `check-review.py` against the T2 baseline. Checks
+cover exact prior mesh records, actual body contact, ratchet backing overlap,
+non-degenerate new faces, windows, all 135 awning frames and pull-loop travel.
+Actual stowed/extended/detail Cycles renders are retained. The file saves at
+frame 1; the user-facing live review can be left at frame 50. This is exterior
+art only, with no native tool, water, cargo or awning behavior.
