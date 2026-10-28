@@ -40,3 +40,28 @@ MD5. The importer and builder refuse an existing output directory; the checker
 refuses an existing report. Maps and Blender files are packed/local, outside
 shipping `common/` and `42/`. Any copied tools still need this T2's own axes,
 mesh inventory, renderer masks and eventual native acceptance.
+
+## Side-only protection revision
+
+`build-survival-review.py` reconstructs the historical v4 proposal from the
+source baseline. The current v5 design is an incremental revision of that saved
+review, preserving the unrelated geometry instead of rebuilding it:
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background \
+  .local/vw-t2-20261028/survival-review-v4/T2_Survival_Review.blend \
+  --disable-autoexec --threads 4 --python-exit-code 1 \
+  --python tools/vw-t2/refine-protection.py -- .local/vw-t2-20261028/protection-new
+
+/Applications/Blender.app/Contents/MacOS/Blender --background \
+  .local/vw-t2-20261028/protection-new/T2_Survival_Review.blend \
+  --disable-autoexec --threads 4 --python-exit-code 1 \
+  --python tools/vw-t2/check-protection.py -- \
+  .local/vw-t2-20261028/protection-new/protection-manifest.json \
+  .local/vw-t2-20261028/protection-new/protection-checks.json
+```
+
+Run `check-review.py` against the original imported baseline as well. The new
+geometry checker verifies the actual saved frame centerlines against original
+pane boundary vertices, rejects moved frames and checks the side-only sections,
+front/rear guards and plow removal. It never saves the comparison modifications.

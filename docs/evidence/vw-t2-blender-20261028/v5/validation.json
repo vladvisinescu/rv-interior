@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-28",
+  "scope": "Blender art revision only; game work deferred",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v5/T2_Survival_Review.blend",
+  "blend_sha256": "cc4933beb3bd5e2f88598d00aa841fb834023d7dda6d7d39ddcc398a902ce842",
+  "request": [
+    "Remove plow",
+    "Full steel plating below side windows; sides only",
+    "Retain window-bar style but match pane shape/position",
+    "Steel bar guards at front and rear"
+  ],
+  "protected_prior_meshes": 116,
+  "packed_images": 30,
+  "authoring_triangles": 174761,
+  "authoring_vertices": 104618,
+  "authoring_mesh_objects": 275,
+  "checks": [
+    "Exact original mesh/UVs/normals/transforms preserved",
+    "Packed image decoding",
+    "Four frame centerlines match actual source-pane boundary vertices",
+    "Four deliberately misaligned frames rejected",
+    "Six side-only plate sections below glazing",
+    "No plow and no front/rear plates",
+    "Front and rear guards present",
+    "T2 Python syntax and diff whitespace"
+  ],
+  "game_testing": false,
+  "runtime_payload_changes": false,
+  "deployment": false
+}

@@ -12,14 +12,14 @@ Local workspace: `.local/vw-t2-20261028/`.
 
 - Untouched acquisition: `source/`, with `source-manifest.json` beside it.
 - Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
-- Current proposal: `survival-review-v4/T2_Survival_Review.blend`.
-- Actual Cycles renders: `survival-review-v4/front.png` and `rear.png`.
-- Source/cost verification: `survival-review-v4/source-checks.json`.
-- Review placement/contact inventory: `survival-review-v4/review-manifest.json`.
+- Current proposal: `survival-review-v5/T2_Survival_Review.blend`.
+- Actual Cycles renders: `survival-review-v5/front.png` and `rear.png`.
+- Source/cost verification: `survival-review-v5/source-checks.json`.
+- Review geometry/coverage inventory: `survival-review-v5/protection-manifest.json`.
 - Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
   `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
 
-These are fresh revisions; v1–v3 remain historical. The previous clean Nomad
+These are fresh revisions; v1–v4 remain historical. The previous clean Nomad
 gallery was preserved before opening the T2 review. Check the actual active file
 and unsaved state before further live Blender changes. Do not overwrite user edits
 with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
@@ -27,16 +27,31 @@ with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
 The earlier generated two-view image is concept art, not mesh evidence. Actual
 review renders below come from the user's supplied FBX and added editable parts.
 
-![Actual Blender Cycles front render, proposal v4](evidence/vw-t2-blender-20261028/front-v4.png)
-![Actual Blender Cycles rear render, proposal v4](evidence/vw-t2-blender-20261028/rear-v4.png)
+![Actual Blender Cycles front render, proposal v5](evidence/vw-t2-blender-20261028/v5/front.png)
+![Actual Blender Cycles rear render, proposal v5](evidence/vw-t2-blender-20261028/v5/rear.png)
 
-The [saved validation and provenance](evidence/vw-t2-blender-20261028/validation.json)
-records exact source conservation, a rejected 1 mm body edit, 33 packed texture
-images and **144,029 evaluated authoring triangles / 89,184 vertices across 234
-mesh objects**, excluding the studio. This is a detailed review source; it is
-not the runtime cost target. Full repository validation passed upstream hashes,
-52 Lua files, 16 translation tables, 27 Lua and 28 Python host specs. No payload
-sync or game testing followed these host checks.
+The [current validation](evidence/vw-t2-blender-20261028/v5/validation.json)
+records exact original mesh/UV/normal/transform conservation, 116 unaffected prior
+meshes preserved, 30 used packed images and **174,761 evaluated authoring triangles /
+104,618 vertices across 275 mesh objects**, excluding the studio. This remains a
+detailed editable source, not a native runtime budget. Saved frame centerlines
+match actual source-pane boundary vertices; four deliberate 40 mm misalignments
+are rejected. Six plate sections cover only the sides and stay below glazing.
+
+**Latest user direction:** remove the plow; cover the full area below the side
+windows with steel; plating on sides only; retain the liked window-bar style but
+match the panes' shape/position; add matching steel bar guards at the front as
+well as the rear. Review v5 follows all four panes' actual rounded outlines and
+inward lean, uses three horizontal bars per pane, preserves wheel arches and
+handle apertures, and separates plates at door/body joins. The front/rear bars
+are open guards; no solid front/rear armour is added. T2's engine is at the rear;
+the front bars provide the requested matching front treatment. Source geometry
+and all roof equipment remain unchanged.
+
+The unchanged runtime payload passed full repository validation at v4: upstream
+hashes, 52 Lua files, 16 translation tables, 27 Lua and 28 Python host specs. This
+v5 art-only update passes focused saved-model/source/protection checks and Python
+syntax/whitespace checks. No payload sync or game testing followed either pass.
 
 ## Acquired source and actual inspection
 
@@ -70,9 +85,9 @@ feedback, not final accepted placement or protection/utility mechanics.
 
 | Topic | Current Blender proposal and provenance |
 | --- | --- |
-| Armour | Separate short blue steel plates with substantial fasteners; broad M113-inspired surfaces and FT-17-inspired hardware/wear. Original geometry, rather than tank-mesh extraction. Avoid wheel arches and visible handles; door animation is still unimplemented. |
-| Window bars | Separate perimeter frames and three coarse horizontal bars per living-side window. Original adaptation of the guard research. Main windshield is kept clear. Frame/stand-off points are ray-fitted; full moving-door/guard clearance remains pending. |
-| Plow | Original compact curved blade, lower rusty cutting strip, fasteners, two supports and mounting plates, informed by DT-75 study. No tractor mesh was imported. Mechanical strength, collision shape and clearing behavior are unverified. |
+| Armour | Full shaped blue steel below the side windows, in six sections with fasteners and seams. Derived from the source side surfaces, preserving curvature/arches and handle openings. Sides only; no front/rear plates. Door animation is still unimplemented. |
+| Window bars | Four guards follow the exact source-pane rounded boundaries and inward lean, with three coarse bars spaced within each pane. Frames use source boundary vertices; brackets contact surrounding trim. Main windshield remains clear; moving-door/guard clearance remains pending. |
+| Front/rear guards | Plow and its supports removed at user request. Matching open steel guards curve around the front bumper and rear engine area, with contacting mounts. Native collision/strength and rear service opening remain unverified. |
 | Roof rack | Original rails, crossbars, foot pads, source-contacting feet, trays and restraints. The rack fits over the rounded source roof; exact height/profile remains a review choice. |
 | Medical box | Actual [Poly Haven Medical Box](https://polyhaven.com/a/medical_box), mounted on a rear side panel with separate brackets. Upright lettering and close body stand-off corrected in v3. |
 | Power/camping props | Actual CC0 [generator](https://polyhaven.com/a/portable_generator), [green jerrycan](https://polyhaven.com/a/metal_jerrycan_green) and [small LPG tank](https://polyhaven.com/a/small_lpg_tank), with 2K source textures. Roof props have separate trays/restraints. Decorative only in this review. |
@@ -86,8 +101,9 @@ Selected [Blue Metal Plate](https://polyhaven.com/a/blue_metal_plate),
 [Rust Coarse 01](https://polyhaven.com/a/rust_coarse_01),
 [Denim Fabric 06](https://polyhaven.com/a/denim_fabric_06) and
 [Rubber Tiles](https://polyhaven.com/a/rubber_tiles) are acquired CC0 materials.
-Use painted steel on added plates/blade, rust on the cutting strip, fabric on the
-rolled awning and rubber on contact pads. These Blender materials use original
+Use painted steel on the side plates, fabric on the rolled awning and rubber
+on contact pads. Coarse rust remains acquired for later local wear; its earlier
+cutting strip was removed with the plow. These Blender materials use original
 color/roughness plus real scalar displacement as subtle bump; tangent-space RGB
 normal maps are not treated as height. Projection and wear remain subject to review.
 
@@ -186,6 +202,6 @@ It never saves either source or proposal. The source acquisition manifest retain
 all original file hashes; CC0 acquisition checks published MD5 and stores SHA-256.
 
 **Next:** review proportions, guard/plate coverage, rack height, roof arrangement
-and blade shape in Blender. Continue from the current editable review, preserve
+and front/rear bar shapes in Blender. Continue from the current editable review, preserve
 manual edits and add the selected R15/dish only after acquiring their sources.
 Game export/testing remains deferred until the user asks.
