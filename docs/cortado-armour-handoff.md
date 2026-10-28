@@ -3,9 +3,13 @@
 Latest installed scope: [bodywork, damage and manual delivery](cortado-bodywork-delivery-20261027.md).
 All three equipped colours retain this approved v4 design; their stock partners
 remain bare. Native part bindings, all six access cases, three electrical passes
-and the fabrication/repair/reload chain now have Run47 evidence. Mac-only sync
-passed. The sleeping Deck is explicitly deferred. The design/source record below
-is preserved; later native promotion supersedes its original staging-only scope.
+and the fabrication/repair/reload chain now have Run47 evidence. The later
+[glass-readability delivery](cortado-glass-readability-20261027.md) completed
+Mac/Deck checksum sync. On 28 October the user confirmed physical Deck testing
+and accepted driving feel: "they feel good to drive so far." Deck driving is
+checked off; multiplayer testing is explicitly deferred for another time.
+The design/source record below is preserved; later native promotion supersedes
+its original staging-only scope and historical sleeping-Deck deferral.
 
 Current Blender checkpoint: v4, 27 October 2026, tracked in
 [COD-174](https://piurel.atlassian.net/browse/COD-174). The user likes the tall

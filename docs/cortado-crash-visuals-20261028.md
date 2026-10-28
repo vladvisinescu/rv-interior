@@ -4,6 +4,18 @@ Status: **Run68 native Mac pass complete**; broader COD-116 acceptance remains
 In Progress. Run67 is an excluded setup pilot. No gameplay payload changed.
 KI5 remains the read-only implementation reference; no KI5 assets were copied.
 
+## User acceptance update — 28 October
+
+- [x] Physical Steam Deck driving feel: the user reports having tested these
+  vehicles on Deck and that they feel good to drive so far. Recorded as passed
+  user driving acceptance, separate from the instrumented Mac evidence below.
+- [ ] Multiplayer testing: explicitly **deferred by the user for another time**;
+  it is not a remaining gate for this Cortado pass.
+
+This feedback accepts driving feel; it does not add a claim of an exhaustive
+controller-menu, performance, or multiplayer test suite. The historical Run68
+scope qualifications below describe that Mac run, not a pending Deck drive test.
+
 ## Actual impact result
 
 Build 42.21.0, disposable singleplayer world

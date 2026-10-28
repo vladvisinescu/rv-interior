@@ -305,6 +305,12 @@ deferred collider. Failed Run67 live-reload setup is excluded; use a fresh world
 native grave console and idempotent callbacks instead of hot-reloading a helper.
 Both runs quit normally and restored exact snapshots; no payload/Deck change.
 
+On 28 October, the user confirmed physical Deck testing and accepted Cortado
+driving feel ("they feel good to drive so far"). Tick off user Deck driving
+acceptance; do not request another drive test as an outstanding gate. The user
+explicitly deferred multiplayer testing for another time. These decisions do
+not imply an exhaustive controller-menu or measured performance test suite.
+
 For the current Blender armour/plough and roof-light work, read the
 [Cortado armour handoff](cortado-armour-handoff.md). Its latest source and
 acceptance scope are separate from the installed six-variant payload below.
