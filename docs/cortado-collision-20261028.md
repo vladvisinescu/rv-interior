@@ -66,7 +66,10 @@ proof that no supported solution can exist. Do not use shared-script mutation,
 unverified script-name alias as a production workaround. The next implementation
 needs a supported per-instance shape lifecycle with towing/parts/save/MP
 preservation, or an explicit design decision changing the removable-part scope.
-COD-185 remains In Progress; the current study is useful negative evidence.
+The user subsequently chose: **keep the plough removable and defer the extra
+collider** (28 October). COD-185 is therefore Backlog, rather than an active
+delivery blocker. Keep the shipped chassis unchanged. The study remains useful
+negative evidence for a future supported implementation.
 
 ## Ownership, cleanup and reproduction
 

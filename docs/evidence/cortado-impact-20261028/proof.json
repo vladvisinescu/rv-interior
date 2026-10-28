@@ -1,0 +1,55 @@
+{
+  "world": "RVInteriorRepair_CortadoImpact_20261028_Run66",
+  "canonical_base_commit": "f86c63e",
+  "result": "native_low_severity_impact_condition_loss",
+  "accepted_attempt": 7,
+  "runtime_script": "Base.Cortado65Nightcap",
+  "part_count": 40,
+  "all_fitted_item_ids_preserved": true,
+  "driver_god_mode": false,
+  "max_sampled_speed_kmh": 19.915773391723633,
+  "sample_count": 28,
+  "changes": {
+    "EngineDoor": [
+      100,
+      96
+    ],
+    "Windshield": [
+      100,
+      99
+    ],
+    "HeadlightLeft": [
+      100,
+      99
+    ]
+  },
+  "qualifications": [
+    "Only grey equipped Mac SP",
+    "No injected damage/impulse/drive controls during accepted attempt",
+    "Pre-baseline factory fixtures and native input only",
+    "Visual damage threshold not crossed; no crash-crack/shatter acceptance",
+    "Six prior pilot segments excluded",
+    "Normal seat entry for accepted fixture, direct factory setup recovery",
+    "No towing/occupied-room/save reload/MP/Deck/controller/performance acceptance"
+  ],
+  "helper_used_sha256": "6ef2ead232bd1855fdb01815f010db5cee36e1dc238fb743d1ee6ad023b29d77",
+  "native_console_sha256": "45c63071811db2740344a03bdecc546835475e9c3bbfe0fb4906e45a203fe3df",
+  "cleanup": {
+    "normal_quit": true,
+    "exact_payload_restored": true,
+    "exact_preferences_restored": true,
+    "source_save_unchanged": true,
+    "enabled_lists_unchanged": true,
+    "helper_removed": true,
+    "deck_access": false,
+    "blender_access": false
+  },
+  "evidence_files": {
+    "accepted-segment.json": "38b699d573c0024e3ba3cb2dba1de1d5c4ed41b459d251b8e0985b745e260048",
+    "cleanup.json": "9e7e0f2e94d21aa390679c51be76136731cd301424413ea51a4087ee55d94b14",
+    "native-contact.png": "7d32040e57657db40d5916d18b858cde761d6c339ae0695f0f0ae185b808e172",
+    "native-excerpt.txt": "cb6522418b14f690f6276c38284fe6b7cdc4030e4d1435dbcba8a793c43e60bc",
+    "pilot-segments.json": "e9605e920cb05b2861573c49252b2f309a96dcdfa8d09671bb85b410cc5146b0",
+    "setup-notes.txt": "16971fa4bcfd425ce66c100e4ce69d4a41160191469e7033870f6719dd594b13"
+  }
+}

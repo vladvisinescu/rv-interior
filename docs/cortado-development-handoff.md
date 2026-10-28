@@ -208,6 +208,17 @@ uses four physical wheels plus a cosmetic extra pair; six drawn wheels do not
 establish six-wheel physics. Check loaded mass, suspension/steering envelopes,
 resolved collision templates and ordinary driving independently of visual fit.
 
+For actual crash-damage acceptance, explicitly verify the disposable driver is
+**not in god mode**. In B42.21 `BaseVehicle.isDriverGodMode()` reads the driver
+(including towing), and `addDamageFront/Rear` return before damage in that mode.
+Run66 first observed contact without damage for this reason. Its corrected grey
+impact with god mode off reduced native engine-cover/windshield/lamp conditions.
+The native visual damage matrix activates below 60 condition (severe below 40),
+so a 99-condition pane should not be presented as a visible-crack acceptance.
+Spawn directions can include a small yaw offset: measure the actual native
+forward vector before aligning a contact fixture. See the
+[Run66 impact record](cortado-impact-20261028.md) for pilot exclusions and scope.
+
 Evidence: [driver contract](cortado-driver-door-20261026.md),
 [enclosure and rejected hinge covers](cortado-concealed-cab-20261026.md),
 [native actions/scope](cortado-approved-game-check-20261026.md) and
@@ -279,8 +290,9 @@ equipped static-box candidates load with unchanged non-physics scripts, then
 observes grey plough removal/restoration on Mac. Both scripted boxes remain
 when the item is removed. The candidate is not promoted. `scriptReloaded()` is
 also unsuitable for ordinary fitting: the installed implementation breaks
-constraints and clears fitted items. Preserve the shipped chassis and removable
-parts until a safe per-instance lifecycle is verified; COD-185 remains open.
+constraints and clears fitted items. The user chose on 28 October to keep the
+plough removable and defer the extra collider. Preserve the shipped chassis;
+COD-185 is Backlog and does not block the accepted removable-plough delivery.
 
 For the current Blender armour/plough and roof-light work, read the
 [Cortado armour handoff](cortado-armour-handoff.md). Its latest source and

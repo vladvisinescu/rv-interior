@@ -1,0 +1,612 @@
+{
+  "before": {
+    "TruckBed": {
+      "condition": 100,
+      "item_id": "1334842943"
+    },
+    "SeatFrontLeft": {
+      "condition": 100,
+      "item_id": "748373802"
+    },
+    "SeatFrontRight": {
+      "condition": 100,
+      "item_id": "1376019262"
+    },
+    "GloveBox": {
+      "condition": 100,
+      "item_id": "713121213"
+    },
+    "GasTank": {
+      "condition": 100,
+      "item_id": "249105552"
+    },
+    "Battery": {
+      "condition": 100,
+      "item_id": "1854916151"
+    },
+    "Engine": {
+      "condition": 100,
+      "item_id": "missing"
+    },
+    "Muffler": {
+      "condition": 100,
+      "item_id": "1423671126"
+    },
+    "EngineDoor": {
+      "condition": 100,
+      "item_id": "2075568394"
+    },
+    "Heater": {
+      "condition": 100,
+      "item_id": "missing"
+    },
+    "Windshield": {
+      "condition": 100,
+      "item_id": "2072438152"
+    },
+    "WindshieldRear": {
+      "condition": 100,
+      "item_id": "2057632647"
+    },
+    "WindowFrontLeft": {
+      "condition": 100,
+      "item_id": "1246059057"
+    },
+    "WindowFrontRight": {
+      "condition": 100,
+      "item_id": "1170497871"
+    },
+    "DoorFrontLeft": {
+      "condition": 100,
+      "item_id": "588697603"
+    },
+    "DoorFrontRight": {
+      "condition": 100,
+      "item_id": "383848134"
+    },
+    "DoorRear": {
+      "condition": 100,
+      "item_id": "956849103"
+    },
+    "TireFrontLeft": {
+      "condition": 100,
+      "item_id": "516740655"
+    },
+    "TireFrontRight": {
+      "condition": 100,
+      "item_id": "1792297396"
+    },
+    "TireRearLeft": {
+      "condition": 100,
+      "item_id": "2005853822"
+    },
+    "TireRearRight": {
+      "condition": 100,
+      "item_id": "1707259535"
+    },
+    "BrakeFrontLeft": {
+      "condition": 100,
+      "item_id": "1940104910"
+    },
+    "BrakeFrontRight": {
+      "condition": 100,
+      "item_id": "383488642"
+    },
+    "BrakeRearLeft": {
+      "condition": 100,
+      "item_id": "522971636"
+    },
+    "BrakeRearRight": {
+      "condition": 100,
+      "item_id": "1418771435"
+    },
+    "SuspensionFrontLeft": {
+      "condition": 100,
+      "item_id": "1162294544"
+    },
+    "SuspensionFrontRight": {
+      "condition": 100,
+      "item_id": "1545197306"
+    },
+    "SuspensionRearLeft": {
+      "condition": 100,
+      "item_id": "800897169"
+    },
+    "SuspensionRearRight": {
+      "condition": 100,
+      "item_id": "2129786068"
+    },
+    "Radio": {
+      "condition": 100,
+      "item_id": "1893018882"
+    },
+    "HeadlightLeft": {
+      "condition": 100,
+      "item_id": "307747343"
+    },
+    "HeadlightRight": {
+      "condition": 100,
+      "item_id": "1219878668"
+    },
+    "HeadlightRearLeft": {
+      "condition": 100,
+      "item_id": "1495603279"
+    },
+    "HeadlightRearRight": {
+      "condition": 100,
+      "item_id": "145211252"
+    },
+    "PassengerCompartment": {
+      "condition": 100,
+      "item_id": "missing"
+    },
+    "WindowRearLeft": {
+      "condition": 100,
+      "item_id": "875674880"
+    },
+    "WindowRearRight": {
+      "condition": 100,
+      "item_id": "304495934"
+    },
+    "CortadoFrontAssembly": {
+      "condition": 100,
+      "item_id": "917566095"
+    },
+    "CortadoRearBumper": {
+      "condition": 100,
+      "item_id": "679101380"
+    },
+    "CortadoBodyArmour": {
+      "condition": 100,
+      "item_id": "1607764828"
+    }
+  },
+  "samples": [
+    {
+      "wall_ms": 18,
+      "x": 10829.6796875,
+      "y": 9887.5390625,
+      "speed_kmh": 0.0,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 282,
+      "x": 10829.6796875,
+      "y": 9887.5390625,
+      "speed_kmh": 0.0,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 547,
+      "x": 10829.6875,
+      "y": 9887.6171875,
+      "speed_kmh": 1.7832497358322144,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 798,
+      "x": 10829.71875,
+      "y": 9887.7890625,
+      "speed_kmh": 3.089996814727783,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 1048,
+      "x": 10829.7578125,
+      "y": 9888.046875,
+      "speed_kmh": 4.407205104827881,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 1314,
+      "x": 10829.8125,
+      "y": 9888.4296875,
+      "speed_kmh": 5.842256546020508,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 1564,
+      "x": 10829.8828125,
+      "y": 9888.875,
+      "speed_kmh": 7.18116569519043,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 1814,
+      "x": 10829.96875,
+      "y": 9889.421875,
+      "speed_kmh": 8.529690742492676,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 2064,
+      "x": 10830.0625,
+      "y": 9890.0546875,
+      "speed_kmh": 9.888031005859375,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 2314,
+      "x": 10830.1796875,
+      "y": 9890.78125,
+      "speed_kmh": 11.255270004272461,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 2564,
+      "x": 10830.3046875,
+      "y": 9891.6015625,
+      "speed_kmh": 12.631361961364746,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 2817,
+      "x": 10830.4453125,
+      "y": 9892.515625,
+      "speed_kmh": 14.015946388244629,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 3082,
+      "x": 10830.609375,
+      "y": 9893.6171875,
+      "speed_kmh": 15.520387649536133,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 3348,
+      "x": 10830.7890625,
+      "y": 9894.7734375,
+      "speed_kmh": 16.977622985839844,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 3599,
+      "x": 10830.9765625,
+      "y": 9895.9921875,
+      "speed_kmh": 18.386394500732422,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 3864,
+      "x": 10831.1953125,
+      "y": 9897.4140625,
+      "speed_kmh": 19.915773391723633,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 4114,
+      "x": 10831.3984375,
+      "y": 9898.7421875,
+      "speed_kmh": 18.574871063232422,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 4366,
+      "x": 10831.5625,
+      "y": 9899.9296875,
+      "speed_kmh": 16.115703582763672,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 4616,
+      "x": 10831.6953125,
+      "y": 9900.9609375,
+      "speed_kmh": 14.18860912322998,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 4881,
+      "x": 10831.8046875,
+      "y": 9901.953125,
+      "speed_kmh": 12.614579200744629,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 5131,
+      "x": 10831.8984375,
+      "y": 9902.7734375,
+      "speed_kmh": 11.448564529418945,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 5381,
+      "x": 10831.96875,
+      "y": 9903.53125,
+      "speed_kmh": 10.686044692993164,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 5632,
+      "x": 10832.03125,
+      "y": 9904.28125,
+      "speed_kmh": 11.025619506835938,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 5898,
+      "x": 10832.1015625,
+      "y": 9905.1171875,
+      "speed_kmh": 12.397327423095703,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 6148,
+      "x": 10832.1796875,
+      "y": 9906.03125,
+      "speed_kmh": 13.943364143371582,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 6398,
+      "x": 10832.265625,
+      "y": 9907.046875,
+      "speed_kmh": 15.476702690124512,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 6649,
+      "x": 10832.3359375,
+      "y": 9907.84375,
+      "speed_kmh": 5.608577251434326,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    },
+    {
+      "wall_ms": 6915,
+      "x": 10832.3515625,
+      "y": 9908.0234375,
+      "speed_kmh": 0.07564176619052887,
+      "steering": 0.0,
+      "engine": "Running",
+      "block_movement": false,
+      "text_entry": false
+    }
+  ],
+  "after": {
+    "TruckBed": {
+      "condition": 100,
+      "item_id": "1334842943"
+    },
+    "SeatFrontLeft": {
+      "condition": 100,
+      "item_id": "748373802"
+    },
+    "SeatFrontRight": {
+      "condition": 100,
+      "item_id": "1376019262"
+    },
+    "GloveBox": {
+      "condition": 100,
+      "item_id": "713121213"
+    },
+    "GasTank": {
+      "condition": 100,
+      "item_id": "249105552"
+    },
+    "Battery": {
+      "condition": 100,
+      "item_id": "1854916151"
+    },
+    "Engine": {
+      "condition": 100,
+      "item_id": "missing"
+    },
+    "Muffler": {
+      "condition": 100,
+      "item_id": "1423671126"
+    },
+    "EngineDoor": {
+      "condition": 96,
+      "item_id": "2075568394"
+    },
+    "Heater": {
+      "condition": 100,
+      "item_id": "missing"
+    },
+    "Windshield": {
+      "condition": 99,
+      "item_id": "2072438152"
+    },
+    "WindshieldRear": {
+      "condition": 100,
+      "item_id": "2057632647"
+    },
+    "WindowFrontLeft": {
+      "condition": 100,
+      "item_id": "1246059057"
+    },
+    "WindowFrontRight": {
+      "condition": 100,
+      "item_id": "1170497871"
+    },
+    "DoorFrontLeft": {
+      "condition": 100,
+      "item_id": "588697603"
+    },
+    "DoorFrontRight": {
+      "condition": 100,
+      "item_id": "383848134"
+    },
+    "DoorRear": {
+      "condition": 100,
+      "item_id": "956849103"
+    },
+    "TireFrontLeft": {
+      "condition": 100,
+      "item_id": "516740655"
+    },
+    "TireFrontRight": {
+      "condition": 100,
+      "item_id": "1792297396"
+    },
+    "TireRearLeft": {
+      "condition": 100,
+      "item_id": "2005853822"
+    },
+    "TireRearRight": {
+      "condition": 100,
+      "item_id": "1707259535"
+    },
+    "BrakeFrontLeft": {
+      "condition": 100,
+      "item_id": "1940104910"
+    },
+    "BrakeFrontRight": {
+      "condition": 100,
+      "item_id": "383488642"
+    },
+    "BrakeRearLeft": {
+      "condition": 100,
+      "item_id": "522971636"
+    },
+    "BrakeRearRight": {
+      "condition": 100,
+      "item_id": "1418771435"
+    },
+    "SuspensionFrontLeft": {
+      "condition": 100,
+      "item_id": "1162294544"
+    },
+    "SuspensionFrontRight": {
+      "condition": 100,
+      "item_id": "1545197306"
+    },
+    "SuspensionRearLeft": {
+      "condition": 100,
+      "item_id": "800897169"
+    },
+    "SuspensionRearRight": {
+      "condition": 100,
+      "item_id": "2129786068"
+    },
+    "Radio": {
+      "condition": 100,
+      "item_id": "1893018882"
+    },
+    "HeadlightLeft": {
+      "condition": 99,
+      "item_id": "307747343"
+    },
+    "HeadlightRight": {
+      "condition": 100,
+      "item_id": "1219878668"
+    },
+    "HeadlightRearLeft": {
+      "condition": 100,
+      "item_id": "1495603279"
+    },
+    "HeadlightRearRight": {
+      "condition": 100,
+      "item_id": "145211252"
+    },
+    "PassengerCompartment": {
+      "condition": 100,
+      "item_id": "missing"
+    },
+    "WindowRearLeft": {
+      "condition": 100,
+      "item_id": "875674880"
+    },
+    "WindowRearRight": {
+      "condition": 100,
+      "item_id": "304495934"
+    },
+    "CortadoFrontAssembly": {
+      "condition": 100,
+      "item_id": "917566095"
+    },
+    "CortadoRearBumper": {
+      "condition": 100,
+      "item_id": "679101380"
+    },
+    "CortadoBodyArmour": {
+      "condition": 100,
+      "item_id": "1607764828"
+    }
+  },
+  "reason": "NATIVE_CONDITION_LOSS",
+  "max_speed_kmh": 19.915773391723633,
+  "logged_sample_count": 28,
+  "condition_loss": true
+}

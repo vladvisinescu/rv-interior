@@ -1,0 +1,44 @@
+[
+  {
+    "attempt": 1,
+    "reason": "TIMEOUT",
+    "max_speed_kmh": 23.56975746154785,
+    "condition_loss": false,
+    "samples": 79
+  },
+  {
+    "attempt": 2,
+    "reason": "TIMEOUT",
+    "max_speed_kmh": 0.0,
+    "condition_loss": false,
+    "samples": 79
+  },
+  {
+    "attempt": 3,
+    "reason": "TIMEOUT",
+    "max_speed_kmh": 5.85493278503418,
+    "condition_loss": false,
+    "samples": 80
+  },
+  {
+    "attempt": 4,
+    "reason": "TIMEOUT",
+    "max_speed_kmh": 0.0,
+    "condition_loss": false,
+    "samples": 79
+  },
+  {
+    "attempt": 5,
+    "reason": "TIMEOUT",
+    "max_speed_kmh": 14.174646377563477,
+    "condition_loss": false,
+    "samples": 80
+  },
+  {
+    "attempt": 6,
+    "reason": "CORRIDOR_LIMIT",
+    "max_speed_kmh": 25.242164611816406,
+    "condition_loss": false,
+    "samples": 22
+  }
+]
