@@ -1,4 +1,4 @@
-"""One-shot Run67 canonical stronger-impact trial; never deploys an experimental hull.
+"""One-shot Run68 canonical stronger-impact trial; never deploys an experimental hull.
 
 Usage: python3 THIS prepare|cleanup. Exact fresh backup/restore, no Deck/Blender.
 """
@@ -6,9 +6,9 @@ from pathlib import Path
 import json,re,shutil,subprocess,sys
 import review_contract as rc
 
-base=rc.ROOT/'.local/cortado-crash-visuals-20261028';work=base/'runtime-run67'
+base=rc.ROOT/'.local/cortado-crash-visuals-20261028';work=base/'runtime-run68'
 data=Path('/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData')
-mod=data/'mods/RVInteriorRepair';world='RVInteriorRepair_CortadoCrash_20261028_Run67'
+mod=data/'mods/RVInteriorRepair';world='RVInteriorRepair_CortadoCrash_20261028_Run68'
 helper=mod/'common/media/lua/client/CortadoCrashTrial.lua'
 def inventory(path):return {str(p.relative_to(path)):rc.sha(p) for p in path.rglob('*') if p.is_file()}
 def write(path,value):path.write_text(json.dumps(value,indent=2)+'\n')
@@ -37,7 +37,7 @@ if mode=='prepare':
  write(work/'session.json',dict(world=world,source_save=str(source),source_inventory=original,lists=lists,
   preferences={p.name:rc.sha(p) for p in (work/'preferences').iterdir()},
   trial_inventory={name:inventory(mod/name) for name in ('common','42')},helper_sha256=rc.sha(helper)))
- print('Prepared canonical Run67 without launch')
+ print('Prepared canonical Run68 without launch')
 else:
  assert not (work/'cleanup.json').exists(),'Never replay cleanup over later owner'
  record=json.loads((work/'session.json').read_text());assert record['world']==world
@@ -57,4 +57,4 @@ else:
  assert not helper.exists()
  write(work/'cleanup.json',dict(normal_quit=started,exact_payload_restored=True,exact_preferences_restored=True,
   source_save_unchanged=True,enabled_lists_unchanged=True,helper_removed=True,deck_access=False,blender_access=False))
- print('Run67 exact snapshot/preferences restored; helper removed')
+ print('Run68 exact snapshot/preferences restored; helper removed')

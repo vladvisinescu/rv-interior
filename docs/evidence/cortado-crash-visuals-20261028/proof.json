@@ -1,0 +1,43 @@
+{
+  "canonical_baseline": "0e61012",
+  "runs": {
+    "67": {
+      "world": "RVInteriorRepair_CortadoCrash_20261028_Run67",
+      "helper_used_sha256": "f5edc3aaffa7129055c3dc1f5dc334632ce27d1e77cdb4c96c07622ee02b0d73",
+      "full_console_sha256": "358ecbc69a9bf5792e7aef0ad7a5690ad735e5b282bfa3415b9fe69d19490230",
+      "helper_revisions": [
+        {
+          "sha256": "b06424b2d8a593053affd4042bd8550f6d3b7436a2c0999111f2bb016e98c2ae",
+          "reason": "Initial lane search found no clear loaded longer approach; no fixture created"
+        },
+        {
+          "sha256": "f5edc3aaffa7129055c3dc1f5dc334632ce27d1e77cdb4c96c07622ee02b0d73",
+          "reason": "Allow explicit road origins after moving only the disposable player to load a clear road section"
+        }
+      ],
+      "source_save_unchanged": true,
+      "enabled_lists_unchanged": true
+    },
+    "68": {
+      "world": "RVInteriorRepair_CortadoCrash_20261028_Run68",
+      "helper_used_sha256": "07dc1d5d4f37ff6b55c76a7677271c469476facc48aa0982632c0e81bcf991d6",
+      "full_console_sha256": "22f62c172cc1de3f3cf6681f8bce30f3cef897edc2dcab98a1234130331bf619",
+      "helper_revisions": [],
+      "source_save_unchanged": true,
+      "enabled_lists_unchanged": true
+    }
+  },
+  "evidence_sha256": {
+    "run68-broken-native.jpg": "033441aee46ebcf16bd483a287356c0ba7b0735994119e4c1ff2bca0f5483d50",
+    "excluded-run67.txt": "c40e37b07414f6e658ecf9fe0a8afcca7888b89fb32829b01fc6efee76e1a700",
+    "cleanup-run67.json": "9e7e0f2e94d21aa390679c51be76136731cd301424413ea51a4087ee55d94b14",
+    "run68-smash-result-ui.jpg": "7c2888990145a5e924e7c9f22aeb4c28ce1827a06237e084e32226356afb494a",
+    "segments.json": "107c6c55bb66f2f17ba27f7b13b2223dfc3bed4030d7d04209cc6c8babb24f53",
+    "run68-cracks-native.jpg": "0a6692646a5b67f8e15b848d05aa609cdd801c41752357ac0410465fb29255f3",
+    "cleanup-run68.json": "9e7e0f2e94d21aa390679c51be76136731cd301424413ea51a4087ee55d94b14",
+    "native-excerpt.txt": "3322ee4cbf6103340c90d78f4506de404698cdd019281c5b45ad6d22e75ae91c",
+    "run68-contact-3.jpg": "05fea5a06be30e1c679cd809668f5312ef64fb0bd5ec34a15c736d6c89434445",
+    "run68-contact-1.jpg": "d2fbfab8ba096a4c4fe64b83d30f27c122cb7d687a411c9c71b24f23182aef55",
+    "run68-smash-menu.jpg": "bc017818776d48226af9f78ce443e5d41d5dfcd65f897c1e10a0d62a9eebcf31"
+  }
+}

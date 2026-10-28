@@ -1,6 +1,6 @@
 -- One disposable Mac SP study. Factory prep only; native driving/input/damage.
 if isClient() or isServer() then return end
-local WORLD='RVInteriorRepair_CortadoCrash_20261028_Run67'
+local WORLD='RVInteriorRepair_CortadoCrash_20261028_Run68'
 local C={};CortadoCrash=C
 local function log(...) print('CORTADO_CRASH',...) end
 local function player()
@@ -50,7 +50,7 @@ function C.prepare()
  local x,y,length
  for _,distance in ipairs({140,120,100,80}) do
   for _,yy in ipairs({9943,9940,9937,9946,9950,9933}) do
-   for _,xx in ipairs({10700,10710,10720,10730,10740,10750}) do
+   for _,xx in ipairs(C.origins or {10630,10640,10650}) do
     if not x and clear(xx,yy,distance) then x,y,length=xx,yy,distance end
    end
   end
@@ -62,8 +62,9 @@ function C.prepare()
  v:getModData().cortadoCrashFixture=true;v:repair();v:setRust(0)
  v:getPartById('DoorFrontLeft'):getDoor():setLocked(false)
  assert(p:getInventory():AddItem(assert(v:createVehicleKey())))
- local ticks=0;local began=getTimestampMs();local align
+ local ticks=0;local began=getTimestampMs();local align;local aligned=false
  local function endAlignment(reason)
+  aligned=true
   Events.OnTick.Remove(align)
   if getWorld():getWorld()==WORLD and getPlayer()==p then
    v:setPhysicsActive(true,true);console(false);setGameSpeed(0)
@@ -71,6 +72,7 @@ function C.prepare()
   if reason then log('SETUP_ERROR',reason) end
  end
  align=function()
+  if aligned then return end
   if getWorld():getWorld()~=WORLD or getPlayer()~=p then
    endAlignment('Context changed during alignment');return
   end
@@ -80,6 +82,7 @@ function C.prepare()
    if ticks<=90 then v:setPhysicsActive(false,false);v:setAngles(0,90,0);return end
    if ticks==91 then v:setPhysicsActive(true,true);return end
    if ticks<150 then return end
+   aligned=true
    Events.OnTick.Remove(align)
    local f=v:getForwardVector(Vector3f.new())
    log('ALIGNED',f:x(),f:y(),f:z(),v:getAngleY())
@@ -142,22 +145,23 @@ function C.arm()
  end
  Events.OnRenderTick.Add(C.tick);console(false);setGameSpeed(1);log('ARMED','manual_input_only','wall_timeout_ms=40000')
 end
-Events.OnKeyPressed.Add(function(key)
- if key==62 and getWorld():getWorld()==WORLD then console(true) end
-end)
+local initialized=false
 Events.OnGameStart.Add(function()
- if getWorld():getWorld()~=WORLD then return end
+ if getWorld():getWorld()~=WORLD or initialized then return end
+ initialized=true
  local p=player()
  if p:getVehicle() then log('COPIED_SEAT_EXIT',p:getVehicle():getScriptName());p:getVehicle():exit(p) end
- p:teleportTo(10775,9943,0);p:setGodMod(false);setGameSpeed(1)
- local started=getTimestampMs();local wait
+ p:teleportTo(10670,9943,0);p:setGodMod(false);setGameSpeed(1)
+ local started=getTimestampMs();local wait;local finished=false
  wait=function()
-  if getWorld():getWorld()~=WORLD or getPlayer()~=p then Events.OnTick.Remove(wait);return end
+  if finished then return end
+  if getWorld():getWorld()~=WORLD or getPlayer()~=p then finished=true;Events.OnTick.Remove(wait);return end
   if getTimestampMs()-started<8000 then return end
+  finished=true
   Events.OnTick.Remove(wait)
   local ok,err=pcall(C.prepare)
   if not ok then setGameSpeed(0);log('PREPARE_ERROR',tostring(err)) end
  end
  Events.OnTick.Add(wait)
 end)
-log('CONTROLS','F4=console; C=CortadoCrash; C.enter(); C.arm()')
+log('CONTROLS','native grave-key console; C=CortadoCrash; C.enter(); C.arm(); never hot-reload this diagnostic')

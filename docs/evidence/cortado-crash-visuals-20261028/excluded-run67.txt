@@ -1,0 +1,30 @@
+LOG  : Lua          f:0> CORTADO_CRASH	CONTROLS	F4=console; C=CortadoCrash; C.enter(); C.arm()
+LOG  : Lua          f:0> CORTADO_CRASH	COPIED_SEAT_EXIT	Base.NWBlockCamperIvory
+LOG  : Lua          f:427> CORTADO_CRASH	PREPARE_ERROR	No clear loaded longer approach; no fixture created
+LOG  : Lua          f:2330> CORTADO_CRASH	CONTROLS	F4=console; C=CortadoCrash; C.enter(); C.arm()
+LOG  : Lua          f:3582> CORTADO_CRASH	ALIGNED	0.9999999403953552	0	0	89.98020935058594
+LOG  : Lua          f:3582> CORTADO_CRASH	SETUP_ERROR	assertion failed
+LOG  : Lua          f:3582> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4063> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4543> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4544> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:4545> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:5026> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:5507> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:5538> FIXTURE	10630	9943	80	10630	9943	10775
+LOG  : Lua          f:5895> CORTADO_CRASH	PREPARE_ERROR	Fresh outside fixture required
+LOG  : Lua          f:7405> CRASH_PHYSICS	0	true
+LOG  : Lua          f:11415> LIVE	true	nil	BaseVehicle{  Name:null,  ID:51 }	BaseVehicle{  Name:null,  ID:74 }	10775	10630

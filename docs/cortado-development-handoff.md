@@ -294,10 +294,16 @@ constraints and clears fitted items. The user chose on 28 October to keep the
 plough removable and defer the extra collider. Preserve the shipped chassis;
 COD-185 is Backlog and does not block the accepted removable-plough delivery.
 
-The [Run67 stronger-impact follow-up](cortado-crash-visuals-20261028.md) contains
-offline-only preparation to test visible crash damage after Run66's minor
-condition loss. It has not been installed or launched; shared input focus must
-be available before native driving. Its host checks do not expand acceptance.
+The [Run68 stronger-impact follow-up](cortado-crash-visuals-20261028.md) verifies
+three ordinary-input impacts on grey equipped: windshield 100→81→64→43, with
+actual visible cracks at 43. The actual mechanics UI's Smash Window action then
+destroyed the windshield and cleared its aperture while retaining guard bars.
+Crash-produced cracking and action-produced destruction are separate claims.
+Item IDs and damage states remain continuous across impacts and controlled
+alignment setup. The plough overlap is explicit native evidence of COD-185's
+deferred collider. Failed Run67 live-reload setup is excluded; use a fresh world,
+native grave console and idempotent callbacks instead of hot-reloading a helper.
+Both runs quit normally and restored exact snapshots; no payload/Deck change.
 
 For the current Blender armour/plough and roof-light work, read the
 [Cortado armour handoff](cortado-armour-handoff.md). Its latest source and
