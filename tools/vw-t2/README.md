@@ -83,3 +83,17 @@ live state is also backed up before opening v6. Never overwrite either checkpoin
 Control: `AWNING | CONTROL | Extension 0 to 1`. Frames 1 / 50 / 135 show stowed /
 open / stowed. Constraints, scripted math drivers and shape-key cloth currently
 target Blender review; a compatible native clip/rig remains future work.
+
+## All-window protection and stronger front bars
+
+`protect-all-windows.py` starts from the complete saved live v6 checkpoint,
+preserves existing panels/guards and adds source-fitted guards for the two cab
+windows, windshield and rear glass. It enlarges the front guard tubes/mounts and
+adds braces/gussets. Roof feet and awning housing supports are anchored on verified
+solid-roof faces, avoiding the sloping glazing and the new cab guards.
+
+Run in a fresh output directory, then use `check-all-windows.py -- OUTPUT.json`
+on the saved review. It verifies eight actual frame centerlines, eight shifted
+controls, tube diameters, mounting sections and 135 frames of awning clearance.
+Also run the original-source checker and the roof/awning checker with the v6
+manifest. V7 is a rejected contact pilot; the current passing delivery is v8.

@@ -125,6 +125,12 @@ Use the actual isolated game's bundled importer and compare original corners.
   boxes alone can miss a floating ladder foot. Cortado checks wall contact and
   connected shoe/standoff/collar/rail volumes, including a deliberate detached
   mount. Retain roof crown/bevel profiles and read them at gameplay scale.
+* A ray hit on the right object does not prove contact with the intended surface.
+  The T2's sloping glazing could catch downward roof-foot probes. Require the
+  hit face's semantic region (solid roof versus glass), align pads to the contact
+  normal, and check fitted hardware against new guards through their motion.
+  [T2 v8 evidence](evidence/vw-t2-blender-20261028/v8/validation.json) records the
+  rejected contact pilot and corrected solid-roof anchors.
 
 Evidence/tools: [normal repair](cortado-native-normals-20261026.md),
 [export record](cortado-approved-export-20261026.md),

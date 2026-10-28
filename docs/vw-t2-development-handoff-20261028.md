@@ -12,14 +12,14 @@ Local workspace: `.local/vw-t2-20261028/`.
 
 - Untouched acquisition: `source/`, with `source-manifest.json` beside it.
 - Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
-- Current proposal: `survival-review-v6/T2_Survival_Review.blend`.
-- Actual Cycles renders: `survival-review-v6/stowed.png` and `extended.png`.
-- Source/cost verification: `survival-review-v6/source-checks.json`.
+- Current proposal: `survival-review-v8/T2_Survival_Review.blend`.
+- Actual Cycles renders: `survival-review-v8/front.png` and `rear.png`.
+- Source/cost verification: `survival-review-v8/source-checks.json`.
 - Roof/awning inventory: `survival-review-v6/roof-awning-manifest.json`; inherited side/guard inventory remains in v5.
 - Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
   `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
 
-These are fresh revisions; v1–v5 remain historical. The previous clean Nomad
+These are fresh revisions; v1–v7 remain historical. The previous clean Nomad
 gallery was preserved before opening the T2 review. Check the actual active file
 and unsaved state before further live Blender changes. Do not overwrite user edits
 with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
@@ -27,15 +27,33 @@ with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
 The earlier generated two-view image is concept art, not mesh evidence. Actual
 review renders below come from the user's supplied FBX and added editable parts.
 
-![Actual Blender Cycles stowed render, proposal v6](evidence/vw-t2-blender-20261028/v6/stowed.png)
-![Actual Blender Cycles extended awning, proposal v6](evidence/vw-t2-blender-20261028/v6/extended.png)
+![Actual Blender Cycles front render, proposal v8](evidence/vw-t2-blender-20261028/v8/front.png)
+![Actual Blender Cycles rear render, proposal v8](evidence/vw-t2-blender-20261028/v8/rear.png)
 
-The [current v6 validation](evidence/vw-t2-blender-20261028/v6/validation.json)
-records exact original mesh/UV/normal/transform conservation, 177 unaffected prior
-meshes preserved, and **176,603 evaluated authoring triangles / 105,568 vertices
-across 285 mesh objects**, excluding the studio. It remains a detailed editable
-source, not a native runtime budget. Thirty used image textures remain packed.
-Original source and saved side/guard checks pass unchanged.
+The [current v8 validation](evidence/vw-t2-blender-20261028/v8/validation.json)
+records exact original source geometry/UV/normal/transform conservation, 262
+unaffected prior meshes preserved, 30 used packed images, and **188,107 evaluated
+authoring triangles / 111,420 vertices across 339 mesh objects**, excluding the
+studio. This remains a detailed review source, not a native runtime cost target.
+
+**Latest user direction:** bars over **all windows, including the windshield**,
+and stronger front bumper bars. Eight source-shaped guards now cover four living
+side panes, two cab-side panes, the curved bay windshield and rear glass. All
+retain the established coarse horizontal-bar style; source-boundary checks and
+eight deliberate shifted-frame controls pass. The front guard's seven primary
+tubes increase from 46 to **68 mm diameter**, with 65 mm mount sections, two lower
+diagonal braces, two chassis ties and two small triangular mounting gussets.
+These are visual structural details, not native protection/strength certification.
+Side-only steel plating remains unchanged; no front/rear armour plate is added.
+
+A v7 clearance pilot flagged an awning support at a new cab guard. Downward rays
+at the prior x=±0.73 could contact sloped glazing rather than solid roof. V8 moves
+six rack-pad/foot anchors and three awning housing mounts to x=±0.66 / −0.66,
+requires every contact face to belong to the actual solid-roof source region,
+and aligns pads to its surface normal. Rack rails, cargo arrangement and awning
+kinematics remain exact. All guards and supports now pass disjoint-bound checks
+through 135 awning frames. V7 is historical, not delivery. Source/cargo/awning
+checks pass on saved v8; no game testing or deployment occurred.
 
 **Current roof/awning direction:** narrow the rack and group all roof items at
 the back; the user identifies **Dash Roamer** as the working awning reference.
@@ -50,7 +68,7 @@ The original retractable awning is now an **editable Blender mechanism**: fixed
 cassette, moving outer rail, woven canopy with slight sag/hem, and two paired
 folding support arms. Select `AWNING | CONTROL | Extension 0 to 1` to adjust it,
 or scrub **frame 1 = stowed, frame 50 = extended, frame 135 = stowed again**.
-The scene is left open at frame 50; the saved file opens at its stowed pose.
+The scene is now left open at frame 1 to show the new front protection; frame 50 still shows the extended awning.
 Canvas reach is 1.70 m and span 2.70 m. All 135 frames pass pivot connection,
 constant arm-length and canopy-to-rail checks, including an injected joint-error
 control. This is not a game export: constraints, drivers and shape-key cloth
@@ -103,9 +121,9 @@ feedback, not final accepted placement or protection/utility mechanics.
 | Topic | Current Blender proposal and provenance |
 | --- | --- |
 | Armour | Full shaped blue steel below the side windows, in six sections with fasteners and seams. Derived from the source side surfaces, preserving curvature/arches and handle openings. Sides only; no front/rear plates. Door animation is still unimplemented. |
-| Window bars | Four guards follow the exact source-pane rounded boundaries and inward lean, with three coarse bars spaced within each pane. Frames use source boundary vertices; brackets contact surrounding trim. Main windshield remains clear; moving-door/guard clearance remains pending. |
-| Front/rear guards | Plow and its supports removed at user request. Matching open steel guards curve around the front bumper and rear engine area, with contacting mounts. Native collision/strength and rear service opening remain unverified. |
-| Roof rack | Narrowed to 1.278 m across the lower rails; original tube gauge and contacting pads retained, feet angled inward. Five cargo groups, trays and restraints moved together to the rear half. |
+| Window bars | Eight guards cover all source panes, including cab sides, curved windshield and rear glass. Rounded outlines and three horizontal bars follow each actual pane. Clear of the awning through its full timeline; native moving doors/glass, driver visibility and protection remain pending. |
+| Front/rear guards | Plow remains removed. Front guard has 68 mm main tubes, 65 mm mounting members, lower diagonal braces, chassis ties and triangular mounting gussets. Rear open guard retained. Native collision/strength and service opening remain unverified. |
+| Roof rack | 1.278 m rail width and rear cargo group retained. Feet/pads now land on verified solid-roof faces, tilted with actual surface normals; awning housing anchors corrected similarly. |
 | Medical box | Actual [Poly Haven Medical Box](https://polyhaven.com/a/medical_box), mounted on a rear side panel with separate brackets. Upright lettering and close body stand-off corrected in v3. |
 | Power/camping props | Actual CC0 [generator](https://polyhaven.com/a/portable_generator), [green jerrycan](https://polyhaven.com/a/metal_jerrycan_green) and [small LPG tank](https://polyhaven.com/a/small_lpg_tank), with 2K source textures. Roof props have separate trays/restraints. Decorative only in this review. |
 | Cooler/stowage | An original rounded olive case with lid, clasps, reinforcement and straps. It is not the shortlisted Sketchfab cooler mesh. |
@@ -241,7 +259,7 @@ images, rejects a deliberate 1 mm body edit, and reports evaluated authoring cos
 It never saves either source or proposal. The source acquisition manifest retains
 all original file hashes; CC0 acquisition checks published MD5 and stores SHA-256.
 
-**Next:** review the narrower rack, grouped rear load and awning stowed/open/mid-travel
-poses in Blender. Continue from the current editable review, preserve
+**Next:** review the eight window guards and reinforced front bumper in Blender;
+awning frames 1/50/135 remain available. Continue from the current editable review, preserve
 manual edits and add the selected R15/dish only after acquiring their sources.
 Game export/testing remains deferred until the user asks.

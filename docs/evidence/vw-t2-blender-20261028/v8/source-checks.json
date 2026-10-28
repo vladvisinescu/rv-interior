@@ -1,0 +1,89 @@
+{
+  "scope": "Offline source conservation and authoring cost only; no game/native/physics evidence",
+  "original_mesh_exact": true,
+  "original_uvs_exact": true,
+  "original_normals_exact": true,
+  "body_edit_negative_control_rejected": true,
+  "packed_texture_images": [
+    "VWvan_D.tga.png",
+    "VWvan_D.tga.png.001",
+    "VWvan_M2.tga.png",
+    "VWvan_M2.tga.png.001",
+    "VWvan_N2.tga.png",
+    "VWvan_N2.tga.png.001",
+    "VWvan_R2.tga.png",
+    "VWvan_R2.tga.png.001",
+    "blue_metal_plate_diff_2k.jpg",
+    "blue_metal_plate_disp_2k.jpg",
+    "blue_metal_plate_rough_2k.jpg",
+    "denim_fabric_06_diff_2k.jpg",
+    "denim_fabric_06_disp_2k.jpg",
+    "denim_fabric_06_rough_2k.jpg",
+    "medical_box_diff",
+    "medical_box_metal-medical_box_rough",
+    "medical_box_nor_gl",
+    "metal_jerrycan_green_diff",
+    "metal_jerrycan_green_metal-metal_jerrycan_green_rough",
+    "metal_jerrycan_green_nor_gl",
+    "portable_generator_diff",
+    "portable_generator_metal-portable_generator_rough",
+    "portable_generator_nor_gl",
+    "portable_generator_spec",
+    "rubber_tiles_diff_2k.jpg",
+    "rubber_tiles_disp_2k.jpg",
+    "rubber_tiles_rough_2k.jpg",
+    "small_lpg_tank_diff",
+    "small_lpg_tank_metal-small_lpg_tank_rough",
+    "small_lpg_tank_nor_gl"
+  ],
+  "costs_by_collection": {
+    "00 | PRESERVED SOURCE | TheoClarke CC BY 4.0": {
+      "objects": 1,
+      "vertices": 34839,
+      "triangles": 68922
+    },
+    "03 | rack and mounts": {
+      "objects": 65,
+      "vertices": 3456,
+      "triangles": 6656
+    },
+    "04 | retractable awning | animate control": {
+      "objects": 19,
+      "vertices": 1878,
+      "triangles": 3678
+    },
+    "06 | CC0 source props": {
+      "objects": 19,
+      "vertices": 43997,
+      "triangles": 55247
+    },
+    "07 | custom stowage and antenna": {
+      "objects": 21,
+      "vertices": 1024,
+      "triangles": 1964
+    },
+    "01 | full side plating": {
+      "objects": 90,
+      "vertices": 14654,
+      "triangles": 28960
+    },
+    "02 | window-fitted bars": {
+      "objects": 96,
+      "vertices": 10304,
+      "triangles": 20256
+    },
+    "05 | front and rear steel guards": {
+      "objects": 28,
+      "vertices": 1268,
+      "triangles": 2424
+    }
+  },
+  "all_vehicle_authoring_cost": {
+    "objects": 339,
+    "vertices": 111420,
+    "triangles": 188107
+  },
+  "original_wheels_retained": true,
+  "game_export": false,
+  "game_testing": false
+}

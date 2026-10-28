@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-28",
+  "scope": "Blender-only all-window protection revision",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v8/T2_Survival_Review.blend",
+  "blend_sha256": "4fe0793af64c0649b67ba34c53985d4120db42cd1851e8e1ca6c8ea5dfc23481",
+  "request": "Bars over all windows including windshield; reinforce front bumper bars",
+  "pane_coverage": {
+    "living_sides": 4,
+    "cab_sides": 2,
+    "windshield": 1,
+    "rear": 1
+  },
+  "front_primary_tube_diameter_m": 0.068,
+  "front_mount_section_m": 0.065,
+  "protected_prior_meshes": 262,
+  "solid_roof_anchors": 9,
+  "checks": [
+    "Original source positions/UVs/normals/transforms exact",
+    "All 8 frames follow actual pane boundaries; 8 shifted controls rejected",
+    "7 reinforced front primary tubes measured; 2 diagonal braces, 2 chassis ties, 2 gussets",
+    "Roof supports and all window guards clear of awning across 135 frames",
+    "Retained 1.278 m rack, all cargo grouped aft, folding arm lengths and canvas alignment",
+    "30 used packed images; Python syntax and local documentation links"
+  ],
+  "authoring_cost": {
+    "objects": 339,
+    "vertices": 111420,
+    "triangles": 188107
+  },
+  "pilot_v7": "Rejected guard/mount bounding-box conflict. Earlier probes could land on sloping glazing; v8 anchors require exact solid-roof UV-region faces and align pads to surface normals.",
+  "game_tests": false,
+  "runtime_payload_changes": false,
+  "deployment": false
+}
