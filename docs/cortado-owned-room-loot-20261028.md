@@ -111,6 +111,9 @@ and 28 Python regression specs, plus upstream hashes. Routine payload sync and
 the launcher-session notification are recorded in the final delivery evidence.
 
 The standard isolated Mac checksum sync passed with preview disabled and no
-configuration change. Deck SSH timed out, so the guard fix is **not yet delivered
-to the Deck**. No Deck game was launched. The user-named launcher session was
-notified after normal quit, exact Tour cleanup and the completed Mac sync.
+configuration change. Deck SSH initially timed out. After the user confirmed it was awake, the
+Deck-only retry checksum-verified both exact `common/` and `42/` payload folders;
+its existing enabled preview state was unchanged. **The guard fix is now
+delivered to the Deck**; no Deck game was launched. The user-named launcher
+session was notified after normal quit, exact Tour cleanup and the completed Mac
+sync; the later retry made no further Mac runtime writes.
