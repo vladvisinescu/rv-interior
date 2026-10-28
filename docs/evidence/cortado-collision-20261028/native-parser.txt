@@ -1,0 +1,3 @@
+PASS Nightcap: actual B42 box loader, original chassis/mechanics/parts/identity unchanged; removal dependency NOT provided
+PASS Sunbrew: actual B42 box loader, original chassis/mechanics/parts/identity unchanged; removal dependency NOT provided
+PASS CriticalBrew: actual B42 box loader, original chassis/mechanics/parts/identity unchanged; removal dependency NOT provided

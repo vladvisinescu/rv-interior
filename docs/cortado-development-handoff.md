@@ -274,6 +274,14 @@ resolved chassis/plough comparison is tracked separately in COD-185; no new
 protective hull or real-time dent deformation is implied. The earlier sleeping
 Deck deferral ended with the user's explicit 27 October sync authorization.
 
+The [Run65 collision study](cortado-collision-20261028.md) verifies that three
+equipped static-box candidates load with unchanged non-physics scripts, then
+observes grey plough removal/restoration on Mac. Both scripted boxes remain
+when the item is removed. The candidate is not promoted. `scriptReloaded()` is
+also unsuitable for ordinary fitting: the installed implementation breaks
+constraints and clears fitted items. Preserve the shipped chassis and removable
+parts until a safe per-instance lifecycle is verified; COD-185 remains open.
+
 For the current Blender armour/plough and roof-light work, read the
 [Cortado armour handoff](cortado-armour-handoff.md). Its latest source and
 acceptance scope are separate from the installed six-variant payload below.

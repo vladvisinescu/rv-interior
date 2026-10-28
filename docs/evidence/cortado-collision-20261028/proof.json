@@ -1,0 +1,65 @@
+{
+  "world": "RVInteriorRepair_CortadoCollision_20261028_Run65",
+  "base_commit": "65f82f3",
+  "result": "static_candidate_not_promoted",
+  "states": [
+    {
+      "label": "FITTED",
+      "script": "Base.Cortado65Nightcap",
+      "item_present": true,
+      "condition": 100,
+      "scripted_shapes": 2
+    },
+    {
+      "label": "CONTROLLED_REMOVED",
+      "script": "Base.Cortado65Nightcap",
+      "item_present": false,
+      "condition": 100,
+      "scripted_shapes": 2
+    },
+    {
+      "label": "SAME_ITEM_RESTORED",
+      "script": "Base.Cortado65Nightcap",
+      "item_present": true,
+      "condition": 100,
+      "scripted_shapes": 2
+    }
+  ],
+  "same_item_restoration": "helper assertion checked the original item ID; no numeric ID logged",
+  "scope": {
+    "native_parser_editions": 3,
+    "native_runtime_editions": [
+      "Nightcap"
+    ],
+    "controlled_part_mutation": true,
+    "ordinary_mechanic_action": false,
+    "physical_obstacle_contact_test": false,
+    "deck_test": false,
+    "blender_modified": false
+  },
+  "candidate_scripts": {
+    "Cortado65Nightcap.txt": "c263bc1d4623fa6b9822efc5122307a0db108e4e003c4021cfeb5944b722fa05",
+    "Cortado65CriticalBrew.txt": "85ff182c8f61bb617f70b5c29312b6902306fc4c1c7a18dc6e59b57c861d1b79",
+    "Cortado65Sunbrew.txt": "9fb541ae011570fab00f46ebdeb36e56cd45b7c307a2fedcbbe8903e087c20fa"
+  },
+  "helper_sha256": "6d0c0db9b69fbd9e26852ce5b6f889f413926a2d833ffb9f6fd9fb274923bdaf",
+  "native_console_sha256": "2911a743c9838fa080c533147116c6353c9b849b39428de5ca8c0726eef66a07",
+  "installed_game_jar_sha256": "e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33",
+  "cleanup": {
+    "normal_quit": true,
+    "exact_payload_restored": true,
+    "exact_preferences_restored": true,
+    "source_save_unchanged": true,
+    "enabled_lists_unchanged": true,
+    "helper_removed": true,
+    "deck_access": false,
+    "blender_access": false
+  },
+  "evidence_files": {
+    "cleanup.json": "9e7e0f2e94d21aa390679c51be76136731cd301424413ea51a4087ee55d94b14",
+    "fitted-native.png": "2056a0d3d7e443bae7c5b0e459b92d03081809a5f6cd062c725ca76d5815c946",
+    "native-excerpt.txt": "eadb03277b8ced588a03980b5bf9bca805c2dd657fbef284087403d105336e71",
+    "native-parser.txt": "18695c01a8fa692719360b28ad725a2a05a6111802e8450a8b31f5aba83149e3",
+    "removed-native.png": "c30dc9c4d1942679e7c316ded4670add5dde975e6959e89de9b14f3a6ab04d00"
+  }
+}
