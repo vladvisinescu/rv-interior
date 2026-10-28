@@ -1,0 +1,76 @@
+{
+  "scope": "Saved Blender geometry only; no native electrical/physics/game result",
+  "exact_screenshot_assemblies": 2,
+  "source_meshes_unchanged": 16,
+  "source_uvs_normals_unchanged": true,
+  "placements": [
+    {
+      "name": "Square junction with bent conduits",
+      "bounds": [
+        [
+          0.8757907748222351,
+          0.14999999105930328,
+          0.4097306430339813
+        ],
+        [
+          0.9659713506698608,
+          0.5121170878410339,
+          1.2050001621246338
+        ]
+      ],
+      "gap_before_medkit_m": 0.5578828454017639
+    },
+    {
+      "name": "Tall cabinet with three conduits",
+      "bounds": [
+        [
+          0.8757901191711426,
+          0.5992000102996826,
+          0.377921998500824
+        ],
+        [
+          0.95634925365448,
+          0.8008000254631042,
+          1.2050000429153442
+        ]
+      ],
+      "gap_before_medkit_m": 0.2691999077796936
+    }
+  ],
+  "rack_feet_symmetric": true,
+  "rack_support_half_span_m": 0.5,
+  "solid_roof_contacts": [
+    [
+      -0.5,
+      -1.2499998807907104,
+      1.8548105955123901
+    ],
+    [
+      -0.4999999701976776,
+      0.10000000894069672,
+      1.861411690711975
+    ],
+    [
+      -0.5,
+      1.399999976158142,
+      1.8454798460006714
+    ],
+    [
+      0.4999995231628418,
+      -1.2499998807907104,
+      1.854811429977417
+    ],
+    [
+      0.4999994933605194,
+      0.10000000894069672,
+      1.8614126443862915
+    ],
+    [
+      0.4999995231628418,
+      1.399999976158142,
+      1.8454807996749878
+    ]
+  ],
+  "cross_bearers": 3,
+  "all_six_upper_supports_connected": true
+}

@@ -1,0 +1,62 @@
+{
+  "scope": "Blender saved geometry; no native strength/visibility/collision/game claim",
+  "pane_roles": {
+    "living side": 4,
+    "windshield": 1,
+    "rear window": 1,
+    "cab side": 2
+  },
+  "source_fitted_frames": [
+    {
+      "name": "Window 14251 | source-fitted perimeter",
+      "role": "living side",
+      "max_centerline_error_m": 2.7314279645418166e-07
+    },
+    {
+      "name": "Window 14479 | source-fitted perimeter",
+      "role": "living side",
+      "max_centerline_error_m": 2.4755668231600746e-07
+    },
+    {
+      "name": "Window 23383 | source-fitted perimeter",
+      "role": "living side",
+      "max_centerline_error_m": 2.6656007498500226e-07
+    },
+    {
+      "name": "Window 25441 | source-fitted perimeter",
+      "role": "living side",
+      "max_centerline_error_m": 1.4600096599955427e-07
+    },
+    {
+      "name": "Window 18373 | windshield fitted perimeter",
+      "role": "windshield",
+      "max_centerline_error_m": 3.371747880871523e-07
+    },
+    {
+      "name": "Window 16545 | rear window fitted perimeter",
+      "role": "rear window",
+      "max_centerline_error_m": 3.371747880871523e-07
+    },
+    {
+      "name": "Window 14301 | cab side fitted perimeter",
+      "role": "cab side",
+      "max_centerline_error_m": 2.6656007498500226e-07
+    },
+    {
+      "name": "Window 22877 | cab side fitted perimeter",
+      "role": "cab side",
+      "max_centerline_error_m": 2.6656007498500226e-07
+    }
+  ],
+  "shifted_frame_controls_rejected": 8,
+  "strengthened_primary_tubes": 7,
+  "tube_diameter_m": 0.068,
+  "mount_gauge_m": 0.065,
+  "diagonal_braces": 2,
+  "chassis_ties": 2,
+  "gussets": 2,
+  "awning_frames_checked": 135,
+  "window_guards_clear_of_awning": true,
+  "roof_supports_clear": true,
+  "no_front_rear_plating": true
+}

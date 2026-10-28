@@ -1,0 +1,192 @@
+{
+  "scope": "Private Blender art only; no vehicle electrical functionality/export/game testing",
+  "input_checkpoint": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/electrical-v9-input.blend",
+  "electrical_source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/electrical-boxes-source/inspection/Electrical_Original_Inspection.blend",
+  "assemblies": [
+    {
+      "name": "Square junction with bent conduits",
+      "root": "Electrical | Square junction with bent conduits",
+      "source_parts": [
+        "modular-box-06",
+        "modular-tube-a01",
+        "modular-tube-a02",
+        "modular-tube-b04",
+        "modular-tube-b05",
+        "modular-tube-b06"
+      ],
+      "scale": 0.72,
+      "bounds": [
+        [
+          0.8757907748222351,
+          0.14999999105930328,
+          0.4097306430339813
+        ],
+        [
+          0.9659713506698608,
+          0.5121170878410339,
+          1.2050001621246338
+        ]
+      ],
+      "source_geometry_preserved": true
+    },
+    {
+      "name": "Tall cabinet with three conduits",
+      "root": "Electrical | Tall cabinet with three conduits",
+      "source_parts": [
+        "modular-box-group-04.000",
+        "modular-box-group-04.001",
+        "modular-box-group-04.002",
+        "modular-box-group-04.003",
+        "modular-box-group-04.004",
+        "modular-box-group-04.005",
+        "modular-box-group-04.006",
+        "modular-tube-b01",
+        "modular-tube-b02",
+        "modular-tube-b03"
+      ],
+      "scale": 0.72,
+      "bounds": [
+        [
+          0.8757901191711426,
+          0.5992000102996826,
+          0.377921998500824
+        ],
+        [
+          0.95634925365448,
+          0.8008000254631042,
+          1.2050000429153442
+        ]
+      ],
+      "source_geometry_preserved": true
+    }
+  ],
+  "electrical_source_meshes": 16,
+  "source_geometry_preserved": true,
+  "unchanged_prior_meshes": 328,
+  "rack_supports": [
+    {
+      "side": -1,
+      "y": -1.25,
+      "contact": [
+        -0.5,
+        -1.2499998807907104,
+        1.8548105955123901
+      ],
+      "normal": [
+        -0.39378562569618225,
+        -0.015077409334480762,
+        0.9190786480903625
+      ],
+      "source_face": 13670,
+      "upper": [
+        -0.5,
+        -1.25,
+        2.015000104904175
+      ]
+    },
+    {
+      "side": -1,
+      "y": 0.1,
+      "contact": [
+        -0.5,
+        0.10000000894069672,
+        1.861411690711975
+      ],
+      "normal": [
+        -0.4117424190044403,
+        -0.00242582312785089,
+        0.911297082901001
+      ],
+      "source_face": 14554,
+      "upper": [
+        -0.5,
+        0.10000000149011612,
+        2.015000104904175
+      ]
+    },
+    {
+      "side": -1,
+      "y": 1.4,
+      "contact": [
+        -0.5,
+        1.399999976158142,
+        1.8454798460006714
+      ],
+      "normal": [
+        -0.3396978974342346,
+        0.02312186174094677,
+        0.9402502775192261
+      ],
+      "source_face": 13885,
+      "upper": [
+        -0.5,
+        1.399999976158142,
+        2.015000104904175
+      ]
+    },
+    {
+      "side": 1,
+      "y": -1.25,
+      "contact": [
+        0.4999995231628418,
+        -1.2499998807907104,
+        1.854811429977417
+      ],
+      "normal": [
+        0.3937792479991913,
+        -0.015081038698554039,
+        0.9190812110900879
+      ],
+      "source_face": 24683,
+      "upper": [
+        0.5,
+        -1.25,
+        2.015000104904175
+      ]
+    },
+    {
+      "side": 1,
+      "y": 0.1,
+      "contact": [
+        0.4999995231628418,
+        0.10000000894069672,
+        1.8614126443862915
+      ],
+      "normal": [
+        0.4117423892021179,
+        -0.002426528139039874,
+        0.911297082901001
+      ],
+      "source_face": 25522,
+      "upper": [
+        0.5,
+        0.10000000149011612,
+        2.015000104904175
+      ]
+    },
+    {
+      "side": 1,
+      "y": 1.4,
+      "contact": [
+        0.4999995231628418,
+        1.399999976158142,
+        1.8454807996749878
+      ],
+      "normal": [
+        0.3396957516670227,
+        0.023120813071727753,
+        0.9402511715888977
+      ],
+      "source_face": 24898,
+      "upper": [
+        0.5,
+        1.399999976158142,
+        2.015000104904175
+      ]
+    }
+  ],
+  "rack_support_half_span_before": 0.66,
+  "rack_support_half_span_after": 0.5,
+  "new_cross_bearers": 3,
+  "source_rights": "User-provided archive; creator/license not included; no publication authorized"
+}

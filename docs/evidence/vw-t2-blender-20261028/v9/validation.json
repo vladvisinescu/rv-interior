@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-28",
+  "scope": "Blender-only art placement and rack-support revision",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v9/T2_Survival_Review.blend",
+  "blend_sha256": "97af97cebabad7dfee9d5f8917fde914ff508865b0f239a331752b6ffbfe92b0",
+  "selected_assets": "Small square junction with two bent conduits and tall cabinet with three lower conduits, exactly matching user screenshot",
+  "source_parts": 16,
+  "source_geometry_uv_normals_preserved": true,
+  "source_import_reproduced": "Exact 34-object inventory and four original 2K maps",
+  "left_side": "Positive X, ahead of medkit along negative-Y forward direction",
+  "rack_mount_half_span_m": 0.5,
+  "previous_half_span_m": 0.66,
+  "rack_supports_symmetric_and_connected": true,
+  "cross_bearers": 3,
+  "unchanged_prior_meshes": 328,
+  "authoring_cost": {
+    "objects": 382,
+    "vertices": 114412,
+    "triangles": 193727
+  },
+  "packed_images": 34,
+  "checks": [
+    "Original T2 exact geometry/UV/normal/transform preservation",
+    "Exact 16 selected electrical source meshes/UVs/normals",
+    "Both assemblies on left, below windows, ahead of medkit and above lower body edge",
+    "Six symmetric roof contacts and upper support connections",
+    "Eight fitted window guards and 135 frames of awning clearance",
+    "Reproducible electrical source importer",
+    "Python syntax, documentation links and whitespace"
+  ],
+  "game_testing": false,
+  "runtime_payload_changes": false,
+  "deployment": false
+}

@@ -12,14 +12,14 @@ Local workspace: `.local/vw-t2-20261028/`.
 
 - Untouched acquisition: `source/`, with `source-manifest.json` beside it.
 - Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
-- Current proposal: `survival-review-v8/T2_Survival_Review.blend`.
-- Actual Cycles renders: `survival-review-v8/front.png` and `rear.png`.
-- Source/cost verification: `survival-review-v8/source-checks.json`.
+- Current proposal: `survival-review-v9/T2_Survival_Review.blend`.
+- Actual Cycles renders: `survival-review-v9/front.png` and `electrical-detail.png`.
+- Source/cost verification: `survival-review-v9/source-checks.json`.
 - Roof/awning inventory: `survival-review-v6/roof-awning-manifest.json`; inherited side/guard inventory remains in v5.
 - Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
   `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
 
-These are fresh revisions; v1–v7 remain historical. The previous clean Nomad
+These are fresh revisions; v1–v8 remain historical. The previous clean Nomad
 gallery was preserved before opening the T2 review. Check the actual active file
 and unsaved state before further live Blender changes. Do not overwrite user edits
 with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
@@ -27,16 +27,61 @@ with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
 The earlier generated two-view image is concept art, not mesh evidence. Actual
 review renders below come from the user's supplied FBX and added editable parts.
 
-![Actual Blender Cycles front render, proposal v8](evidence/vw-t2-blender-20261028/v8/front.png)
-![Actual Blender Cycles rear render, proposal v8](evidence/vw-t2-blender-20261028/v8/rear.png)
+![Actual Blender Cycles overall render, proposal v9](evidence/vw-t2-blender-20261028/v9/front.png)
+![Actual Blender Cycles electrical-box detail, proposal v9](evidence/vw-t2-blender-20261028/v9/electrical-detail.png)
 
-The [current v8 validation](evidence/vw-t2-blender-20261028/v8/validation.json)
-records exact original source geometry/UV/normal/transform conservation, 262
-unaffected prior meshes preserved, 30 used packed images, and **188,107 evaluated
-authoring triangles / 111,420 vertices across 339 mesh objects**, excluding the
-studio. This remains a detailed review source, not a native runtime cost target.
+The [current v9 validation](evidence/vw-t2-blender-20261028/v9/validation.json)
+records the exact two screenshot-selected electrical assemblies, their 16 source
+mesh/UV/normal records unchanged, 328 unaffected prior meshes preserved, and
+**193,727 evaluated authoring triangles / 114,412 vertices across 382 mesh objects**,
+excluding the studio. Thirty-four used images remain packed. This is still a
+Blender review source, not a native runtime budget or functional electrical system.
 
-**Latest user direction:** bars over **all windows, including the windshield**,
+**Latest placement direction:** use the two models shown in the user's screenshot
+from `electrical-boxes.zip`, on the left side toward the back, before the medkit.
+The small square junction box with two bent conduits sits ahead of the tall cabinet
+with three lower conduits, both ahead of the existing medical box. The source
+assemblies retain their proportions and original 2K PBR textures, uniformly scaled
+0.72 for this review. Their backs stand off the actual steel side surface, with
+small box mounts and conduit clips. Pipes stay above the lower body edge and ahead
+of the rear wheel arch. T2 forward is −Y and its left flank is +X in this source.
+
+**Latest support direction:** bring the rack supports symmetrically toward the
+longitudinal centreline. All six roof contacts and upper support ends now use
+**x=±0.50 m**, moved inward from ±0.66 m. The three longitudinal support stations
+are retained; three new transverse bearers connect them to the existing rack
+rails. Foot pads still follow actual roof position/normal. The 1.278 m rack width,
+rear cargo layout, awning and body/protection design remain unchanged. Source,
+placement, symmetry, support connection and 135-frame guard/awning-clearance
+checks pass. The complete live input was checkpointed before any change.
+
+### Electrical source selection and provenance
+
+User archive: `/Users/visinescu/Downloads/electrical-boxes.zip`, SHA-256
+`6ec008590b815a7b7289e9b11ccd85e84eea80399d53e5be42636429565e20f6`.
+It contains a nested original bundle, `source/electrical boxes.zip`, with an FBX
+and Base Color, Metallic, OpenGL Normal, Mixed AO and Roughness maps. The original
+nested maps are used; four 2048-square PBR inputs are wired and packed. The source
+ZIP stays unchanged; extracted files and inspection copies remain under ignored
+`.local/vw-t2-20261028/electrical-boxes-source/`.
+
+There are 34 source mesh objects. The selected screenshot assemblies are:
+
+- Square junction: `modular-box-06`, `modular-tube-a01`, `modular-tube-a02`,
+  `modular-tube-b04`, `modular-tube-b05`, `modular-tube-b06`.
+- Tall cabinet: `modular-box-group-04.000` through `.006`, plus
+  `modular-tube-b01`, `modular-tube-b02`, `modular-tube-b03`.
+
+All other source models stay out of the T2. The selected meshes total 1,008
+source triangles before new mounting/clamp geometry. Exact file hashes,
+[source inventory](evidence/vw-t2-blender-20261028/v9/electrical-source-audit.json),
+[screenshot selection](evidence/vw-t2-blender-20261028/v9/user-selection.png) and
+[fit checks](evidence/vw-t2-blender-20261028/v9/electrical-checks.json) are retained.
+The importer reproduces the original inspected inventory and map sizes exactly.
+No creator/license text was included; this records private user-supplied art,
+not a new licensing claim or publication authorization.
+
+**Earlier all-window direction (retained):** bars over **all windows, including the windshield**,
 and stronger front bumper bars. Eight source-shaped guards now cover four living
 side panes, two cab-side panes, the curved bay windshield and rear glass. All
 retain the established coarse horizontal-bar style; source-boundary checks and
@@ -123,8 +168,8 @@ feedback, not final accepted placement or protection/utility mechanics.
 | Armour | Full shaped blue steel below the side windows, in six sections with fasteners and seams. Derived from the source side surfaces, preserving curvature/arches and handle openings. Sides only; no front/rear plates. Door animation is still unimplemented. |
 | Window bars | Eight guards cover all source panes, including cab sides, curved windshield and rear glass. Rounded outlines and three horizontal bars follow each actual pane. Clear of the awning through its full timeline; native moving doors/glass, driver visibility and protection remain pending. |
 | Front/rear guards | Plow remains removed. Front guard has 68 mm main tubes, 65 mm mounting members, lower diagonal braces, chassis ties and triangular mounting gussets. Rear open guard retained. Native collision/strength and service opening remain unverified. |
-| Roof rack | 1.278 m rail width and rear cargo group retained. Feet/pads now land on verified solid-roof faces, tilted with actual surface normals; awning housing anchors corrected similarly. |
-| Medical box | Actual [Poly Haven Medical Box](https://polyhaven.com/a/medical_box), mounted on a rear side panel with separate brackets. Upright lettering and close body stand-off corrected in v3. |
+| Roof rack | 1.278 m rail width and rear cargo retained. Six supports moved symmetrically to ±0.50 m with solid-roof pads; three transverse bearers connect their upper ends. Awning housing anchors remain separate. |
+| Medical box and electrical details | Medical box retained. The two exact user-supplied electrical assemblies are fitted on its left side ahead of it, with original textures, stand-offs and conduit clips. These remain visual props. |
 | Power/camping props | Actual CC0 [generator](https://polyhaven.com/a/portable_generator), [green jerrycan](https://polyhaven.com/a/metal_jerrycan_green) and [small LPG tank](https://polyhaven.com/a/small_lpg_tank), with 2K source textures. Roof props have separate trays/restraints. Decorative only in this review. |
 | Cooler/stowage | An original rounded olive case with lid, clasps, reinforcement and straps. It is not the shortlisted Sketchfab cooler mesh. |
 | Compact antenna | Original editable square-base/tubular proposal informed by the selected compact antenna. The EmrysRyan archive has not been acquired or extracted. |
@@ -259,7 +304,7 @@ images, rejects a deliberate 1 mm body edit, and reports evaluated authoring cos
 It never saves either source or proposal. The source acquisition manifest retains
 all original file hashes; CC0 acquisition checks published MD5 and stores SHA-256.
 
-**Next:** review the eight window guards and reinforced front bumper in Blender;
+**Next:** review the electrical-box grouping and inset symmetric rack supports in Blender;
 awning frames 1/50/135 remain available. Continue from the current editable review, preserve
 manual edits and add the selected R15/dish only after acquiring their sources.
 Game export/testing remains deferred until the user asks.

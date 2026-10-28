@@ -96,4 +96,24 @@ Run in a fresh output directory, then use `check-all-windows.py -- OUTPUT.json`
 on the saved review. It verifies eight actual frame centerlines, eight shifted
 controls, tube diameters, mounting sections and 135 frames of awning clearance.
 Also run the original-source checker and the roof/awning checker with the v6
-manifest. V7 is a rejected contact pilot; the current passing delivery is v8.
+manifest. V7 is a rejected contact pilot; that all-window delivery is v8.
+
+## Selected electrical assemblies and inset rack feet
+
+The current review is v9. Extract the user-supplied `electrical-boxes.zip` and
+its nested original bundle safely into the ignored electrical source directory.
+`prepare-electrical-source.py -- EXTRACTED_SOURCE FRESH_INSPECTION` imports the
+original FBX and packs its original color/metallic/OpenGL-normal/roughness maps.
+It reproduces the 34-object source inventory and four 2K maps.
+
+Run `add-electrical-props.py -- INSPECTION.blend FRESH_OUTPUT` against a saved
+complete v8 live checkpoint. Only the 16 source parts matching the two screenshot
+assemblies are appended. The same pass moves six rack supports to ±0.50 m and
+adds three transverse bearers, preserving the existing rack/cargo and awning.
+
+Run `check-electrical-props.py -- INSPECTION.blend electrical-manifest.json OUTPUT`
+on the resulting saved review. It compares actual source mesh/UV/normal arrays,
+verifies left-side/ahead-of-medkit placement, and checks mirrored roof contact and
+upper support connections. Also run original-source and all-window checks.
+The original archive/inspection files remain local; provenance is recorded with
+the handoff. No functional electrical parts or native vehicle script is added.

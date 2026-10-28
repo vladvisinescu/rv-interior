@@ -1,0 +1,68 @@
+{
+  "archive": "/Users/visinescu/Downloads/electrical-boxes.zip",
+  "archive_sha256": "6ec008590b815a7b7289e9b11ccd85e84eea80399d53e5be42636429565e20f6",
+  "scope": "User-provided sources for private offline art review",
+  "license": "Not yet identified in archive",
+  "files": [
+    {
+      "path": "source/electrical boxes.zip",
+      "bytes": 14809184,
+      "sha256": "5575792a9cb9006fbf910252af07333b289b6986bdda5322e0e6e98fc92d821d"
+    },
+    {
+      "path": "unpacked-source/electrical boxes_Base_Color.png",
+      "bytes": 6198563,
+      "sha256": "2876349f02fd9960035195c80741812a85c968319b78f2dee6742803db91d1c9"
+    },
+    {
+      "path": "unpacked-source/electrical boxes_Metallic.png",
+      "bytes": 1054041,
+      "sha256": "56ccbfbddac1d79775a180db0348f94a3f9e0ca6125e0b29118707d6ec83178f"
+    },
+    {
+      "path": "unpacked-source/electrical boxes_Mixed_AO.png",
+      "bytes": 121712,
+      "sha256": "20b5917c81738fb643bc882bab933be46da7b02f0fd8200fcd11e3b765093e76"
+    },
+    {
+      "path": "unpacked-source/electrical boxes_Normal_OpenGL.png",
+      "bytes": 5019611,
+      "sha256": "ba822e1cb909ba670f4b8057434ac3995f9aa41c80aa6b2742d576561f5c5fe1"
+    },
+    {
+      "path": "unpacked-source/electrical boxes_Roughness.png",
+      "bytes": 2242533,
+      "sha256": "f4dbcc84c7513510fccf5a204884df0b9806e0a7d98d7784edcb4a873075a4c8"
+    },
+    {
+      "path": "unpacked-source/electrical boxes.fbx",
+      "bytes": 171804,
+      "sha256": "262b932617f2921e13d96c204995ecb9abb91c189a71c66b3c4e46d605e44cf4"
+    },
+    {
+      "path": "textures/electrical boxes_Metallic.png",
+      "bytes": 990769,
+      "sha256": "8ff7c01b1b1a6490622c0f26cca37613d5b0ebcee90b55b11d26e8e3d9cf2894"
+    },
+    {
+      "path": "textures/electrical boxes_Base_Color.png",
+      "bytes": 6189482,
+      "sha256": "cfe9adc5d9a474245a7924f0face61e3d9626a0cca90b12cd21f37fd5655b58a"
+    },
+    {
+      "path": "textures/electrical boxes_Normal_OpenGL.png",
+      "bytes": 5012258,
+      "sha256": "543191ed752819bb17c699021d8a975d26a94f7bcc4c993fe49c84cb19e01705"
+    },
+    {
+      "path": "textures/electrical boxes_Mixed_AO.png",
+      "bytes": 100436,
+      "sha256": "079c3e68c7056d08785a90ce777b8e259c346ad207eef5e90da1578be2f850b8"
+    },
+    {
+      "path": "textures/electrical boxes_Roughness.png",
+      "bytes": 2090813,
+      "sha256": "256cffbbd5511906beda42ea1a4160d0f06bea2b6417eb51268425ec7e0795de"
+    }
+  ]
+}
