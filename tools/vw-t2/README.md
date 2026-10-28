@@ -1,7 +1,8 @@
 # Offline VW T2 art tools
 
 These tools stage a **separate vehicle project**, not the RVInteriorRepair payload.
-No game install, runtime export, preview sync or launch is performed. Read the
+Offline FBX exports are staged locally. No game install, preview sync or launch
+is performed. Read the
 [T2 handoff](../../docs/vw-t2-development-handoff-20261028.md) and the shared
 [vehicle development lessons](../../docs/cortado-development-handoff.md).
 
@@ -183,3 +184,39 @@ a byte-identical `T2_Exterior_APPROVED_20261028.blend` snapshot, records the use
 bounded visual acceptance, then renders stowed and extended previews. Run the
 existing original-source checker against the saved review. Preserve the accepted
 snapshot and derive future runtime work separately. No game work is performed.
+
+
+## Prepared asset pipeline (28–29 October 2026)
+
+The [coding handoff](../../docs/vw-t2-coding-handoff-20261028.md) is the current
+entrypoint. Accepted art is v13; historical builders above are not the prepared
+runtime source. Keep every run in a fresh directory. The delivered source is
+`T2_Game_Assets_20261028_R2/T2_Game_Source_READY.blend` under the local T2 root.
+
+Use Blender 5.1.2 with `--background --disable-autoexec --threads 4
+--python-exit-code 1 --python SCRIPT -- ARGUMENTS`, loading the input blend before
+those options. On this Mac background Metal initialization requires execution
+outside the restricted shell sandbox. Do not change the live file to run builds.
+
+| Script | Input blend | Arguments / output |
+| --- | --- | --- |
+| `inspect-game-source.py` | Accepted v13 master | Fresh inspection JSON path |
+| `prepare-game-assets.py` | Accepted v13 master | Inspection JSON, fresh asset directory; creates `T2_Prepared_Bake.blend` |
+| `bake-game-atlas.py` | `T2_Prepared_Bake.blend` | Asset directory; creates `T2_Atlased.blend`, six maps at 4k/2k |
+| `rig-game-assets.py` | `T2_Atlased.blend` | Asset directory; creates audit `T2_Game_Source.blend`, rigs and renders |
+| `check-game-source.py` | `T2_Game_Source.blend` | Asset directory; independent source/skin/negative-control checks |
+| `export-game-assets.py` | `T2_Game_Source.blend` | Asset directory; creates 29 FBX and clean packed `T2_Game_Source_READY.blend` |
+| `split-roof-accessories.py` | `T2_Game_Source_READY.blend` | Asset directory; seven optional roof alternatives, UV ownership |
+| `make-native-corner-reference.py` | `T2_Game_Source_READY.blend` | Asset directory; source corner reference for all 36 FBX |
+
+Then run `python3 tools/vw-t2/check-native-assets.py ASSET_DIRECTORY` using the
+already installed isolated game's JRE/JAR/Assimp and the pinned development ECJ
+compiler. No download, game launch or install is performed. The checker verifies
+actual imported corner XYZ/normals/engine UV0, skinning and negative controls.
+Compiler/classes remain ignored and never ship. Optional second argument selects
+a fresh report basename; existing reports are not overwritten.
+
+`package-game-assets.py ASSET_DIRECTORY ZIP_PATH EVIDENCE_DIRECTORY` builds a
+whitelisted portable ZIP, preserves the accepted HD master and provenance, then
+verifies every member hash. It excludes bake/audit blends, logs and native classes.
+Do not publish the package; electrical-box attribution remains unresolved.

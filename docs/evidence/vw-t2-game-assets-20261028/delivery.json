@@ -1,0 +1,18 @@
+{
+  "asset_directory": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/T2_Game_Assets_20261028_R2",
+  "archive": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/VW_T2_Game_Assets_20261028.zip",
+  "archive_sha256": "e08374cd75c5992c42a2960b8ecfbdf02f895bd91aeddaf4dd47e87258b895b2",
+  "archive_bytes": 174973577,
+  "archive_member_count": 68,
+  "every_member_hash_verified": true,
+  "ready_sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f",
+  "accepted_master_sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539",
+  "triangles": 140490,
+  "source_vertices": 78606,
+  "primary_parts": 20,
+  "fbx_files": 36,
+  "optional_roof_files": 7,
+  "native_max_vertices": 50928,
+  "native_source_corners_checked": 2304,
+  "game_testing": false
+}

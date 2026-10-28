@@ -1,0 +1,778 @@
+{
+  "scope": "Offline actual bundled B42 importer; game not launched",
+  "models": [
+    {
+      "file": "T2_DoorFrontRight_Opening.fbx",
+      "vertices": 6348,
+      "triangles": 6370,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_DoorFrontRight_Opening",
+      "seconds": 1.0,
+      "closed_skin_error": 4.97498491e-06,
+      "travel": 11.0354642,
+      "raw_min": [
+        6.77404499,
+        3.46443009,
+        7.39999962
+      ],
+      "raw_max": [
+        9.85002708,
+        13.9879665,
+        17.5000019
+      ]
+    },
+    {
+      "file": "T2_DoorFrontRight_Closing.fbx",
+      "vertices": 6348,
+      "triangles": 6370,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_DoorFrontRight_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.97498491e-06,
+      "travel": 11.0354642,
+      "raw_min": [
+        6.77404499,
+        3.46443009,
+        7.39999962
+      ],
+      "raw_max": [
+        9.85002708,
+        13.9879665,
+        17.5000019
+      ]
+    },
+    {
+      "file": "T2_Body.fbx",
+      "vertices": 21028,
+      "triangles": 30559,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -8.79149914,
+        -0.233073711,
+        -21.3872738
+      ],
+      "raw_max": [
+        8.79148293,
+        15.9416809,
+        21.3872738
+      ]
+    },
+    {
+      "file": "T2_SlidingRight_Opening.fbx",
+      "vertices": 8003,
+      "triangles": 6554,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_SlidingRight_Opening",
+      "seconds": 1.0,
+      "closed_skin_error": 4.08911712e-06,
+      "travel": 9.44788142,
+      "raw_min": [
+        6.79255104,
+        0.0634243488,
+        -4.95000029
+      ],
+      "raw_max": [
+        8.73154736,
+        13.9879665,
+        7.4000001
+      ]
+    },
+    {
+      "file": "T2_SlidingRight_Closing.fbx",
+      "vertices": 8003,
+      "triangles": 6554,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_SlidingRight_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.08911712e-06,
+      "travel": 9.44788142,
+      "raw_min": [
+        6.79255104,
+        0.0634243488,
+        -4.95000029
+      ],
+      "raw_max": [
+        8.73154736,
+        13.9879665,
+        7.4000001
+      ]
+    },
+    {
+      "file": "T2_DoorFrontLeft_Opening.fbx",
+      "vertices": 6252,
+      "triangles": 6299,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_DoorFrontLeft_Opening",
+      "seconds": 1.0,
+      "closed_skin_error": 4.97498491e-06,
+      "travel": 11.0354586,
+      "raw_min": [
+        -9.85002995,
+        3.46443009,
+        7.39999962
+      ],
+      "raw_max": [
+        -6.77405453,
+        13.9879665,
+        17.5000019
+      ]
+    },
+    {
+      "file": "T2_DoorFrontLeft_Closing.fbx",
+      "vertices": 6252,
+      "triangles": 6299,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_DoorFrontLeft_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.97498491e-06,
+      "travel": 11.0354586,
+      "raw_min": [
+        -9.85002995,
+        3.46443009,
+        7.39999962
+      ],
+      "raw_max": [
+        -6.77405453,
+        13.9879665,
+        17.5000019
+      ]
+    },
+    {
+      "file": "T2_WheelRearRight.fbx",
+      "vertices": 1049,
+      "triangles": 1196,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -1.15812302,
+        -3.37621546,
+        -3.3762157
+      ],
+      "raw_max": [
+        1.15812302,
+        3.3762157,
+        3.3762157
+      ]
+    },
+    {
+      "file": "T2_WheelRearLeft.fbx",
+      "vertices": 1079,
+      "triangles": 1196,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -1.15812302,
+        -3.37030911,
+        -3.37030888
+      ],
+      "raw_max": [
+        1.15812302,
+        3.37030935,
+        3.37030935
+      ]
+    },
+    {
+      "file": "T2_WheelFrontRight.fbx",
+      "vertices": 1041,
+      "triangles": 1196,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -1.15812302,
+        -3.37714672,
+        -3.37714863
+      ],
+      "raw_max": [
+        1.15812302,
+        3.37714672,
+        3.37714791
+      ]
+    },
+    {
+      "file": "T2_WheelFrontLeft.fbx",
+      "vertices": 1074,
+      "triangles": 1196,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -1.15812302,
+        -3.36852837,
+        -3.3685298
+      ],
+      "raw_max": [
+        1.15812302,
+        3.36852837,
+        3.36852908
+      ]
+    },
+    {
+      "file": "T2_RearHatch_Opening.fbx",
+      "vertices": 1992,
+      "triangles": 2272,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_RearHatch_Opening",
+      "seconds": 1.0,
+      "closed_skin_error": 4.56699513e-06,
+      "travel": 7.08367134,
+      "raw_min": [
+        -7.10000038,
+        8.74736881,
+        -21.264473
+      ],
+      "raw_max": [
+        7.10000038,
+        13.9879665,
+        -18.6930237
+      ]
+    },
+    {
+      "file": "T2_RearHatch_Closing.fbx",
+      "vertices": 1992,
+      "triangles": 2272,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_RearHatch_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.56699513e-06,
+      "travel": 7.08367134,
+      "raw_min": [
+        -7.10000038,
+        8.74736881,
+        -21.264473
+      ],
+      "raw_max": [
+        7.10000038,
+        13.9879665,
+        -18.6930237
+      ]
+    },
+    {
+      "file": "T2_GlassWindshield.fbx",
+      "vertices": 263,
+      "triangles": 384,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -7.30812073,
+        9.59819221,
+        16.5955639
+      ],
+      "raw_max": [
+        7.30809689,
+        14.6391525,
+        20.1108551
+      ]
+    },
+    {
+      "file": "T2_GlassRearHatch_Opening.fbx",
+      "vertices": 132,
+      "triangles": 154,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassRearHatch_Opening",
+      "seconds": 1.0,
+      "closed_skin_error": 4.43893827e-06,
+      "travel": 5.9107066,
+      "raw_min": [
+        -6.37138367,
+        9.59682846,
+        -20.6860638
+      ],
+      "raw_max": [
+        6.37136459,
+        13.1856003,
+        -19.64991
+      ]
+    },
+    {
+      "file": "T2_GlassRearHatch_Closing.fbx",
+      "vertices": 132,
+      "triangles": 154,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassRearHatch_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.43893827e-06,
+      "travel": 5.9107066,
+      "raw_min": [
+        -6.37138367,
+        9.59682846,
+        -20.6860638
+      ],
+      "raw_max": [
+        6.37136459,
+        13.1856003,
+        -19.64991
+      ]
+    },
+    {
+      "file": "T2_GlassFrontRight_Opening.fbx",
+      "vertices": 38,
+      "triangles": 51,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassFrontRight_Opening",
+      "seconds": 1.0,
+      "closed_skin_error": 4.91196387e-06,
+      "travel": 10.3028349,
+      "raw_min": [
+        7.14795351,
+        9.6001873,
+        8.02181149
+      ],
+      "raw_max": [
+        8.06491375,
+        13.6514893,
+        17.0169106
+      ]
+    },
+    {
+      "file": "T2_GlassFrontRight_Closing.fbx",
+      "vertices": 38,
+      "triangles": 51,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassFrontRight_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.91196387e-06,
+      "travel": 10.3028349,
+      "raw_min": [
+        7.14795351,
+        9.6001873,
+        8.02181149
+      ],
+      "raw_max": [
+        8.06491375,
+        13.6514893,
+        17.0169106
+      ]
+    },
+    {
+      "file": "T2_GlassRearRight.fbx",
+      "vertices": 38,
+      "triangles": 51,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        7.12765217,
+        9.60547161,
+        -16.8596992
+      ],
+      "raw_max": [
+        8.04242325,
+        13.6463032,
+        -5.7445817
+      ]
+    },
+    {
+      "file": "T2_GlassMiddleRight_Opening.fbx",
+      "vertices": 36,
+      "triangles": 48,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassMiddleRight_Opening",
+      "seconds": 1.0,
+      "closed_skin_error": 3.92455906e-06,
+      "travel": 9.44788142,
+      "raw_min": [
+        7.12735891,
+        9.60412121,
+        -4.14755774
+      ],
+      "raw_max": [
+        8.04269791,
+        13.6476307,
+        6.28795195
+      ]
+    },
+    {
+      "file": "T2_GlassMiddleRight_Closing.fbx",
+      "vertices": 36,
+      "triangles": 48,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassMiddleRight_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 3.92455906e-06,
+      "travel": 9.44788142,
+      "raw_min": [
+        7.12735891,
+        9.60412121,
+        -4.14755774
+      ],
+      "raw_max": [
+        8.04269791,
+        13.6476307,
+        6.28795195
+      ]
+    },
+    {
+      "file": "T2_GlassFrontLeft_Opening.fbx",
+      "vertices": 44,
+      "triangles": 51,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassFrontLeft_Opening",
+      "seconds": 1.0,
+      "closed_skin_error": 4.91196362e-06,
+      "travel": 10.3028316,
+      "raw_min": [
+        -8.06493282,
+        9.6001873,
+        8.02181244
+      ],
+      "raw_max": [
+        -7.14795589,
+        13.6514893,
+        17.0169106
+      ]
+    },
+    {
+      "file": "T2_GlassFrontLeft_Closing.fbx",
+      "vertices": 44,
+      "triangles": 51,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassFrontLeft_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.91196362e-06,
+      "travel": 10.3028316,
+      "raw_min": [
+        -8.06493282,
+        9.6001873,
+        8.02181244
+      ],
+      "raw_max": [
+        -7.14795589,
+        13.6514893,
+        17.0169106
+      ]
+    },
+    {
+      "file": "T2_GlassRearLeft.fbx",
+      "vertices": 47,
+      "triangles": 51,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -8.04244995,
+        9.60547161,
+        -16.8596992
+      ],
+      "raw_max": [
+        -7.12765694,
+        13.6463032,
+        -5.7445817
+      ]
+    },
+    {
+      "file": "T2_GlassMiddleLeft.fbx",
+      "vertices": 45,
+      "triangles": 48,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -8.04271221,
+        9.60412121,
+        -4.14755774
+      ],
+      "raw_max": [
+        -7.12737083,
+        13.6476307,
+        6.28795099
+      ]
+    },
+    {
+      "file": "T2_RoofEquipment.fbx",
+      "vertices": 50928,
+      "triangles": 41965,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -6.39000225,
+        14.3393364,
+        -18.0999985
+      ],
+      "raw_max": [
+        9.78999996,
+        22.8644295,
+        14.4750004
+      ]
+    },
+    {
+      "file": "T2_Awning_Opening.fbx",
+      "vertices": 2673,
+      "triangles": 3390,
+      "bones": 62,
+      "max_weights": 4,
+      "clip": "T2_Awning_Opening",
+      "seconds": 1.63333333,
+      "closed_skin_error": 6.08871553e-06,
+      "travel": 16.739272,
+      "raw_min": [
+        9.15000057,
+        16.5444317,
+        -14.5900002
+      ],
+      "raw_max": [
+        10.3200006,
+        17.7144299,
+        12.5899992
+      ]
+    },
+    {
+      "file": "T2_Awning_Closing.fbx",
+      "vertices": 2673,
+      "triangles": 3390,
+      "bones": 62,
+      "max_weights": 4,
+      "clip": "T2_Awning_Closing",
+      "seconds": 1.66666667,
+      "closed_skin_error": 6.08871553e-06,
+      "travel": 16.739272,
+      "raw_min": [
+        9.15000057,
+        16.5444317,
+        -14.5900002
+      ],
+      "raw_max": [
+        10.3200006,
+        17.7144299,
+        12.5899992
+      ]
+    },
+    {
+      "file": "T2_ExteriorEquipment.fbx",
+      "vertices": 41609,
+      "triangles": 37459,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -9.84536266,
+        -0.515753508,
+        -22.3290138
+      ],
+      "raw_max": [
+        8.82348156,
+        14.7741528,
+        23.210001
+      ]
+    },
+    {
+      "file": "T2_Generator.fbx",
+      "vertices": 25272,
+      "triangles": 16475,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -5.80827808,
+        17.0744305,
+        -15.0250006
+      ],
+      "raw_max": [
+        -0.591721773,
+        22.1583748,
+        -7.77499962
+      ]
+    },
+    {
+      "file": "T2_Jerrycan.fbx",
+      "vertices": 8641,
+      "triangles": 8676,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        2.93427134,
+        17.0744305,
+        -15.0588884
+      ],
+      "raw_max": [
+        5.47954178,
+        22.1045055,
+        -10.9411125
+      ]
+    },
+    {
+      "file": "T2_LPG.fbx",
+      "vertices": 7761,
+      "triangles": 7038,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        1.80182922,
+        17.0744305,
+        -10.4953976
+      ],
+      "raw_max": [
+        4.99817085,
+        21.5159702,
+        -7.30460167
+      ]
+    },
+    {
+      "file": "T2_RoofRack.fbx",
+      "vertices": 4343,
+      "triangles": 4736,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -6.39000225,
+        14.3393364,
+        -16.6749992
+      ],
+      "raw_max": [
+        9.78999996,
+        18.3994331,
+        14.4750004
+      ]
+    },
+    {
+      "file": "T2_Stowage.fbx",
+      "vertices": 2356,
+      "triangles": 2456,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -5.4000001,
+        17.2644291,
+        -7.01213455
+      ],
+      "raw_max": [
+        5.4000001,
+        20.80443,
+        -0.399999559
+      ]
+    },
+    {
+      "file": "T2_Antenna.fbx",
+      "vertices": 513,
+      "triangles": 452,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        4.9000001,
+        18.4744301,
+        -15.8999977
+      ],
+      "raw_max": [
+        6.10000038,
+        22.8644295,
+        -14.6999989
+      ]
+    },
+    {
+      "file": "T2_WorkLight.fbx",
+      "vertices": 2042,
+      "triangles": 2132,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -6.25,
+        14.9894848,
+        -18.0999985
+      ],
+      "raw_max": [
+        1.16999996,
+        18.974432,
+        -15.25
+      ]
+    }
+  ],
+  "importer_flags": [
+    "FIND_INSTANCES",
+    "MAKE_LEFT_HANDED",
+    "LIMIT_BONE_WEIGHTS",
+    "TRIANGULATE",
+    "OPTIMIZE_MESHES",
+    "REMOVE_REDUNDANT_MATERIALS",
+    "JOIN_IDENTICAL_VERTICES"
+  ],
+  "single_mesh_per_fbx": true,
+  "all_native_meshes_below_65000": true,
+  "unit_normals_and_uv0": true,
+  "normalized_weights_max_four": true,
+  "exact_sampled_source_xyz_normals_engine_uv0": true,
+  "source_corners_checked": 2304,
+  "bad_uv_corner_rejected": true,
+  "game_testing": false
+}

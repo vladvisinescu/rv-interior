@@ -383,3 +383,18 @@ a Lua table; item `itemName`/`chance` fields can then be read by the same debug
 reflection API without invoking fill or roll. Preserve runtime ownership before
 any native launch and do not replay historical preparation/cleanup over another
 session’s work.
+
+
+## T2 offline asset lessons (29 October 2026)
+
+The separate [T2 coding handoff](vw-t2-coding-handoff-20261028.md) records file-only
+source/native evidence, without gameplay acceptance. Preserve semantic face
+attributes (source owner and UV-region IDs) through dissolve, cuts and joining;
+nearest 3D-point classification can assign floors/fenders to moving doors.
+Evaluate each scene with its own dependency graph before snapshotting transforms.
+Triangulate new cut/return geometry before setting custom corner normals. The
+actual bundled static/skinned loader applies `1-v`: T2 FBX preflips V while PNGs
+and Blender stay standard UV, proven against 2,304 source corners plus a bad-UV
+control. Direct source corner-normal repair after FBX export prevents custom
+normal quantization from causing native normal-layer loss. These conventions
+need explicit source/native checks when reusing the pipeline for another model.

@@ -4,7 +4,10 @@ Date: 28 October 2026. This is an **offline exterior proposal**, staged alongsid
 the earlier research. It is not an RVInteriorRepair vehicle or runtime dependency.
 The user wants a drivable T2 intended for Camper Van UI, **no mapped interior**,
 creative liberties with the survival look, and Blender review before any game work.
-No T2 runtime payload, game export, mod-list change, deployment or game test exists.
+Offline FBX/atlas/animation preparation is now complete. No T2 runtime payload,
+mod-list change, deployment or game test exists. See the
+[current coding handoff](vw-t2-coding-handoff-20261028.md) for the READY source,
+portable package, verification and receiving-project tasks.
 
 ## Current editable review
 
@@ -52,11 +55,13 @@ baseline and source-map checks pass. The saved file is at frame 1; live Blender
 is left at frame 50 with the awning extended. The complete pre-removal live
 checkpoint is `no-shovel-v13-input.blend`. Earlier revisions remain available.
 
-The exterior now has an accepted design baseline. Proposed next work is a
-separate derived runtime-preparation copy: measure/reduce detailed fittings,
-plan material atlases, separate wheels and moving leaves, and adapt/bake the
-awning mechanism. Preserve the accepted high-detail master. This is a proposal,
-not authorization to start game integration, launch/testing or Camper Van UI work.
+The accepted design is preserved unchanged in that master. A separate derived
+asset source now has optimized geometry, shared texture atlases, separated
+wheels/glass/leaves and baked door/awning rigs. See the
+[coding handoff](vw-t2-coding-handoff-20261028.md). The live file is now the
+prepared `T2_Game_Source_READY.blend`, frame 51 closed. The v13 frame references
+above describe the historical accepted authoring snapshot. Game integration,
+launch/testing and CamperVanUI changes were not performed in this session.
 
 ### Camp-side finish v12 — shovel superseded by v13
 

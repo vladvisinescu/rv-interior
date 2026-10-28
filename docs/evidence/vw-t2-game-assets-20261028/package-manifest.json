@@ -1,0 +1,341 @@
+{
+  "scope": "Private offline T2 asset delivery; no game acceptance",
+  "accepted_master_sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539",
+  "files": [
+    {
+      "path": "T2_Game_Source_READY.blend",
+      "bytes": 27855556,
+      "sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1190,
+      "sha256": "07c82c492c7f81dc9da27a4a067708453cf029130ba7471ef5bb27481307c1c2"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 1196,
+      "sha256": "01125370fa4b1ab3f4b12c070572ee969dfa9630e25e7e12821f1018ef3d6adc"
+    },
+    {
+      "path": "CODING_HANDOFF.md",
+      "bytes": 12476,
+      "sha256": "7883a0abd6eda82b89b745885792bba59bc088464ce5cb4a3f7839dbbb4ebcdf"
+    },
+    {
+      "path": "integration-reference.json",
+      "bytes": 11661,
+      "sha256": "90e52d91b826dad6fb8ff2a9cd2c26816a9c070c4815a811c26c73ea255668cc"
+    },
+    {
+      "path": "exports.json",
+      "bytes": 20789,
+      "sha256": "38bc6ad597e2d05ef23faf52e981c988c92564ca30416c620477a2a688b8a4c4"
+    },
+    {
+      "path": "rigs.json",
+      "bytes": 823349,
+      "sha256": "fc6df308dfbeb60c6a4836fae98e19c49ac7d7cabd5349fe3fd7aaebe4e7d664"
+    },
+    {
+      "path": "atlas.json",
+      "bytes": 288871,
+      "sha256": "802c8cb2850944412ad1c210a76127291d2cd8c99d42579888a4ad27bf0aceb7"
+    },
+    {
+      "path": "preparation.json",
+      "bytes": 801495,
+      "sha256": "4eefc668f492192fc8d605ce19d878555ffbd7acc7227eda0664f9a3a79f606c"
+    },
+    {
+      "path": "accessories.json",
+      "bytes": 8557,
+      "sha256": "2f2557e524b9743187946b21d21104639a02ee756cf36544b0249d7270e7ee21"
+    },
+    {
+      "path": "uv-ownership.json.gz",
+      "bytes": 2117862,
+      "sha256": "f35a69eabcf740dd78cd80a8ee16e842d78d14197a2a35b7902d2468ef4cf847"
+    },
+    {
+      "path": "native-corners.tsv",
+      "bytes": 288156,
+      "sha256": "9e8d2e072a89eec36ec72a28dfac7410f59c79d433cb17f7ddef3ab867e451bc"
+    },
+    {
+      "path": "source-verification.json",
+      "bytes": 1173,
+      "sha256": "67eacee64d8795e59f5ed9693ab9c569c14444957b8470b188828f2e901d8e2b"
+    },
+    {
+      "path": "native-corner-verification.json",
+      "bytes": 16144,
+      "sha256": "9b80186cd3ac11994b8223d446aa341e7d7f217271b0c03b78f2ca557a959212"
+    },
+    {
+      "path": "prepared-closed.png",
+      "bytes": 2089183,
+      "sha256": "8fea5a4856cb2d23fc8f0a3ee575aead985b31a86e926854b398347516387b5b"
+    },
+    {
+      "path": "prepared-open.png",
+      "bytes": 2072398,
+      "sha256": "7a50a445f6c19dac2a79b1eae56bd801de8ef60650a98a828e6e352c265c0646"
+    },
+    {
+      "path": "models/T2_Antenna.fbx",
+      "bytes": 34856,
+      "sha256": "16bbe06b1a7bd4b44bbccf0a64c2c45e0b964df768e7980e354749946266c41e"
+    },
+    {
+      "path": "models/T2_Awning_Closing.fbx",
+      "bytes": 741091,
+      "sha256": "0a461312cd05e28b1dea43355ece1c25e31874019397f56a4a757e1ea035ef38"
+    },
+    {
+      "path": "models/T2_Awning_Opening.fbx",
+      "bytes": 737283,
+      "sha256": "b6514cc55f4070e73d11fa3cab57fa245d6d5965d6c105b4c5dae898ac636ebb"
+    },
+    {
+      "path": "models/T2_Body.fbx",
+      "bytes": 1186072,
+      "sha256": "916be4c5a875cd8b0ce758f286858d4d5b0ed022cb912c7ba57bfd062b17da9d"
+    },
+    {
+      "path": "models/T2_DoorFrontLeft_Closing.fbx",
+      "bytes": 272803,
+      "sha256": "0b0f9d3ad686edf7465b75d298245775fe4aa2205f72e46e684496daaa1921d8"
+    },
+    {
+      "path": "models/T2_DoorFrontLeft_Opening.fbx",
+      "bytes": 272803,
+      "sha256": "aa39a61f834a04c2b64033372b4032cfd6c16728386d4886042c2b5d35aa781a"
+    },
+    {
+      "path": "models/T2_DoorFrontRight_Closing.fbx",
+      "bytes": 275016,
+      "sha256": "bbd6a58bb0b2c966212fdcf1336c3abd592dee106899ef53d60b8d3967453b10"
+    },
+    {
+      "path": "models/T2_DoorFrontRight_Opening.fbx",
+      "bytes": 275016,
+      "sha256": "ca008e853ff6b45ab524897d47e49c1811948c0b9c2195e906432fdbcdeef7c0"
+    },
+    {
+      "path": "models/T2_ExteriorEquipment.fbx",
+      "bytes": 1285559,
+      "sha256": "7903c4105b8ead115488e795349e996dee0be066f0d6d2cb545d5aa41a7116de"
+    },
+    {
+      "path": "models/T2_Generator.fbx",
+      "bytes": 970633,
+      "sha256": "ba16e2e987a763af80b825856aa9073ccf045f97e67788fc783c892ba7ee3154"
+    },
+    {
+      "path": "models/T2_GlassFrontLeft_Closing.fbx",
+      "bytes": 55603,
+      "sha256": "f7dbfcf897152df0282f283ab9c1d8e7c09af66dadfcea08df0c418f16c523b2"
+    },
+    {
+      "path": "models/T2_GlassFrontLeft_Opening.fbx",
+      "bytes": 55603,
+      "sha256": "b65b568bc1e991ddeb6a968c1964f321b645b87de8da80d3cf08f5efa80f6bf9"
+    },
+    {
+      "path": "models/T2_GlassFrontRight_Closing.fbx",
+      "bytes": 55549,
+      "sha256": "bbbd50379dac259f1db5e633a3b420cfc12cd6320c8d8ee11e8482d522dfb0f0"
+    },
+    {
+      "path": "models/T2_GlassFrontRight_Opening.fbx",
+      "bytes": 55549,
+      "sha256": "d9de53cdff9fe67a064956851a75c5628ad6117429e90f1b726ca2269a172cdc"
+    },
+    {
+      "path": "models/T2_GlassMiddleLeft.fbx",
+      "bytes": 24672,
+      "sha256": "84df4dac281532d3f0799ce5055bbda3774b8c73c741b3e79d8d6b4dd4be05c6"
+    },
+    {
+      "path": "models/T2_GlassMiddleRight_Closing.fbx",
+      "bytes": 55441,
+      "sha256": "d702114466fd1bb4f3d65eed8e0717becd014b1f8ff65adb2c0b1338e4d50e78"
+    },
+    {
+      "path": "models/T2_GlassMiddleRight_Opening.fbx",
+      "bytes": 55441,
+      "sha256": "c455d1c986010a0b70519a28465023383e4ce6e2a916ab3a0b88f399bf059a1f"
+    },
+    {
+      "path": "models/T2_GlassRearHatch_Closing.fbx",
+      "bytes": 59249,
+      "sha256": "79f49356e8a496c4caf25fc3e78329c4442cf011732f276e25ca34001f439d05"
+    },
+    {
+      "path": "models/T2_GlassRearHatch_Opening.fbx",
+      "bytes": 59249,
+      "sha256": "565e3e85be3bfc96027f47da25816e644dcbbf66b75dbe3178babbcb3932f3ff"
+    },
+    {
+      "path": "models/T2_GlassRearLeft.fbx",
+      "bytes": 24790,
+      "sha256": "4ff85e0565afa7e84db89be90cb428bbf5adcf5b07e309661a76ecf687c685a9"
+    },
+    {
+      "path": "models/T2_GlassRearRight.fbx",
+      "bytes": 24679,
+      "sha256": "0c615596ba7435e426c1eb60aff7aabdba44782685753ba6d6d62c33297f02f6"
+    },
+    {
+      "path": "models/T2_GlassWindshield.fbx",
+      "bytes": 35731,
+      "sha256": "0d638d487e88f4ccd47b5eddee666feef3edd0fb40776b627fe28904b931d43b"
+    },
+    {
+      "path": "models/T2_Jerrycan.fbx",
+      "bytes": 353558,
+      "sha256": "88ae92ad74c08100a09b600ca4d374ad45020fe3f61a8fadc138294ca17b2dd4"
+    },
+    {
+      "path": "models/T2_LPG.fbx",
+      "bytes": 405741,
+      "sha256": "555f3b47cbe16356d91f596f842a7cf374b743a5ef73aa7babcda2c4c3a0ac62"
+    },
+    {
+      "path": "models/T2_RearHatch_Closing.fbx",
+      "bytes": 132048,
+      "sha256": "9c4b15671776695ac047d4a8358871ea81c3edeb5be45517218e547c54b1536c"
+    },
+    {
+      "path": "models/T2_RearHatch_Opening.fbx",
+      "bytes": 132048,
+      "sha256": "38716a0c174afe8fc7d057ddd76ed8b9c79abbd519ece070cacf49c5a9654569"
+    },
+    {
+      "path": "models/T2_RoofEquipment.fbx",
+      "bytes": 1978795,
+      "sha256": "17713027dd40907770e4a0f26bc96fe9c1f67337ae0dbe17b6534f7e27418e76"
+    },
+    {
+      "path": "models/T2_RoofRack.fbx",
+      "bytes": 164191,
+      "sha256": "f0e6fcc1f629e2c7a61d175728443c2108ccafb2532d01ae9c270834949d3aad"
+    },
+    {
+      "path": "models/T2_SlidingRight_Closing.fbx",
+      "bytes": 283435,
+      "sha256": "754f0150468167444273ba196554f98aa84ee7ff9199aac9961af2de7a12718a"
+    },
+    {
+      "path": "models/T2_SlidingRight_Opening.fbx",
+      "bytes": 283435,
+      "sha256": "f1da846d12d62e57b6eb040b2a3ee1beb083f0ef868f49c8ec84d0acb237d87b"
+    },
+    {
+      "path": "models/T2_Stowage.fbx",
+      "bytes": 93307,
+      "sha256": "c1d54e548210cde558c600638eeebb5de7e23792fda9d0649c4b901df5745a81"
+    },
+    {
+      "path": "models/T2_WheelFrontLeft.fbx",
+      "bytes": 60165,
+      "sha256": "e2d2d71177b01a2bbe71bf342a849cd171af812645675e5b5dbf334cdafa39e0"
+    },
+    {
+      "path": "models/T2_WheelFrontRight.fbx",
+      "bytes": 58914,
+      "sha256": "c5374ee39b22fb43a729991254eeb4a6864f3b56c3230c8693577ac0c14fe3f8"
+    },
+    {
+      "path": "models/T2_WheelRearLeft.fbx",
+      "bytes": 60323,
+      "sha256": "b7e9cbf3eb9db175654ec50315d598bb1c4e2f7860f8c942ae8163ab89233150"
+    },
+    {
+      "path": "models/T2_WheelRearRight.fbx",
+      "bytes": 60236,
+      "sha256": "7aeb214fb737f86a486dd0bf3e05ce0b59623903eed4338fa32f6f9c0ad4ab13"
+    },
+    {
+      "path": "models/T2_WorkLight.fbx",
+      "bytes": 84924,
+      "sha256": "31d0587eba32740bb611d604806da0f50e6b47c28034f2d7f1c482465fd2f512"
+    },
+    {
+      "path": "textures/T2_Albedo_2k.png",
+      "bytes": 2749611,
+      "sha256": "5bfbee7ebbad420c680afd4c111cff3692fbc08ad7c399589cb0e5154a9e0d07"
+    },
+    {
+      "path": "textures/T2_Albedo_4k.png",
+      "bytes": 8530581,
+      "sha256": "29096b29f37a2240e1560126d4da9eb47be669e1e647cc23d728bb81e01696be"
+    },
+    {
+      "path": "textures/T2_Metallic_2k.png",
+      "bytes": 1497855,
+      "sha256": "b68292ca38b46063109e4ebdf905498508e56cfcde520c8ba328b2227e6526c9"
+    },
+    {
+      "path": "textures/T2_Metallic_4k.png",
+      "bytes": 4409737,
+      "sha256": "3783b1754b62823a34de5a0ceef121b8efa2f4eea75e4f3bbf931cf93ad9112f"
+    },
+    {
+      "path": "textures/T2_Normal_2k.png",
+      "bytes": 1413952,
+      "sha256": "58217fc0b5db43740c53065b7b2f37f49af56e9b551c8caa7600742e8b44fa5e"
+    },
+    {
+      "path": "textures/T2_Normal_4k.png",
+      "bytes": 3902939,
+      "sha256": "e878fabe38ce299adcb70c9180534f7c61655b8aa6a0fef4f44fa82b4af84e0d"
+    },
+    {
+      "path": "textures/T2_Opacity_2k.png",
+      "bytes": 1260329,
+      "sha256": "9ba45fbd41a15370b7ddd1b4ab1bf6e1063398135ce5c19528e0cecde43a01b2"
+    },
+    {
+      "path": "textures/T2_Opacity_4k.png",
+      "bytes": 2967449,
+      "sha256": "6d0454859bca97759636bc70862a94736850117f228561cb3467d5c3bc27eb33"
+    },
+    {
+      "path": "textures/T2_Roughness_2k.png",
+      "bytes": 1916030,
+      "sha256": "ea486d3052b1c72b9bec77c8b702bac813c6e48d48ac6cce371f0bedcbcf57b0"
+    },
+    {
+      "path": "textures/T2_Roughness_4k.png",
+      "bytes": 5518617,
+      "sha256": "77156911701d566b2c2277b74eec9efb32c6e6eb263edf553a74116b3f432dff"
+    },
+    {
+      "path": "textures/T2_SemanticID_2k.png",
+      "bytes": 1508720,
+      "sha256": "95db9a01dba90ef4291254b2cc51734e1d786747e21adcab4597fdd0984cc639"
+    },
+    {
+      "path": "textures/T2_SemanticID_4k.png",
+      "bytes": 3349938,
+      "sha256": "d397110d185a3b8d6e955d79c04c19975523201aa8767976f0c96e8e1d637562"
+    },
+    {
+      "path": "reference/T2_Exterior_APPROVED_20261028.blend",
+      "bytes": 94757415,
+      "sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539"
+    },
+    {
+      "path": "provenance/polyhaven-assets.json",
+      "bytes": 13866,
+      "sha256": "b4e2d8b0de3535efe3b696fd5c6dbc216edbaabb0cdf1b91a3433d0e88a3ddc4"
+    },
+    {
+      "path": "provenance/t2-source.json",
+      "bytes": 1253,
+      "sha256": "f1dff2254debe7cdaaf3c227eaa227139564ae666a1f507122dd285e2e28672e"
+    }
+  ]
+}

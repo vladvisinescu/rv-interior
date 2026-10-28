@@ -1,0 +1,564 @@
+{
+  "scope": "Measured asset reference; physics/vehicle placement untested",
+  "source_coordinates": "metres, front -Y, left +X, up +Z",
+  "fbx_raw_point_formula": [
+    "-source_x*10",
+    "(source_z-axle_origin_z)*10",
+    "source_y*10"
+  ],
+  "native_imported_point_formula": "(-10*x, 10*(z-axleZ), -10*y)",
+  "wheel_local_native_point_formula": "(-10*x, 10*z, -10*y)",
+  "axle_origin_z_m": 0.3335569202899933,
+  "model_scale_hint": 0.1,
+  "model_scale_requires_integration_verification": true,
+  "default_closed_frame": 51,
+  "all_open_frame": 1,
+  "fps": 30,
+  "total_triangles": 140490,
+  "total_vertices": 78606,
+  "parts": [
+    {
+      "name": "T2_DoorFrontRight",
+      "vertices": 3350,
+      "triangles": 6370,
+      "split_vertices": 6475,
+      "rig": "T2Rig_DoorFrontRight"
+    },
+    {
+      "name": "T2_Body",
+      "vertices": 16134,
+      "triangles": 30559,
+      "split_vertices": 21048,
+      "rig": null
+    },
+    {
+      "name": "T2_SlidingRight",
+      "vertices": 3400,
+      "triangles": 6554,
+      "split_vertices": 8167,
+      "rig": "T2Rig_SlidingRight"
+    },
+    {
+      "name": "T2_DoorFrontLeft",
+      "vertices": 3305,
+      "triangles": 6299,
+      "split_vertices": 6341,
+      "rig": "T2Rig_DoorFrontLeft"
+    },
+    {
+      "name": "T2_WheelRearRight",
+      "vertices": 600,
+      "triangles": 1196,
+      "split_vertices": 1050,
+      "rig": null
+    },
+    {
+      "name": "T2_WheelRearLeft",
+      "vertices": 600,
+      "triangles": 1196,
+      "split_vertices": 1080,
+      "rig": null
+    },
+    {
+      "name": "T2_WheelFrontRight",
+      "vertices": 600,
+      "triangles": 1196,
+      "split_vertices": 1044,
+      "rig": null
+    },
+    {
+      "name": "T2_WheelFrontLeft",
+      "vertices": 600,
+      "triangles": 1196,
+      "split_vertices": 1075,
+      "rig": null
+    },
+    {
+      "name": "T2_RearHatch",
+      "vertices": 1246,
+      "triangles": 2272,
+      "split_vertices": 1996,
+      "rig": "T2Rig_RearHatch"
+    },
+    {
+      "name": "T2_GlassWindshield",
+      "vertices": 221,
+      "triangles": 384,
+      "split_vertices": 263,
+      "rig": null
+    },
+    {
+      "name": "T2_GlassRearHatch",
+      "vertices": 94,
+      "triangles": 154,
+      "split_vertices": 132,
+      "rig": "T2Rig_RearHatch"
+    },
+    {
+      "name": "T2_GlassFrontRight",
+      "vertices": 38,
+      "triangles": 51,
+      "split_vertices": 38,
+      "rig": "T2Rig_DoorFrontRight"
+    },
+    {
+      "name": "T2_GlassRearRight",
+      "vertices": 38,
+      "triangles": 51,
+      "split_vertices": 38,
+      "rig": null
+    },
+    {
+      "name": "T2_GlassMiddleRight",
+      "vertices": 36,
+      "triangles": 48,
+      "split_vertices": 36,
+      "rig": "T2Rig_SlidingRight"
+    },
+    {
+      "name": "T2_GlassFrontLeft",
+      "vertices": 38,
+      "triangles": 51,
+      "split_vertices": 44,
+      "rig": "T2Rig_DoorFrontLeft"
+    },
+    {
+      "name": "T2_GlassRearLeft",
+      "vertices": 38,
+      "triangles": 51,
+      "split_vertices": 47,
+      "rig": null
+    },
+    {
+      "name": "T2_GlassMiddleLeft",
+      "vertices": 36,
+      "triangles": 48,
+      "split_vertices": 45,
+      "rig": null
+    },
+    {
+      "name": "T2_RoofEquipment",
+      "vertices": 26910,
+      "triangles": 41965,
+      "split_vertices": 51046,
+      "rig": null
+    },
+    {
+      "name": "T2_Awning",
+      "vertices": 1728,
+      "triangles": 3390,
+      "split_vertices": 2673,
+      "rig": "T2Rig_Awning"
+    },
+    {
+      "name": "T2_ExteriorEquipment",
+      "vertices": 19594,
+      "triangles": 37459,
+      "split_vertices": 41638,
+      "rig": null
+    }
+  ],
+  "wheels": [
+    {
+      "name": "T2_WheelRearRight",
+      "center_source_m": [
+        -0.715212345123291,
+        1.2398608922958374,
+        0.3335568308830261
+      ],
+      "radius_m": 0.33762156148441136,
+      "width_m": 0.23162460327148438,
+      "rolling_axis_source": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "T2_WheelRearLeft",
+      "center_source_m": [
+        0.7152137756347656,
+        1.2398606538772583,
+        0.3335567116737366
+      ],
+      "radius_m": 0.33703093242365867,
+      "width_m": 0.23162460327148438,
+      "rolling_axis_source": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "T2_WheelFrontRight",
+      "center_source_m": [
+        -0.715212345123291,
+        -1.1343241930007935,
+        0.3335569500923157
+      ],
+      "radius_m": 0.33771467953920364,
+      "width_m": 0.23162460327148438,
+      "rolling_axis_source": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "T2_WheelFrontLeft",
+      "center_source_m": [
+        0.7152137756347656,
+        -1.1343241930007935,
+        0.3335571885108948
+      ],
+      "radius_m": 0.33685284422244877,
+      "width_m": 0.23162460327148438,
+      "rolling_axis_source": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "rig": "T2Rig_DoorFrontLeft",
+      "action": "T2DoorFrontLeftOpening",
+      "frames": [
+        1,
+        31
+      ],
+      "direction": "Opening",
+      "pivot_source_m": [
+        0.865,
+        -1.75,
+        1.1
+      ],
+      "axis_source": [
+        0,
+        0,
+        1
+      ],
+      "open_degrees": -65,
+      "translation_source_m": null,
+      "objects": [
+        "T2_DoorFrontLeft",
+        "T2_GlassFrontLeft"
+      ],
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_DoorFrontLeft",
+      "action": "T2DoorFrontLeftClosing",
+      "frames": [
+        1,
+        31
+      ],
+      "direction": "Closing",
+      "pivot_source_m": [
+        0.865,
+        -1.75,
+        1.1
+      ],
+      "axis_source": [
+        0,
+        0,
+        1
+      ],
+      "open_degrees": -65,
+      "translation_source_m": null,
+      "objects": [
+        "T2_DoorFrontLeft",
+        "T2_GlassFrontLeft"
+      ],
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_DoorFrontRight",
+      "action": "T2DoorFrontRightOpening",
+      "frames": [
+        1,
+        31
+      ],
+      "direction": "Opening",
+      "pivot_source_m": [
+        -0.865,
+        -1.75,
+        1.1
+      ],
+      "axis_source": [
+        0,
+        0,
+        1
+      ],
+      "open_degrees": 65,
+      "translation_source_m": null,
+      "objects": [
+        "T2_DoorFrontRight",
+        "T2_GlassFrontRight"
+      ],
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_DoorFrontRight",
+      "action": "T2DoorFrontRightClosing",
+      "frames": [
+        1,
+        31
+      ],
+      "direction": "Closing",
+      "pivot_source_m": [
+        -0.865,
+        -1.75,
+        1.1
+      ],
+      "axis_source": [
+        0,
+        0,
+        1
+      ],
+      "open_degrees": 65,
+      "translation_source_m": null,
+      "objects": [
+        "T2_DoorFrontRight",
+        "T2_GlassFrontRight"
+      ],
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_SlidingRight",
+      "action": "T2SlidingRightOpening",
+      "frames": [
+        1,
+        31
+      ],
+      "direction": "Opening",
+      "pivot_source_m": [
+        -0.85,
+        -0.12,
+        1.0
+      ],
+      "axis_source": [
+        0,
+        0,
+        1
+      ],
+      "open_degrees": 0,
+      "translation_source_m": [
+        -0.095,
+        0.94,
+        0
+      ],
+      "objects": [
+        "T2_SlidingRight",
+        "T2_GlassMiddleRight"
+      ],
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_SlidingRight",
+      "action": "T2SlidingRightClosing",
+      "frames": [
+        1,
+        31
+      ],
+      "direction": "Closing",
+      "pivot_source_m": [
+        -0.85,
+        -0.12,
+        1.0
+      ],
+      "axis_source": [
+        0,
+        0,
+        1
+      ],
+      "open_degrees": 0,
+      "translation_source_m": [
+        -0.095,
+        0.94,
+        0
+      ],
+      "objects": [
+        "T2_SlidingRight",
+        "T2_GlassMiddleRight"
+      ],
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_RearHatch",
+      "action": "T2RearHatchOpening",
+      "frames": [
+        1,
+        31
+      ],
+      "direction": "Opening",
+      "pivot_source_m": [
+        0,
+        1.96,
+        1.74
+      ],
+      "axis_source": [
+        1,
+        0,
+        0
+      ],
+      "open_degrees": 80,
+      "translation_source_m": null,
+      "objects": [
+        "T2_RearHatch",
+        "T2_GlassRearHatch"
+      ],
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_RearHatch",
+      "action": "T2RearHatchClosing",
+      "frames": [
+        1,
+        31
+      ],
+      "direction": "Closing",
+      "pivot_source_m": [
+        0,
+        1.96,
+        1.74
+      ],
+      "axis_source": [
+        1,
+        0,
+        0
+      ],
+      "open_degrees": 80,
+      "translation_source_m": null,
+      "objects": [
+        "T2_RearHatch",
+        "T2_GlassRearHatch"
+      ],
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_Awning",
+      "action": "T2AwningOpening",
+      "frames": [
+        1,
+        50
+      ],
+      "direction": "Opening",
+      "objects": [
+        "T2_Awning"
+      ],
+      "bones": 62,
+      "native_bound": false
+    },
+    {
+      "rig": "T2Rig_Awning",
+      "action": "T2AwningClosing",
+      "frames": [
+        1,
+        51
+      ],
+      "direction": "Closing",
+      "objects": [
+        "T2_Awning"
+      ],
+      "bones": 62,
+      "native_bound": false
+    }
+  ],
+  "wheelbase_m": 2.374185,
+  "track_m": 1.430426,
+  "native_clips": [
+    {
+      "file": "T2_DoorFrontRight_Opening.fbx",
+      "clip": "T2_DoorFrontRight_Opening",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_DoorFrontRight_Closing.fbx",
+      "clip": "T2_DoorFrontRight_Closing",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_SlidingRight_Opening.fbx",
+      "clip": "T2_SlidingRight_Opening",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_SlidingRight_Closing.fbx",
+      "clip": "T2_SlidingRight_Closing",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_DoorFrontLeft_Opening.fbx",
+      "clip": "T2_DoorFrontLeft_Opening",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_DoorFrontLeft_Closing.fbx",
+      "clip": "T2_DoorFrontLeft_Closing",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_RearHatch_Opening.fbx",
+      "clip": "T2_RearHatch_Opening",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_RearHatch_Closing.fbx",
+      "clip": "T2_RearHatch_Closing",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_GlassRearHatch_Opening.fbx",
+      "clip": "T2_GlassRearHatch_Opening",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_GlassRearHatch_Closing.fbx",
+      "clip": "T2_GlassRearHatch_Closing",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_GlassFrontRight_Opening.fbx",
+      "clip": "T2_GlassFrontRight_Opening",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_GlassFrontRight_Closing.fbx",
+      "clip": "T2_GlassFrontRight_Closing",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_GlassMiddleRight_Opening.fbx",
+      "clip": "T2_GlassMiddleRight_Opening",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_GlassMiddleRight_Closing.fbx",
+      "clip": "T2_GlassMiddleRight_Closing",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_GlassFrontLeft_Opening.fbx",
+      "clip": "T2_GlassFrontLeft_Opening",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_GlassFrontLeft_Closing.fbx",
+      "clip": "T2_GlassFrontLeft_Closing",
+      "seconds": 1.0
+    },
+    {
+      "file": "T2_Awning_Opening.fbx",
+      "clip": "T2_Awning_Opening",
+      "seconds": 1.63333333
+    },
+    {
+      "file": "T2_Awning_Closing.fbx",
+      "clip": "T2_Awning_Closing",
+      "seconds": 1.66666667
+    }
+  ],
+  "game_testing": false
+}
