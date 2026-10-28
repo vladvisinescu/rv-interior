@@ -351,3 +351,24 @@ The native map returned by `getItemPickerContainers()` does not expose `:get`
 to Lua in this installed build. A helper that scans only empty/unexplored
 containers misses stock the engine already populated during streaming; read
 existing inventories separately, without resetting/rerolling or injecting loot.
+
+
+[Run70 normal-light and settled restart follow-up](cortado-light-loot-20261028.md)
+resolves Run69’s black room: the actual switch was off, with power available;
+ordinary toggle lit the room. A full occupied cold restart passed exact state
+for nine initialized containers/35 items and the switch, followed by ordinary
+return preserving 40 part records, three cargo items, key and usable battery.
+Native parsed definitions include the manual at the KI5 reference weights in
+all five intended distributions. A bounded read-only sample of 12 candidate
+bookstore footprints (257 containers/932 items) found no natural manual; do not
+rewrite that as discovery or change rarity to force acceptance. Physical Deck
+manual/mechanics controller UI remains separate; MP and extra plough collision
+stay deferred. Both boots quit normally with exact cleanup and no payload change.
+
+Native console input truncates near 255 characters even when text is delivered
+in short chunks. Split longer diagnostics into short definitions. Read-only
+`getClassFieldVal(definition, itemsField)` converts the Java loot item array to
+a Lua table; item `itemName`/`chance` fields can then be read by the same debug
+reflection API without invoking fill or roll. Preserve runtime ownership before
+any native launch and do not replay historical preparation/cleanup over another
+session’s work.

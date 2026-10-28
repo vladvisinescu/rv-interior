@@ -179,3 +179,16 @@ hooks; both now reject nonphysical loot definitions before calling `getParent`.
 Host regressions and a native event replay cover this fix. Deck driving feel
 remains user-accepted; controller manual/mechanics UI remains separate, and
 multiplayer is explicitly deferred.
+
+
+## 28 October: lighting resolved and exact occupied restart
+
+[Run70](cortado-light-loot-20261028.md) resolves the black room with its ordinary
+light switch, then passes exact occupied cold-restart/return checks for the
+initialized room and marked Cortado. All five manual distributions are verified
+in native parsed loot at KI5’s reference weights. The bounded natural shelf
+sample remains negative (257 containers/932 items); no loot was injected or
+rerolled. Host validation passes 27 Lua/28 Python specs. Exact sandbox cleanup
+and runtime-release notifications are complete. No gameplay payload changed;
+`e7adfa3` remains the latest Deck checksum delivery. Physical Deck controller UI
+acceptance remains separate, with multiplayer and extra plough collision deferred.

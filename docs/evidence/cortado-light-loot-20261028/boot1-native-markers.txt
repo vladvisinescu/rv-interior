@@ -1,0 +1,6 @@
+LOG  : Lua          f:418> CORTADO_FOLLOW	OWNED_CORTADO_READY	30332772	no inventory injection; source Run69 copied
+LOG  : Lua          f:921> CORTADO_FOLLOW	EXISTING_ROOM_ENTERED	Base.Trailercamperscamp	1	22501.48828125	12004.525390625
+LOG  : Lua          f:921> CORTADO_FOLLOW	ROOM_SWITCH	1	22501	12004	1	false	true
+LOG  : Lua          f:921> CORTADO_FOLLOW	ROOM_LIGHT_SURVEY	1	loaded	100
+LOG  : Lua          f:923> CORTADO_FOLLOW	ORDINARY_SWITCH_PASS	1	false	true	true
+LOG  : Lua          f:923> CORTADO_FOLLOW	COLD_READY	initialized room/vehicle containers; no injected items

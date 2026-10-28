@@ -1,0 +1,163 @@
+{
+  "world": "RVInteriorRepair_CortadoLightLoot_20261028_Run70",
+  "build": "42.21.0",
+  "canonical_revision": "e7adfa3",
+  "lighting": {
+    "switch_square": [
+      22501,
+      12004,
+      0
+    ],
+    "initial_activated": false,
+    "after_ordinary_action": true,
+    "electricity": true,
+    "visible_room": true
+  },
+  "occupied_cold_restart": {
+    "passed": true,
+    "pool": "Base.Trailercamperscamp",
+    "instance": 1,
+    "containers": 9,
+    "items": 35,
+    "switch_state_retained": true
+  },
+  "ordinary_return": {
+    "passed": true,
+    "vehicle_script": "Base.Cortado65Nightcap",
+    "part_records": 40,
+    "cargo_items": 3,
+    "key": 30332772,
+    "battery_charge": 0.9997999668121338,
+    "returned_seated": true,
+    "then_normal_E_exit": true
+  },
+  "native_parsed_manual_weights": {
+    "MechanicShelfBooks": 0.5,
+    "CrateMagazines": 0.30000001192092896,
+    "MagazineRackMixed": 0.30000001192092896,
+    "BookstoreMisc": 0.30000001192092896,
+    "PostOfficeMagazines": 0.20000000298023224
+  },
+  "natural_loot": {
+    "found": false,
+    "footprints": [
+      {
+        "x": 10604,
+        "y": 10367,
+        "containers": 26,
+        "items": 89,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 8079,
+        "y": 11507,
+        "containers": 50,
+        "items": 154,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 8130,
+        "y": 11589,
+        "containers": 3,
+        "items": 30,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 8077,
+        "y": 11511,
+        "containers": 2,
+        "items": 27,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 8116,
+        "y": 11589,
+        "containers": 33,
+        "items": 110,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 11892,
+        "y": 6877,
+        "containers": 24,
+        "items": 88,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 7254,
+        "y": 8433,
+        "containers": 19,
+        "items": 90,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 7250,
+        "y": 8433,
+        "containers": 7,
+        "items": 54,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 13601,
+        "y": 5665,
+        "containers": 23,
+        "items": 129,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 13918,
+        "y": 5860,
+        "containers": 70,
+        "items": 161,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 6431,
+        "y": 5270,
+        "containers": 0,
+        "items": 0,
+        "result": "NOT_OBSERVED"
+      },
+      {
+        "x": 6427,
+        "y": 5270,
+        "containers": 0,
+        "items": 0,
+        "result": "NOT_OBSERVED"
+      }
+    ],
+    "unique_containers": 257,
+    "items_read": 932,
+    "upper_bound_containers": 1200
+  },
+  "qualifications": [
+    "Run69 clone retains its original fixture items; no new items injected in this follow-up.",
+    "Twelve candidate bookstore footprints include ten with stock and two with no containers; some belong to the same building.",
+    "Read already generated inventory only; no fill/reset/reroll or drop-weight/RNG change.",
+    "Two overlong console metadata commands failed parsing and are excluded.",
+    "Diagnostic teleports stream bookstore locations; they do not demonstrate ordinary travel.",
+    "Multiplayer deferred; physical Deck manual/mechanics controller UI remains separate."
+  ],
+  "cleanup": {
+    "normal_quit": true,
+    "exact_payload_restored": true,
+    "exact_preferences_restored": true,
+    "source_save_unchanged": true,
+    "enabled_lists_unchanged": true,
+    "helper_removed": true,
+    "deck_access": false,
+    "blender_access": false
+  },
+  "host_validation": {
+    "lua_files": 52,
+    "translation_tables": 16,
+    "lua_specs": 27,
+    "python_specs": 28,
+    "upstream_hashes": true
+  },
+  "delivery": {
+    "payload_changed": false,
+    "deck_access": false,
+    "previous_deck_checksum_delivery": "e7adfa3"
+  }
+}

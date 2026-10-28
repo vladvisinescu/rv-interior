@@ -1,5 +1,9 @@
 # Cortado occupied-room restart and native loot survey — 28 October 2026
 
+Later [Run70](cortado-light-loot-20261028.md) resolves the black view with the
+ordinary room switch and supplies a clean exact restart after native container
+initialization. The qualifications below describe this earlier Run69 only.
+
 Singleplayer acceptance in isolated PZ RV Tour, Build 42.21.0, disposable
 `RVInteriorRepair_CortadoAcceptance_20261028_Run69`. Canonical payload at
 `52fa9bd` for the room audit; the final boot adds only the two supply-hook
