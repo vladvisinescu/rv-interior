@@ -1,0 +1,49 @@
+{
+  "scope": "Blender-only mechanism, not exported/native tested",
+  "source_checkpoint": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/roof-awning-v6-input.blend",
+  "protected_meshes_exact": 177,
+  "rack_half_width_before": 0.77,
+  "rack_half_width_after": 0.62,
+  "cargo_groups": [
+    "Roof cargo | generator group",
+    "Roof cargo | jerrycan group",
+    "Roof cargo | lpg group",
+    "Roof cargo | case group",
+    "Roof cargo | antenna group"
+  ],
+  "awning_control": "AWNING | CONTROL | Extension 0 to 1",
+  "arm_members": [
+    {
+      "name": "Awning | front arm 1",
+      "start": "Awning | front fixed pivot",
+      "end": "Awning | front elbow",
+      "length": 0.87
+    },
+    {
+      "name": "Awning | front arm 2",
+      "start": "Awning | front elbow",
+      "end": "Awning | front outer pivot",
+      "length": 0.87
+    },
+    {
+      "name": "Awning | rear arm 1",
+      "start": "Awning | rear fixed pivot",
+      "end": "Awning | rear elbow",
+      "length": 0.87
+    },
+    {
+      "name": "Awning | rear arm 2",
+      "start": "Awning | rear elbow",
+      "end": "Awning | rear outer pivot",
+      "length": 0.87
+    }
+  ],
+  "frames": {
+    "stowed": 1,
+    "extended": 50,
+    "stowed_again": 135
+  },
+  "deployment_distance_m": 1.7,
+  "cloth": "Original shape-key cloth preview; native export adaptation pending",
+  "native_game_testing": false
+}

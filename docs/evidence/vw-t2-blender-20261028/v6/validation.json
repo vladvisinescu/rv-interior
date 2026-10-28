@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-28",
+  "scope": "Blender revision only",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v6/T2_Survival_Review.blend",
+  "blend_sha256": "04e7661b8948148591473192277436b16f35ee41cb9518e1f62f51241e2df02d",
+  "protected_prior_meshes": 177,
+  "rack_width_m": 1.278,
+  "cargo": "All five cargo groups including antenna, trays and restraints lie in rear half and within rack width",
+  "awning": "Single Extension control, folding linked arms, shape-key fabric and moving outer rail; frames 1/50/135",
+  "checks": "135-frame articulation/canvas check, broken-joint control, exact original source and packed textures, retained four source-fitted guards and six side-only panels",
+  "authoring_cost": {
+    "objects": 285,
+    "vertices": 105568,
+    "triangles": 176603
+  },
+  "runtime_export": false,
+  "game_tests": false,
+  "deployment": false
+}

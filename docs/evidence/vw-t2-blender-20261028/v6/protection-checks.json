@@ -1,0 +1,32 @@
+{
+  "scope": "Saved Blender art geometry only; no native collision/physics/game tests",
+  "plow_removed": true,
+  "side_only_plate_sections": 6,
+  "below_glass": true,
+  "source_fitted_frames": [
+    {
+      "frame": "Window 14251 | source-fitted perimeter",
+      "boundary_points": 70,
+      "max_centerline_error_m": 2.7314279645418166e-07
+    },
+    {
+      "frame": "Window 14479 | source-fitted perimeter",
+      "boundary_points": 30,
+      "max_centerline_error_m": 2.4755668231600746e-07
+    },
+    {
+      "frame": "Window 23383 | source-fitted perimeter",
+      "boundary_points": 70,
+      "max_centerline_error_m": 2.6656007498500226e-07
+    },
+    {
+      "frame": "Window 25441 | source-fitted perimeter",
+      "boundary_points": 30,
+      "max_centerline_error_m": 1.4600096599955427e-07
+    }
+  ],
+  "misaligned_frame_controls_rejected": 4,
+  "front_bar_guard": true,
+  "rear_bar_guard": true,
+  "no_front_rear_plating": true
+}

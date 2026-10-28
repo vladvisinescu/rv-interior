@@ -12,14 +12,14 @@ Local workspace: `.local/vw-t2-20261028/`.
 
 - Untouched acquisition: `source/`, with `source-manifest.json` beside it.
 - Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
-- Current proposal: `survival-review-v5/T2_Survival_Review.blend`.
-- Actual Cycles renders: `survival-review-v5/front.png` and `rear.png`.
-- Source/cost verification: `survival-review-v5/source-checks.json`.
-- Review geometry/coverage inventory: `survival-review-v5/protection-manifest.json`.
+- Current proposal: `survival-review-v6/T2_Survival_Review.blend`.
+- Actual Cycles renders: `survival-review-v6/stowed.png` and `extended.png`.
+- Source/cost verification: `survival-review-v6/source-checks.json`.
+- Roof/awning inventory: `survival-review-v6/roof-awning-manifest.json`; inherited side/guard inventory remains in v5.
 - Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
   `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
 
-These are fresh revisions; v1–v4 remain historical. The previous clean Nomad
+These are fresh revisions; v1–v5 remain historical. The previous clean Nomad
 gallery was preserved before opening the T2 review. Check the actual active file
 and unsaved state before further live Blender changes. Do not overwrite user edits
 with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
@@ -27,26 +27,43 @@ with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
 The earlier generated two-view image is concept art, not mesh evidence. Actual
 review renders below come from the user's supplied FBX and added editable parts.
 
-![Actual Blender Cycles front render, proposal v5](evidence/vw-t2-blender-20261028/v5/front.png)
-![Actual Blender Cycles rear render, proposal v5](evidence/vw-t2-blender-20261028/v5/rear.png)
+![Actual Blender Cycles stowed render, proposal v6](evidence/vw-t2-blender-20261028/v6/stowed.png)
+![Actual Blender Cycles extended awning, proposal v6](evidence/vw-t2-blender-20261028/v6/extended.png)
 
-The [current validation](evidence/vw-t2-blender-20261028/v5/validation.json)
-records exact original mesh/UV/normal/transform conservation, 116 unaffected prior
-meshes preserved, 30 used packed images and **174,761 evaluated authoring triangles /
-104,618 vertices across 275 mesh objects**, excluding the studio. This remains a
-detailed editable source, not a native runtime budget. Saved frame centerlines
-match actual source-pane boundary vertices; four deliberate 40 mm misalignments
-are rejected. Six plate sections cover only the sides and stay below glazing.
+The [current v6 validation](evidence/vw-t2-blender-20261028/v6/validation.json)
+records exact original mesh/UV/normal/transform conservation, 177 unaffected prior
+meshes preserved, and **176,603 evaluated authoring triangles / 105,568 vertices
+across 285 mesh objects**, excluding the studio. It remains a detailed editable
+source, not a native runtime budget. Thirty used image textures remain packed.
+Original source and saved side/guard checks pass unchanged.
 
-**Latest user direction:** remove the plow; cover the full area below the side
+**Current roof/awning direction:** narrow the rack and group all roof items at
+the back; the user identifies **Dash Roamer** as the working awning reference.
+Review v6 narrows the rail width from 1.578 m to **1.278 m** (about 19%), retains
+member thickness and body-contacting pads, and angles the feet inward to the
+new rails. Generator, jerrycan, LPG, case, compact antenna, their trays and
+restraints are all inside the narrower width and entirely in the roof's rear
+half. The front portion stays clear. A full live checkpoint preserves the user's
+unsaved input; unrelated body/protection/medical-box work remains exact.
+
+The original retractable awning is now an **editable Blender mechanism**: fixed
+cassette, moving outer rail, woven canopy with slight sag/hem, and two paired
+folding support arms. Select `AWNING | CONTROL | Extension 0 to 1` to adjust it,
+or scrub **frame 1 = stowed, frame 50 = extended, frame 135 = stowed again**.
+The scene is left open at frame 50; the saved file opens at its stowed pose.
+Canvas reach is 1.70 m and span 2.70 m. All 135 frames pass pivot connection,
+constant arm-length and canopy-to-rail checks, including an injected joint-error
+control. This is not a game export: constraints, drivers and shape-key cloth
+need a deliberate native animation adaptation/bake later.
+
+**Earlier protection direction (retained):** remove the plow; cover the full area below the side
 windows with steel; plating on sides only; retain the liked window-bar style but
 match the panes' shape/position; add matching steel bar guards at the front as
 well as the rear. Review v5 follows all four panes' actual rounded outlines and
 inward lean, uses three horizontal bars per pane, preserves wheel arches and
 handle apertures, and separates plates at door/body joins. The front/rear bars
 are open guards; no solid front/rear armour is added. T2's engine is at the rear;
-the front bars provide the requested matching front treatment. Source geometry
-and all roof equipment remain unchanged.
+the front bars provide the requested matching front treatment. Source geometry remains unchanged; the roof arrangement is superseded by v6 above.
 
 The unchanged runtime payload passed full repository validation at v4: upstream
 hashes, 52 Lua files, 16 translation tables, 27 Lua and 28 Python host specs. This
@@ -88,12 +105,12 @@ feedback, not final accepted placement or protection/utility mechanics.
 | Armour | Full shaped blue steel below the side windows, in six sections with fasteners and seams. Derived from the source side surfaces, preserving curvature/arches and handle openings. Sides only; no front/rear plates. Door animation is still unimplemented. |
 | Window bars | Four guards follow the exact source-pane rounded boundaries and inward lean, with three coarse bars spaced within each pane. Frames use source boundary vertices; brackets contact surrounding trim. Main windshield remains clear; moving-door/guard clearance remains pending. |
 | Front/rear guards | Plow and its supports removed at user request. Matching open steel guards curve around the front bumper and rear engine area, with contacting mounts. Native collision/strength and rear service opening remain unverified. |
-| Roof rack | Original rails, crossbars, foot pads, source-contacting feet, trays and restraints. The rack fits over the rounded source roof; exact height/profile remains a review choice. |
+| Roof rack | Narrowed to 1.278 m across the lower rails; original tube gauge and contacting pads retained, feet angled inward. Five cargo groups, trays and restraints moved together to the rear half. |
 | Medical box | Actual [Poly Haven Medical Box](https://polyhaven.com/a/medical_box), mounted on a rear side panel with separate brackets. Upright lettering and close body stand-off corrected in v3. |
 | Power/camping props | Actual CC0 [generator](https://polyhaven.com/a/portable_generator), [green jerrycan](https://polyhaven.com/a/metal_jerrycan_green) and [small LPG tank](https://polyhaven.com/a/small_lpg_tank), with 2K source textures. Roof props have separate trays/restraints. Decorative only in this review. |
 | Cooler/stowage | An original rounded olive case with lid, clasps, reinforcement and straps. It is not the shortlisted Sketchfab cooler mesh. |
 | Compact antenna | Original editable square-base/tubular proposal informed by the selected compact antenna. The EmrysRyan archive has not been acquired or extracted. |
-| Awning | Stowed cylindrical cloth roll with retention straps and brackets. Uses the selected heavy-fabric material; not a deployment animation or waterproof-fabric claim. |
+| Awning | Original cassette, cloth/hem, moving rail and folding arms with one Extension control. Animated in Blender, frames 1–135. The selected woven material remains a visual textile; game animation and shelter/rain effects are not implemented. |
 | Wheels | Original T2 wheels retained. PaperDiCE R15 remains the preferred alternative; actual archive, fit, handedness and cost need inspection before replacement. |
 | Satellite dish | Still unselected; no dish added to the actual mesh review. Keep Parabol and Old Scifi alternatives available. |
 
@@ -152,6 +169,29 @@ were consulted; their existing designs and native acceptance do not certify this
 
 ## Future drivable vehicle and Camper Van UI contract
 
+### Awning implementation reference
+
+The user-confirmed reference is [Dash Roamer B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3775809123).
+Its creator describes an animated vehicle part, horizontal deployment, parked
+use, durable deployment state and server-authoritative multiplayer synchronization.
+This is creator documentation; its archive was not acquired and no game behavior
+was tested in this chat. No dependency on Arcadia, Dash Roamer or its artwork is
+introduced. The T2 mechanism is newly authored from simple articulated members.
+
+Read-only inspection of installed KI5 Campers! `42.13` scripts independently
+finds `DAMNTrailerAwning` with native `door` state, Open/Close/Opened/Closed
+bindings to an `awning_opening` animation, and radial use of `playPartAnim` and
+door open state. Exact source file hashes and observation limits are in the
+[awning reference record](evidence/vw-t2-blender-20261028/v6/awning-reference-study.json).
+These native contracts are learning references; their Lua, meshes and clips were
+not copied. A later T2 implementation should author/bake its own compatible
+animation, validate mounted/parked/access state at the server boundary, preserve
+state across reload and reconnect, and verify interrupted animation and movement
+handling. Physical collision, actual shade/shelter, rain protection and integration
+with Camper Van UI facilities are separate unimplemented decisions.
+
+### Separate base vehicle and optional profile
+
 **Plan only; not implemented.** Package a separate base vehicle mod and a separate
 optional Camper Van UI compatibility addon. The base T2 should drive without
 RVInteriorRepair or Camper Van UI. Do not patch this repair's interior pools.
@@ -201,7 +241,7 @@ images, rejects a deliberate 1 mm body edit, and reports evaluated authoring cos
 It never saves either source or proposal. The source acquisition manifest retains
 all original file hashes; CC0 acquisition checks published MD5 and stores SHA-256.
 
-**Next:** review proportions, guard/plate coverage, rack height, roof arrangement
-and front/rear bar shapes in Blender. Continue from the current editable review, preserve
+**Next:** review the narrower rack, grouped rear load and awning stowed/open/mid-travel
+poses in Blender. Continue from the current editable review, preserve
 manual edits and add the selected R15/dish only after acquiring their sources.
 Game export/testing remains deferred until the user asks.

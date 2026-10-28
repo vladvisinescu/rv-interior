@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-28",
+  "user_identified_reference": "Dash Roamer",
+  "dash_roamer": {
+    "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3775809123",
+    "evidence": "Creator listing describes animated extension/retraction, horizontal deployment, saved state, parked use and server authority/MP synchronization. Source archive not acquired; not runtime tested here."
+  },
+  "ki5_campers": {
+    "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3670064951",
+    "scope": "Read-only inspection of installed primary scripts; no code or art copied",
+    "files": [
+      {
+        "path": "/Users/visinescu/Library/Application Support/Steam/steamapps/workshop/content/108600/3670064951/mods/KI5campers/42.13/media/scripts/vehicles/template_KI5CR_extras.txt",
+        "sha256": "6da87242242dfbdcd645b1d60978b722fe3e00b3a764b5120725ee563afcc729"
+      },
+      {
+        "path": "/Users/visinescu/Library/Application Support/Steam/steamapps/workshop/content/108600/3670064951/mods/KI5campers/42.13/media/lua/client/KI5campers_client.lua",
+        "sha256": "5d0cbb3029c774953a243e28aff34467dc545222639247fb5c98e5b4505587ef"
+      }
+    ]
+  },
+  "conclusion": "A native animated vehicle part is an evidence-based implementation route, not tested T2 support. Current T2 awning is an original Blender rig/cloth prototype; no runtime or dependency changes."
+}

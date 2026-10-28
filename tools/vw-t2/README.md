@@ -65,3 +65,21 @@ Run `check-review.py` against the original imported baseline as well. The new
 geometry checker verifies the actual saved frame centerlines against original
 pane boundary vertices, rejects moved frames and checks the side-only sections,
 front/rear guards and plow removal. It never saves the comparison modifications.
+
+## Rear cargo and retractable awning
+
+`refine-roof-awning.py` takes a saved complete live v5 checkpoint, narrows the
+rack without thinning its steel, translates five complete cargo groups aft and
+replaces the roll with an original driven awning prototype. Give it a fresh output
+directory. `check-roof-awning.py` accepts its `roof-awning-manifest.json` and a
+fresh output JSON; it samples all 135 animation frames and checks actual
+evaluated arm endpoints/lengths, canopy-to-rail agreement and cargo placement.
+
+Run `check-review.py` against the original baseline and `check-protection.py`
+against the v5 protection manifest on the resulting file as well. Live input
+was preserved at `.local/vw-t2-20261028/roof-awning-v6-input.blend`; later unsaved
+live state is also backed up before opening v6. Never overwrite either checkpoint.
+
+Control: `AWNING | CONTROL | Extension 0 to 1`. Frames 1 / 50 / 135 show stowed /
+open / stowed. Constraints, scripted math drivers and shape-key cloth currently
+target Blender review; a compatible native clip/rig remains future work.
