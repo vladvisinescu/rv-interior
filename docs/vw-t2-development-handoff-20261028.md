@@ -12,14 +12,14 @@ Local workspace: `.local/vw-t2-20261028/`.
 
 - Untouched acquisition: `source/`, with `source-manifest.json` beside it.
 - Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
-- Current proposal: `survival-review-v9/T2_Survival_Review.blend`.
-- Actual Cycles renders: `survival-review-v9/front.png` and `electrical-detail.png`.
-- Source/cost verification: `survival-review-v9/source-checks.json`.
+- Current proposal: `survival-review-v10/T2_Survival_Review.blend`.
+- Actual Cycles renders: `survival-review-v10/front.png` and `conduit-detail.png`.
+- Source/cost verification: `survival-review-v10/source-checks.json`.
 - Roof/awning inventory: `survival-review-v6/roof-awning-manifest.json`; inherited side/guard inventory remains in v5.
 - Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
   `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
 
-These are fresh revisions; v1–v8 remain historical. The previous clean Nomad
+These are fresh revisions; v1–v9 remain historical. The previous clean Nomad
 gallery was preserved before opening the T2 review. Check the actual active file
 and unsaved state before further live Blender changes. Do not overwrite user edits
 with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
@@ -27,15 +27,27 @@ with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
 The earlier generated two-view image is concept art, not mesh evidence. Actual
 review renders below come from the user's supplied FBX and added editable parts.
 
-![Actual Blender Cycles overall render, proposal v9](evidence/vw-t2-blender-20261028/v9/front.png)
-![Actual Blender Cycles electrical-box detail, proposal v9](evidence/vw-t2-blender-20261028/v9/electrical-detail.png)
+![Actual Blender Cycles overall render, proposal v10](evidence/vw-t2-blender-20261028/v10/front.png)
+![Actual Blender Cycles conduit detail, proposal v10](evidence/vw-t2-blender-20261028/v10/conduit-detail.png)
 
-The [current v9 validation](evidence/vw-t2-blender-20261028/v9/validation.json)
-records the exact two screenshot-selected electrical assemblies, their 16 source
-mesh/UV/normal records unchanged, 328 unaffected prior meshes preserved, and
-**193,727 evaluated authoring triangles / 114,412 vertices across 382 mesh objects**,
-excluding the studio. Thirty-four used images remain packed. This is still a
-Blender review source, not a native runtime budget or functional electrical system.
+The [current v10 validation](evidence/vw-t2-blender-20261028/v10/validation.json)
+records **six conduit returns into the side plating**, with joint sleeves and
+rubber entry seals. Four lower source stems are shortened only at their bottom
+12-vertex rings so their bends enter above the sill. The upper outside conduit
+also shifts slightly along the body to avoid the armour seam. All new curves
+reuse the original pipe texture atlas. These are visual entries, not functional
+wiring, drilled native holes or a powered electrical system.
+
+The saved-model comparison preserves 379 other prior meshes exactly (including
+the studio floor), all prior topology/UVs/transforms, and all untouched normals.
+Shortened cylinders have only floating-point normal recalculation (maximum
+vector difference 0.000009). All six returns overlap their original joints by
+2 mm and extend 12 mm behind the actual steel surface; seals follow the wall
+normals. The original T2 body/wheels remain exact. Current evaluated art cost is
+**200,039 triangles / 117,652 vertices across 400 vehicle mesh objects**, excluding
+the studio; 34 used images remain packed. This is an authoring source, not a
+native runtime budget. V9 retains the exact original 16 electrical meshes for
+comparison; v10 intentionally adapts the four lower terminal rings.
 
 **Latest placement direction:** use the two models shown in the user's screenshot
 from `electrical-boxes.zip`, on the left side toward the back, before the medkit.

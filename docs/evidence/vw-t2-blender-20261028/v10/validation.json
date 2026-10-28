@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-28",
+  "scope": "Offline Blender conduit routing",
+  "blend": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v10/T2_Survival_Review.blend",
+  "blend_sha256": "2079e12c0f66e47dce3172101c67fe67e4b22aff77936665f71cacd8140a111d",
+  "connected_ends": 6,
+  "shortened_lower_stems": 4,
+  "preserved_prior_meshes": 379,
+  "preserved_count_includes_studio_floor": true,
+  "authoring_cost": {
+    "objects": 400,
+    "vertices": 117652,
+    "triangles": 200039
+  },
+  "packed_images": 34,
+  "checks": [
+    "Six actual conduit paths overlap source joints and enter actual side plating by 12 mm",
+    "Six rubber entry seals follow actual wall contacts and normals",
+    "Only bottom ring heights change on four lower stems; UVs and topology retained",
+    "All other prior mesh geometry, UVs, normals and transforms unchanged",
+    "Original T2 exact geometry/UV/normal/transform preservation",
+    "Actual overall and detail Cycles renders inspected",
+    "Python syntax and whitespace"
+  ],
+  "game_testing": false,
+  "runtime_payload_changes": false,
+  "deployment": false
+}

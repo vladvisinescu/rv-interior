@@ -100,7 +100,7 @@ manifest. V7 is a rejected contact pilot; that all-window delivery is v8.
 
 ## Selected electrical assemblies and inset rack feet
 
-The current review is v9. Extract the user-supplied `electrical-boxes.zip` and
+The electrical placement and rack-support revision is v9. Extract the user-supplied `electrical-boxes.zip` and
 its nested original bundle safely into the ignored electrical source directory.
 `prepare-electrical-source.py -- EXTRACTED_SOURCE FRESH_INSPECTION` imports the
 original FBX and packs its original color/metallic/OpenGL-normal/roughness maps.
@@ -117,3 +117,20 @@ verifies left-side/ahead-of-medkit placement, and checks mirrored roof contact a
 upper support connections. Also run original-source and all-window checks.
 The original archive/inspection files remain local; provenance is recorded with
 the handoff. No functional electrical parts or native vehicle script is added.
+
+## Connected conduit ends
+
+Current review v10 starts from the complete saved v9 live checkpoint.
+`connect-conduits.py -- FRESH_OUTPUT` bends all six exposed electrical ends into
+the actual side plating, adds joint sleeves and rubber entry seals, and reuses
+source pipe atlas sectors. Only the bottom terminal rings of four lower stems
+are raised; boxes, original T2, rack, cargo and other prior meshes remain fixed.
+
+Run `check-conduits.py -- INPUT_V9.blend conduit-manifest.json OUTPUT.json`
+against the saved v10 review. It compares actual prior geometry, checks the four
+scoped terminal edits, and verifies six path joints, wall entry depth and seal
+contacts. Shortened geometric normals allow only float noise; all untouched
+mesh records remain exact. Also run `check-review.py` against the untouched T2
+baseline. Renders and reports are retained with the v10 handoff evidence.
+The historical v9 source-exact electrical checker applies before these deliberate
+terminal edits. No game import/testing or functional wiring is implemented.

@@ -1,0 +1,81 @@
+{
+  "scope": "Offline visual routing only",
+  "connected_ends": 6,
+  "connections": [
+    {
+      "stem": "modular-tube-a01",
+      "wall": "Side +1 | continuous steel section 2",
+      "entry": [
+        0.84855055809021,
+        0.22503094375133514,
+        0.4300000071525574
+      ],
+      "embedded_depth_m": 0.012
+    },
+    {
+      "stem": "modular-tube-a02",
+      "wall": "Side +1 | continuous steel section 2",
+      "entry": [
+        0.8565325736999512,
+        0.4075205326080322,
+        1.2299998998641968
+      ],
+      "embedded_depth_m": 0.012
+    },
+    {
+      "stem": "modular-tube-b05",
+      "wall": "Side +1 | continuous steel section 2",
+      "entry": [
+        0.8554060459136963,
+        0.456735759973526,
+        1.2269999980926514
+      ],
+      "embedded_depth_m": 0.012
+    },
+    {
+      "stem": "modular-tube-b01",
+      "wall": "Side +1 | continuous steel section 3",
+      "entry": [
+        0.8485503196716309,
+        0.649030327796936,
+        0.429999977350235
+      ],
+      "embedded_depth_m": 0.012
+    },
+    {
+      "stem": "modular-tube-b02",
+      "wall": "Side +1 | continuous steel section 3",
+      "entry": [
+        0.84855055809021,
+        0.7000002264976501,
+        0.429999977350235
+      ],
+      "embedded_depth_m": 0.012
+    },
+    {
+      "stem": "modular-tube-b03",
+      "wall": "Side +1 | continuous steel section 3",
+      "entry": [
+        0.84855055809021,
+        0.7509700655937195,
+        0.429999977350235
+      ],
+      "embedded_depth_m": 0.012
+    }
+  ],
+  "preserved_prior_meshes": 379,
+  "trimmed_stems": [
+    "modular-tube-a01",
+    "modular-tube-b01",
+    "modular-tube-b02",
+    "modular-tube-b03"
+  ],
+  "trimmed_vertices_per_stem": 12,
+  "prior_topology_uvs_transforms_unchanged": true,
+  "untouched_mesh_normals_exact": true,
+  "shortened_stem_max_normal_vector_error": 8.687702147043975e-06,
+  "cut_ring_xy_unchanged": true,
+  "source_joint_overlap_m": 0.002,
+  "all_six_seals_follow_actual_wall": true,
+  "game_testing": false
+}
