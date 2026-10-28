@@ -33,6 +33,37 @@ preserved. Latest fresh cleanup/session:
 backup over a subsequent owner's state. Physical controller, driving/night,
 Sleep, performance and independent MP acceptance remain separate open scopes.
 
+## Preserved future roadmap — proposal, 28 October
+
+The user asked to retain the release ideas discussed in chat so they are not
+lost. These are assistant recommendations informed by repository facts, not a
+previously agreed Jira backlog or new implementation/publication authorization.
+Also recorded in [COD-123 comment 10833](https://piurel.atlassian.net/browse/COD-123?focusedCommentId=10833).
+The delivered integration remains `65f82f3`; current pending acceptance is the
+Sleep/driving/night/controller/performance/independent MP scope above.
+
+After those acceptance gates, the proposed sequence is:
+
+1. Fix findings from the user's Deck playtest and remaining Mac/MP checks, then
+   retest affected behavior.
+2. Agree normal gameplay availability. The eight Nomads currently have no natural
+   spawn distribution. Choose locations, rarity, starting condition and typical
+   loot before implementation.
+3. Review the complete player experience: names, mechanics menus, translations,
+   controller prompts, installation instructions and save compatibility.
+4. Assemble a private release candidate (a frozen build expected to be ready for
+   players); verify clean installation, upgrade and rollback with disposable data
+   and backups, and consider a small player feedback round.
+5. When separately authorized, review retained upstream material/attribution and
+   prepare Workshop screenshots, description, compatibility notes and known
+   limitations. Existing no-publishing/public-release restrictions still apply.
+6. After any eventual release, prioritize player-reported fixes before more
+   vehicles or optional features.
+
+Preserve the distinction between confirmed engine behavior, pending runtime
+acceptance and proposed future work. Create implementation tickets when the
+relevant scope and design decisions are agreed.
+
 **Earlier dated checkpoints follow; their installed/pending/session statements
 describe those earlier deliveries. The current integration above supersedes them.**
 
