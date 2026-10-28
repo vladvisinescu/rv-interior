@@ -12,14 +12,15 @@ Local workspace: `.local/vw-t2-20261028/`.
 
 - Untouched acquisition: `source/`, with `source-manifest.json` beside it.
 - Preserved imported baseline: `source-review-v1/T2_Source_Review.blend`.
-- Current proposal: `survival-review-v12/T2_Survival_Review.blend`.
-- Actual Cycles renders: `survival-review-v12/{camp-stowed,camp-extended,camp-detail}.png`.
-- Source/cost verification: `survival-review-v12/source-checks.json`.
+- Current editable exterior: `survival-review-v13/T2_Survival_Review.blend`.
+- Accepted visual snapshot: `survival-review-v13/T2_Exterior_APPROVED_20261028.blend` (preserve; derive future working copies).
+- Actual Cycles renders: `survival-review-v13/{camp-stowed,camp-extended}.png`.
+- Source/cost verification: `survival-review-v13/source-checks.json`.
 - Roof/awning inventory: `survival-review-v6/roof-awning-manifest.json`; inherited side/guard inventory remains in v5.
 - Acquired CC0 props/maps: `assets-v1/`, with exact URLs and file hashes in its
   `manifest.json`. Inputs and packed Blender copies remain local, not shipped.
 
-These are fresh revisions; v1–v11 remain historical. The previous clean Nomad
+These are fresh revisions; v1–v12 remain historical. The previous clean Nomad
 gallery was preserved before opening the T2 review. Check the actual active file
 and unsaved state before further live Blender changes. Do not overwrite user edits
 with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
@@ -27,10 +28,37 @@ with a builder rerun. The original supplied ZIP remains unchanged in Downloads.
 The earlier generated two-view image is concept art, not mesh evidence. Actual
 review renders below come from the user's supplied FBX and added editable parts.
 
-![Actual Blender Cycles camp-side render, proposal v12](evidence/vw-t2-blender-20261028/v12/camp-stowed.png)
-![Actual Blender Cycles extended-awning render, proposal v12](evidence/vw-t2-blender-20261028/v12/camp-extended.png)
+![Actual Blender Cycles accepted exterior, v13](evidence/vw-t2-blender-20261028/v13/camp-stowed.png)
+![Actual Blender Cycles accepted exterior, awning extended, v13](evidence/vw-t2-blender-20261028/v13/camp-extended.png)
 
-### Camp-side finish v12
+### Accepted exterior v13 — shovel removed
+
+The user said: “Just remove the shovel…. Otherwise it’s just perfect 🤩”.
+V13 removes all **17 shovel objects**, including its blade, shaft, grip, pads,
+stand-offs, clamps, latches and screws. The existing blue side plating is exposed;
+no replacement detail is added. All other 463 prior mesh records remain exact,
+including the studio floor, source T2, water cap, cargo ratchets and awning rig.
+
+The visual design is accepted with this correction. A byte-identical local
+approval snapshot is preserved separately from the editable review; its SHA-256
+is `8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539`.
+See [removal and approval record](evidence/vw-t2-blender-20261028/v13/removal-and-approval.json)
+and [validation](evidence/vw-t2-blender-20261028/v13/validation.json). This records
+visual approval only, not native integration or driving acceptance.
+
+Current authoring cost is **217,791 triangles / 126,774 vertices across 462 vehicle
+mesh objects**, excluding the studio, with 37 used packed images. Original T2
+baseline and source-map checks pass. The saved file is at frame 1; live Blender
+is left at frame 50 with the awning extended. The complete pre-removal live
+checkpoint is `no-shovel-v13-input.blend`. Earlier revisions remain available.
+
+The exterior now has an accepted design baseline. Proposed next work is a
+separate derived runtime-preparation copy: measure/reduce detailed fittings,
+plan material atlases, separate wheels and moving leaves, and adapt/bake the
+awning mechanism. Preserve the accepted high-detail master. This is a proposal,
+not authorization to start game integration, launch/testing or Camper Van UI work.
+
+### Camp-side finish v12 — shovel superseded by v13
 
 A further user-authorized Blender pass adds a few practical details to the right
 (camping/awning) flank, **negative X**, opposite the electrical boxes and medkit:
@@ -56,7 +84,7 @@ clearance from window guards and the full 135-frame awning motion. The pull loop
 travels 1.655 m laterally and 0.11 m down with the rail. Original T2 geometry,
 UVs, corner normals, transforms and packed-image checks pass.
 
-Current evaluated vehicle authoring cost is **219,095 triangles / 127,460 vertices
+V12 evaluated vehicle authoring cost was **219,095 triangles / 127,460 vertices
 across 479 mesh objects**, excluding the studio: this pass adds 3,748 triangles
 and no texture images. Thirty-seven used images remain packed. This is an art
 cost, not native importer/performance acceptance. See the [detail render](evidence/vw-t2-blender-20261028/v12/camp-detail.png)
@@ -391,7 +419,8 @@ images, rejects a deliberate 1 mm body edit, and reports evaluated authoring cos
 It never saves either source or proposal. The source acquisition manifest retains
 all original file hashes; CC0 acquisition checks published MD5 and stores SHA-256.
 
-**Next:** review the v12 camping side and awning details in Blender;
-awning frames 1/50/135 remain available. Continue from the current editable review, preserve
-manual edits and add the selected R15/dish only after acquiring their sources.
+**Next:** preserve the accepted v13 exterior. A separate offline runtime-preparation
+copy is proposed; await the user’s direction. Awning frames 1/50/135 remain available.
+Selected R15/dish research stays optional; no extra decoration is required by the
+accepted visual design.
 Game export/testing remains deferred until the user asks.

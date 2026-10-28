@@ -1,0 +1,31 @@
+{
+  "scope": "Blender visual approval only; no native integration or testing",
+  "input": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/no-shovel-v13-input.blend",
+  "removed": [
+    "Camp shovel | clamp latch",
+    "Camp shovel | clamp latch.001",
+    "Camp shovel | cupped steel blade",
+    "Camp shovel | lined retaining clamp",
+    "Camp shovel | lined retaining clamp.001",
+    "Camp shovel | mounting screw",
+    "Camp shovel | mounting screw.001",
+    "Camp shovel | mounting screw.002",
+    "Camp shovel | mounting screw.003",
+    "Camp shovel | rubber D grip",
+    "Camp shovel | rubber body pad",
+    "Camp shovel | rubber body pad.001",
+    "Camp shovel | steel blade socket",
+    "Camp shovel | steel stand-off",
+    "Camp shovel | steel stand-off.001",
+    "Camp shovel | timber shaft",
+    "Camp shovel | worn cutting lip"
+  ],
+  "all_other_mesh_records_exact": 463,
+  "approval_quote": "Just remove the shovel\u2026. Otherwise it\u2019s just perfect \ud83e\udd29",
+  "approval_scope": "Exterior design with shovel and all shovel fittings removed",
+  "editable": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v13/T2_Survival_Review.blend",
+  "approval_snapshot": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v13/T2_Exterior_APPROVED_20261028.blend",
+  "sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539",
+  "approval_snapshot_byte_identical": true,
+  "game_testing": false
+}

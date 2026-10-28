@@ -173,3 +173,13 @@ non-degenerate new faces, windows, all 135 awning frames and pull-loop travel.
 Actual stowed/extended/detail Cycles renders are retained. The file saves at
 frame 1; the user-facing live review can be left at frame 50. This is exterior
 art only, with no native tool, water, cargo or awning behavior.
+
+## Accepted exterior without shovel
+
+`remove-shovel.py -- FRESH_OUTPUT` takes the complete v12 live checkpoint,
+removes the 17 `Camp shovel |` objects including every mounting fitting, and
+checks all retained mesh records exactly. It saves a fresh editable review and
+a byte-identical `T2_Exterior_APPROVED_20261028.blend` snapshot, records the user's
+bounded visual acceptance, then renders stowed and extended previews. Run the
+existing original-source checker against the saved review. Preserve the accepted
+snapshot and derive future runtime work separately. No game work is performed.

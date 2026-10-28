@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-28",
+  "scope": "Accepted exterior after requested shovel removal",
+  "removed_objects": 17,
+  "retained_mesh_records_exact": 463,
+  "retained_count_includes_studio_floor": true,
+  "authoring_cost": {
+    "objects": 462,
+    "vertices": 126774,
+    "triangles": 217791
+  },
+  "packed_images": 37,
+  "approval_snapshot": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/survival-review-v13/T2_Exterior_APPROVED_20261028.blend",
+  "approved_sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539",
+  "approval_snapshot_byte_identical": true,
+  "checks": [
+    "Every shovel-prefixed object removed, including pads, stand-offs, clamps and mounting screws",
+    "All remaining prior geometry, UVs, corner normals and transforms exact",
+    "Original T2 baseline comparison and packed images pass",
+    "Actual stowed and extended Cycles previews inspected",
+    "Removal tool syntax and documentation links pass"
+  ],
+  "game_testing": false,
+  "runtime_payload_changes": false,
+  "deployment": false
+}
