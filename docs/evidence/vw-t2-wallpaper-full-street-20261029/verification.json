@@ -1,0 +1,47 @@
+{
+  "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/expanded-v4/T2_Distant_Moon_Crowd.blend",
+  "resolution": [
+    1206,
+    2622
+  ],
+  "samples": 160,
+  "zombies": 124,
+  "initial_set": 62,
+  "exact_dressed_copies": 62,
+  "shared_child_meshes": 246,
+  "all_duplicate_geometry_materials_preserved": true,
+  "houses": 2,
+  "streetlights": 2,
+  "front_southwest": true,
+  "van_frame_bounds": [
+    [
+      0.1803814321756363,
+      0.6124769449234009
+    ],
+    [
+      0.22994308173656464,
+      0.41950446367263794
+    ]
+  ],
+  "all_images_packed": true,
+  "generated_cloud_image_used": false,
+  "sky": "Blender procedural distant clouds and geometric moon",
+  "renderer": "Blender 5.1.2 Cycles CPU",
+  "game_testing": false,
+  "files": [
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/photo-final-v1/T2_Distant_Moon_iPhone17Pro_1206x2622.png",
+      "bytes": 3989356,
+      "sha256": "fc74d190d86ab037a5c89130dab001bdefb01c46f2182f0aa544dcd8dec403bd"
+    },
+    {
+      "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/photo-final-v1/T2_Distant_Moon_Wallpaper.blend",
+      "bytes": 31893566,
+      "sha256": "e876c34f1ab8973b799cb50a6ed8756ff1ef9b029bd5568c7cb9fecbfc7a6b5e"
+    }
+  ],
+  "accepted_master_preserved": true,
+  "ready_vehicle_source_preserved": true,
+  "packed_file_images": 23,
+  "host_validation": "Upstream hashes verified; 52 Lua / 16 translation tables parsed; 27 Lua and 28 Python host specs passed"
+}

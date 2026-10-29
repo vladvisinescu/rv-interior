@@ -1,0 +1,39 @@
+{
+  "scope": "Read-only installed mod XML verifies these are body texture overlays",
+  "sources": [
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_2335368829_Authentic Z - Current/42/media/clothing/clothingItems/Shirt_FormalBlue_ShortSleeve.xml",
+      "sha256": "9cd24611a5a4b1cc83b96929c1a9a272bb040159d09c24399d60ffcf7e7d729c",
+      "texture_only": true,
+      "textures": [
+        "clothes\\shirt_tshirt_textures\\Shirt_FormalShortSleeveBlue"
+      ]
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_2335368829_Authentic Z - Current/42/media/clothing/clothingItems/Shirt_FormalRed_ShortSleeve.xml",
+      "sha256": "7889abe65254994f1567a4a0e64ad2cb6c5a3c5590e4abdf6378727e319cf4d9",
+      "texture_only": true,
+      "textures": [
+        "clothes\\shirt_tshirt_textures\\Shirt_FormalShortSleeveRed"
+      ]
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_2335368829_Authentic Z - Current/42/media/clothing/clothingItems/Shirt_FormalBlack_ShortSleeve.xml",
+      "sha256": "9aa7146fe69f3017e46b24db7a4f59520495b8805fad2f8ab19f7a05d4d64c57",
+      "texture_only": true,
+      "textures": [
+        "clothes\\shirt_tshirt_textures\\Shirt_FormalShortSleeveBlack"
+      ]
+    },
+    {
+      "path": "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3783094058_Vanilla Outfits Expanded/42/media/clothing/clothingItems/Trousers_DenimRippedTEXTURE.xml",
+      "sha256": "af90a4212e838f26633ab01e21a67492c9f777c08fd018236cacbbb0b587211e",
+      "texture_only": true,
+      "textures": [
+        "clothes\\trousers\\trousers_denim_ripped",
+        "clothes\\trousers\\trousers_denimdark_ripped",
+        "clothes\\trousers\\trousers_denimlight_ripped"
+      ]
+    }
+  ]
+}

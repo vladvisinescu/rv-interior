@@ -19,10 +19,16 @@ public class ExtractWallpaperActors extends CheckT2Assets {
   Jassimp.setLibraryLoader(new JassimpLibraryLoader(){public void loadLibrary(){System.load(args[0]);}});
   Path media=Path.of(args[1]),out=Path.of(args[2]);
   var flags=EnumSet.of(AiPostProcessSteps.TRIANGULATE);
-  AiScene anim=Jassimp.importFile(media.resolve("anims_X/Zombie/Zombie_Walk.x").toString(),flags);
-  Map<String,AiNodeAnim> channels=new HashMap<>();for(var c:anim.getAnimations().get(0).getChannels())channels.put(c.getNodeName(),c);
-  String[] files={"Skinned/MaleBody.x","Skinned/FemaleBody.x","Skinned/Clothes/M_Jacket.x","Skinned/Clothes/M_Trousers.x","Skinned/Clothes/M_ShoesFancy.x","Skinned/Hair/M_Hair_Short.x"};
+  String[] clips=args.length>3 ? args[3].split(",") : new String[]{"Zombie_Walk"};
+
+  String[] baseFiles={"Skinned/MaleBody.x","Skinned/FemaleBody.x","Skinned/Clothes/M_Jacket.x","Skinned/Clothes/M_Trousers.x","Skinned/Clothes/M_ShoesFancy.x","Skinned/Hair/M_Hair_Short.x"};
+  List<String> fileList=new ArrayList<>(Arrays.asList(baseFiles));
+  if(args.length>4)fileList.addAll(Arrays.asList(args[4].split(",")));
+  String[] files=fileList.toArray(new String[0]);
   StringBuilder json=new StringBuilder("{\"assets\":[");boolean first=true;
+  for(String clip:clips){
+  AiScene anim=Jassimp.importFile(media.resolve("anims_X/Zombie/"+clip+".x").toString(),flags);
+  Map<String,AiNodeAnim> channels=new HashMap<>();for(var c:anim.getAnimations().get(0).getChannels())channels.put(c.getNodeName(),c);
   for(String f:files){
    AiScene scene=Jassimp.importFile(media.resolve("models_X").resolve(f).toString(),flags);AiNode root=scene.getSceneRoot(W);
    for(int sample=0;sample<6;sample++){
@@ -37,13 +43,14 @@ public class ExtractWallpaperActors extends CheckT2Assets {
        for(int k=0;k<3;k++)pts[i][k]+=w.getWeight()*p[k];weights[i]+=w.getWeight();
       }
      }
-     if(!first)json.append(',');first=false;json.append("{\"file\":\"").append(f).append("\",\"pose\":").append(sample).append(",\"vertices\":[");
+     if(!first)json.append(',');first=false;json.append("{\"file\":\"").append(f).append("\",\"clip\":\"").append(clip).append("\",\"pose\":").append(sample).append(",\"vertices\":[");
      for(int i=0;i<count;i++){if(i>0)json.append(',');if(weights[i]==0)pts[i]=point(world(owner(root),null,false),mesh.getPositionX(i),mesh.getPositionY(i),mesh.getPositionZ(i));json.append(vector(pts[i]));}
      json.append("],\"uv\":[");for(int i=0;i<count;i++){if(i>0)json.append(',');json.append('[').append(mesh.getTexCoordU(i,0)).append(',').append(mesh.getTexCoordV(i,0)).append(']');}
      json.append("],\"faces\":[");for(int i=0;i<mesh.getNumFaces();i++){if(i>0)json.append(',');json.append('[').append(mesh.getFaceVertex(i,0)).append(',').append(mesh.getFaceVertex(i,1)).append(',').append(mesh.getFaceVertex(i,2)).append(']');}
      json.append("]}");
     }
    }
+  }
   }
   json.append("]}");Files.writeString(out,json);System.out.println("PZ_WALLPAPER_ACTORS "+out);
  }

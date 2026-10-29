@@ -228,3 +228,11 @@ describes `ExtractWallpaperActors.java`, `build-wallpaper-scene.py` and
 `render-wallpaper.py`. These create private Blender artwork from the prepared van,
 read-only game character assets and an imagegen cloud plate. The packed scene and
 final PNG stay local; game assets are not part of the vehicle integration package.
+
+
+The [full-street revision](../../docs/vw-t2-wallpaper-full-street-20261029.md)
+adds `expand-wallpaper-scene.py`, `refine-wallpaper-wardrobe.py` and
+`render-expanded-wallpaper.py`: two houses, procedural moon/clouds, volumetric
+mist, wider lighting and 62 dressed zombies duplicated exactly to 124. The actor
+extractor accepts optional comma-separated clips and additional model paths,
+retaining backward-compatible defaults. Game/mod clothing inputs stay read-only.

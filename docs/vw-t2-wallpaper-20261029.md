@@ -1,5 +1,8 @@
 # Quiet tense — VW T2 iPhone wallpaper
 
+Current full-street revision: [distant moon and 124-zombie crowd](vw-t2-wallpaper-full-street-20261029.md).
+The earlier composition below remains preserved.
+
 29 October 2026. Private artwork, separate from the vehicle integration package.
 User direction: closed doors; zoomed-out isometric view; front southwest; zombies
 on a street at night under one streetlight; scene in the lower half, blurred clouds

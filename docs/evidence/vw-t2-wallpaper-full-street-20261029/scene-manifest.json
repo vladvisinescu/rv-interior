@@ -1,0 +1,677 @@
+{
+  "source_wallpaper": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/final-v2/T2_Quiet_Tense_Wallpaper.blend",
+  "source_van_fingerprint": "e6deab53733e0e4947eef253b13f90409b55556726edbf251edb8550d166a90c",
+  "final_van_fingerprint": "e6deab53733e0e4947eef253b13f90409b55556726edbf251edb8550d166a90c",
+  "houses": [
+    {
+      "name": "House 1 |",
+      "center": [
+        -6.4,
+        7.2
+      ],
+      "front_x": -4.050000000000001,
+      "fence_x": -3.2000000000000006
+    },
+    {
+      "name": "House 2 |",
+      "center": [
+        -6.4,
+        16.8
+      ],
+      "front_x": -4.050000000000001,
+      "fence_x": -3.2000000000000006
+    }
+  ],
+  "zombie_count": 62,
+  "bloody_zombies": 49,
+  "poses": [
+    {
+      "index": 1,
+      "clip": "Zombie_DoorClaw",
+      "phase": 2,
+      "position": [
+        1.35,
+        -0.8
+      ],
+      "bloody": false
+    },
+    {
+      "index": 2,
+      "clip": "Zombie_DoorBang",
+      "phase": 1,
+      "position": [
+        -1.35,
+        0.25
+      ],
+      "bloody": true
+    },
+    {
+      "index": 3,
+      "clip": "Zombie_DoorBang",
+      "phase": 0,
+      "position": [
+        1.35,
+        1.45
+      ],
+      "bloody": true
+    },
+    {
+      "index": 4,
+      "clip": "Zombie_DoorClaw",
+      "phase": 5,
+      "position": [
+        -1.4,
+        -1.3
+      ],
+      "bloody": true
+    },
+    {
+      "index": 5,
+      "clip": "Zombie_DoorClaw",
+      "phase": 4,
+      "position": [
+        0.3,
+        2.7
+      ],
+      "bloody": true
+    },
+    {
+      "index": 6,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 3,
+      "position": [
+        -0.7,
+        -2.8
+      ],
+      "bloody": false
+    },
+    {
+      "index": 7,
+      "clip": "Zombie_Crawl",
+      "phase": 2,
+      "position": [
+        -2.7,
+        -3.7
+      ],
+      "bloody": true
+    },
+    {
+      "index": 8,
+      "clip": "Zombie_Crawl",
+      "phase": 1,
+      "position": [
+        2.1,
+        2.8
+      ],
+      "bloody": true
+    },
+    {
+      "index": 9,
+      "clip": "Zombie_OnKnees_ToIdle",
+      "phase": 0,
+      "position": [
+        -3.1,
+        4.4
+      ],
+      "bloody": true
+    },
+    {
+      "index": 10,
+      "clip": "Zombie_OnKnees_ToIdle",
+      "phase": 5,
+      "position": [
+        2.8,
+        6.9
+      ],
+      "bloody": true
+    },
+    {
+      "index": 11,
+      "clip": "Zombie_Walk",
+      "phase": 4,
+      "position": [
+        -0.6575365618449642,
+        11.002769060656856
+      ],
+      "bloody": false
+    },
+    {
+      "index": 12,
+      "clip": "Zombie_Walk2",
+      "phase": 3,
+      "position": [
+        3.3371617499973585,
+        17.026263604946408
+      ],
+      "bloody": true
+    },
+    {
+      "index": 13,
+      "clip": "Zombie_Walk5",
+      "phase": 2,
+      "position": [
+        -2.247623507209405,
+        3.1493624567803353
+      ],
+      "bloody": true
+    },
+    {
+      "index": 14,
+      "clip": "Zombie_Idle",
+      "phase": 1,
+      "position": [
+        -1.9293404484997705,
+        14.605989246113335
+      ],
+      "bloody": true
+    },
+    {
+      "index": 15,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 0,
+      "position": [
+        -3.2249654235181846,
+        1.295052582790876
+      ],
+      "bloody": true
+    },
+    {
+      "index": 16,
+      "clip": "Zombie_Walk",
+      "phase": 5,
+      "position": [
+        3.0779868638557684,
+        1.0391082512845138
+      ],
+      "bloody": false
+    },
+    {
+      "index": 17,
+      "clip": "Zombie_Walk2",
+      "phase": 4,
+      "position": [
+        -1.4157368183457155,
+        13.698209679274353
+      ],
+      "bloody": true
+    },
+    {
+      "index": 18,
+      "clip": "Zombie_Walk5",
+      "phase": 3,
+      "position": [
+        1.1146952516680564,
+        8.239863541179943
+      ],
+      "bloody": true
+    },
+    {
+      "index": 19,
+      "clip": "Zombie_Idle",
+      "phase": 2,
+      "position": [
+        -0.5011831733577155,
+        21.32752207380245
+      ],
+      "bloody": true
+    },
+    {
+      "index": 20,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 1,
+      "position": [
+        -1.7492418004847319,
+        18.659043030642604
+      ],
+      "bloody": true
+    },
+    {
+      "index": 21,
+      "clip": "Zombie_Walk",
+      "phase": 0,
+      "position": [
+        -2.4174761613706277,
+        -0.03449685798994473
+      ],
+      "bloody": false
+    },
+    {
+      "index": 22,
+      "clip": "Zombie_Walk2",
+      "phase": 5,
+      "position": [
+        1.7786699715263996,
+        20.7139495599894
+      ],
+      "bloody": true
+    },
+    {
+      "index": 23,
+      "clip": "Zombie_Walk5",
+      "phase": 4,
+      "position": [
+        2.0643186759642767,
+        17.921877959811066
+      ],
+      "bloody": true
+    },
+    {
+      "index": 24,
+      "clip": "Zombie_Idle",
+      "phase": 3,
+      "position": [
+        -1.228489625127314,
+        14.89320156244116
+      ],
+      "bloody": true
+    },
+    {
+      "index": 25,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 2,
+      "position": [
+        -1.374711064465047,
+        -5.227055073027409
+      ],
+      "bloody": true
+    },
+    {
+      "index": 26,
+      "clip": "Zombie_Walk",
+      "phase": 1,
+      "position": [
+        -0.18066553630794502,
+        19.132717097894755
+      ],
+      "bloody": false
+    },
+    {
+      "index": 27,
+      "clip": "Zombie_Walk2",
+      "phase": 0,
+      "position": [
+        1.3524298572558973,
+        14.960696502235116
+      ],
+      "bloody": true
+    },
+    {
+      "index": 28,
+      "clip": "Zombie_Walk5",
+      "phase": 5,
+      "position": [
+        -1.0043387890548443,
+        15.611198552774713
+      ],
+      "bloody": true
+    },
+    {
+      "index": 29,
+      "clip": "Zombie_Idle",
+      "phase": 4,
+      "position": [
+        0.8770724211799319,
+        14.013927062839656
+      ],
+      "bloody": true
+    },
+    {
+      "index": 30,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 3,
+      "position": [
+        -0.609489311361012,
+        -3.596505645798177
+      ],
+      "bloody": true
+    },
+    {
+      "index": 31,
+      "clip": "Zombie_Walk",
+      "phase": 2,
+      "position": [
+        -1.7033736472742869,
+        21.18190239660089
+      ],
+      "bloody": false
+    },
+    {
+      "index": 32,
+      "clip": "Zombie_Walk2",
+      "phase": 1,
+      "position": [
+        -3.0465758684597914,
+        3.605435586734976
+      ],
+      "bloody": true
+    },
+    {
+      "index": 33,
+      "clip": "Zombie_Walk5",
+      "phase": 0,
+      "position": [
+        2.0852789901113917,
+        4.0533631793341955
+      ],
+      "bloody": true
+    },
+    {
+      "index": 34,
+      "clip": "Zombie_Idle",
+      "phase": 5,
+      "position": [
+        -2.598485369606174,
+        -2.5012000598203503
+      ],
+      "bloody": true
+    },
+    {
+      "index": 35,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 4,
+      "position": [
+        2.9741518184902027,
+        5.113282894391863
+      ],
+      "bloody": true
+    },
+    {
+      "index": 36,
+      "clip": "Zombie_Walk",
+      "phase": 3,
+      "position": [
+        -2.762456011083633,
+        7.552870188453947
+      ],
+      "bloody": false
+    },
+    {
+      "index": 37,
+      "clip": "Zombie_Walk2",
+      "phase": 2,
+      "position": [
+        -3.023919895683844,
+        11.390552188375246
+      ],
+      "bloody": true
+    },
+    {
+      "index": 38,
+      "clip": "Zombie_Walk5",
+      "phase": 1,
+      "position": [
+        1.6626785828321005,
+        16.497976340580966
+      ],
+      "bloody": true
+    },
+    {
+      "index": 39,
+      "clip": "Zombie_Idle",
+      "phase": 0,
+      "position": [
+        2.554652017238615,
+        -3.9179582971546214
+      ],
+      "bloody": true
+    },
+    {
+      "index": 40,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 5,
+      "position": [
+        1.2848621718162478,
+        19.599655170958993
+      ],
+      "bloody": true
+    },
+    {
+      "index": 41,
+      "clip": "Zombie_Walk",
+      "phase": 4,
+      "position": [
+        -0.6039277870205271,
+        9.350791324060484
+      ],
+      "bloody": false
+    },
+    {
+      "index": 42,
+      "clip": "Zombie_Walk2",
+      "phase": 3,
+      "position": [
+        -0.33047903358401287,
+        -6.744731334902027
+      ],
+      "bloody": true
+    },
+    {
+      "index": 43,
+      "clip": "Zombie_Walk5",
+      "phase": 2,
+      "position": [
+        -3.1777869093119393,
+        17.897441701408482
+      ],
+      "bloody": true
+    },
+    {
+      "index": 44,
+      "clip": "Zombie_Idle",
+      "phase": 1,
+      "position": [
+        -3.0698437548553312,
+        -4.351204110348448
+      ],
+      "bloody": true
+    },
+    {
+      "index": 45,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 0,
+      "position": [
+        2.357986423230808,
+        17.201046374017515
+      ],
+      "bloody": true
+    },
+    {
+      "index": 46,
+      "clip": "Zombie_Walk",
+      "phase": 5,
+      "position": [
+        -0.5802965565234328,
+        7.930678304745407
+      ],
+      "bloody": false
+    },
+    {
+      "index": 47,
+      "clip": "Zombie_Walk2",
+      "phase": 4,
+      "position": [
+        1.2975482124161948,
+        11.679898855979374
+      ],
+      "bloody": true
+    },
+    {
+      "index": 48,
+      "clip": "Zombie_Walk5",
+      "phase": 3,
+      "position": [
+        -2.0235276062400915,
+        8.402492564958639
+      ],
+      "bloody": true
+    },
+    {
+      "index": 49,
+      "clip": "Zombie_Idle",
+      "phase": 2,
+      "position": [
+        2.2392915825586996,
+        -5.141430851366797
+      ],
+      "bloody": true
+    },
+    {
+      "index": 50,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 1,
+      "position": [
+        3.3310802110693745,
+        19.64092703833634
+      ],
+      "bloody": true
+    },
+    {
+      "index": 51,
+      "clip": "Zombie_Walk",
+      "phase": 0,
+      "position": [
+        -2.4922239204670253,
+        -4.875258135229489
+      ],
+      "bloody": false
+    },
+    {
+      "index": 52,
+      "clip": "Zombie_Walk2",
+      "phase": 5,
+      "position": [
+        -2.615311559050679,
+        0.9062702296840017
+      ],
+      "bloody": true
+    },
+    {
+      "index": 53,
+      "clip": "Zombie_Walk5",
+      "phase": 4,
+      "position": [
+        0.38403649857956923,
+        -3.2711138417456156
+      ],
+      "bloody": true
+    },
+    {
+      "index": 54,
+      "clip": "Zombie_Idle",
+      "phase": 3,
+      "position": [
+        -2.3931242008188276,
+        -1.7130674264631658
+      ],
+      "bloody": true
+    },
+    {
+      "index": 55,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 2,
+      "position": [
+        -2.049700642813405,
+        5.612507054211034
+      ],
+      "bloody": true
+    },
+    {
+      "index": 56,
+      "clip": "Zombie_Walk",
+      "phase": 1,
+      "position": [
+        0.6227612843928387,
+        3.9863319287720946
+      ],
+      "bloody": false
+    },
+    {
+      "index": 57,
+      "clip": "Zombie_Walk2",
+      "phase": 0,
+      "position": [
+        -3.4160000943524875,
+        16.86734956935683
+      ],
+      "bloody": true
+    },
+    {
+      "index": 58,
+      "clip": "Zombie_Walk5",
+      "phase": 5,
+      "position": [
+        2.4044145824268037,
+        -5.967546021769333
+      ],
+      "bloody": true
+    },
+    {
+      "index": 59,
+      "clip": "Zombie_Idle",
+      "phase": 4,
+      "position": [
+        1.1602121706880748,
+        3.205383837970568
+      ],
+      "bloody": true
+    },
+    {
+      "index": 60,
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 3,
+      "position": [
+        -2.38808684091231,
+        13.635601538071867
+      ],
+      "bloody": true
+    },
+    {
+      "index": 61,
+      "clip": "Zombie_Walk",
+      "phase": 2,
+      "position": [
+        2.90022526065086,
+        4.2256661684746915
+      ],
+      "bloody": false
+    },
+    {
+      "index": 62,
+      "clip": "Zombie_Walk2",
+      "phase": 1,
+      "position": [
+        2.795296077839917,
+        20.96172626121139
+      ],
+      "bloody": true
+    }
+  ],
+  "pose_counts": {
+    "Zombie_DoorClaw": 3,
+    "Zombie_DoorBang": 2,
+    "Zombie_Idle_Lunge": 11,
+    "Zombie_Crawl": 2,
+    "Zombie_OnKnees_ToIdle": 2,
+    "Zombie_Walk": 11,
+    "Zombie_Walk2": 11,
+    "Zombie_Walk5": 10,
+    "Zombie_Idle": 10
+  },
+  "game_inputs_read_only": [
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/BloodTextures/BloodOverlay.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/CoatArmy.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/Jacket_CamoOliveDrab.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/Jacket_Denim.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/Jacket_NavyBlue.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/Jacket_Sheriff.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/Jacket_White.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Trousers_CamoGreen.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Trousers_CamoSand.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Trousers_DenimLightBlue.png"
+  ],
+  "actor_file": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/expanded-inputs/pz-actors-varied.json",
+  "camera": "Photographic perspective, front southwest, slight zoom in on van",
+  "sky": "Blender procedural distant clouds and moon geometry; no imagegen",
+  "streetlights": 2,
+  "game_testing": false
+}

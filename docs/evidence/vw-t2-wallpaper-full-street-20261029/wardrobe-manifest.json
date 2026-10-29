@@ -1,0 +1,1034 @@
+{
+  "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-wallpaper-20261029/expanded-v2/T2_Distant_Moon_Expanded.blend",
+  "protected_van_fingerprint": "261d4b3f4cc0b2a23c5c275731208adf123bf44691005114be0a302fd2fb7b79",
+  "van_unchanged": true,
+  "initial_zombies": 62,
+  "total_zombies": 124,
+  "linked_child_copies": 246,
+  "all_copies_preserve_outfits_and_poses": true,
+  "styles": {
+    "Authentic Z shirt + VFE ripped jeans": 11,
+    "Hoodie": 11,
+    "Knit jumper": 10,
+    "Long coat": 10,
+    "Suit jacket": 10,
+    "Civilian / military jacket": 10
+  },
+  "initial_set": [
+    {
+      "zombie": 1,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_DoorClaw",
+      "phase": 2,
+      "bloody": false
+    },
+    {
+      "zombie": 2,
+      "style": "Hoodie",
+      "clip": "Zombie_DoorBang",
+      "phase": 1,
+      "bloody": true
+    },
+    {
+      "zombie": 3,
+      "style": "Knit jumper",
+      "clip": "Zombie_DoorBang",
+      "phase": 0,
+      "bloody": true
+    },
+    {
+      "zombie": 4,
+      "style": "Long coat",
+      "clip": "Zombie_DoorClaw",
+      "phase": 5,
+      "bloody": true
+    },
+    {
+      "zombie": 5,
+      "style": "Suit jacket",
+      "clip": "Zombie_DoorClaw",
+      "phase": 4,
+      "bloody": true
+    },
+    {
+      "zombie": 6,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 3,
+      "bloody": false
+    },
+    {
+      "zombie": 7,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Crawl",
+      "phase": 2,
+      "bloody": true
+    },
+    {
+      "zombie": 8,
+      "style": "Hoodie",
+      "clip": "Zombie_Crawl",
+      "phase": 1,
+      "bloody": true
+    },
+    {
+      "zombie": 9,
+      "style": "Knit jumper",
+      "clip": "Zombie_OnKnees_ToIdle",
+      "phase": 0,
+      "bloody": true
+    },
+    {
+      "zombie": 10,
+      "style": "Long coat",
+      "clip": "Zombie_OnKnees_ToIdle",
+      "phase": 5,
+      "bloody": true
+    },
+    {
+      "zombie": 11,
+      "style": "Suit jacket",
+      "clip": "Zombie_Walk",
+      "phase": 4,
+      "bloody": false
+    },
+    {
+      "zombie": 12,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Walk2",
+      "phase": 3,
+      "bloody": true
+    },
+    {
+      "zombie": 13,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Walk5",
+      "phase": 2,
+      "bloody": true
+    },
+    {
+      "zombie": 14,
+      "style": "Hoodie",
+      "clip": "Zombie_Idle",
+      "phase": 1,
+      "bloody": true
+    },
+    {
+      "zombie": 15,
+      "style": "Knit jumper",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 0,
+      "bloody": true
+    },
+    {
+      "zombie": 16,
+      "style": "Long coat",
+      "clip": "Zombie_Walk",
+      "phase": 5,
+      "bloody": false
+    },
+    {
+      "zombie": 17,
+      "style": "Suit jacket",
+      "clip": "Zombie_Walk2",
+      "phase": 4,
+      "bloody": true
+    },
+    {
+      "zombie": 18,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Walk5",
+      "phase": 3,
+      "bloody": true
+    },
+    {
+      "zombie": 19,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Idle",
+      "phase": 2,
+      "bloody": true
+    },
+    {
+      "zombie": 20,
+      "style": "Hoodie",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 1,
+      "bloody": true
+    },
+    {
+      "zombie": 21,
+      "style": "Knit jumper",
+      "clip": "Zombie_Walk",
+      "phase": 0,
+      "bloody": false
+    },
+    {
+      "zombie": 22,
+      "style": "Long coat",
+      "clip": "Zombie_Walk2",
+      "phase": 5,
+      "bloody": true
+    },
+    {
+      "zombie": 23,
+      "style": "Suit jacket",
+      "clip": "Zombie_Walk5",
+      "phase": 4,
+      "bloody": true
+    },
+    {
+      "zombie": 24,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Idle",
+      "phase": 3,
+      "bloody": true
+    },
+    {
+      "zombie": 25,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 2,
+      "bloody": true
+    },
+    {
+      "zombie": 26,
+      "style": "Hoodie",
+      "clip": "Zombie_Walk",
+      "phase": 1,
+      "bloody": false
+    },
+    {
+      "zombie": 27,
+      "style": "Knit jumper",
+      "clip": "Zombie_Walk2",
+      "phase": 0,
+      "bloody": true
+    },
+    {
+      "zombie": 28,
+      "style": "Long coat",
+      "clip": "Zombie_Walk5",
+      "phase": 5,
+      "bloody": true
+    },
+    {
+      "zombie": 29,
+      "style": "Suit jacket",
+      "clip": "Zombie_Idle",
+      "phase": 4,
+      "bloody": true
+    },
+    {
+      "zombie": 30,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 3,
+      "bloody": true
+    },
+    {
+      "zombie": 31,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Walk",
+      "phase": 2,
+      "bloody": false
+    },
+    {
+      "zombie": 32,
+      "style": "Hoodie",
+      "clip": "Zombie_Walk2",
+      "phase": 1,
+      "bloody": true
+    },
+    {
+      "zombie": 33,
+      "style": "Knit jumper",
+      "clip": "Zombie_Walk5",
+      "phase": 0,
+      "bloody": true
+    },
+    {
+      "zombie": 34,
+      "style": "Long coat",
+      "clip": "Zombie_Idle",
+      "phase": 5,
+      "bloody": true
+    },
+    {
+      "zombie": 35,
+      "style": "Suit jacket",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 4,
+      "bloody": true
+    },
+    {
+      "zombie": 36,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Walk",
+      "phase": 3,
+      "bloody": false
+    },
+    {
+      "zombie": 37,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Walk2",
+      "phase": 2,
+      "bloody": true
+    },
+    {
+      "zombie": 38,
+      "style": "Hoodie",
+      "clip": "Zombie_Walk5",
+      "phase": 1,
+      "bloody": true
+    },
+    {
+      "zombie": 39,
+      "style": "Knit jumper",
+      "clip": "Zombie_Idle",
+      "phase": 0,
+      "bloody": true
+    },
+    {
+      "zombie": 40,
+      "style": "Long coat",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 5,
+      "bloody": true
+    },
+    {
+      "zombie": 41,
+      "style": "Suit jacket",
+      "clip": "Zombie_Walk",
+      "phase": 4,
+      "bloody": false
+    },
+    {
+      "zombie": 42,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Walk2",
+      "phase": 3,
+      "bloody": true
+    },
+    {
+      "zombie": 43,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Walk5",
+      "phase": 2,
+      "bloody": true
+    },
+    {
+      "zombie": 44,
+      "style": "Hoodie",
+      "clip": "Zombie_Idle",
+      "phase": 1,
+      "bloody": true
+    },
+    {
+      "zombie": 45,
+      "style": "Knit jumper",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 0,
+      "bloody": true
+    },
+    {
+      "zombie": 46,
+      "style": "Long coat",
+      "clip": "Zombie_Walk",
+      "phase": 5,
+      "bloody": false
+    },
+    {
+      "zombie": 47,
+      "style": "Suit jacket",
+      "clip": "Zombie_Walk2",
+      "phase": 4,
+      "bloody": true
+    },
+    {
+      "zombie": 48,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Walk5",
+      "phase": 3,
+      "bloody": true
+    },
+    {
+      "zombie": 49,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Idle",
+      "phase": 2,
+      "bloody": true
+    },
+    {
+      "zombie": 50,
+      "style": "Hoodie",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 1,
+      "bloody": true
+    },
+    {
+      "zombie": 51,
+      "style": "Knit jumper",
+      "clip": "Zombie_Walk",
+      "phase": 0,
+      "bloody": false
+    },
+    {
+      "zombie": 52,
+      "style": "Long coat",
+      "clip": "Zombie_Walk2",
+      "phase": 5,
+      "bloody": true
+    },
+    {
+      "zombie": 53,
+      "style": "Suit jacket",
+      "clip": "Zombie_Walk5",
+      "phase": 4,
+      "bloody": true
+    },
+    {
+      "zombie": 54,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Idle",
+      "phase": 3,
+      "bloody": true
+    },
+    {
+      "zombie": 55,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 2,
+      "bloody": true
+    },
+    {
+      "zombie": 56,
+      "style": "Hoodie",
+      "clip": "Zombie_Walk",
+      "phase": 1,
+      "bloody": false
+    },
+    {
+      "zombie": 57,
+      "style": "Knit jumper",
+      "clip": "Zombie_Walk2",
+      "phase": 0,
+      "bloody": true
+    },
+    {
+      "zombie": 58,
+      "style": "Long coat",
+      "clip": "Zombie_Walk5",
+      "phase": 5,
+      "bloody": true
+    },
+    {
+      "zombie": 59,
+      "style": "Suit jacket",
+      "clip": "Zombie_Idle",
+      "phase": 4,
+      "bloody": true
+    },
+    {
+      "zombie": 60,
+      "style": "Civilian / military jacket",
+      "clip": "Zombie_Idle_Lunge",
+      "phase": 3,
+      "bloody": true
+    },
+    {
+      "zombie": 61,
+      "style": "Authentic Z shirt + VFE ripped jeans",
+      "clip": "Zombie_Walk",
+      "phase": 2,
+      "bloody": false
+    },
+    {
+      "zombie": 62,
+      "style": "Hoodie",
+      "clip": "Zombie_Walk2",
+      "phase": 1,
+      "bloody": true
+    }
+  ],
+  "copies": [
+    {
+      "zombie": 63,
+      "copy_of": 1,
+      "position": [
+        -2.628783649066062,
+        -7.99098692428096
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 64,
+      "copy_of": 2,
+      "position": [
+        3.33886358662197,
+        15.74164724755758
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 65,
+      "copy_of": 3,
+      "position": [
+        1.3303937580009086,
+        -8.323342290326393
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 66,
+      "copy_of": 4,
+      "position": [
+        -2.3238091579669113,
+        26.205096034202413
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 67,
+      "copy_of": 5,
+      "position": [
+        0.9681219230436131,
+        25.748483565303673
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 68,
+      "copy_of": 6,
+      "position": [
+        -1.884117817799635,
+        27.9659200448221
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 69,
+      "copy_of": 7,
+      "position": [
+        2.5410787748505217,
+        8.162153843683686
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 70,
+      "copy_of": 8,
+      "position": [
+        -1.4688327838365727,
+        6.743351083310571
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 71,
+      "copy_of": 9,
+      "position": [
+        0.9818507724092029,
+        9.102536731738102
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 72,
+      "copy_of": 10,
+      "position": [
+        0.028001865226014555,
+        17.860813674374103
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 73,
+      "copy_of": 11,
+      "position": [
+        -0.17306395545839104,
+        13.66120027403774
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 74,
+      "copy_of": 12,
+      "position": [
+        2.928330702819246,
+        17.58720328462093
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 75,
+      "copy_of": 13,
+      "position": [
+        -2.648181422871261,
+        24.619570839564673
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 76,
+      "copy_of": 14,
+      "position": [
+        2.6387427078688295,
+        -2.6008188068632494
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 77,
+      "copy_of": 15,
+      "position": [
+        -2.882125855664185,
+        23.15452393103209
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 78,
+      "copy_of": 16,
+      "position": [
+        -1.0904273311017278,
+        22.80526251423764
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 79,
+      "copy_of": 17,
+      "position": [
+        -1.7682562244147508,
+        -4.547076900716502
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 80,
+      "copy_of": 18,
+      "position": [
+        1.2111016289330556,
+        -4.875223663556592
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 81,
+      "copy_of": 19,
+      "position": [
+        -2.6316555047292884,
+        2.4571767866000016
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 82,
+      "copy_of": 20,
+      "position": [
+        1.8794731757468859,
+        5.560093494599641
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 83,
+      "copy_of": 21,
+      "position": [
+        -1.410399356502375,
+        25.349214591559566
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 84,
+      "copy_of": 22,
+      "position": [
+        0.2971360097738698,
+        16.266147041493547
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 85,
+      "copy_of": 23,
+      "position": [
+        -1.5504434939584877,
+        3.0200246157975172
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 86,
+      "copy_of": 24,
+      "position": [
+        1.6808106463210124,
+        13.731734434597467
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 87,
+      "copy_of": 25,
+      "position": [
+        -1.5254494265428598,
+        16.399791136578774
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 88,
+      "copy_of": 26,
+      "position": [
+        2.603859957327639,
+        18.781611365988883
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 89,
+      "copy_of": 27,
+      "position": [
+        0.4647724234876027,
+        -7.438902459328608
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 90,
+      "copy_of": 28,
+      "position": [
+        3.3035297348155432,
+        7.824956641109072
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 91,
+      "copy_of": 29,
+      "position": [
+        -0.39289010257775736,
+        16.188870819061147
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 92,
+      "copy_of": 30,
+      "position": [
+        3.072834564345896,
+        5.936965933582448
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 93,
+      "copy_of": 31,
+      "position": [
+        -1.2229740026794822,
+        17.147203302577694
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 94,
+      "copy_of": 32,
+      "position": [
+        2.7099182181907744,
+        14.366359649523815
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 95,
+      "copy_of": 33,
+      "position": [
+        3.278518544566561,
+        -2.1363698880881046
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 96,
+      "copy_of": 34,
+      "position": [
+        2.680961121526806,
+        28.915358952296252
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 97,
+      "copy_of": 35,
+      "position": [
+        -0.145927357365915,
+        22.57147406805955
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 98,
+      "copy_of": 36,
+      "position": [
+        0.5397645528862078,
+        21.102388703055855
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 99,
+      "copy_of": 37,
+      "position": [
+        -2.663563465021183,
+        12.733707473335926
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 100,
+      "copy_of": 38,
+      "position": [
+        2.1372937172663433,
+        24.735019907279444
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 101,
+      "copy_of": 39,
+      "position": [
+        -0.2435520504041664,
+        19.923703150346572
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 102,
+      "copy_of": 40,
+      "position": [
+        -2.8227561739364613,
+        6.161995292391465
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 103,
+      "copy_of": 41,
+      "position": [
+        -1.1767838297655946,
+        26.239991776222723
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 104,
+      "copy_of": 42,
+      "position": [
+        3.319789737038097,
+        2.867571800110504
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 105,
+      "copy_of": 43,
+      "position": [
+        -1.0382166321602113,
+        19.081553842004936
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 106,
+      "copy_of": 44,
+      "position": [
+        -2.0036795094292565,
+        1.5501008291242666
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 107,
+      "copy_of": 45,
+      "position": [
+        -2.8395879637066974,
+        8.955320626393497
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 108,
+      "copy_of": 46,
+      "position": [
+        -0.18476627567705917,
+        -8.02684165911069
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 109,
+      "copy_of": 47,
+      "position": [
+        1.3279513100386517,
+        6.777903432730714
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 110,
+      "copy_of": 48,
+      "position": [
+        -0.10764613005367751,
+        23.673056406470273
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 111,
+      "copy_of": 49,
+      "position": [
+        1.6602054186838369,
+        2.22381981909599
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 112,
+      "copy_of": 50,
+      "position": [
+        2.4151809010752987,
+        15.156738359022615
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 113,
+      "copy_of": 51,
+      "position": [
+        -1.5730486736012665,
+        9.86906553894205
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 114,
+      "copy_of": 52,
+      "position": [
+        0.9883208761829967,
+        28.515995851989018
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 115,
+      "copy_of": 53,
+      "position": [
+        -0.4977418222146559,
+        25.633455850165866
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 116,
+      "copy_of": 54,
+      "position": [
+        -2.6079533250804183,
+        16.585377234863973
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 117,
+      "copy_of": 55,
+      "position": [
+        -1.1208675940057076,
+        28.263460013386272
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 118,
+      "copy_of": 56,
+      "position": [
+        -0.45188318477015965,
+        3.5993047434668046
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 119,
+      "copy_of": 57,
+      "position": [
+        1.8993479894985152,
+        0.2771639547063067
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 120,
+      "copy_of": 58,
+      "position": [
+        0.6681166575549433,
+        10.377024348472805
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 121,
+      "copy_of": 59,
+      "position": [
+        -0.44975405737857566,
+        14.326362422893702
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 122,
+      "copy_of": 60,
+      "position": [
+        0.43426609451982845,
+        27.812728680140083
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 123,
+      "copy_of": 61,
+      "position": [
+        2.558595960864811,
+        3.5556819741461183
+      ],
+      "same_geometry_materials_pose": true
+    },
+    {
+      "zombie": 124,
+      "copy_of": 62,
+      "position": [
+        1.7259813326621303,
+        27.883159354095334
+      ],
+      "same_geometry_materials_pose": true
+    }
+  ],
+  "mod_sources": [
+    "Vanilla Outfits Expanded",
+    "Authentic Z"
+  ],
+  "read_only_texture_sources": [
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/BloodTextures/BloodOverlay.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Hoodie/HoodieDOWN_White.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jacket/Jacket_White.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Jumper/Jumper_Roundneck.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/LongCoat/LongCoat_Brown.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/SuitJacket/SuitJacketWhite.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/SuitTrousers/SuitTrousersMesh_White.png",
+    "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/Clothes/Trousers_Mesh/Trousers_CamoGreen.png",
+    "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_2335368829_Authentic Z - Current/42/media/textures/Clothes/Shirt_Tshirt_Textures/Shirt_FormalShortSleeveBlack.png",
+    "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_2335368829_Authentic Z - Current/42/media/textures/Clothes/Shirt_Tshirt_Textures/Shirt_FormalShortSleeveBlue.png",
+    "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_2335368829_Authentic Z - Current/42/media/textures/Clothes/Shirt_Tshirt_Textures/Shirt_FormalShortSleeveRed.png",
+    "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3783094058_Vanilla Outfits Expanded/42/media/textures/Clothes/Trousers/Trousers_DenimDark_Ripped.png",
+    "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3783094058_Vanilla Outfits Expanded/42/media/textures/Clothes/Trousers/Trousers_DenimLight_Ripped.png",
+    "/Users/visinescu/Applications/PZ Testing/UserData/mods/Workshop_3783094058_Vanilla Outfits Expanded/42/media/textures/Clothes/Trousers/Trousers_Denim_Ripped.png"
+  ],
+  "game_testing": false
+}
