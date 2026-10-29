@@ -17,6 +17,7 @@ RVInteriorClientAdminMenu.onFillWorldObjectContextMenu = function(playerId, cont
 	local player = getSpecificPlayer(playerId)
 	if isAdmin() or isDebugEnabled() then
 		local KeyMenu = context:addOption(getText('UI_rvdebug_menu'), worldObjects);
+		KeyMenu.iconTexture = getTexture("media/textures/rvInteriorTools.png")
 		local subMenu = ISContextMenu:getNew(context);
 		RVInteriorClientAdminMenu.context = context
 		RVInteriorClientAdminMenu.subMenu = subMenu
@@ -27,10 +28,14 @@ RVInteriorClientAdminMenu.onFillWorldObjectContextMenu = function(playerId, cont
 		elseif not RVInterior.hasInteriorParameters(vehicle:getScript():getFullName()) then
 			subMenu:addOption(getText('UI_rvdebug_no_interior') .. vehicle:getScript():getFullName(), worldObjects)
 		else
-			subMenu:addOption(getText('UI_rvdebug_num'), worldObjects, RVInteriorClientAdminMenu.getAssignedNumber, player)
-			subMenu:addOption(getText('UI_rvdebug_teleport_vehicle'), worldObjects, RVInteriorClientAdminMenu.promptTeleport, player)
-			subMenu:addOption(getText('UI_rvdebug_manual_assign'), worldObjects, RVInteriorClientAdminMenu.promptAssignedNumber, player)
-			subMenu:addOption(getText('UI_rvdebug_reset'), worldObjects, RVInteriorClientAdminMenu.resetVehicle, player)
+			local number = subMenu:addOption(getText('UI_rvdebug_num'), worldObjects, RVInteriorClientAdminMenu.getAssignedNumber, player)
+			number.iconTexture = getTexture("media/textures/rvInteriorRoomNumber.png")
+			local teleport = subMenu:addOption(getText('UI_rvdebug_teleport_vehicle'), worldObjects, RVInteriorClientAdminMenu.promptTeleport, player)
+			teleport.iconTexture = getTexture("media/textures/rvInteriorTeleport.png")
+			local assign = subMenu:addOption(getText('UI_rvdebug_manual_assign'), worldObjects, RVInteriorClientAdminMenu.promptAssignedNumber, player)
+			assign.iconTexture = getTexture("media/textures/rvInteriorAssign.png")
+			local reset = subMenu:addOption(getText('UI_rvdebug_reset'), worldObjects, RVInteriorClientAdminMenu.resetVehicle, player)
+			reset.iconTexture = getTexture("media/textures/rvInteriorReset.png")
 		end
 	end
 end

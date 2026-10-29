@@ -128,6 +128,7 @@ RVInterior.enterInterior = onPlayerEnterInterior
 local function loadRVInteriorTextures()
     getTexture("media/textures/rvInteriorEnter.png")       -- Radial Menu UI - enter (normal)
     getTexture("media/textures/rvInteriorEnterGrey.png")   -- Radial Menu UI - enter (disabled)
+    getTexture("media/textures/rvInteriorExit.png")        -- Interior context menu - exit
 end
 Events.OnGameBoot.Add(loadRVInteriorTextures)
 
@@ -207,7 +208,8 @@ RVInterior.exitInterior = onPlayerSelectExit
 local function addExitOption(playerId, context)
     local player = getSpecificPlayer(playerId)
     if RVInterior.playerInsideInterior(player) then
-        context:addOption(getText("UI_exitrvinterior"), player, onPlayerSelectExit)
+        local option = context:addOption(getText("UI_exitrvinterior"), player, onPlayerSelectExit)
+        option.iconTexture = getTexture("media/textures/rvInteriorExit.png")
     end
 end
 

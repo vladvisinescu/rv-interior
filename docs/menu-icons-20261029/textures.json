@@ -1,0 +1,183 @@
+{
+  "source": "docs/menu-icons-20261029/nomad-wheels-menu-icons-concept-v1.png",
+  "source_sha256": "b1b3315a22f752b7c68aded607d0aece72e0f3c2ef27d9b9c0e7c5db71846f42",
+  "method": "exterior-alpha-only; proportional premultiplied-alpha Lanczos; 64px with 2px padding",
+  "icons": [
+    {
+      "path": "common/media/textures/rvInteriorEnter.png",
+      "master": "docs/menu-icons-20261029/masters/rvInteriorEnter.png",
+      "source_box": [
+        80,
+        198,
+        340,
+        478
+      ],
+      "art_bounds_in_master": [
+        8,
+        11,
+        249,
+        259
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "master_sha256": "cce56807121943df5eeb122dd179c38b2538075e9eedda0349c6c11b48e713f4",
+      "sha256": "3e41673202c3ba0c4ce8e62dee8b61224958fedc01239ea93e360b2bcc1cae2f"
+    },
+    {
+      "path": "common/media/textures/rvInteriorEnterGrey.png",
+      "master": "docs/menu-icons-20261029/masters/rvInteriorEnterGrey.png",
+      "source_box": [
+        430,
+        198,
+        710,
+        478
+      ],
+      "art_bounds_in_master": [
+        23,
+        11,
+        264,
+        258
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "master_sha256": "3f35c91c36d3fb6087459f0a3566ed78fe539db93d957a455d55371448104df0",
+      "sha256": "1c09b41353e0a44d645145d21c3e880afbc216bd3100f134ec30dc893ecfe239"
+    },
+    {
+      "path": "common/media/textures/rvInteriorExit.png",
+      "master": "docs/menu-icons-20261029/masters/rvInteriorExit.png",
+      "source_box": [
+        810,
+        198,
+        1080,
+        478
+      ],
+      "art_bounds_in_master": [
+        16,
+        11,
+        245,
+        258
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "master_sha256": "37f2ae9e88f3a766e359210c529bd05fc363967e8e843407a6ad7f9c4622db4f",
+      "sha256": "8457238b9f3ba51110d195f54623c3580b7ea9cd1ee021f867c57624fe6d0743"
+    },
+    {
+      "path": "common/media/textures/rvInteriorTools.png",
+      "master": "docs/menu-icons-20261029/masters/rvInteriorTools.png",
+      "source_box": [
+        1195,
+        198,
+        1480,
+        478
+      ],
+      "art_bounds_in_master": [
+        38,
+        11,
+        269,
+        270
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "master_sha256": "10ad49360a1ea58725cfee6be4126f0c30a0977cd789effa721fc67b4a940b0d",
+      "sha256": "f0100964ee556da74b2f6ecc2d2a6136265560367b57b042e81c8ed904f835db"
+    },
+    {
+      "path": "common/media/textures/rvInteriorRoomNumber.png",
+      "master": "docs/menu-icons-20261029/masters/rvInteriorRoomNumber.png",
+      "source_box": [
+        125,
+        570,
+        320,
+        870
+      ],
+      "art_bounds_in_master": [
+        7,
+        15,
+        174,
+        286
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "master_sha256": "6067cbe920546ff9482b8aab2b08f551f5d5ccead06475e4b01f5611706f5fcd",
+      "sha256": "172da38c8c01643e763674470e5a4fab1b9038c0bbcf6d5cbec0f6ad99d62de7"
+    },
+    {
+      "path": "common/media/textures/rvInteriorTeleport.png",
+      "master": "docs/menu-icons-20261029/masters/rvInteriorTeleport.png",
+      "source_box": [
+        475,
+        570,
+        748,
+        870
+      ],
+      "art_bounds_in_master": [
+        17,
+        22,
+        254,
+        292
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "master_sha256": "56d58c2ed4c865d1111b4d34b110c0c3bad640df2e514884e2231db8da8f540d",
+      "sha256": "73e025132ed42c5b6d81f7531b739f77acab957d75ae5c8123523f1cac089c9d"
+    },
+    {
+      "path": "common/media/textures/rvInteriorAssign.png",
+      "master": "docs/menu-icons-20261029/masters/rvInteriorAssign.png",
+      "source_box": [
+        865,
+        570,
+        1110,
+        870
+      ],
+      "art_bounds_in_master": [
+        8,
+        15,
+        228,
+        289
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "master_sha256": "27d19e51e8aa5ae28cf0e5ea09256c330187af541d833b557000cc047b2c1a40",
+      "sha256": "fd86638f11866503376e3e4a87e86821a92ee5ac5ad739c39f67870f6f24a538"
+    },
+    {
+      "path": "common/media/textures/rvInteriorReset.png",
+      "master": "docs/menu-icons-20261029/masters/rvInteriorReset.png",
+      "source_box": [
+        1185,
+        570,
+        1490,
+        870
+      ],
+      "art_bounds_in_master": [
+        10,
+        15,
+        277,
+        288
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "master_sha256": "60c12cc5e4c7dc31e2c07b687d2efc588e02a8fe5166a27fa869d8ee0221f740",
+      "sha256": "d59c64b983d4cde8d355cd55121c4dc9c9263291ae9c5f6d75b323f348c47ecf"
+    }
+  ]
+}
