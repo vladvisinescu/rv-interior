@@ -1,0 +1,16 @@
+Use case: ui-mockup
+Asset type: first concept presentation sheet for an original Project Zomboid mod menu icon family, called Nomad Wheels.
+Create one polished, restrained UI design review sheet with EIGHT distinct original icons, arranged in a precise four-column, two-row grid. The sheet is a proposed icon design, not a game screenshot. Landscape composition, dark charcoal flat background. Title upper left "NOMAD WHEELS"; subtitle "Menu icons / first concept". Each cell has ONE large readable pictogram and its exact label below. Equal icon footprints and consistent line weight.
+Row 1 labels left to right: "Enter interior", "Entry unavailable", "Exit interior", "Interior tools".
+Row 2 labels left to right: "Room number", "Teleport to room", "Assign room", "Reset assignment".
+Design language: authentic survival-game utility icons; carefully hand-pixelled 2D game UI art with deliberate stepped contours, simple block shapes, subtle two-tone shading, warm off-white metal frames, muted amber details, near-black outline, small desaturated green only on the enter arrow. Chunky clean silhouettes that can survive export at 64x64 and 32x32. No ornamental badges, no circles or tiles behind individual icons, no glow, no drop shadows, no gradients, no grunge or texture noise.
+Icon definitions:
+1 Enter interior: simple upright open motorhome habitation doorway with a short horizontal green arrow coming from LEFT and pointing RIGHT THROUGH the doorway. Clear arrowhead and readable opening, no vehicle body.
+2 Entry unavailable: exactly the same doorway-and-arrow construction as icon 1 but wholly desaturated dim grey, with a small diagonal slash across the arrow, preserving its silhouette.
+3 Exit interior: matching doorway with short amber arrow coming from RIGHT inside and pointing LEFT AWAY from doorway. Entry and exit are visibly distinguishable by arrow direction even without colour.
+4 Interior tools: doorway silhouette crossed at lower right by one short amber spanner, utility/admin rather than furnishing.
+5 Room number: simple off-white hanging key tag bearing a single dark "#" mark, amber rivet.
+6 Teleport to room: matching doorway with one bold location-pin symbol at lower right; no arrow, no lightning, distinct from normal entry.
+7 Assign room: same key tag with a small diagonal amber pencil at lower right, no tiny writing.
+8 Reset assignment: same key tag partially surrounded by one amber counterclockwise arrow; communicates resetting a room link, not destroying furniture.
+No other icons, no decorative illustrations, no vehicle models, no zombies, no interface controls, no watermarks. Exact labels in understated highly readable off-white sans-serif typography. Excellent spacing and hierarchy. Do not render as physical objects or glossy 3D. Icons occupy a roughly 100 pixel square visual footprint each, separated by ample whitespace.
