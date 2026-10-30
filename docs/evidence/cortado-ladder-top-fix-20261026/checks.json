@@ -1,0 +1,10 @@
+{
+  "source_sha256": "358ccec9495abd39238cbe7934919056ea17be275ce7bd15b0c1fe8dfa4de101",
+  "fixed_sha256": "31ffc8be8a0ae16f2da3477213538a671fa6470b700a8195917de17cab03caed",
+  "preserved_objects": 2927,
+  "new_objects": 4,
+  "roof_contact_samples": 18,
+  "maximum_foot_gap_m": 0.0002002716064453125,
+  "detached_foot_control": "rejected",
+  "scope": "Blender preview only; no export/deployment"
+}
