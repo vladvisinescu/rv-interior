@@ -1,0 +1,158 @@
+{
+  "groups": {
+    "superseded Cortado export/package": {
+      "files": 313,
+      "bytes": 435499525
+    },
+    "superseded generated stage": {
+      "files": 1305,
+      "bytes": 342589731
+    },
+    "obsolete repeated repository/mod-payload snapshot": {
+      "files": 4907,
+      "bytes": 1012735065
+    },
+    "byte-identical intermediate Blender copy": {
+      "files": 5,
+      "bytes": 565250430
+    },
+    "superseded T2 model/atlas export": {
+      "files": 205,
+      "bytes": 300480377
+    }
+  },
+  "full_snapshot_roots": [
+    "nomad-exterior/deploy-4ce55a6",
+    "nomad-exterior/runtime-source",
+    "nomad-exterior-design-study-20261025/deck-trial",
+    "nomad-exterior-design-study-20261025/numbered/deck-trial",
+    "nomad-exterior-design-study-20261025/swamp-atlas/deck-trial",
+    "cortado-shading-v4/review-snapshot",
+    "interior-pruning-20261025/baseline"
+  ],
+  "old_export_roots": [
+    "cortado-approved-export-20261026",
+    "cortado-clean-seam-export-20261026",
+    "cortado-concealed-export-20261026",
+    "cortado-detail-export-20261026",
+    "cortado-detail-export-v2-20261026"
+  ],
+  "obsolete_stage_roots": {
+    "cortado-nightcap-v1": [
+      "export-01",
+      "export-02",
+      "export-03"
+    ],
+    "cortado-color-variants": [
+      "critical-brew-export",
+      "sunbrew-export"
+    ],
+    "cortado-roof-v5": [
+      "baseline",
+      "negative-fixture",
+      "criticalbrew-rounded",
+      "sunbrew-rounded",
+      "nightcap-rounded"
+    ],
+    "cortado-shading-v4": [
+      "baseline",
+      "criticalbrew-roof",
+      "nightcap-roof",
+      "sunbrew-roof"
+    ],
+    "cortado-realism-v6": [
+      "nightcap-contact",
+      "nightcap-contact-02",
+      "nightcap-contact-03",
+      "nightcap-contact-04",
+      "sunbrew-contact",
+      "sunbrew-contact-02",
+      "criticalbrew-contact",
+      "criticalbrew-contact-02"
+    ],
+    "cortado-driver-door-v1": [
+      "nightcap-prototype",
+      "nightcap-offset-hinge",
+      "attempt-01-scene-clip",
+      "nightcap-jamb-v3",
+      "nightcap-cowl-v4",
+      "nightcap-cowl-v6",
+      "nightcap-cowl-v9",
+      "sunbrew-cowl-v9",
+      "criticalbrew-cowl-v9",
+      "nightcap-module-v9",
+      "nightcap-integrated-v10"
+    ],
+    "motorhome-refinement-20261026": [
+      "compact-export-v1",
+      "compact-export-v2",
+      "large-export-v1",
+      "large-export-v2"
+    ],
+    "motorhome-door-fit-20261027": [
+      "compact-rig-v1",
+      "large-rig-v1",
+      "large-self-contact-v1",
+      "large-self-pilot-v2"
+    ],
+    "motorhome-contact-20261027": [
+      "compact-pilot-v1",
+      "compact-pilot-v2"
+    ],
+    "motorhome-bodywork-20261027": [
+      "payload-v1",
+      "payload-v2",
+      "payload-v3",
+      "payload-v4",
+      "payload-v5",
+      "payload-v6",
+      "payload-diagnostic-v1",
+      "payload-gpu-diagnostic-v1"
+    ],
+    "motorhome-integrated-20261027": [
+      "payload-v1",
+      "payload-v2",
+      "payload-v3",
+      "diagnostic-v1",
+      "diagnostic-v2"
+    ],
+    "motorhome-interiors-20261027": [
+      "stage-v1",
+      "stage-v2",
+      "stage-v3",
+      "stage-v4"
+    ]
+  },
+  "t2_export_roots": [
+    ".local/vw-t2-20261028/game-assets-v1",
+    ".local/vw-t2-20261028/game-assets-v2",
+    ".local/vw-t2-20261028/game-assets-v3",
+    ".local/vw-t2-20261028/game-assets-v4",
+    ".local/vw-t2-20261028/game-assets-v5",
+    ".local/vw-t2-20261028/game-assets-v6",
+    ".local/vw-t2-20261028/T2_Game_Assets_20261028"
+  ],
+  "current_build_inputs_preserved": [
+    "cortado-six-20261026/export",
+    "cortado-six-20261026/sources",
+    "cortado-armour-family-20261027/stage",
+    "cortado-armour-family-20261027/sources",
+    "pewter-armour-delivery-20261027/stage",
+    "cortado-bodywork-20261027/parts-v3",
+    "cortado-bodywork-20261027/payload-v8",
+    "cortado-bodywork-20261027/payload-v9",
+    "motorhome-door-fit-20261027/compact-rig-v2",
+    "motorhome-door-fit-20261027/large-rig-v2",
+    "motorhome-door-fit-20261027/compact-self-contact-v1",
+    "motorhome-door-fit-20261027/large-self-contact-v3",
+    "motorhome-bodywork-20261027/payload-v8",
+    "motorhome-integrated-20261027/payload-v4",
+    "motorhome-integrated-20261027/guards-v1",
+    "motorhome-interiors-20261027/stage-v5",
+    "vw-t2-20261028/T2_Game_Assets_20261028_R2",
+    "vw-t2-20261028/source",
+    "vw-t2-20261028/assets-v1",
+    "vw-t2-20261028/survival-review-v13"
+  ],
+  "game_files_and_saves": "Not candidates; no external paths may be deleted."
+}

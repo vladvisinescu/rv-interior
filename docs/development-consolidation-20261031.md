@@ -1,5 +1,10 @@
 # Development consolidation and exact cleanup — 31 October 2026
 
+Subsequent user-authorized removal of obsolete exports and repeated payload
+copies is recorded in [the follow-up cleanup](export-cleanup-20261031.md).
+Its explicit deletion receipt supersedes this earlier inventory's presence
+claims for those files; source-art content preservation remains verified.
+
 User authorized the previously reviewed consolidation and exact cleanup list,
 preserving all source artwork and approved models, verifying copies before
 removing originals, and excluding game files and saves.

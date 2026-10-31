@@ -1,0 +1,10 @@
+{
+  "deleted_files": 6735,
+  "deleted_logical_bytes": 2656555128,
+  "retained_files_byte_identical": 8122,
+  "distinct_source_hashes_preserved": 172,
+  "source_files_preserved_at_existing_paths": 177,
+  "duplicate_source_copies_removed": 5,
+  "unpacked_source_resources_present": true,
+  "game_and_save_paths_modified": false
+}

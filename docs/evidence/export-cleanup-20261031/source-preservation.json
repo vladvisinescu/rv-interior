@@ -1,0 +1,939 @@
+{
+  "source_files_before": 182,
+  "distinct_source_hashes": 172,
+  "identical_intermediates_removed": [
+    {
+      "removed": ".local/vw-t2-20261028/T2_Game_Assets_20261028/T2_Game_Source.blend",
+      "retained": ".local/vw-t2-20261028/game-assets-v6/T2_Game_Source.blend",
+      "sha256": "cf35e91a7f7a4f519f97c7bb81f727503bb7ac4f7020cc8c50a42dc8d12d5524"
+    },
+    {
+      "removed": ".local/vw-t2-20261028/game-assets-v5/T2_Prepared_Bake.blend",
+      "retained": ".local/vw-t2-20261028/T2_Game_Assets_20261028_R2/T2_Prepared_Bake.blend",
+      "sha256": "495f43866b7115788a845a398f4ac09bfded1783caa302c417d2971cccd75ba0"
+    },
+    {
+      "removed": ".local/vw-t2-20261028/game-assets-v6/T2_Prepared_Bake.blend",
+      "retained": ".local/vw-t2-20261028/T2_Game_Assets_20261028_R2/T2_Prepared_Bake.blend",
+      "sha256": "495f43866b7115788a845a398f4ac09bfded1783caa302c417d2971cccd75ba0"
+    },
+    {
+      "removed": ".local/vw-t2-20261028/game-assets-v2/T2_Atlased.blend",
+      "retained": ".local/vw-t2-20261028/game-assets-v4/T2_Atlased.blend",
+      "sha256": "25d213c4c0deb38a195c12593cf8061694848bc5a9834a3e5614e16848d68187"
+    },
+    {
+      "removed": ".local/vw-t2-20261028/game-assets-v3/T2_Atlased.blend",
+      "retained": ".local/vw-t2-20261028/game-assets-v4/T2_Atlased.blend",
+      "sha256": "25d213c4c0deb38a195c12593cf8061694848bc5a9834a3e5614e16848d68187"
+    }
+  ],
+  "retained_source_files": [
+    {
+      "path": ".local/cortado-armour-family-20261027/sources/CriticalBrew/Cortado_CriticalBrew_ARMOUR_v4.blend",
+      "bytes": 2792449,
+      "sha256": "066d21d7e16e3f1ea41a37ebe5d159ccd67497a20d00ac0119daf6e7a44bd2f6"
+    },
+    {
+      "path": ".local/cortado-armour-family-20261027/sources/Sunbrew/Cortado_Sunbrew_ARMOUR_v4.blend",
+      "bytes": 2384410,
+      "sha256": "4cef7c6a49f95c798ce6e3f660afacdfcd418b7153baec60357d6db6391c9db1"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v1/Cortado_Pewter_ARMOUR_STUDY_v1.blend",
+      "bytes": 2277200,
+      "sha256": "d305a1ee8ec253b39043b82dffed52026e0c362d1e54bd5a9eba7c74aeeb42b1"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v1/Cortado_Pewter_ARMOUR_STUDY_v1.blend1",
+      "bytes": 2277271,
+      "sha256": "b17ad20b762e3de576b071032893f4a64284b82b3400161697156f4ff30e85c4"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v2/Cortado_Pewter_TALL_PLOUGH_v2.blend",
+      "bytes": 2291441,
+      "sha256": "b4d58f597202b19239e52b5c2b5b1cbdba50855de9fd639cafd0e7c151fde2f4"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v2/Cortado_Pewter_TALL_PLOUGH_v2.blend1",
+      "bytes": 2284025,
+      "sha256": "a4ecd0baba9a0f0e308930e7a31d8fa699d51c63c668445ccb9cafedb168dd29"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v3/Cortado_Pewter_ROOF_LIGHTS_v3.blend",
+      "bytes": 2416263,
+      "sha256": "e5eafc3d9282bf41fc1b7dd1e1ab2c2654fe9cdb4f1645ceebc5d9e207344201"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261026/v3/Cortado_Pewter_ROOF_LIGHTS_v3.blend1",
+      "bytes": 2414418,
+      "sha256": "fc98cbb6b9f5a6426a9c5d42d94df97dfe7abce9194673ae3d447ba55ded7ba7"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261027/v4/Cortado_Pewter_FIVE_ROOF_LIGHTS_v4.blend",
+      "bytes": 2406434,
+      "sha256": "5e9ad647517f50e301697f46af25db7cb7f26d7173fac6c65436eaa421e3347c"
+    },
+    {
+      "path": ".local/cortado-armour-study-20261027/v4/Cortado_Pewter_FIVE_ROOF_LIGHTS_v4.blend1",
+      "bytes": 2406720,
+      "sha256": "f36a136df1c39613cfc41191c36fd23c8c3c3e5caa8e2d288ced64498ba32769"
+    },
+    {
+      "path": ".local/cortado-audit-fixes-20261026/Cortado_Nightcap_APPROVED_CORRECTIONS_20261026.blend",
+      "bytes": 2253878,
+      "sha256": "5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460"
+    },
+    {
+      "path": ".local/cortado-audit-fixes-20261026/Cortado_Nightcap_AUDIT_FIXES_20261026.blend",
+      "bytes": 2256046,
+      "sha256": "03b6ad97b6e3110aecb9b90e63da031b5ad65b1ab42f9057c6116f268fe29733"
+    },
+    {
+      "path": ".local/cortado-audit-fixes-20261026/Cortado_Nightcap_AUDIT_FIXES_20261026.blend1",
+      "bytes": 2253878,
+      "sha256": "5eb88ee3d0e5480172595b5123e5fbe68fe4741e98a01d7c9e4f3a275c4cb460"
+    },
+    {
+      "path": ".local/cortado-bodywork-20261027/manual-world/CortadoManual.blend",
+      "bytes": 151046,
+      "sha256": "a746b8cfdcbcfa07de09792840453241733d2a1edfc6af2408ac12bafcad6495"
+    },
+    {
+      "path": ".local/cortado-bodywork-20261027/manual-world-v2/CortadoManual.blend",
+      "bytes": 151048,
+      "sha256": "5b8baa1600929648ee8a19eee79723de0659a05d628364625b22c667052f9458"
+    },
+    {
+      "path": ".local/cortado-cab-redesign-20261026/Cortado_CONCEALED_CAB_20261026.blend",
+      "bytes": 2270740,
+      "sha256": "278172b3be3f6f9f94a814f9d898fcdd82c08924ea953207e83682c48e618860"
+    },
+    {
+      "path": ".local/cortado-cab-redesign-v2-20261026/Cortado_CONCEALED_CAB_20261026.blend",
+      "bytes": 2271080,
+      "sha256": "11bc0542dc31b9b047160b3ddc80f4208346a8ce4e1ae882a9c4580b9faf6c67"
+    },
+    {
+      "path": ".local/cortado-cab-redesign-v3-20261026/Cortado_CONCEALED_CAB_20261026.blend",
+      "bytes": 2300794,
+      "sha256": "c0173344bb437658006039c98258eabc67a645eefefc6e24d79630874a3e5528"
+    },
+    {
+      "path": ".local/cortado-cab-redesign-v4c-20261026/Cortado_CONCEALED_CAB_20261026.blend",
+      "bytes": 2493078,
+      "sha256": "c92994d5b74fc78c1909c8921927f0d581b54d4abb95cd45c0c7ec643cd427e0"
+    },
+    {
+      "path": ".local/cortado-cab-redesign-v5-20261026/Cortado_CONCEALED_CAB_20261026.blend",
+      "bytes": 2482899,
+      "sha256": "9bffede191f7347453862ba6315e1a19e6f33751e57e3fe3ac339e40483a0d37"
+    },
+    {
+      "path": ".local/cortado-clean-seam-20261026/Cortado_CLEAN_SEAM_CAB_20261026.blend",
+      "bytes": 2162045,
+      "sha256": "a187a54fda2d942b3b2c69751663b25476c5d86ce19ffb7e8433f2f3b428c812"
+    },
+    {
+      "path": ".local/cortado-detail-source-20261026/Cortado_FITTED_LADDER_ROOF_20261026.blend",
+      "bytes": 2163842,
+      "sha256": "327531f3b7ab1187ee8f19820eb0b8a45deddf1c86ace559f8ade5e11c0d2973"
+    },
+    {
+      "path": ".local/cortado-detail-source-v2-20261026/Cortado_FITTED_LADDER_ROOF_20261026.blend",
+      "bytes": 2164950,
+      "sha256": "446f40c922af69c175e533aa027c6eaceb644ca64616a4419f62545a73f59d74"
+    },
+    {
+      "path": ".local/cortado-ladder-top-fix-20261026/v1/Cortado_ARMOUR_LADDER_TOP_FIXED.blend",
+      "bytes": 2290274,
+      "sha256": "31ffc8be8a0ae16f2da3477213538a671fa6470b700a8195917de17cab03caed"
+    },
+    {
+      "path": ".local/cortado-ladder-top-fix-20261026/v1/Cortado_BEFORE_LADDER_TOP_FIX.blend",
+      "bytes": 2277707,
+      "sha256": "358ccec9495abd39238cbe7934919056ea17be275ce7bd15b0c1fe8dfa4de101"
+    },
+    {
+      "path": ".local/cortado-pewter-study-20261026/CriticalBrew/Cortado_CriticalBrew_BLENDER_STUDY_20261026.blend",
+      "bytes": 2600273,
+      "sha256": "0b533dd0803bb0a3da6a4d7f23d3bc8c4003309b64ba62ccd556d664d329c1b8"
+    },
+    {
+      "path": ".local/cortado-pewter-study-20261026/Live_Blender_BEFORE_GREY.blend",
+      "bytes": 2255184,
+      "sha256": "ed2ac9448b999660214f0c985ff00e6039b2b109f2ab7cecb204ac319bbc2134"
+    },
+    {
+      "path": ".local/cortado-pewter-study-20261026/Live_Blender_BEFORE_GREY_FINAL.blend",
+      "bytes": 2254241,
+      "sha256": "32cb706861a0e917acb527927098ec1bdcb6a1e5d84100bee7872cf76f7a85cd"
+    },
+    {
+      "path": ".local/cortado-pewter-study-20261026/Pewter/Cortado_Pewter_BLENDER_STUDY_20261026.blend",
+      "bytes": 2196639,
+      "sha256": "294b2a4a2c308a75c82f12ab92ef9ccb3032495d076c662db054c41e70a97fb1"
+    },
+    {
+      "path": ".local/cortado-pewter-study-20261026/Pewter-v2/Cortado_Pewter_BLENDER_STUDY_20261026.blend",
+      "bytes": 2196618,
+      "sha256": "e0401c4b59277723391333edad986b921168c78f53eb8b4a150ec4bff3eb59e7"
+    },
+    {
+      "path": ".local/cortado-pewter-study-20261026/Pewter-v2/Cortado_Pewter_REVIEW_20261026.blend",
+      "bytes": 2181006,
+      "sha256": "94ac543cc7f5a9693779529ae300a674e27521d98c03a4ea210091715c98e864"
+    },
+    {
+      "path": ".local/cortado-pewter-study-20261026/Sunbrew/Cortado_Sunbrew_BLENDER_STUDY_20261026.blend",
+      "bytes": 2164049,
+      "sha256": "28504da6d50a895e9f256eaee2356d1485a9822e60782a948b8ca9ebe6ef2289"
+    },
+    {
+      "path": ".local/cortado-six-20261026/sources/CriticalBrew/Cortado_CriticalBrew_READY.blend",
+      "bytes": 2606287,
+      "sha256": "9a78c08d7204dc51b01127890d78263b84b047da39063caeb65286300e458e86"
+    },
+    {
+      "path": ".local/cortado-six-20261026/sources/CriticalBrewStock/Cortado_CriticalBrewStock_READY.blend",
+      "bytes": 2307608,
+      "sha256": "50080baab69fc753a3e5176b8237b43db31b906b1b30b3786f6a6f3755d407ea"
+    },
+    {
+      "path": ".local/cortado-six-20261026/sources/Nightcap/Cortado_Nightcap_READY.blend",
+      "bytes": 2196194,
+      "sha256": "fbec659184f24d4df4392a3c23b55052633f955ba50dc8c33f60a161c54d82a5"
+    },
+    {
+      "path": ".local/cortado-six-20261026/sources/NightcapStock/Cortado_NightcapStock_READY.blend",
+      "bytes": 1977522,
+      "sha256": "459cb7d053a0952bb63960c52f7dcdaffe6989a230664173404c4e95c8ab8e71"
+    },
+    {
+      "path": ".local/cortado-six-20261026/sources/Sunbrew/Cortado_Sunbrew_READY.blend",
+      "bytes": 2167624,
+      "sha256": "75628559f0be7735b3a702540e02918c52f5fa2f8bbc195ae1a5cd843bf84953"
+    },
+    {
+      "path": ".local/cortado-six-20261026/sources/SunbrewStock/Cortado_SunbrewStock_READY.blend",
+      "bytes": 1986237,
+      "sha256": "44581f450f8f423fd10d939ed7ffaeaee22f3f0ab31efe005e58ca5cac5c3439"
+    },
+    {
+      "path": ".local/motorhome-compact-detail-review-20261025-v3/Nomad_Block_Camper_Review.blend",
+      "bytes": 905008,
+      "sha256": "4c52f4526301ec1ef37fdfdfdd86e803adde51f2a732ff63b999605fffb6d59c"
+    },
+    {
+      "path": ".local/motorhome-compact-detail-review-20261025-v4/Nomad_Block_Camper_Review.blend",
+      "bytes": 904951,
+      "sha256": "a63ccb52c8815d8ecc6418e3208099656102e0c906c3177e15fa609f23b533c8"
+    },
+    {
+      "path": ".local/motorhome-compact-detail-review-20261025-v5/Nomad_Block_Camper_Review.blend",
+      "bytes": 913943,
+      "sha256": "ba7cb3cb011adaacc58487865504402e1ca31fb7c7ac65167e39967821631b59"
+    },
+    {
+      "path": ".local/motorhome-compact-finish-review-20261025-v1/Nomad_Block_Camper_Finished_Review.blend",
+      "bytes": 1243059,
+      "sha256": "033585605c06ea2e55cf7da48e8036822e39bbf4befd3b7931a29a904c526780"
+    },
+    {
+      "path": ".local/motorhome-compact-finish-review-20261025-v2/Nomad_Block_Camper_Finished_Review.blend",
+      "bytes": 1243953,
+      "sha256": "a36bf578a4524d455b9e3d38c21cc06164fca1b09dd02383dd3f93173e5cdae4"
+    },
+    {
+      "path": ".local/motorhome-compact-finish-review-20261025-v3/Nomad_Block_Camper_Finished_Review.blend",
+      "bytes": 1243241,
+      "sha256": "ecad29cb37357541ad595c033749cb5d07f09c9a12a01f009141f66ccffa0459"
+    },
+    {
+      "path": ".local/motorhome-compact-rear-review-20261025-v1/Nomad_Block_Camper_Review.blend",
+      "bytes": 940416,
+      "sha256": "f9a10e579adab8d1c5da55997d4557a2364cb8ed1b0660aa7ac68c5db5497f12"
+    },
+    {
+      "path": ".local/motorhome-detail-review-20261025-v1/Nomad_Block_Camper_Review.blend",
+      "bytes": 882296,
+      "sha256": "8425c448e7ee30db0e9de6ff5636bc595e9a1b72ceb5cb5bda6a8d66fd176339"
+    },
+    {
+      "path": ".local/motorhome-detail-review-20261025-v2/Nomad_Block_Camper_Review.blend",
+      "bytes": 882545,
+      "sha256": "188631bad976041351aba968432b812bdc23d05ff3d20f9c47ad92a6908a7403"
+    },
+    {
+      "path": ".local/motorhome-door-fit-20261027/compact-v1/Nomad_compact_DoorFit_v1.blend",
+      "bytes": 1251912,
+      "sha256": "7f82e64dd79d924d1cdc659e592ebbebf1d731eea75c4ba4f064c251f1caffca"
+    },
+    {
+      "path": ".local/motorhome-door-fit-20261027/large-v1/Nomad_large_DoorFit_v1.blend",
+      "bytes": 1416926,
+      "sha256": "741e257ed087353b593299147d83889c2ec35808b120be89da489bd7784ab347"
+    },
+    {
+      "path": ".local/motorhome-focus-20261025/Large_Review_Unsaved_Snapshot.blend",
+      "bytes": 1039694,
+      "sha256": "359848511fe519b15397cc57a36b733a8e12bd9e60176c90341c52fa5d3e5ee8"
+    },
+    {
+      "path": ".local/motorhome-gallery-20261027/review-v2/Nomad_All_Eight_Variants.blend",
+      "bytes": 2669869,
+      "sha256": "7fd75f1b6a7e70fa4b26bc2b515666a342575a2e43ce8472961f9ec5159d497e"
+    },
+    {
+      "path": ".local/motorhome-gallery-20261027/review-v2/Nomad_All_Eight_Variants.blend1",
+      "bytes": 2590992,
+      "sha256": "6e856b38f953ab801fb22f3d655d488e5d973b687dc06d7039d92fd01c3acfd9"
+    },
+    {
+      "path": ".local/motorhome-large-detail-review-20261025-v1/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1053158,
+      "sha256": "3be334f742abfe14cf843b8d585577bacedc534f4fde1537331c8511120743f9"
+    },
+    {
+      "path": ".local/motorhome-large-detail-review-20261025-v1/Unsaved_Before_Tandem_Fix.blend",
+      "bytes": 1097312,
+      "sha256": "bcfec58ecd38e03e700ef47d7f6891aa30236fd8f3095a2968035b37526b1df3"
+    },
+    {
+      "path": ".local/motorhome-large-detail-review-20261025-v2/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1036330,
+      "sha256": "8b420d2192f197f624308c7c71239fe1402b4e6dda8b6e43c53523c109c6f1f5"
+    },
+    {
+      "path": ".local/motorhome-large-detail-review-20261025-v3/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1036328,
+      "sha256": "98c0752fe9239b7bac3eba4631ec5d3c4cb3b90c19c206f17b703bac374148c0"
+    },
+    {
+      "path": ".local/motorhome-large-detail-review-20261025-v3/Previous_Live_Unsaved_Snapshot.blend",
+      "bytes": 1097142,
+      "sha256": "c5140d3fdda0d141a26ad651ef1c6ab90afcb74456e053837640c9821a8f8ec5"
+    },
+    {
+      "path": ".local/motorhome-large-finish-review-20261025-v2/Nomad_Large_Motorhome_Finished_Review.blend",
+      "bytes": 1410484,
+      "sha256": "e016350f8e27755b5d5ee2d476e490700d373a75b0b0ee16c80c48952932e0aa"
+    },
+    {
+      "path": ".local/motorhome-large-finish-review-20261025-v3/Nomad_Large_Motorhome_Finished_Review.blend",
+      "bytes": 1426452,
+      "sha256": "77a0dcd422a6aac99bcb2ff576b7bea7b09da889ff1badddcef32f35e17e8ba6"
+    },
+    {
+      "path": ".local/motorhome-large-finish-review-20261025-v4/Nomad_Large_Motorhome_Finished_Review.blend",
+      "bytes": 1409537,
+      "sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323"
+    },
+    {
+      "path": ".local/motorhome-large-fit-review-20261025-v1/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1072370,
+      "sha256": "0d40c16a2b73094c791b9b2e9145db8c4240413f11f0af46c2bad6e1e54bcff8"
+    },
+    {
+      "path": ".local/motorhome-large-fit-review-20261025-v2/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1072396,
+      "sha256": "2472d0ef9dfa3fd1dd785e368d891a8e7a4fdc2446a6c96b52d4cf168459bfc1"
+    },
+    {
+      "path": ".local/motorhome-large-fit-review-20261025-v3/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1072369,
+      "sha256": "46f93b08dc0f7d8264835cf6c36b37063296b3e4db47bd973b111e284a7b1c44"
+    },
+    {
+      "path": ".local/motorhome-large-rear-review-20261025-v1/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1108169,
+      "sha256": "66d65d9626cfbc5e38e646762223c7770a8ad966bcde7c436d2571a585b88cdb"
+    },
+    {
+      "path": ".local/motorhome-large-review-20261025/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1039593,
+      "sha256": "14b8183ce72a18af58fd256234aeb381227dc7f2915559c2895751a239c85c3c"
+    },
+    {
+      "path": ".local/motorhome-large-review-20261025/Nomad_Large_Motorhome_Review.blend1",
+      "bytes": 998201,
+      "sha256": "1f033a5da952be4cda0c1ede07b22e3aada502f16c5e60baf537d45ebf8a6bc6"
+    },
+    {
+      "path": ".local/motorhome-large-review-20261025-v2/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 998208,
+      "sha256": "103c5b761e2894e0c6ec30a01219c20e157dc9a0b738fa33078b8a72b392b49e"
+    },
+    {
+      "path": ".local/motorhome-large-review-20261025-v3/Nomad_Large_Motorhome_Review.blend",
+      "bytes": 1042116,
+      "sha256": "d9caa74e08d04a5a71e68f00ac4df3ad29f9eb5454f6c2e4f17ad5b5972406af"
+    },
+    {
+      "path": ".local/motorhome-progress-20261027/interior-layout-draft.svg",
+      "bytes": 15246,
+      "sha256": "894b0e7635aea4ac57a23c6c6cb6feb558620b64059e8c05e14b05a8995cd472"
+    },
+    {
+      "path": ".local/motorhome-refinement-20261026/compact-v2/Nomad_compact_ShellCab_v1.blend",
+      "bytes": 1248959,
+      "sha256": "2abc2a21076a55e53a626ce45ced4033e38f90e1ef4193b3fc716a041ea579ab"
+    },
+    {
+      "path": ".local/motorhome-refinement-20261026/compact-v3/Nomad_compact_ShellCab_v1.blend",
+      "bytes": 1248343,
+      "sha256": "ab034c8e54c821acf228db7c9a4111486498c429fc578342796146249e3df599"
+    },
+    {
+      "path": ".local/motorhome-refinement-20261026/compact-v4/Nomad_compact_ShellCab_v1.blend",
+      "bytes": 1248767,
+      "sha256": "cdbeface4f29ed4059a8b3c5540692312ee789c257f828fc0fae96242a3327b2"
+    },
+    {
+      "path": ".local/motorhome-refinement-20261026/large-v2/Nomad_large_ShellCab_v1.blend",
+      "bytes": 1435268,
+      "sha256": "3b59766f3f228f0fcf870504ab756c879fddc09a785329fea4c4e72e8d59e4ab"
+    },
+    {
+      "path": ".local/motorhome-refinement-20261026/large-v3/Nomad_large_ShellCab_v1.blend",
+      "bytes": 1433444,
+      "sha256": "1a0a4be9e47d547398b04747d4f5eb41b60002f755a6cd6054081c12fe5aaef7"
+    },
+    {
+      "path": ".local/motorhome-refinement-20261026/large-v4/Nomad_large_ShellCab_v1.blend",
+      "bytes": 1416878,
+      "sha256": "2ddb1326ef867f9471deb15db852c9e6bca5c88cbc4badb989a9714425fe5de6"
+    },
+    {
+      "path": ".local/motorhome-review-20261025/Nomad_Block_Camper_Review.blend",
+      "bytes": 837561,
+      "sha256": "e3aecc6f921f8f8cf46161e17b47091f2c0a36fdbad9c0e3c75336fb07f0d8d3"
+    },
+    {
+      "path": ".local/motorhome-review-20261025/Nomad_Block_Camper_Review.blend1",
+      "bytes": 801121,
+      "sha256": "71fd18713afcbdbbedafdbec8ea27ec47f3e880f700d5a699071204a93fe6dde"
+    },
+    {
+      "path": ".local/motorhome-review-20261025-v2/Nomad_Block_Camper_Review.blend",
+      "bytes": 826307,
+      "sha256": "1f02cd60dda743b328fb263066d03c5b86340984e000a303dea0b332860ca545"
+    },
+    {
+      "path": ".local/motorhome-review-20261025-v3/Nomad_Block_Camper_Review.blend",
+      "bytes": 826456,
+      "sha256": "8b32a7d37715cc90f65bdfd51ea9f1591000bc83c0f31c6c8e5290b0151065d9"
+    },
+    {
+      "path": ".local/motorhome-transfer-20261026/sources/compact/Nomad_Block_Camper_Finished_Review.blend",
+      "bytes": 1243241,
+      "sha256": "ecad29cb37357541ad595c033749cb5d07f09c9a12a01f009141f66ccffa0459"
+    },
+    {
+      "path": ".local/motorhome-transfer-20261026/sources/large/Nomad_Large_Motorhome_Finished_Review.blend",
+      "bytes": 1409537,
+      "sha256": "d36df76b5e063abe8db473bfe2dca7520760b88b8899ebd2c481bb94e27bd323"
+    },
+    {
+      "path": ".local/motorhome-wheel-review-20261025-v4/Nomad_Block_Camper_Review.blend",
+      "bytes": 832821,
+      "sha256": "c1fdd3c36a957d543d6742730a6100939f204214fe61f9d38559c80af220d22c"
+    },
+    {
+      "path": ".local/motorhome-wheel-review-20261025-v4-clearance/Nomad_Block_Camper_Review.blend",
+      "bytes": 832596,
+      "sha256": "2ca7e1cf130f4bdeccaba465cbdd23421f15a4c438e286a4dd78339d1d7d264a"
+    },
+    {
+      "path": ".local/motorhome-windshield-bars-20261027/review-v1/Nomad_All_Eight_Windshield_Bars.blend",
+      "bytes": 2732639,
+      "sha256": "912600fb7ff027a52b5edbff96a7fa435403abf422bdb8e680c09a377c20c7f7"
+    },
+    {
+      "path": ".local/motorhome-windshield-bars-20261027/review-v2/Nomad_All_Eight_Windshield_Bars.blend",
+      "bytes": 2732566,
+      "sha256": "7f7980076d613f78b4ee00286b76a74a1b8b07df7f27e07c43b58d8baaa30195"
+    },
+    {
+      "path": ".local/motorhome-windshield-bars-20261027/review-v3/Nomad_All_Eight_Windshield_Bars.blend",
+      "bytes": 2739596,
+      "sha256": "7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c"
+    },
+    {
+      "path": ".local/nomad-end-plating-20261030/review-v1/Nomad_End_Plating_Review.blend",
+      "bytes": 2809477,
+      "sha256": "20588db9c82b34678c050bc93f8cb284354d2a9748e975edcc9200001ced0e9d"
+    },
+    {
+      "path": ".local/nomad-exterior/A_Nomad_Exterior.blend",
+      "bytes": 12560396,
+      "sha256": "f7728cf9d5a35c828e94bbe1a099b77b03936539d80c9d727cbe71bc391f1e74"
+    },
+    {
+      "path": ".local/nomad-exterior/SceneTransfer.blend",
+      "bytes": 52156015,
+      "sha256": "323b2deec7e4fdea7da43b5bef341b18e6f787e25b47d03ecb1cf2f25a3e7bc4"
+    },
+    {
+      "path": ".local/nomad-exterior-design-study-20261025/Nomad_Solar_Review.blend",
+      "bytes": 224560,
+      "sha256": "89ba052cd30bb2badbf5a4b843206a1bf1ca85ee8513ded3b8e1f2043da9e7fe"
+    },
+    {
+      "path": ".local/nomad-exterior-design-study-20261025/Nomad_Solar_Tech_Review.blend",
+      "bytes": 1251686,
+      "sha256": "fae080b69b6c7dfa5b6e27cfeac34b5749913b86b36a6d993aa6a8daf3f55914"
+    },
+    {
+      "path": ".local/vw-t2-20261028/T2_Game_Assets_20261028/T2_Game_Source_READY.blend",
+      "bytes": 27884464,
+      "sha256": "f2004ae135146bc6fc690c3d3e78b48218472821740411140daa4aded617928a"
+    },
+    {
+      "path": ".local/vw-t2-20261028/T2_Game_Assets_20261028_R2/T2_Atlased.blend",
+      "bytes": 122342256,
+      "sha256": "b1d7760f6b7f85149b7c398e0ade1a68cb68d6f9f7f4705db90553720fa7d528"
+    },
+    {
+      "path": ".local/vw-t2-20261028/T2_Game_Assets_20261028_R2/T2_Game_Source.blend",
+      "bytes": 122150280,
+      "sha256": "578cdeaff4cbaaa86a6e58246bf834370df3d29cc25b575a98dab04f18c55024"
+    },
+    {
+      "path": ".local/vw-t2-20261028/T2_Game_Assets_20261028_R2/T2_Game_Source_READY.blend",
+      "bytes": 27855556,
+      "sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f"
+    },
+    {
+      "path": ".local/vw-t2-20261028/T2_Game_Assets_20261028_R2/T2_Prepared_Bake.blend",
+      "bytes": 99199049,
+      "sha256": "495f43866b7115788a845a398f4ac09bfded1783caa302c417d2971cccd75ba0"
+    },
+    {
+      "path": ".local/vw-t2-20261028/T2_Game_Assets_20261028_R2/reference/T2_Exterior_APPROVED_20261028.blend",
+      "bytes": 94757415,
+      "sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539"
+    },
+    {
+      "path": ".local/vw-t2-20261028/all-window-v7-input.blend",
+      "bytes": 72026769,
+      "sha256": "3f08a30edf155ad41837d5e99d014e0dc345d6585bfdc4c3276a16d7f7bc257c"
+    },
+    {
+      "path": ".local/vw-t2-20261028/all-window-v8-before-open.blend",
+      "bytes": 72026730,
+      "sha256": "c2a9f1616b9b4ee7f0780f5672a6e926ad59391bcc30af834d3ea1a5333dede0"
+    },
+    {
+      "path": ".local/vw-t2-20261028/assets-v1/medical_box/medical_box_2k.gltf",
+      "bytes": 8820,
+      "sha256": "ec45d44c872c8ccb963018d84a505738db095ab982b74d979a1d044166404a5e"
+    },
+    {
+      "path": ".local/vw-t2-20261028/assets-v1/metal_jerrycan_green/metal_jerrycan_green_2k.gltf",
+      "bytes": 9539,
+      "sha256": "e620aeea499506ef4e9df47f866bd1bbaf8ffe9667bb2af40270fa7b89187824"
+    },
+    {
+      "path": ".local/vw-t2-20261028/assets-v1/portable_generator/portable_generator_2k.gltf",
+      "bytes": 10130,
+      "sha256": "a756386bac40d0377e39c80933567a0ccb313da5281bb361cf56e059c36e2286"
+    },
+    {
+      "path": ".local/vw-t2-20261028/assets-v1/small_lpg_tank/small_lpg_tank_2k.gltf",
+      "bytes": 2792,
+      "sha256": "3d8b99dde2d93756b21a1b9f0990ced24097cfe9c6b0d2803e697b9b793e8e95"
+    },
+    {
+      "path": ".local/vw-t2-20261028/camp-v12-input.blend",
+      "bytes": 94741614,
+      "sha256": "7ff35a1d0e6e3adeb584c5a8f546c950d19c0ed2abda9d86a65757b584e51c58"
+    },
+    {
+      "path": ".local/vw-t2-20261028/conduit-v10-input.blend",
+      "bytes": 86651145,
+      "sha256": "4739fe2b1f1a7c9e9ec2741fb3484dde6054ccccc1a3d09dce6f51250617927d"
+    },
+    {
+      "path": ".local/vw-t2-20261028/electrical-boxes-source/inspection/Electrical_Original_Inspection.blend",
+      "bytes": 14677916,
+      "sha256": "35be12f3a0f334293606ffaaa23d6091720abe0bea2e1be5d25f69d08d511ec4"
+    },
+    {
+      "path": ".local/vw-t2-20261028/electrical-boxes-source/inspection-repro/Electrical_Original_Inspection.blend",
+      "bytes": 14677909,
+      "sha256": "b1a73c6607477d1380a54ac508d2bb074b441b833a69ae9649a45c05bf7d57ea"
+    },
+    {
+      "path": ".local/vw-t2-20261028/electrical-v9-input.blend",
+      "bytes": 72081156,
+      "sha256": "279f08ae87eaf83b7e635e3e08ab768ad34b5d6af87031d62382bd3baa98271d"
+    },
+    {
+      "path": ".local/vw-t2-20261028/exterior-v11-input.blend",
+      "bytes": 86698702,
+      "sha256": "debdc1811665db0eea2688dcd99b2692259f04ddaa503c39f7b8b6ab957792ec"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v1/T2_Atlased.blend",
+      "bytes": 122329246,
+      "sha256": "785de40aec0a03729b6837ffdd5ed4692ea8b0ab2e8ed1e8d6a47af7844d153d"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v1/T2_Game_Source.blend",
+      "bytes": 120858282,
+      "sha256": "2ccc03af822320dcef2e97ab26775624c4b8b331f14ab2f6927ebcccb066afc4"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v1/T2_Prepared_Bake.blend",
+      "bytes": 99189184,
+      "sha256": "7ce82fcdcefaaba0beb082f0e465dd332dfa5e7d9768a8c14f1a67d4e4d2e9cc"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v2/T2_Game_Source.blend",
+      "bytes": 120926499,
+      "sha256": "ec756336bb9a2876611ec69ceec2bb37b0563d9a58f144c4dc21bf9667fa6810"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v2/T2_Prepared_Bake.blend",
+      "bytes": 99189243,
+      "sha256": "42624a4db84411e71bc6382aa1e1af01072c4c00e34122064ebc8f4733f7e1b2"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v3/T2_Game_Source.blend",
+      "bytes": 121126623,
+      "sha256": "a67222b6cd4dfa97837d7718f16292e304bf4b2eade1ad46851cfb59213b42a0"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v3/T2_Game_Source_READY.blend",
+      "bytes": 26896883,
+      "sha256": "8fe80f51ab95bf0dd01f9c3134f8299746f061c672cade3ff65a625382777c67"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v4/T2_Atlased.blend",
+      "bytes": 122330065,
+      "sha256": "25d213c4c0deb38a195c12593cf8061694848bc5a9834a3e5614e16848d68187"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v4/T2_Game_Source.blend",
+      "bytes": 122048367,
+      "sha256": "4be69b4f10bc132178b83e24c7e35c26a0d95d397595374c6c924d46d7d486d6"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v5/T2_Atlased.blend",
+      "bytes": 122342883,
+      "sha256": "687b0f2e7eef749b93bed1f1fa0c3923b4fccb3be35ed266eefbcf0c9ddbf7cb"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v5/T2_Game_Source.blend",
+      "bytes": 121113288,
+      "sha256": "8c592512ca75216f8ac9d35efc42d20e3abca42b3494f1fe3a6681618aed27c7"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v6/T2_Atlased.blend",
+      "bytes": 122342128,
+      "sha256": "c35a47750bba1e68ad8de52f465174a005332ea80ec656b1b19fe7c1605ad4f5"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v6/T2_Game_Source.blend",
+      "bytes": 122192202,
+      "sha256": "cf35e91a7f7a4f519f97c7bb81f727503bb7ac4f7020cc8c50a42dc8d12d5524"
+    },
+    {
+      "path": ".local/vw-t2-20261028/game-assets-v6/T2_Game_Source_READY.blend",
+      "bytes": 27884474,
+      "sha256": "47d105e0237b7140ce324caf23694c8e1005231e9326dbbc845871e6d914eb0e"
+    },
+    {
+      "path": ".local/vw-t2-20261028/no-shovel-v13-input.blend",
+      "bytes": 94763879,
+      "sha256": "e869968dbcc9b2dc2ac35e2db78c2d25e360562703a4fb990edea6dd5b642d5e"
+    },
+    {
+      "path": ".local/vw-t2-20261028/roof-awning-v6-before-open.blend",
+      "bytes": 79850127,
+      "sha256": "20df8fb7a57cf8f36500a6847ef368385ac51a350c0b1d4d00164848ea5bb314"
+    },
+    {
+      "path": ".local/vw-t2-20261028/roof-awning-v6-input.blend",
+      "bytes": 79850021,
+      "sha256": "0677051893d83a055bf7e7171d51bc7ed50c426032869d3823d6713513988310"
+    },
+    {
+      "path": ".local/vw-t2-20261028/source-review-v1/T2_Source_Review.blend",
+      "bytes": 17315549,
+      "sha256": "7a42c244a3c43e3514396f88c8f8b58a45a35bb50ebe3c31635a949ded97172a"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v1/T2_Survival_Review_v1.blend",
+      "bytes": 53559022,
+      "sha256": "4ae5b3c96242fe2a1f4bc0a1afc0cfa696b984d2cbc7fb2aa9de4c54f45b9325"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v10/T2_Survival_Review.blend",
+      "bytes": 86702076,
+      "sha256": "2079e12c0f66e47dce3172101c67fe67e4b22aff77936665f71cacd8140a111d"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v11/T2_Survival_Review.blend",
+      "bytes": 94742210,
+      "sha256": "97fdbf91b5f7ed36ad0fcff50842b4e326e83ce26252c0a9bf4f803ca76e0015"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v12/T2_Survival_Review.blend",
+      "bytes": 94769236,
+      "sha256": "4195064bae39f7c62d05b73651e69b98c090d13fc97aa85bb44a40c4cdc06036"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v13/T2_Exterior_APPROVED_20261028.blend",
+      "bytes": 94757415,
+      "sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v13/T2_Survival_Review.blend",
+      "bytes": 94757415,
+      "sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v2/T2_Survival_Review.blend",
+      "bytes": 53585952,
+      "sha256": "c87b5796c4e679a1497fe15711d1d34390491993887209ed3406a28b3f7b8622"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v3/T2_Survival_Review.blend",
+      "bytes": 53585595,
+      "sha256": "b32a2a3e245c641967c96032958224c2339a6f69decf619f2d499f4ac1dada1d"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v4/T2_Survival_Review.blend",
+      "bytes": 79618779,
+      "sha256": "df90d7903034aab9731c75fc84bd0f76a1e4831631eb7501876963cfde292d7e"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v5/T2_Survival_Review.blend",
+      "bytes": 79827661,
+      "sha256": "cc4933beb3bd5e2f88598d00aa841fb834023d7dda6d7d39ddcc398a902ce842"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v6/T2_Survival_Review.blend",
+      "bytes": 72031936,
+      "sha256": "04e7661b8948148591473192277436b16f35ee41cb9518e1f62f51241e2df02d"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v7/T2_Survival_Review.blend",
+      "bytes": 72080968,
+      "sha256": "b269588011e575dfef06099eef40062ad95f77243ef40a43e60c7758935dfe0b"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v8/T2_Survival_Review.blend",
+      "bytes": 72081319,
+      "sha256": "4fe0793af64c0649b67ba34c53985d4120db42cd1851e8e1ca6c8ea5dfc23481"
+    },
+    {
+      "path": ".local/vw-t2-20261028/survival-review-v9/T2_Survival_Review.blend",
+      "bytes": 86652532,
+      "sha256": "97af97cebabad7dfee9d5f8917fde914ff508865b0f239a331752b6ffbfe92b0"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/crowd-248-review-v1/T2_Foggy_Neighborhood_248_REVIEW.blend",
+      "bytes": 32174142,
+      "sha256": "d2c3b4a824f67cda7aeec7dd29d38af185d1f06284f8f833fa88cd5b0247c237"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/expanded-v1/T2_Distant_Moon_Expanded.blend",
+      "bytes": 31369793,
+      "sha256": "908c10ea3d839979b3f66d98d0fae9f3e7ed19f97ffbde134c86a496cb19a9de"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/expanded-v2/T2_Distant_Moon_Expanded.blend",
+      "bytes": 31374094,
+      "sha256": "cb7d73502da507d3d00fbfee4f1ba080f71e448f0cef7315f017f90b174f1bd7"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/expanded-v4/T2_Distant_Moon_Crowd.blend",
+      "bytes": 31901319,
+      "sha256": "8af880c9780e642ba4551252038afc42a4a9118c5f6100388bb5cc2bbac405f9"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/final-v1/T2_Quiet_Tense_Wallpaper.blend",
+      "bytes": 31118288,
+      "sha256": "19a66d53d3d814b05be65b2725c84ae4f2df9d9528745327b13648473f0f2628"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/final-v2/T2_Quiet_Tense_Wallpaper.blend",
+      "bytes": 31118900,
+      "sha256": "95ecaf732dfe08b1ec24464b88680800072e96f31429926ba4d02d3e7eda5216"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/neighborhood-blood-v1/T2_Foggy_Neighborhood_Bloody_Roads.blend",
+      "bytes": 32088713,
+      "sha256": "fa7dc9bfeb6693e5ede804361bd84d8a75eccbe92403b676681e17cf148d3182"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/neighborhood-final-v1/T2_Foggy_Neighborhood.blend",
+      "bytes": 31961510,
+      "sha256": "895c65c02b536d9338abba4f382e4d13ff0b3c22a24abc1596c289986ed8aa1f"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/neighborhood-final-v2/T2_Foggy_Neighborhood.blend",
+      "bytes": 32090134,
+      "sha256": "02995ea32f300c34960ff00dfac75f358dcd35710fbe8b8bad454e9b9c1a8d6b"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/neighborhood-v2/T2_Foggy_Neighborhood.blend",
+      "bytes": 31957434,
+      "sha256": "4536ea83b50a581d960cb9db97f2eb50b064e64e7c11b9d7c7fb9e3c43d2bd51"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/neighborhood-v3/T2_Foggy_Neighborhood.blend",
+      "bytes": 31960855,
+      "sha256": "7dd7570d018fa1513976db4f73ec45435f80b4f25c2e97460eadd38ebf31212e"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/paired-248-v1/T2_Paired_Wallpapers.blend",
+      "bytes": 32177059,
+      "sha256": "3d58d8e84988b6a6f669f89bc21065d2c931b06cffe5d2cb3be254e6af675283"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/paired-248-v1/T2_Paired_Wallpapers.blend1",
+      "bytes": 32175609,
+      "sha256": "d7e5f09def7c92570f7920f83ca8a2d8940ed2a11573c6ae62b317833fb72387"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/photo-final-v1/T2_Distant_Moon_Wallpaper.blend",
+      "bytes": 31893566,
+      "sha256": "e876c34f1ab8973b799cb50a6ed8756ff1ef9b029bd5568c7cb9fecbfc7a6b5e"
+    },
+    {
+      "path": ".local/vw-t2-wallpaper-20261029/scene-v2/T2_Quiet_Tense_Wallpaper.blend",
+      "bytes": 31120612,
+      "sha256": "2b3f413338585bc1397fac6f8dd836ae43d70a2f3cd97e4efbfd0569b45f75b0"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/critical-brew-hd-v001/Cortado_CriticalBrew_HD.blend",
+      "bytes": 1399252,
+      "sha256": "6cd2fd3b57058a981b1aa1860f4cc1f51e4e809053878517a9a5e9f056db8c5f"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v001/Cortado_Nightcap_HD.blend",
+      "bytes": 807301,
+      "sha256": "b2b5b25c0991a6e43a33ea1fd0b544883fbfeca6f8dc8b57b5e4fe076b0dc955"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v001/Cortado_Nightcap_HD.blend1",
+      "bytes": 804583,
+      "sha256": "e3163ebd4a13918b83fc04bb92691042f43c1877f0e36c2d2ea451990d9e4b4b"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v002-dark-roof/Cortado_Nightcap_HD.blend",
+      "bytes": 810391,
+      "sha256": "2f68173bc5ae53c260534c17225a1511736b7d5bc07d81c417d451f1fb407d19"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v002-dark-roof/Cortado_Nightcap_HD.blend1",
+      "bytes": 811183,
+      "sha256": "07d6fb5201384992e661de05e538a23f11aae57ba41b77a0f5d86794ca880e81"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend",
+      "bytes": 1103714,
+      "sha256": "f5e08c50a2ac8ae2290b8bd2fe81714a5eb38ddc870fc79901d221863a5e7672"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend1",
+      "bytes": 1096144,
+      "sha256": "ac541aa09c8bbc9ff3e6feca24e46eb291c2ff1fe733544da398d80f4903d36c"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v003-wide-cab-windows/pre-window-edit.blend",
+      "bytes": 812566,
+      "sha256": "2d881804515fad6e55e9ce9d18413cde88f5eec3f05622a4b3926c79e7e5b42f"
+    },
+    {
+      "path": "art/history/cortado/clark-cortez-study/outputs/sunbrew-hd-v001/Cortado_Sunbrew_HD.blend",
+      "bytes": 1079715,
+      "sha256": "fc22513f9334280f528a1777d1dbf167a0139b657b1722ba0a480003e26b04b9"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Nightcap_APPROVED_20261026.blend",
+      "bytes": 2018659,
+      "sha256": "feb51ffa2aa423aefa7b5c528887a186b43ecbd8169b8a68ee177f85515d6b79"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Compact_Rack_Preview.blend",
+      "bytes": 1596156,
+      "sha256": "499ab0c0cc25d3b17b2d8c5b3dd2fb02bbd109131d405ecdc6be6bb84a2eed73"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Compact_Rack_Preview.blend1",
+      "bytes": 1617600,
+      "sha256": "284cb036f559c592dff9541c2760cbb957f213debf6ad4e3b780ecb3ebd48d3d"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Door_Refinement.blend",
+      "bytes": 1827231,
+      "sha256": "292e01e608216fa1b7f258511c480a3166cece79652b609dfa21ca1bb82d0f14"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Door_Refinement.blend1",
+      "bytes": 1596416,
+      "sha256": "028e4a6c31b2334b0fdb871de65ce7c7ec9fc16a3141082c5424633fa85d44d2"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Raked_Windshield.blend",
+      "bytes": 2018397,
+      "sha256": "4572bd7332486f0a1c6d9e3f6dda9b1b74fc9b203b0ca466b77e801d79936f14"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Raked_Windshield.blend1",
+      "bytes": 1827245,
+      "sha256": "968aea55b5d341caa7b3f2ea0617af777a8c47ce175b1593fb26e7fe0c3eef08"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Roof_Rack_Study.blend",
+      "bytes": 1286987,
+      "sha256": "acacaf0c2ef28d38961926714b9ffbe28856253fc22eca8ed321937b997a5c1a"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Roof_Rack_Study.blend1",
+      "bytes": 1115798,
+      "sha256": "848e08322c224c4f2357c1318ca66d087fc874ad2f7feb783152c952a3259b9e"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Roof_Rack_Study_Compact.blend",
+      "bytes": 1451375,
+      "sha256": "4922c8fb4651c7e4ced8a8d9dfecd88830f9430ee2434fb02c409bf157bcaf37"
+    },
+    {
+      "path": "art/history/cortado/roof-rack-study/Cortado_Roof_Rack_Study_Compact.blend1",
+      "bytes": 1451463,
+      "sha256": "54dfd2be611a5a1d15559efd062b405ee9e7c780dff72b1ac267641c10b4ece8"
+    },
+    {
+      "path": "art/history/nomad/monster-rv-sketch-v1/Compact_Monster_RV_Sketch_v1.blend",
+      "bytes": 359656,
+      "sha256": "bccf5e4af12f2ce231f5626d00522f63786d7f69828cd4be84384e6b51f058b7"
+    }
+  ],
+  "unpacked_resources_preserved": [
+    "/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/mods/Workshop_3614034284_85chevyStepVan/media/textures/Vehicles/Vehicles_85chevyStepVan_Interior.png",
+    "/Users/visinescu/Applications/PZ Testing/Sessions/RVInteriorRepairTour_20261021/UserData/mods/Workshop_3614034284_85chevyStepVan/media/textures/Vehicles/Vehicles_85chevyStepVan_Roof.png",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/blue_metal_plate/blue_metal_plate_diff_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/blue_metal_plate/blue_metal_plate_disp_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/blue_metal_plate/blue_metal_plate_nor_gl_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/blue_metal_plate/blue_metal_plate_rough_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/denim_fabric_06/denim_fabric_06_diff_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/denim_fabric_06/denim_fabric_06_disp_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/denim_fabric_06/denim_fabric_06_nor_gl_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/denim_fabric_06/denim_fabric_06_rough_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/rubber_tiles/rubber_tiles_diff_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/rubber_tiles/rubber_tiles_disp_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/rubber_tiles/rubber_tiles_nor_gl_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/rubber_tiles/rubber_tiles_rough_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/rust_coarse_01/rust_coarse_01_diff_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/rust_coarse_01/rust_coarse_01_disp_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/rust_coarse_01/rust_coarse_01_nor_gl_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/vw-t2-20261028/assets-v1/rust_coarse_01/rust_coarse_01_rough_2k.jpg",
+    "/Users/visinescu/Zomboid/mods/RVInteriorRepair/common/media/textures/Vehicles/NW_ANomad_Shell.png"
+  ]
+}
