@@ -6,6 +6,15 @@ work. Apply the technical lessons to each vehicle's own approved design and
 native contracts. Repository and sandbox `AGENTS.md` instructions still govern
 scope, authorization, saves, deployment and attribution.
 
+## Source relocation — 31 October 2026
+
+External Cortado design workspaces and the earlier approved roof-rack master
+now live under `art/history/cortado/`. See the
+[consolidation record](development-consolidation-20261031.md) for exact old/new
+paths, SHA-256 receipts and retained scope. Historical records retain their
+original paths. Current hash-pinned `.local/` sources have not moved; use the
+family's current manifest for exports. No runtime payload or save changed.
+
 ## Start a vehicle session
 
 1. Inspect Git status and recent commits before writing. Other chats may share

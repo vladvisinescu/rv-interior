@@ -1,0 +1,28 @@
+{
+  "variant": "sunbrew",
+  "title": "65 Cortado Sunbrew",
+  "model": "Cortado_Sunbrew_HD.blend",
+  "model_sha256": "fc22513f9334280f528a1777d1dbf167a0139b657b1722ba0a480003e26b04b9",
+  "source_master_sha256": "f5e08c50a2ac8ae2290b8bd2fe81714a5eb38ddc870fc79901d221863a5e7672",
+  "root": "65 Cortado Sunbrew",
+  "renderable_objects": 1090,
+  "decoration_objects": 8,
+  "geometry": "Approved v003 chassis; only paint/decal geometry added",
+  "render_engine": "CYCLES",
+  "game_runtime_verified": false,
+  "renders": [
+    {
+      "file": "sunbrew-front.png",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "3b3c86ea9088ee6a9aace4195f98d94779ff33de4ff121e94dbeebf332eb586d"
+    },
+    {
+      "file": "sunbrew-rear.png",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "98d5d098717d09c64ddde17912dade8dfeb9a7a4a5e2f4c1f2dda33ae98937a3"
+    }
+  ],
+  "native_asset_status": "Exported and host-checked; native scene acceptance pending"
+}

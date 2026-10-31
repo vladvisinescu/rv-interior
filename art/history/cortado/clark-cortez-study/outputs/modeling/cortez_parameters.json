@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "subject": "Soul of a Seeker 1965 Clark Cortez exterior study",
+  "source_url": "https://soulofaseeker.com/our-1965-clark-cortez/",
+  "photo_urls": [
+    "https://soulofaseeker.com/wp-content/uploads/2019/07/Outside.jpg",
+    "https://soulofaseeker.com/wp-content/uploads/2019/07/Outside2.jpg",
+    "https://soulofaseeker.com/wp-content/uploads/2019/07/Outside3.jpg",
+    "https://soulofaseeker.com/wp-content/uploads/2019/07/Outside5.jpg",
+    "https://soulofaseeker.com/wp-content/uploads/2019/07/Outside6.jpg"
+  ],
+  "owner_reported_m": {
+    "overall_length": 5.6134,
+    "body_width": 2.3368,
+    "overall_width": 2.794,
+    "overall_height": 2.3876,
+    "wheelbase": 3.048
+  },
+  "estimated_m": {
+    "body_length": 5.3134,
+    "body_bottom": 0.34,
+    "wall_top": 2.08,
+    "roof_crown": 2.22,
+    "shell_thickness": 0.035,
+    "front_overhang": 1.22,
+    "tire_radius": 0.365,
+    "tire_width": 0.24,
+    "wheel_track": 1.92,
+    "arch_radius": 0.435,
+    "visor_projection": 0.12,
+    "window_bottom": 1.28,
+    "window_top": 1.94,
+    "living_window_front": -1.12,
+    "living_window_rear": 1.0,
+    "cab_window_front": -2.43,
+    "cab_window_rear": -1.33,
+    "rear_door_center_x": -0.23,
+    "rear_door_width": 0.8
+  },
+  "barricades": {
+    "default": "basic",
+    "scope": "living windows on both sides and rear door glass; cab glass stays clear",
+    "design": "rough timber boards, two plain vertical straps per window, visible fasteners; no engineered armor frame"
+  },
+  "uncertainties": [
+    "Owner overall height may include roof fittings; do not extrude the shell to that height.",
+    "Length endpoints are unknown. Bumper envelope targets reported length; rear spare can extend beyond it.",
+    "All estimated_m values are provisional modeling choices, not measured factory specifications.",
+    "Roof equipment sizes and locations, glazing rake, corner radii and service fittings need photo review.",
+    "Barricades are the user's requested modification, not an original Clark feature."
+  ],
+  "palettes": {
+    "light": {
+      "body": [
+        0.48,
+        0.22,
+        0.095
+      ],
+      "upper": [
+        0.42,
+        0.17,
+        0.07
+      ],
+      "stripe": [
+        0.8,
+        0.72,
+        0.55
+      ],
+      "accent": [
+        0.67,
+        0.47,
+        0.28
+      ],
+      "accent_light": [
+        0.86,
+        0.76,
+        0.57
+      ],
+      "description": "Faded orange and cream; approximate linear RGB, visually match the approved image.",
+      "roof": [
+        0.76,
+        0.7,
+        0.56
+      ]
+    },
+    "dark": {
+      "body": [
+        0.115,
+        0.073,
+        0.105
+      ],
+      "upper": [
+        0.064,
+        0.052,
+        0.066
+      ],
+      "stripe": [
+        0.74,
+        0.67,
+        0.58
+      ],
+      "accent": [
+        0.27,
+        0.2,
+        0.26
+      ],
+      "accent_light": [
+        0.46,
+        0.35,
+        0.43
+      ],
+      "description": "Faded plum and lavender; approximate linear RGB, visually match the approved image.",
+      "roof": [
+        0.37,
+        0.29,
+        0.36
+      ]
+    }
+  },
+  "approved_design_manifest": "../approved-designs.json",
+  "implementation_note": "Early body blockout with basic barricades only; full approved upgrade geometry pending."
+}

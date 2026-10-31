@@ -1,0 +1,20 @@
+{
+  "commit": "d80ed58",
+  "variant": "65 Cortado Nightcap",
+  "vehicle_id": "Base.Cortado65Nightcap",
+  "host_specs": {
+    "lua": 20,
+    "python": 12
+  },
+  "mac_native": "isolated Run31; 1280x800 review; fridge power, save/reload, driver, driving and headlights checked",
+  "deployment": {
+    "mac": "checksum verified; default disabled",
+    "steam_deck": "common and 42 checksums verified; already enabled; game not launched"
+  },
+  "remaining_runtime_checks": [
+    "Steam Deck controller and performance",
+    "multiplayer furniture replication"
+  ],
+  "graphics": "softer asset shading/trim and fewer subpixel wires; full-scene anti-aliasing not added",
+  "test_cleanup": "normal save/quit; helper removed; backed-up options/latestSave restored"
+}

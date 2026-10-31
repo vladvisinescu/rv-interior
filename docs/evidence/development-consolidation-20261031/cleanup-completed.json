@@ -1,0 +1,188 @@
+[
+  {
+    "path": ".local/cortado-acceptance-20261028/runtime-run69/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/cortado-bodywork-20261027/runtime-handedness/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/cortado-bodywork-20261027/runtime-readability/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/cortado-collision-20261028/runtime-run65/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/cortado-crash-visuals-20261028/runtime-run67/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/cortado-crash-visuals-20261028/runtime-run68/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/cortado-impact-20261028/runtime-run66/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/cortado-light-loot-20261028/runtime-run70/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-bodywork-20261027/runtime/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-contact-20261027/runtime/payload-before",
+    "files": 496,
+    "bytes": 105980054,
+    "inventory_sha256": "6f87b57385d2e60298e1515e01702ff7e568f5621667b5b1655e1bf5584d7bf4"
+  },
+  {
+    "path": ".local/motorhome-door-fit-20261027/runtime/payload-before",
+    "files": 517,
+    "bytes": 124676536,
+    "inventory_sha256": "d99e2499ebd062e3635e907257bc3cdf1ec64614a2f6dbe2a0732cba12b780e3"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run52/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run53/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run54/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run55/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run58/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run60/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run61/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run62/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run63/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-interiors-20261027/runtime-run64/payload-before",
+    "files": 571,
+    "bytes": 128899008,
+    "inventory_sha256": "d45640785fe7275d354ae3986ff99167577553e6261eaa24c4713f3ebccf874f"
+  },
+  {
+    "path": ".local/motorhome-refinement-20261026/runtime/payload-before",
+    "files": 496,
+    "bytes": 105980054,
+    "inventory_sha256": "6f87b57385d2e60298e1515e01702ff7e568f5621667b5b1655e1bf5584d7bf4"
+  },
+  {
+    "path": ".local/motorhome-transfer-20261026/runtime/payload-before",
+    "files": 496,
+    "bytes": 105980054,
+    "inventory_sha256": "6f87b57385d2e60298e1515e01702ff7e568f5621667b5b1655e1bf5584d7bf4"
+  },
+  {
+    "path": ".local/pycache",
+    "files": 176,
+    "bytes": 1931655,
+    "inventory_sha256": "37965593fc377dfb8dd8d7a937224d02d8def1b1b884f93199e767779cee3aa9"
+  },
+  {
+    "path": ".local/python-cache",
+    "files": 49,
+    "bytes": 636108,
+    "inventory_sha256": "0481cf3cf9b053167d4c5a5e1c0d7333ee93201e722856820df48c3372252783"
+  },
+  {
+    "path": "scripts/__pycache__",
+    "files": 1,
+    "bytes": 12833,
+    "inventory_sha256": "03c928cb8993ccf1a51a3f5fba991fb7cb46cb81b7e467186c0f48799e64030b"
+  },
+  {
+    "path": "tests/__pycache__",
+    "files": 3,
+    "bytes": 9312,
+    "inventory_sha256": "1e399599c43a7a94f13b420eb62ef1af194123418bd1164218e2d34c24a361b6"
+  },
+  {
+    "path": "tools/cortado/__pycache__",
+    "files": 7,
+    "bytes": 52303,
+    "inventory_sha256": "edbf5c855862b2fce6a957316a80c4ca74716b641cde2f160add261af33397d2"
+  },
+  {
+    "path": "tools/cortado/doors/__pycache__",
+    "files": 3,
+    "bytes": 124094,
+    "inventory_sha256": "f33d2cb04ef2caf0a9c745a54da612a2fed42276f99db7e3d81c984ebef8edd6"
+  },
+  {
+    "path": "tools/motorhome/__pycache__",
+    "files": 9,
+    "bytes": 68527,
+    "inventory_sha256": "28dc33d0519687be1fd32995bb33a8862ca0e8eba72c97d682fa4c501dd6f933"
+  }
+]

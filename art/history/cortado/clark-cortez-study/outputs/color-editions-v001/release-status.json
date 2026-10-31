@@ -1,0 +1,16 @@
+{
+  "commit": "d865e47",
+  "variants": [
+    "Base.Cortado65Sunbrew",
+    "Base.Cortado65CriticalBrew"
+  ],
+  "host_specs": {
+    "lua": 20,
+    "python": 13
+  },
+  "shader_check": "macOS offscreen OpenGL compile/link/framebuffer checks passed",
+  "native_scene_acceptance": "pending for both new editions and satin shader candidate",
+  "deployment": "Mac and Deck common/42 checksum verified; no game launched, saves edited or enabled-mod lists changed",
+  "nightcap": "accepted mesh/script/atlases/shaders preserved byte-for-byte",
+  "hd_previews": "separate Blender Cycles renders, not native game shader screenshots"
+}

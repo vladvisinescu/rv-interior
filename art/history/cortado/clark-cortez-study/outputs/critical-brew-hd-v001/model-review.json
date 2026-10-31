@@ -1,0 +1,28 @@
+{
+  "variant": "critical_brew",
+  "title": "65 Cortado Critical Brew",
+  "model": "Cortado_CriticalBrew_HD.blend",
+  "model_sha256": "6cd2fd3b57058a981b1aa1860f4cc1f51e4e809053878517a9a5e9f056db8c5f",
+  "source_master_sha256": "f5e08c50a2ac8ae2290b8bd2fe81714a5eb38ddc870fc79901d221863a5e7672",
+  "root": "65 Cortado Critical Brew",
+  "renderable_objects": 1858,
+  "decoration_objects": 776,
+  "geometry": "Approved v003 chassis; only paint/decal geometry added",
+  "render_engine": "CYCLES",
+  "game_runtime_verified": false,
+  "renders": [
+    {
+      "file": "critical_brew-front.png",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "56bf29f3ec03a3f18608f1aedae37fcd9ae5902cccbe1fc16520e9e38862038c"
+    },
+    {
+      "file": "critical_brew-rear.png",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "ae17a8259886830ac767e4982729f5824dece3045a8399d745ae09e09efac6c1"
+    }
+  ],
+  "native_asset_status": "Exported and host-checked; native scene acceptance pending"
+}

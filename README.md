@@ -32,6 +32,10 @@ redesigns and integrations require a separate decision.
 - `scripts/`: local validation and guarded preview deployment.
 - `tests/`: focused host regression checks as repairs are implemented.
 - `docs/`: compatibility investigation, validation scope and handoff notes.
+- `art/`: consolidated historical artwork and original acquisition archives;
+  see [artwork index](art/README.md) and the
+  [verified consolidation record](docs/development-consolidation-20261031.md).
+  Current hash-pinned editable masters under `.local/` retain their paths.
 
 The full vanilla addon is preserved under `upstream/` and is not packaged as an
 active addon. The repair includes the vanilla Chevalier Step Van family with its

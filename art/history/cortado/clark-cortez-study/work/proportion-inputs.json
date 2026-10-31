@@ -1,0 +1,21 @@
+{
+  "subject": "Soul of a Seeker 1965 Clark Cortez",
+  "source_url": "https://soulofaseeker.com/our-1965-clark-cortez/",
+  "evidence_type": "owner_reported_dimensions_not_factory_drawings",
+  "units": "meters",
+  "overall_length": 5.6134,
+  "body_width_excluding_mirrors": 2.3368,
+  "overall_width": 2.794,
+  "overall_height": 2.3876,
+  "wheelbase": 3.048,
+  "unresolved": [
+    "Whether overall height includes roof equipment",
+    "Which attachments are included in overall length",
+    "Front and rear overhang split",
+    "Wheel track and tire dimensions",
+    "Roof crown and corner radii",
+    "Precise roof equipment positions"
+  ],
+  "axes": {"X": "width", "Y": "length_front_negative", "Z": "up"},
+  "live_blender_available": false
+}

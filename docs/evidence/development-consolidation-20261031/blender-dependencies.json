@@ -1,0 +1,257 @@
+[
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/critical-brew-hd-v001/Cortado_CriticalBrew_HD.blend",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v001/Cortado_Nightcap_HD.blend",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v001/Cortado_Nightcap_HD.blend1",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v002-dark-roof/Cortado_Nightcap_HD.blend",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v002-dark-roof/Cortado_Nightcap_HD.blend1",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend1",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/nightcap-hd-v003-wide-cab-windows/pre-window-edit.blend",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/clark-cortez-study/outputs/sunbrew-hd-v001/Cortado_Sunbrew_HD.blend",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Nightcap_APPROVED_20261026.blend",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Compact_Rack_Preview.blend",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Compact_Rack_Preview.blend1",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Door_Refinement.blend",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Door_Refinement.blend1",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Raked_Windshield.blend",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Nightcap_Raked_Windshield.blend1",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Roof_Rack_Study.blend",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Roof_Rack_Study.blend1",
+    "dependencies": []
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Roof_Rack_Study_Compact.blend",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/cortado/roof-rack-study/Cortado_Roof_Rack_Study_Compact.blend1",
+    "dependencies": [
+      {
+        "kind": "images",
+        "name": "Generator",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/models_X/WorldItems/../../../textures/PNGs/Generator.png",
+        "packed": false,
+        "exists": false,
+        "unpacked_reference_to_removal_target": false
+      },
+      {
+        "kind": "images",
+        "name": "PZ Generator native texture - packed study copy",
+        "path": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "resolved": "/Users/visinescu/Applications/PZ Testing/Game/PZ Testing.app/Contents/Java/media/textures/WorldItems/Generator.png",
+        "packed": true,
+        "exists": true,
+        "unpacked_reference_to_removal_target": false
+      }
+    ]
+  },
+  {
+    "file": "art/history/nomad/monster-rv-sketch-v1/Compact_Monster_RV_Sketch_v1.blend",
+    "dependencies": []
+  }
+]

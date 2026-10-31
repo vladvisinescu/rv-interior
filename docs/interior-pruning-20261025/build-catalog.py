@@ -78,6 +78,7 @@ html=html.replace("    const levels=[...new Set(u.cells.map(c=>c.z))];", "    co
 html=html.replace('u.cells.filter(c=>c.z===z)','viewCells.filter(c=>c.z===z)').replace('x===u.entry[0]&&y===u.entry[1]&&z===u.entry[2]','x===viewEntry[0]&&y===viewEntry[1]&&z===viewEntry[2]').replace("const rows=u.cells.filter(c=>c.objects.length)","const rows=viewCells.filter(c=>c.objects.length)")
 html=html.replace('CATALOG_DATA',json.dumps(body,separators=(',',':')).replace('</','<\\/'))
 (OUT/'inline-view.html').write_text(html)
-base=Path('/Users/visinescu/.codex/visualizations/2026/10/24/01a16fc8-15e3-7040-aec6-637b2c8d3088')
+base=ROOT/'docs/catalogs/interiors'
+base.mkdir(parents=True,exist_ok=True)
 (base/'nomad-pruned-interiors.html').write_text(html)
 print('Active catalogue:',len(active),'designs;',len(html.encode()),'inline bytes; L106 refreshed from compiled six-crate home; historical catalogue unchanged')

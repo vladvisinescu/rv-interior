@@ -1,0 +1,55 @@
+{
+  "family_name": "Cortado",
+  "family_name_status": "user specified",
+  "maximum_paint_variants": 3,
+  "suffix_status": "working name proposals",
+  "variants": [
+    {
+      "key": "light",
+      "game_name": "65 Cortado Sunbrew",
+      "meaning": "Warm, sunny coffee wordplay for the faded orange and cream paint.",
+      "image": "concepts/cortez-upgraded-faded-orange-v001.png",
+      "visual_status": "approved",
+      "image_sha256": "a6bd0dcc936d34c83587ad13825683f9e5f186303bed5d651b37acfe05cbadfc",
+      "model": "sunbrew-hd-v001/Cortado_Sunbrew_HD.blend",
+      "native_scene_status": "pending; host/offscreen shader checks passed"
+    },
+    {
+      "key": "dark",
+      "game_name": "65 Cortado Nightcap",
+      "meaning": "An after-dark drink name for faded plum and lavender.",
+      "image": "concepts/cortez-upgraded-faded-purple-v001.png",
+      "visual_status": "approved",
+      "image_sha256": "313d92b69bfecaf466b82e5eb9c07328d2754a7a15dfc4fa748a3d806c9ebb84",
+      "model": "nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend",
+      "native_scene_status": "accepted in isolated Mac"
+    },
+    {
+      "key": "hobby",
+      "game_name": "65 Cortado Critical Brew",
+      "meaning": "Coffee plus a tabletop critical hit; the enthusiast hobby camper.",
+      "image": "concepts/cortado-critical-brew-v002-subtle.png",
+      "visual_status": "approved",
+      "decorations": [
+        "Mostly plain faded teal and warm cream panels",
+        "Restrained period stripes with fine geometric pinlines",
+        "One small rear constellation and an understated orbital curve",
+        "A small cluster of hobby badges near a service hatch"
+      ],
+      "palette": "Faded petrol teal, midnight blue, warm cream, ochre and dusty coral",
+      "image_sha256": "390b95fa786d9153bde026634be1ceca9f7f3b234b69f06799893e0bf9c53e30",
+      "previous_image": "concepts/cortado-critical-brew-v001.png",
+      "avoid": [
+        "Large rockets and planets",
+        "Star fields covering the body",
+        "Obvious pixel characters or large dice",
+        "Icons on every armor panel",
+        "Loud themed attraction or fandom-wrap appearance"
+      ],
+      "approval_note": "User approved the toned-down v002 on 2026-10-25 and requested previews only while waiting for Blender go.",
+      "model": "critical-brew-hd-v001/Cortado_CriticalBrew_HD.blend",
+      "native_scene_status": "pending; host/offscreen shader checks passed"
+    }
+  ],
+  "blender_status": "All three HD paint editions built; Nightcap master/live session preserved."
+}

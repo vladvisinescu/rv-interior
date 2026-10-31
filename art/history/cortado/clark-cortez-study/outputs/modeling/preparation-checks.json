@@ -1,0 +1,230 @@
+{
+  "validation": "Python syntax and standard-Python dry runs only; Blender not launched",
+  "cases": [
+    {
+      "output": "/Users/visinescu/Documents/Codex/2026-10-25/clark-cortez-study/outputs/blockout-v001",
+      "plan": {
+        "subject": "Soul of a Seeker 1965 Clark Cortez exterior study",
+        "axes": "X width (driver +X), front -Y, Z up",
+        "owner_reported_m": {
+          "overall_length": 5.6134,
+          "body_width": 2.3368,
+          "overall_width": 2.794,
+          "overall_height": 2.3876,
+          "wheelbase": 3.048
+        },
+        "provisional_estimated_m": {
+          "body_length": 5.3134,
+          "body_bottom": 0.34,
+          "wall_top": 2.08,
+          "roof_crown": 2.22,
+          "shell_thickness": 0.035,
+          "front_overhang": 1.22,
+          "tire_radius": 0.365,
+          "tire_width": 0.24,
+          "wheel_track": 1.92,
+          "arch_radius": 0.435,
+          "visor_projection": 0.12,
+          "window_bottom": 1.28,
+          "window_top": 1.94,
+          "living_window_front": -1.12,
+          "living_window_rear": 1.0,
+          "cab_window_front": -2.43,
+          "cab_window_rear": -1.33,
+          "rear_door_center_x": -0.23,
+          "rear_door_width": 0.8
+        },
+        "front_axle_y": -1.5867000000000002,
+        "rear_axle_y": 1.4612999999999998,
+        "wheelbase_m": 3.048,
+        "wheel_count": 4,
+        "barricades": "basic",
+        "palette": "light",
+        "paint_description": "Faded orange and cream; approximate linear RGB, visually match the approved image.",
+        "barricaded_windows": [
+          "driver living",
+          "passenger living",
+          "rear door"
+        ],
+        "cab_glass_clear": true,
+        "uncertainties": [
+          "Owner overall height may include roof fittings; do not extrude the shell to that height.",
+          "Length endpoints are unknown. Bumper envelope targets reported length; rear spare can extend beyond it.",
+          "All estimated_m values are provisional modeling choices, not measured factory specifications.",
+          "Roof equipment sizes and locations, glazing rake, corner radii and service fittings need photo review.",
+          "Barricades are the user's requested modification, not an original Clark feature."
+        ],
+        "execution": "separate background Blender only; no live scene or game access"
+      }
+    },
+    {
+      "output": "/Users/visinescu/Documents/Codex/2026-10-25/clark-cortez-study/outputs/blockout-v001",
+      "plan": {
+        "subject": "Soul of a Seeker 1965 Clark Cortez exterior study",
+        "axes": "X width (driver +X), front -Y, Z up",
+        "owner_reported_m": {
+          "overall_length": 5.6134,
+          "body_width": 2.3368,
+          "overall_width": 2.794,
+          "overall_height": 2.3876,
+          "wheelbase": 3.048
+        },
+        "provisional_estimated_m": {
+          "body_length": 5.3134,
+          "body_bottom": 0.34,
+          "wall_top": 2.08,
+          "roof_crown": 2.22,
+          "shell_thickness": 0.035,
+          "front_overhang": 1.22,
+          "tire_radius": 0.365,
+          "tire_width": 0.24,
+          "wheel_track": 1.92,
+          "arch_radius": 0.435,
+          "visor_projection": 0.12,
+          "window_bottom": 1.28,
+          "window_top": 1.94,
+          "living_window_front": -1.12,
+          "living_window_rear": 1.0,
+          "cab_window_front": -2.43,
+          "cab_window_rear": -1.33,
+          "rear_door_center_x": -0.23,
+          "rear_door_width": 0.8
+        },
+        "front_axle_y": -1.5867000000000002,
+        "rear_axle_y": 1.4612999999999998,
+        "wheelbase_m": 3.048,
+        "wheel_count": 4,
+        "barricades": "none",
+        "palette": "light",
+        "paint_description": "Faded orange and cream; approximate linear RGB, visually match the approved image.",
+        "barricaded_windows": [],
+        "cab_glass_clear": true,
+        "uncertainties": [
+          "Owner overall height may include roof fittings; do not extrude the shell to that height.",
+          "Length endpoints are unknown. Bumper envelope targets reported length; rear spare can extend beyond it.",
+          "All estimated_m values are provisional modeling choices, not measured factory specifications.",
+          "Roof equipment sizes and locations, glazing rake, corner radii and service fittings need photo review.",
+          "Barricades are the user's requested modification, not an original Clark feature."
+        ],
+        "execution": "separate background Blender only; no live scene or game access"
+      }
+    },
+    {
+      "output": "/Users/visinescu/Documents/Codex/2026-10-25/clark-cortez-study/outputs/blockout-v001",
+      "plan": {
+        "subject": "Soul of a Seeker 1965 Clark Cortez exterior study",
+        "axes": "X width (driver +X), front -Y, Z up",
+        "owner_reported_m": {
+          "overall_length": 5.6134,
+          "body_width": 2.3368,
+          "overall_width": 2.794,
+          "overall_height": 2.3876,
+          "wheelbase": 3.048
+        },
+        "provisional_estimated_m": {
+          "body_length": 5.3134,
+          "body_bottom": 0.34,
+          "wall_top": 2.08,
+          "roof_crown": 2.22,
+          "shell_thickness": 0.035,
+          "front_overhang": 1.22,
+          "tire_radius": 0.365,
+          "tire_width": 0.24,
+          "wheel_track": 1.92,
+          "arch_radius": 0.435,
+          "visor_projection": 0.12,
+          "window_bottom": 1.28,
+          "window_top": 1.94,
+          "living_window_front": -1.12,
+          "living_window_rear": 1.0,
+          "cab_window_front": -2.43,
+          "cab_window_rear": -1.33,
+          "rear_door_center_x": -0.23,
+          "rear_door_width": 0.8
+        },
+        "front_axle_y": -1.5867000000000002,
+        "rear_axle_y": 1.4612999999999998,
+        "wheelbase_m": 3.048,
+        "wheel_count": 4,
+        "barricades": "basic",
+        "palette": "dark",
+        "paint_description": "Faded plum and lavender; approximate linear RGB, visually match the approved image.",
+        "barricaded_windows": [
+          "driver living",
+          "passenger living",
+          "rear door"
+        ],
+        "cab_glass_clear": true,
+        "uncertainties": [
+          "Owner overall height may include roof fittings; do not extrude the shell to that height.",
+          "Length endpoints are unknown. Bumper envelope targets reported length; rear spare can extend beyond it.",
+          "All estimated_m values are provisional modeling choices, not measured factory specifications.",
+          "Roof equipment sizes and locations, glazing rake, corner radii and service fittings need photo review.",
+          "Barricades are the user's requested modification, not an original Clark feature."
+        ],
+        "execution": "separate background Blender only; no live scene or game access"
+      }
+    },
+    {
+      "output": "/Users/visinescu/Documents/Codex/2026-10-25/clark-cortez-study/outputs/blockout-v001",
+      "plan": {
+        "subject": "Soul of a Seeker 1965 Clark Cortez exterior study",
+        "axes": "X width (driver +X), front -Y, Z up",
+        "owner_reported_m": {
+          "overall_length": 5.6134,
+          "body_width": 2.3368,
+          "overall_width": 2.794,
+          "overall_height": 2.3876,
+          "wheelbase": 3.048
+        },
+        "provisional_estimated_m": {
+          "body_length": 5.3134,
+          "body_bottom": 0.34,
+          "wall_top": 2.08,
+          "roof_crown": 2.22,
+          "shell_thickness": 0.035,
+          "front_overhang": 1.22,
+          "tire_radius": 0.365,
+          "tire_width": 0.24,
+          "wheel_track": 1.92,
+          "arch_radius": 0.435,
+          "visor_projection": 0.12,
+          "window_bottom": 1.28,
+          "window_top": 1.94,
+          "living_window_front": -1.12,
+          "living_window_rear": 1.0,
+          "cab_window_front": -2.43,
+          "cab_window_rear": -1.33,
+          "rear_door_center_x": -0.23,
+          "rear_door_width": 0.8
+        },
+        "front_axle_y": -1.5867000000000002,
+        "rear_axle_y": 1.4612999999999998,
+        "wheelbase_m": 3.048,
+        "wheel_count": 4,
+        "barricades": "none",
+        "palette": "dark",
+        "paint_description": "Faded plum and lavender; approximate linear RGB, visually match the approved image.",
+        "barricaded_windows": [],
+        "cab_glass_clear": true,
+        "uncertainties": [
+          "Owner overall height may include roof fittings; do not extrude the shell to that height.",
+          "Length endpoints are unknown. Bumper envelope targets reported length; rear spare can extend beyond it.",
+          "All estimated_m values are provisional modeling choices, not measured factory specifications.",
+          "Roof equipment sizes and locations, glazing rake, corner radii and service fittings need photo review.",
+          "Barricades are the user's requested modification, not an original Clark feature."
+        ],
+        "execution": "separate background Blender only; no live scene or game access"
+      }
+    }
+  ],
+  "pending": [
+    "Blender API execution",
+    "Boolean aperture topology",
+    "material and camera review",
+    "render output"
+  ],
+  "live_blender_accessed": false,
+  "game_accessed": false,
+  "approved_design_update": "2026-10-25: orange and purple palette presets; standard Python dry runs only."
+}

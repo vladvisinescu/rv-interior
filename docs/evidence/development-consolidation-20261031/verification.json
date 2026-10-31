@@ -1,0 +1,13 @@
+{
+  "retained_existing_files_byte_identical": 14722,
+  "intentional_existing_edits": [
+    "README.md",
+    "docs/cortado-development-handoff.md",
+    "docs/interior-pruning-20261025/build-catalog.py"
+  ],
+  "all_relocated_copies_byte_identical": true,
+  "exact_cleanup_targets_absent": true,
+  "protected_artwork_files": 161,
+  "baseline_manifest": ".local/consolidation-20261031/baseline.json",
+  "scope": "Repository development files and eight explicitly named external sources only; no game installations, deployed mods or saves accessed for mutation."
+}

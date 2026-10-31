@@ -1,0 +1,70 @@
+{
+  "status": "Approved by user; preserve checkpoint; review only",
+  "approved_date": "2026-10-26",
+  "approved_file": "/Users/visinescu/.codex/visualizations/2026/10/25/01a17561-6f80-7a51-a36f-c83d1aad6f7d/roof-rack-study/Cortado_Nightcap_APPROVED_20261026.blend",
+  "approved_sha256": "feb51ffa2aa423aefa7b5c528887a186b43ecbd8169b8a68ee177f85515d6b79",
+  "active_scene": "Nightcap - compact rack vehicle preview",
+  "active_scene_object_count": 1266,
+  "original_master": "/Users/visinescu/Documents/Codex/2026-10-25/clark-cortez-study/outputs/nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend",
+  "original_master_sha256": "f5e08c50a2ac8ae2290b8bd2fe81714a5eb38ddc870fc79901d221863a5e7672",
+  "scope": "Blender-only vehicle design audit. No game export, payload changes, deployment, game launch, or Deck sync.",
+  "scenes": {
+    "approved_vehicle": "Nightcap - compact rack vehicle preview",
+    "isolated_study": "Roof rack - isolated study",
+    "original_reference": "65 Cortado Nightcap - HD work"
+  },
+  "design": [
+    "Rear rack shortened from 4.67m to 2.335m, original width; frontmost rack rail at source Y=0.025m and rear at Y=2.36m.",
+    "One solar panel, original full-size 0.746m spare wheel, original gray utility case, canvas roll, two cans, native PZ generator with packed native texture; cases and loadout rearranged. Original vehicle rear-mounted spare also remains.",
+    "Original solar-controller and auxiliary fused-power enclosures with cabling; cargo webbing, buckles, rack hooks; futuristic flat-panel antenna beside the roof A/C.",
+    "Deep plum main roof linear RGBA [0.016,0.004,0.013,1]; near-black brow [0.004,0.003,0.0045,1]; small charcoal front-right roof vent.",
+    "Driver, passenger and rear door assemblies: rounded graphite hinges, brushed pins, integrated handles/locks, seals, inner panels, refined rear kick plate and threshold/step.",
+    "Cab doors use offset hinge axes at (+/-1.225,-2.6817,0.87)m, rear pivot (0.18,2.719,1.2)m. Body cowl returns, outer sills and bounded armor/paint/arch pieces transfer to leaves.",
+    "Rear header/upper door shortened slightly for roof clearance. Cab hidden front returns/jamb relief adjusted for initial opening clearance.",
+    "Split windshield now approximately 20.014 degrees from vertical. Glass, seals, divider/body shell, guards/wipers, front side-window/door geometry, roof leading edge and brow reprofiled together. Front blend holds bottom at Z=1.20m and fades rearward by Y=-1.25m; lower cab and hinge axes unchanged."
+  ],
+  "animation": {
+    "closed_frames": [
+      1,
+      20,
+      100
+    ],
+    "open_frames": [
+      50,
+      70
+    ],
+    "open_degrees": {
+      "Driver": -70,
+      "Passenger": 70,
+      "Rear": -70
+    },
+    "pivot_names": [
+      "Door concept | Driver pivot",
+      "Door concept | Passenger pivot",
+      "Door concept | Rear pivot"
+    ]
+  },
+  "object_groups": {
+    "vehicle_source_prefix": "Nightcap preview | ",
+    "roof_assembly_prefix": "Vehicle roof | ",
+    "roof_assembly_note": "Vehicle roof copies share geometry/materials with isolated rack-study scene. Audit only approved vehicle scene to avoid duplicated-scene false positives.",
+    "door_collection": "DOORS - refined assemblies",
+    "vent_collection": "PREVIEW - front roof vent",
+    "root": "Nightcap preview | 65 Cortado Nightcap"
+  },
+  "prior_checks_and_limits": [
+    "Wheel straps originally clipped tread, then were over-spaced. Final accepted straps follow a taut upper hull of tire/tread/rim sections across full strap width, with 4mm profile offset and thinner buckles. Last wheel/strap mesh BVH check passed before vehicle application.",
+    "Aux-power mounting shoe was narrowed to clear generator tray. Wheel clears solar/canvas/case; solar moved 35mm left and gray case 80mm rearward to fit full-size spare.",
+    "Most recent door check after windshield rake sampled 2,7,25,70 degrees; 14 major moving panels against 12 fixed obstacles (main body, roof, brow, wheels, armor, rear threshold/step/header) had no BVH surface intersections.",
+    "These are sampled screens, not a full sweep or complete audit. All hardware, seals, cabling, attachment contacts and presentation consistency still need independent review.",
+    "Intentional interfaces include gaskets, overlapping hinge knuckles/leaves/pins, straps resting on cargo, mounting plates contacting surfaces. Distinguish contact from penetration or floating.",
+    "No in-game result for this revised Blender design. Existing production/native assets are older and remain untouched."
+  ],
+  "review_request": [
+    "Review all joints, intersections/overlaps, floating attachments, alignment, proportions, material inconsistencies, bilateral symmetry and mechanical plausibility across the entire approved vehicle.",
+    "Inspect closed and open door poses and intermediate sweep samples, especially hinges, moving glass/trim/mirrors, armor cut seams, cowl/sill/header clearances and threshold.",
+    "Inspect new windshield junctions, center divider, guards/wipers, A-pillars/cab side glazing, brow/roof edge and relocated clearance lamps.",
+    "Inspect rack feet/crossmembers/rail joints, all tiedowns, wheel edge/buckles/anchors, cans, gray case, generator tray, electrical boxes/glands/cables, solar frame and antenna/A-C/vent roof seating.",
+    "Produce prioritized findings with exact object names, evidence screenshots/views, pose/frame or locations, and suggested corrections. Do not alter the approved design or overwrite its file; save any evidence/review copy separately."
+  ]
+}

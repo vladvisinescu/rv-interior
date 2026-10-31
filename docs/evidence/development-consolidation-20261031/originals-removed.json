@@ -1,0 +1,51 @@
+[
+  {
+    "source": "/Users/visinescu/Documents/Codex/2026-10-25/clark-cortez-study",
+    "verified_destination": "art/history/cortado/clark-cortez-study",
+    "files": 90,
+    "bytes": 116470840,
+    "inventory_sha256": "f8bae894e51b119a26c08c1445c9f0d662a6423442e48883807337f3484f4b60"
+  },
+  {
+    "source": "/Users/visinescu/.codex/visualizations/2026/10/25/01a17561-6f80-7a51-a36f-c83d1aad6f7d/roof-rack-study",
+    "verified_destination": "art/history/cortado/roof-rack-study",
+    "files": 12,
+    "bytes": 17812911,
+    "inventory_sha256": "76e5cf00beea794143f20ebf02b25046e8e38255d57d6c2939a5b55a8aaf3bed"
+  },
+  {
+    "source": "/Users/visinescu/.codex/visualizations/2026/10/25/01a174fa-83cf-7342-9f7f-42a55667e6d0/monster-rv-sketch-v1",
+    "verified_destination": "art/history/nomad/monster-rv-sketch-v1",
+    "files": 6,
+    "bytes": 3052197,
+    "inventory_sha256": "bf92d4d55b98c2aca1267b6f1d62cf069ad40acd70be5f42fe0b5722e11c3063"
+  },
+  {
+    "source": "/Users/visinescu/.codex/visualizations/2026/10/24/01a16fc8-15e3-7040-aec6-637b2c8d3088",
+    "verified_destination": "docs/catalogs/interiors",
+    "files": 5,
+    "bytes": 1792594,
+    "inventory_sha256": "c1637f2e19b7cf9dbc8d668f3b6f66e34832b357a9100f7232525beea88d2abf"
+  },
+  {
+    "source": "/Users/visinescu/.codex/visualizations/2026/10/29/01a18909-a1da-7e73-8b62-f0c976ab4e66/nomad-icons-actual-size.html",
+    "verified_destination": "docs/catalogs/menu-icons/nomad-icons-actual-size.html",
+    "files": 1,
+    "bytes": 400397,
+    "inventory_sha256": "792b83ee0b1fd736501f271bb0e554ed0543183b6d29d10e35eed5bd886dfb82"
+  },
+  {
+    "source": "/Users/visinescu/Downloads/volkswagen-t2-campervan.zip",
+    "verified_destination": "art/acquired/vw-t2/volkswagen-t2-campervan.zip",
+    "files": 1,
+    "bytes": 17575385,
+    "inventory_sha256": "09c15bdafb8bcdd85794f6b2d2b9e72ca99b3255a1a2fad965c40606bfe23fbb"
+  },
+  {
+    "source": "/Users/visinescu/Downloads/electrical-boxes.zip",
+    "verified_destination": "art/acquired/electrical-boxes/electrical-boxes.zip",
+    "files": 1,
+    "bytes": 29193870,
+    "inventory_sha256": "21f60fa72649e3970f06035016cf18ed0398085608ddb911fc67f617f015c7f0"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "status": "first detailed Blender review, not a game export",
+  "variant": "65 Cortado Nightcap",
+  "palette": "faded plum and lavender",
+  "blender_version": "5.1.2",
+  "authoring": "Original procedural meshes, curves and Blender materials; no external vehicle meshes or textures",
+  "previous_live_scene": {
+    "path": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-large-finish-review-20261025-v4/Nomad_Large_Motorhome_Finished_Review.blend",
+    "dirty_at_switch": false,
+    "modified_on_disk": false
+  },
+  "static_geometry_checks": {
+    "wheel_body_surface_intersections": [],
+    "checked_body_objects": 80,
+    "scope": "Evaluated road tire carcass/tread versus body, cab doors, armor and underbody mesh surfaces; static closed configuration only",
+    "roof_changes": [
+      "Separated front solar panel from canvas",
+      "Separated right case from canvas",
+      "Seated rack mounting shoes at roof shoulders"
+    ]
+  },
+  "owner_reported_dimensions_m": {
+    "body_width": 2.3368,
+    "wheelbase": 3.048
+  },
+  "provisional_geometry": [
+    "Body length, roof crown, glazing rake and corner radii",
+    "Roof kit layout and hardware dimensions",
+    "Armor fit, tire dimensions, track and door/window geometry"
+  ],
+  "objects": 1127,
+  "base_mesh_faces": 29791,
+  "pending": [
+    "User visual review and further refinement toward KI5 benchmark",
+    "Door/shutter animation and opening clearance",
+    "Detailed rear and opposite-side paint matching",
+    "Additional subtle wear and surface texture refinement"
+  ],
+  "game_accessed": false,
+  "exports_installed": false
+}

@@ -1,0 +1,3 @@
+# Preserve archived source bytes; historical EOF blank lines are intentional.
+history/** -text whitespace=-blank-at-eof
+acquired/** -text

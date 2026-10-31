@@ -1,0 +1,637 @@
+[
+  {
+    "source": "/Users/visinescu/Documents/Codex/2026-10-25/clark-cortez-study",
+    "destination": "art/history/cortado/clark-cortez-study",
+    "source_is_directory": true,
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "bytes": 7514,
+        "sha256": "ad03b159ea64c031f3cc1c099d5c199d8fe95e964f66aab74546294852807d7b"
+      },
+      {
+        "path": "outputs/Cortado-all-pictures-2026-10-25.zip",
+        "bytes": 51579525,
+        "sha256": "185c65945f35ca13e49e172c738de188e4e6be0ed43d162df0efad048361d789"
+      },
+      {
+        "path": "outputs/approved-designs.json",
+        "bytes": 2885,
+        "sha256": "c1968cb310ea3e8a9e06e2b1a52a2a1d6ecaea5b9ef2c8d4363b57754d0b4ade"
+      },
+      {
+        "path": "outputs/approved-designs.md",
+        "bytes": 1825,
+        "sha256": "d1dd8ae5fefc7e399c8ffa33fb11548c762872cfd1b11a03a56b2d7bcb9e5052"
+      },
+      {
+        "path": "outputs/color-editions-v001/assets-criticalbrew.json",
+        "bytes": 230276,
+        "sha256": "f8fb29bee1674fedffa8dd194feb694c7bfb51b041b030684f82619fc6080594"
+      },
+      {
+        "path": "outputs/color-editions-v001/assets-sunbrew.json",
+        "bytes": 132975,
+        "sha256": "4983ce2f6120f0dd90a098a9aaecc23c144eb412ae3cc3b23fb03de75193c996"
+      },
+      {
+        "path": "outputs/color-editions-v001/deployment-checks.txt",
+        "bytes": 13967,
+        "sha256": "99a9001ea91fa553ae2c7b7cd86772d9fe9cbb5dc1b125286de76b0a1f989952"
+      },
+      {
+        "path": "outputs/color-editions-v001/edition-and-shader-review.txt",
+        "bytes": 5335,
+        "sha256": "331ebe6ea8827caacb5bf30791841087f18a53c563f8d04c28dd41564500962a"
+      },
+      {
+        "path": "outputs/color-editions-v001/release-status.json",
+        "bytes": 623,
+        "sha256": "2cbcfd55a9ff2255762693ae43439a72e4905f2f08f7b4c5983b6a17cc7bc52d"
+      },
+      {
+        "path": "outputs/concepts/cortado-critical-brew-v001.png",
+        "bytes": 2545318,
+        "sha256": "77abdc2d2fb30244b5b8a017f634f2beb50ae04fa5c8bdeb150c3b9bec11da52"
+      },
+      {
+        "path": "outputs/concepts/cortado-critical-brew-v002-subtle.png",
+        "bytes": 2345634,
+        "sha256": "390b95fa786d9153bde026634be1ceca9f7f3b234b69f06799893e0bf9c53e30"
+      },
+      {
+        "path": "outputs/concepts/cortez-dark-v001.png",
+        "bytes": 2005071,
+        "sha256": "5d71d21bfd27e685710213c947123f24c4ed214d75eabac878e690867ac814c3"
+      },
+      {
+        "path": "outputs/concepts/cortez-light-v001.png",
+        "bytes": 1979469,
+        "sha256": "5de0aa5f16c1c2b45563308ee69f40f7705e805b3623bcf026a4c19d32e4ac22"
+      },
+      {
+        "path": "outputs/concepts/cortez-upgraded-dark-v001.png",
+        "bytes": 2278686,
+        "sha256": "bab6aea4b7c17faba68255a0cbc697b7aae2926afbe678db4e0a83ccd3823fac"
+      },
+      {
+        "path": "outputs/concepts/cortez-upgraded-faded-orange-v001.png",
+        "bytes": 2362450,
+        "sha256": "a6bd0dcc936d34c83587ad13825683f9e5f186303bed5d651b37acfe05cbadfc"
+      },
+      {
+        "path": "outputs/concepts/cortez-upgraded-faded-purple-v001.png",
+        "bytes": 2292061,
+        "sha256": "313d92b69bfecaf466b82e5eb9c07328d2754a7a15dfc4fa748a3d806c9ebb84"
+      },
+      {
+        "path": "outputs/concepts/cortez-upgraded-light-v001.png",
+        "bytes": 2388446,
+        "sha256": "ac47abb7ce34162b9ba2f6d1f0e0bcd8006dc1a0f31560fee918091e1a9ec4f2"
+      },
+      {
+        "path": "outputs/concepts/critical-brew-prompts-v001.json",
+        "bytes": 2606,
+        "sha256": "a28da121f7f4d9982e066c3058b035148be60bcd5ea5bb63d85a94667310c682"
+      },
+      {
+        "path": "outputs/concepts/critical-brew-prompts-v002.json",
+        "bytes": 2076,
+        "sha256": "f2fe2e9de62e4583ca3a119b5ab807117fd79e2f57c078a07a16b699837dcdeb"
+      },
+      {
+        "path": "outputs/concepts/faded-color-prompts-v001.json",
+        "bytes": 2662,
+        "sha256": "dfcd0f8956ab7be4105b5117b76df4d759538a8cb8321c0ddf7dea8a907f81c0"
+      },
+      {
+        "path": "outputs/concepts/image-prompts.json",
+        "bytes": 5648,
+        "sha256": "a0cacd11a3b2a694d11716cc051e45d44b4d0c8b85a8650dc8466b2cf85e8afb"
+      },
+      {
+        "path": "outputs/concepts/upgraded-image-prompts-v001.json",
+        "bytes": 4008,
+        "sha256": "02779fc8269174a9a9eaf3016f461cb509ae4d41687e0665f0465268be242f96"
+      },
+      {
+        "path": "outputs/cortado-lineup.json",
+        "bytes": 2561,
+        "sha256": "efafd9c96cc206ee6a7fb9c947fd3641960101d01d9f89fb3839f4867b878525"
+      },
+      {
+        "path": "outputs/cortado-lineup.md",
+        "bytes": 1495,
+        "sha256": "bfe70807549e3e2a38c1eaf8f1499894559b1aa3ded92dc3eb2c2a801245563a"
+      },
+      {
+        "path": "outputs/critical-brew-hd-v001/Cortado_CriticalBrew_HD.blend",
+        "bytes": 1399252,
+        "sha256": "6cd2fd3b57058a981b1aa1860f4cc1f51e4e809053878517a9a5e9f056db8c5f"
+      },
+      {
+        "path": "outputs/critical-brew-hd-v001/critical_brew-front.png",
+        "bytes": 2371968,
+        "sha256": "56bf29f3ec03a3f18608f1aedae37fcd9ae5902cccbe1fc16520e9e38862038c"
+      },
+      {
+        "path": "outputs/critical-brew-hd-v001/critical_brew-rear.png",
+        "bytes": 2328563,
+        "sha256": "ae17a8259886830ac767e4982729f5824dece3045a8399d745ae09e09efac6c1"
+      },
+      {
+        "path": "outputs/critical-brew-hd-v001/model-review.json",
+        "bytes": 993,
+        "sha256": "14ca55e967640d174684671d48a1286774c5c2694fd6651bfba0ce64d1d7351f"
+      },
+      {
+        "path": "outputs/flyers/cortado-lineup-flyer-v001.png",
+        "bytes": 2613088,
+        "sha256": "01e7cc1eeb16ec7d8e1ef290937835d505446cb10547216b9535ddde1a8d8675"
+      },
+      {
+        "path": "outputs/modeling/README.md",
+        "bytes": 4088,
+        "sha256": "7632c506616a4a0f60abd93203aa8fe8c3f5a71a0f995806fba5f9967c11f2f0"
+      },
+      {
+        "path": "outputs/modeling/build_cortez.py",
+        "bytes": 24847,
+        "sha256": "9f43532edda4cababad6aa8fe7e468f9bb50c38d7aca027b100c769cea30f4c2"
+      },
+      {
+        "path": "outputs/modeling/build_nightcap_hd.py",
+        "bytes": 44920,
+        "sha256": "5c57758d59e435757b519e6b1c2b04c4f0b5369e6a7d052bfb90d4d193cab660"
+      },
+      {
+        "path": "outputs/modeling/build_nightcap_hd_dark_roof.py",
+        "bytes": 48128,
+        "sha256": "57fcec9e0139ee930e30e934c9900515ef4b87b9c639a91823fde4070ecb70be"
+      },
+      {
+        "path": "outputs/modeling/build_nightcap_hd_wide_windows.py",
+        "bytes": 59498,
+        "sha256": "023353a0a98a34f155a6211ba4a2f8521ee49b08ea43d82b0c9010477e3d6f1b"
+      },
+      {
+        "path": "outputs/modeling/cortez_parameters.json",
+        "bytes": 3318,
+        "sha256": "df637c1d75e7f2fd916d230934a92818cc7805535653bf75afad260ebc857464"
+      },
+      {
+        "path": "outputs/modeling/preparation-checks.json",
+        "bytes": 9412,
+        "sha256": "b9c841b44b632b1e6ccf0a404f84f8dee8f0942400fb8f50e93b6604803bd74d"
+      },
+      {
+        "path": "outputs/modeling/render_nightcap_review.py",
+        "bytes": 750,
+        "sha256": "9ed446515e10aef7a7da15c1254b59cde7b78aca5f92512b9c39cce1b3918b4e"
+      },
+      {
+        "path": "outputs/nightcap-hd-v001/Cortado_Nightcap_HD.blend",
+        "bytes": 807301,
+        "sha256": "b2b5b25c0991a6e43a33ea1fd0b544883fbfeca6f8dc8b57b5e4fe076b0dc955"
+      },
+      {
+        "path": "outputs/nightcap-hd-v001/Cortado_Nightcap_HD.blend1",
+        "bytes": 804583,
+        "sha256": "e3163ebd4a13918b83fc04bb92691042f43c1877f0e36c2d2ea451990d9e4b4b"
+      },
+      {
+        "path": "outputs/nightcap-hd-v001/README.md",
+        "bytes": 1538,
+        "sha256": "f55b15e6c893daef1c960c371b67ef6a5db38ca9ace71772ed376ccd485a04a2"
+      },
+      {
+        "path": "outputs/nightcap-hd-v001/model-review.json",
+        "bytes": 1615,
+        "sha256": "da1cf80ca0be3168f7dd23026bd34bba005ad2d958863357055c59b351913a6a"
+      },
+      {
+        "path": "outputs/nightcap-hd-v001/nightcap-front-detail-hd.png",
+        "bytes": 3545106,
+        "sha256": "1ca838d6e38502ee4b3947574bf6e66e6c768445f760d8399f545e82ec8924b1"
+      },
+      {
+        "path": "outputs/nightcap-hd-v001/nightcap-front-hd.png",
+        "bytes": 3367606,
+        "sha256": "068341208893211d5b0f17a3135003b9af979ba62cf9d72e6db065f188ea2d01"
+      },
+      {
+        "path": "outputs/nightcap-hd-v001/nightcap-front-review.png",
+        "bytes": 1606744,
+        "sha256": "1a9a8c8ac5d145feab9dc51cf89c3d8a75bc9306ef1bea22b851b33a89e61049"
+      },
+      {
+        "path": "outputs/nightcap-hd-v001/nightcap-rear-hd.png",
+        "bytes": 3280551,
+        "sha256": "e31a563857e442a34377f693ca9678e598e7f3ba816dd706a288839fd0184989"
+      },
+      {
+        "path": "outputs/nightcap-hd-v002-dark-roof/Cortado_Nightcap_HD.blend",
+        "bytes": 810391,
+        "sha256": "2f68173bc5ae53c260534c17225a1511736b7d5bc07d81c417d451f1fb407d19"
+      },
+      {
+        "path": "outputs/nightcap-hd-v002-dark-roof/Cortado_Nightcap_HD.blend1",
+        "bytes": 811183,
+        "sha256": "07d6fb5201384992e661de05e538a23f11aae57ba41b77a0f5d86794ca880e81"
+      },
+      {
+        "path": "outputs/nightcap-hd-v002-dark-roof/README.md",
+        "bytes": 1446,
+        "sha256": "7b10c2ca3a35c05111b28391f57f19a35a92ef597b988ce7247dd3a75e7f2aa0"
+      },
+      {
+        "path": "outputs/nightcap-hd-v002-dark-roof/model-review.json",
+        "bytes": 2979,
+        "sha256": "9eb352f8d55e8b41cf6440628c45162cc4fffa4f4ca784950bac10ca41455360"
+      },
+      {
+        "path": "outputs/nightcap-hd-v002-dark-roof/nightcap-dark-roof-detail-hd.png",
+        "bytes": 3506353,
+        "sha256": "18bfce1ef8c9ba292a4b55f87b174063eb425f540793ee53c28157eb5f96f6a3"
+      },
+      {
+        "path": "outputs/nightcap-hd-v002-dark-roof/nightcap-dark-roof-front-hd.png",
+        "bytes": 3359878,
+        "sha256": "18aebe6ebac97256283c27443f82f55ab15e2238fe9675669e7f81c19ac1297a"
+      },
+      {
+        "path": "outputs/nightcap-hd-v002-dark-roof/render-review.py",
+        "bytes": 735,
+        "sha256": "105de2b5354f6d9b36616268a4fc43af2291d23d219ae9b07cb54ebc55f668a0"
+      },
+      {
+        "path": "outputs/nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend",
+        "bytes": 1103714,
+        "sha256": "f5e08c50a2ac8ae2290b8bd2fe81714a5eb38ddc870fc79901d221863a5e7672"
+      },
+      {
+        "path": "outputs/nightcap-hd-v003-wide-cab-windows/Cortado_Nightcap_HD.blend1",
+        "bytes": 1096144,
+        "sha256": "ac541aa09c8bbc9ff3e6feca24e46eb291c2ff1fe733544da398d80f4903d36c"
+      },
+      {
+        "path": "outputs/nightcap-hd-v003-wide-cab-windows/README.md",
+        "bytes": 1260,
+        "sha256": "4e7436b6b759bb19f433367f0c9d1eb76e199e3b47b71f22669a2156daa7e025"
+      },
+      {
+        "path": "outputs/nightcap-hd-v003-wide-cab-windows/model-review.json",
+        "bytes": 2323,
+        "sha256": "b2dbd44a7ed45b42bfb9670ce10cd62675b88d12242e27392b9b1757819c6076"
+      },
+      {
+        "path": "outputs/nightcap-hd-v003-wide-cab-windows/nightcap-cab-corner-detail.png",
+        "bytes": 2416752,
+        "sha256": "f025549d249a61b8d0cedb4f01df96a7b5b6832d5efe28284c7e7741bc9d2dbc"
+      },
+      {
+        "path": "outputs/nightcap-hd-v003-wide-cab-windows/nightcap-wide-windows-front.png",
+        "bytes": 2385030,
+        "sha256": "3353f1c41e2c381afa55db4aa5c0554dcc77bff96eb16ae3fbb2b0e48bd33888"
+      },
+      {
+        "path": "outputs/nightcap-hd-v003-wide-cab-windows/pre-window-edit.blend",
+        "bytes": 812566,
+        "sha256": "2d881804515fad6e55e9ce9d18413cde88f5eec3f05622a4b3926c79e7e5b42f"
+      },
+      {
+        "path": "outputs/nightcap-hd-v003-wide-cab-windows/render-review.py",
+        "bytes": 720,
+        "sha256": "5a1fbcc06f66e5511f389b08b97322761375325b5646fbb6349ced76329c5904"
+      },
+      {
+        "path": "outputs/nightcap-mac-v001/mac-integration-review.txt",
+        "bytes": 4486,
+        "sha256": "c17a4aa6d983bb3dd5d2d0608d3f86fd1d612c4c0fca13bc9669a0b2af9f3832"
+      },
+      {
+        "path": "outputs/nightcap-mac-v001/native-assets.json",
+        "bytes": 137813,
+        "sha256": "4400e2ba00cd6af8828eb226f598a4f4ca248c42a0b60ff0626689fd7cafe7a1"
+      },
+      {
+        "path": "outputs/nightcap-mac-v001/nightcap-furnished-interior.png",
+        "bytes": 327717,
+        "sha256": "6e60943736c043660b015db609c63ea8183264aec8878ddf9171c37a169e6178"
+      },
+      {
+        "path": "outputs/nightcap-mac-v001/preview-status.json",
+        "bytes": 273,
+        "sha256": "b474a4e71345b34a1f8ca1d94c86162b61e8e4e98cff6f7486d28e6f148d03da"
+      },
+      {
+        "path": "outputs/nightcap-polish-v002/deployment-checks.txt",
+        "bytes": 13835,
+        "sha256": "0c3b9eb3b9c359f6e293e1a6a07245c98e3072875a3ea8b6e95bd24ef7a9fac2"
+      },
+      {
+        "path": "outputs/nightcap-polish-v002/native-assets.json",
+        "bytes": 135739,
+        "sha256": "61d57db0e80816ef136dfd6048d22d93a84285d660fe09e3f469a67d55253c96"
+      },
+      {
+        "path": "outputs/nightcap-polish-v002/native-exterior-1280.png",
+        "bytes": 1048194,
+        "sha256": "693e68025ec18d3985e067c237b4fcefeccb54b16f2d23961c574dec4a42b812"
+      },
+      {
+        "path": "outputs/nightcap-polish-v002/native-fridge-1280.png",
+        "bytes": 228755,
+        "sha256": "524abe7058929ace2fe804cc7719fa85867600e07d71a31195ba6b65282d96a1"
+      },
+      {
+        "path": "outputs/nightcap-polish-v002/polish-review.txt",
+        "bytes": 4661,
+        "sha256": "1ca88d3342aec42a5c075b30df6b0f206ba099c9d165e69aa418bba2adf88d83"
+      },
+      {
+        "path": "outputs/nightcap-polish-v002/release-status.json",
+        "bytes": 758,
+        "sha256": "1baa1b742b707871ead40c7bbee758ff1690a5e1ad4ce3182dc60bae5482f84c"
+      },
+      {
+        "path": "outputs/project-brief.md",
+        "bytes": 7511,
+        "sha256": "50132d3d425d15e190ed07084b467cff1bd9b38aa69ca5cd73a6d662917b7661"
+      },
+      {
+        "path": "outputs/reference-inventory.md",
+        "bytes": 3672,
+        "sha256": "de58c4dc69b3ba5ad6f9c1eb55f5315f384d742e6b679954df29c0cc5ad42f6a"
+      },
+      {
+        "path": "outputs/sunbrew-hd-v001/Cortado_Sunbrew_HD.blend",
+        "bytes": 1079715,
+        "sha256": "fc22513f9334280f528a1777d1dbf167a0139b657b1722ba0a480003e26b04b9"
+      },
+      {
+        "path": "outputs/sunbrew-hd-v001/model-review.json",
+        "bytes": 956,
+        "sha256": "72119758015172aa7915a7efd7add0eebb8f384a373591ba596c1491950a04e8"
+      },
+      {
+        "path": "outputs/sunbrew-hd-v001/sunbrew-front.png",
+        "bytes": 2315497,
+        "sha256": "3b3c86ea9088ee6a9aace4195f98d94779ff33de4ff121e94dbeebf332eb586d"
+      },
+      {
+        "path": "outputs/sunbrew-hd-v001/sunbrew-rear.png",
+        "bytes": 2273171,
+        "sha256": "98d5d098717d09c64ddde17912dade8dfeb9a7a4a5e2f4c1f2dda33ae98937a3"
+      },
+      {
+        "path": "work/nightcap-hd-v001/roof-color-v002.py",
+        "bytes": 1948,
+        "sha256": "c63c366b3233f4d7fa8cc785ab249ec7be1721cccb27d8cd09555c47b553f63d"
+      },
+      {
+        "path": "work/nightcap-hd-v001/roof-surface-v002.py",
+        "bytes": 1363,
+        "sha256": "75b5f00f4fb0ccf7164b83a6c76ff518679e949e993a247fa49aa560f69a76ed"
+      },
+      {
+        "path": "work/nightcap-hd-v001/stage-01.py",
+        "bytes": 11167,
+        "sha256": "6520e87aa9deadd0f4651a1c3d0f07b925efd5d84fb0385ea232796c470d358b"
+      },
+      {
+        "path": "work/nightcap-hd-v001/stage-02.py",
+        "bytes": 6461,
+        "sha256": "2d1a1e806c995b26fc5606e5d6de643ebc9ff82948e337aed53a12e170542241"
+      },
+      {
+        "path": "work/nightcap-hd-v001/stage-03.py",
+        "bytes": 8644,
+        "sha256": "4eda1c8a03c38d0c04f82b41f838a54493e1a8962002bc419b097377fde92f9d"
+      },
+      {
+        "path": "work/nightcap-hd-v001/stage-04.py",
+        "bytes": 10934,
+        "sha256": "7b1b75f63d33b266ccb261afbfe5c9b736a1528eaf8fe4f7a22148d7a8855d2c"
+      },
+      {
+        "path": "work/nightcap-hd-v001/stage-05.py",
+        "bytes": 2229,
+        "sha256": "c913af28c8a2887658a166994d33a475eb7c17901b9a5a33b23373325125eb2a"
+      },
+      {
+        "path": "work/nightcap-hd-v001/stage-06.py",
+        "bytes": 2054,
+        "sha256": "87adc061f488701a8f2a105ffe2468359c75b742529e71fb8099b37483368628"
+      },
+      {
+        "path": "work/nightcap-hd-v001/stage-07.py",
+        "bytes": 1583,
+        "sha256": "95cf7220cb3c21a7575d0b9e7c1df6ddbd70bbca7f5dc41c76d72998def505f2"
+      },
+      {
+        "path": "work/nightcap-hd-v001/stage-08.py",
+        "bytes": 735,
+        "sha256": "1953e5ae8e7ed7a8096c8b8860d3505b21b0e02539a55e51ed27ae9cea9f71da"
+      },
+      {
+        "path": "work/nightcap-hd-v003-wide-cab-windows/nightcap-wide-window-reveals-v003.py",
+        "bytes": 2170,
+        "sha256": "431ef7c8163ee4dd90c7ace1f3df2a48b9bfd4c1486b5832c055aeb1d9db19de"
+      },
+      {
+        "path": "work/nightcap-hd-v003-wide-cab-windows/nightcap-wide-windows-corner-repair-v003.py",
+        "bytes": 5898,
+        "sha256": "dbdac4dbe5f0f6d736cc615ff61edf964a630223be389fd866bdf8c976cb1f50"
+      },
+      {
+        "path": "work/nightcap-hd-v003-wide-cab-windows/nightcap-wide-windows-v003.py",
+        "bytes": 3699,
+        "sha256": "5d614a4210a57981304296e61fe82f8a4a179ff61c60af8f36f050268e5c7c7c"
+      },
+      {
+        "path": "work/proportion-inputs.json",
+        "bytes": 743,
+        "sha256": "19747e68d5d7114c1a10a73fc0cffd21eafb2803b00eb818cb8a298281a1d68d"
+      }
+    ]
+  },
+  {
+    "source": "/Users/visinescu/.codex/visualizations/2026/10/25/01a17561-6f80-7a51-a36f-c83d1aad6f7d/roof-rack-study",
+    "destination": "art/history/cortado/roof-rack-study",
+    "source_is_directory": true,
+    "files": [
+      {
+        "path": "APPROVED_REVIEW_HANDOFF_20261026.json",
+        "bytes": 5584,
+        "sha256": "d7094bdf49a000eb2361c4815f798df0a6ba06fa9cc1a4f38ceec1fd05578a35"
+      },
+      {
+        "path": "Cortado_Nightcap_APPROVED_20261026.blend",
+        "bytes": 2018659,
+        "sha256": "feb51ffa2aa423aefa7b5c528887a186b43ecbd8169b8a68ee177f85515d6b79"
+      },
+      {
+        "path": "Cortado_Nightcap_Compact_Rack_Preview.blend",
+        "bytes": 1596156,
+        "sha256": "499ab0c0cc25d3b17b2d8c5b3dd2fb02bbd109131d405ecdc6be6bb84a2eed73"
+      },
+      {
+        "path": "Cortado_Nightcap_Compact_Rack_Preview.blend1",
+        "bytes": 1617600,
+        "sha256": "284cb036f559c592dff9541c2760cbb957f213debf6ad4e3b780ecb3ebd48d3d"
+      },
+      {
+        "path": "Cortado_Nightcap_Door_Refinement.blend",
+        "bytes": 1827231,
+        "sha256": "292e01e608216fa1b7f258511c480a3166cece79652b609dfa21ca1bb82d0f14"
+      },
+      {
+        "path": "Cortado_Nightcap_Door_Refinement.blend1",
+        "bytes": 1596416,
+        "sha256": "028e4a6c31b2334b0fdb871de65ce7c7ec9fc16a3141082c5424633fa85d44d2"
+      },
+      {
+        "path": "Cortado_Nightcap_Raked_Windshield.blend",
+        "bytes": 2018397,
+        "sha256": "4572bd7332486f0a1c6d9e3f6dda9b1b74fc9b203b0ca466b77e801d79936f14"
+      },
+      {
+        "path": "Cortado_Nightcap_Raked_Windshield.blend1",
+        "bytes": 1827245,
+        "sha256": "968aea55b5d341caa7b3f2ea0617af777a8c47ce175b1593fb26e7fe0c3eef08"
+      },
+      {
+        "path": "Cortado_Roof_Rack_Study.blend",
+        "bytes": 1286987,
+        "sha256": "acacaf0c2ef28d38961926714b9ffbe28856253fc22eca8ed321937b997a5c1a"
+      },
+      {
+        "path": "Cortado_Roof_Rack_Study.blend1",
+        "bytes": 1115798,
+        "sha256": "848e08322c224c4f2357c1318ca66d087fc874ad2f7feb783152c952a3259b9e"
+      },
+      {
+        "path": "Cortado_Roof_Rack_Study_Compact.blend",
+        "bytes": 1451375,
+        "sha256": "4922c8fb4651c7e4ced8a8d9dfecd88830f9430ee2434fb02c409bf157bcaf37"
+      },
+      {
+        "path": "Cortado_Roof_Rack_Study_Compact.blend1",
+        "bytes": 1451463,
+        "sha256": "54dfd2be611a5a1d15559efd062b405ee9e7c780dff72b1ac267641c10b4ece8"
+      }
+    ]
+  },
+  {
+    "source": "/Users/visinescu/.codex/visualizations/2026/10/25/01a174fa-83cf-7342-9f7f-42a55667e6d0/monster-rv-sketch-v1",
+    "destination": "art/history/nomad/monster-rv-sketch-v1",
+    "source_is_directory": true,
+    "files": [
+      {
+        "path": "Compact_Monster_RV_Sketch_v1.blend",
+        "bytes": 359656,
+        "sha256": "bccf5e4af12f2ce231f5626d00522f63786d7f69828cd4be84384e6b51f058b7"
+      },
+      {
+        "path": "build.log",
+        "bytes": 1051,
+        "sha256": "f34072bea86bf2a478acbbb0962b0183c6b1ae061f58a48bf0559ed188071e61"
+      },
+      {
+        "path": "build_sketch.py",
+        "bytes": 13332,
+        "sha256": "311fbf8c800f53698e1472dd7a685eacfd84b6909b7e5d26f57488be2c339f02"
+      },
+      {
+        "path": "front-three-quarter.png",
+        "bytes": 1343250,
+        "sha256": "93b814664e7a964919164dabb258eb689ca393bbc8cff0e94634a400f8a480a6"
+      },
+      {
+        "path": "rear-equipment.png",
+        "bytes": 1334393,
+        "sha256": "1628ee69241e032b35cffb40fe3dc934d03e509b92d2c27cca13448eb39ebd95"
+      },
+      {
+        "path": "sketch-checks.json",
+        "bytes": 515,
+        "sha256": "4734fd4c743af4563fc90d1c5092aa2c04ca41a667c01fbd69896eaa274841d0"
+      }
+    ]
+  },
+  {
+    "source": "/Users/visinescu/.codex/visualizations/2026/10/24/01a16fc8-15e3-7040-aec6-637b2c8d3088",
+    "destination": "docs/catalogs/interiors",
+    "source_is_directory": true,
+    "files": [
+      {
+        "path": "nomad-interior-catalog-buttons.html",
+        "bytes": 368840,
+        "sha256": "94038c3274e0e7e79d57bc7b2be9df487dae25a7b21d3361dc33e6fa384263ad"
+      },
+      {
+        "path": "nomad-interior-catalog-contrast.html",
+        "bytes": 368840,
+        "sha256": "94038c3274e0e7e79d57bc7b2be9df487dae25a7b21d3361dc33e6fa384263ad"
+      },
+      {
+        "path": "nomad-interior-catalog-mobile.html",
+        "bytes": 368840,
+        "sha256": "94038c3274e0e7e79d57bc7b2be9df487dae25a7b21d3361dc33e6fa384263ad"
+      },
+      {
+        "path": "nomad-interior-catalog.html",
+        "bytes": 368840,
+        "sha256": "94038c3274e0e7e79d57bc7b2be9df487dae25a7b21d3361dc33e6fa384263ad"
+      },
+      {
+        "path": "nomad-pruned-interiors.html",
+        "bytes": 317234,
+        "sha256": "94aac4fb23b78ee49ed5d2069f3a060555fd8f5e64799f524f8f9cb8503f68c7"
+      }
+    ]
+  },
+  {
+    "source": "/Users/visinescu/.codex/visualizations/2026/10/29/01a18909-a1da-7e73-8b62-f0c976ab4e66/nomad-icons-actual-size.html",
+    "destination": "docs/catalogs/menu-icons/nomad-icons-actual-size.html",
+    "source_is_directory": false,
+    "files": [
+      {
+        "path": ".",
+        "bytes": 400397,
+        "sha256": "035b658d7d4b651193b6aae921ef82ee37ae8c05eaccb3eb5dcc33cf27adeb0d"
+      }
+    ]
+  },
+  {
+    "source": "/Users/visinescu/Downloads/volkswagen-t2-campervan.zip",
+    "destination": "art/acquired/vw-t2/volkswagen-t2-campervan.zip",
+    "source_is_directory": false,
+    "files": [
+      {
+        "path": ".",
+        "bytes": 17575385,
+        "sha256": "6384afc6f1a0a34da4bcb319efc940499317e10b183432212150bbbf7b8577b8"
+      }
+    ]
+  },
+  {
+    "source": "/Users/visinescu/Downloads/electrical-boxes.zip",
+    "destination": "art/acquired/electrical-boxes/electrical-boxes.zip",
+    "source_is_directory": false,
+    "files": [
+      {
+        "path": ".",
+        "bytes": 29193870,
+        "sha256": "6ec008590b815a7b7289e9b11ccd85e84eea80399d53e5be42636429565e20f6"
+      }
+    ]
+  },
+  {
+    "source": "/private/tmp/build_cortado_review_exporter.py",
+    "destination": "tools/history/cortado/build_cortado_review_exporter.py",
+    "source_missing": true,
+    "files": []
+  }
+]
