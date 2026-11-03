@@ -407,3 +407,13 @@ and Blender stay standard UV, proven against 2,304 source corners plus a bad-UV
 control. Direct source corner-normal repair after FBX export prevents custom
 normal quantization from causing native normal-layer loss. These conventions
 need explicit source/native checks when reusing the pipeline for another model.
+
+## Blender UV data handles (3 November 2026)
+
+Reacquire mesh CustomData layers by name after edit/object mode switches, for
+example `game_uv = obj.data.uv_layers['GameUV']` after smart-project. In the
+[T2 petrol/beige rebuild](../../CamperVanUI/docs/t2-petrol-beige-20261103.md),
+Blender 5.1.2 rebuilt the layer storage and a retained UV RNA handle aliased an
+unrelated float attribute. Its apparent negative UV coordinates were a stale
+handle, while the actual named chart remained within [0,1]. Keep the strict UV
+guard; reacquire the layer instead of relaxing validation or changing geometry.
