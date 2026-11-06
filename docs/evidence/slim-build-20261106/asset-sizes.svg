@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="265" viewBox="0 0 760 265" role="img" aria-label="Verified slim package size by asset category">
+<rect width="760" height="265" rx="12" fill="#182128"/>
+<g font-family="Arial,sans-serif" fill="#edf2f4">
+<text x="24" y="35" font-size="21" font-weight="bold">Nomad Wheels · fresh-world slim package</text>
+<text x="24" y="60" font-size="14" fill="#bac9cf">133.87 MiB payload · 2.87 MiB saved · measured file sizes, not memory</text>
+<text x="24" y="92" font-size="14">Interior maps</text>
+<rect x="240" y="78" width="235.3" height="21" rx="3" fill="#c48f56"/>
+<text x="652" y="93" font-size="14">80.76 MiB</text>
+<text x="24" y="131" font-size="14">Textures and packs</text>
+<rect x="240" y="117" width="83.3" height="21" rx="3" fill="#5b9b95"/>
+<text x="652" y="132" font-size="14">28.58 MiB</text>
+<text x="24" y="170" font-size="14">Vehicle models</text>
+<rect x="240" y="156" width="59.8" height="21" rx="3" fill="#728db4"/>
+<text x="652" y="171" font-size="14">20.54 MiB</text>
+<text x="24" y="209" font-size="14">Code, scripts and metadata</text>
+<rect x="240" y="195" width="11.6" height="21" rx="3" fill="#a58caf"/>
+<text x="652" y="210" font-size="14">3.99 MiB</text>
+<text x="24" y="248" font-size="12" fill="#bac9cf">37 room pools · 75 selectable designs · native gameplay check pending</text>
+</g></svg>

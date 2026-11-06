@@ -47,6 +47,19 @@ engine APIs.
 
 ## Development loop
 
+### Fresh-world slim package
+
+The optional `RVInteriorRepairSlim` build removes boat interiors and replaces
+24 themed cargo designs with same-size empty shells. Ordinary living layouts,
+fixed homes and registered vehicle aliases remain. It has a separate selection
+ID and is for new worlds only; enable only one RV Interior version.
+
+See [the slim build and remaining asset inventory](docs/slim-build-20261106.md)
+for the verified package, build commands, exact scope and native acceptance limits.
+The regular preview-sync script continues deploying the full repair payload.
+
+### Full repair preview
+
 Run `./scripts/validate.sh`, then `./scripts/sync-previews.sh` to synchronize
 only `common/` and `42/` to the isolated Mac sandbox and the Steam Deck. Both
 copies are checksum verified. Deployment scripts never enable the mod, modify

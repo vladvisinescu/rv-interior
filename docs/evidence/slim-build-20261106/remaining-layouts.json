@@ -1,0 +1,1591 @@
+{
+  "catalog_layouts": [
+    {
+      "id": "L001",
+      "title": "Simple sleeper + mini fridge",
+      "size": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "L003",
+      "title": "Hospital sleeper + mini fridge",
+      "size": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "L144",
+      "title": "Fully empty 2\u00d72",
+      "size": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "L004",
+      "title": "Fully empty 2\u00d73",
+      "size": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "L006",
+      "title": "Bed + trailer fridge / cupboards",
+      "size": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "L007",
+      "title": "Bench seats only",
+      "size": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "L009",
+      "title": "Security desk / monitors",
+      "size": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "L015",
+      "title": "Blue-bed bedroom",
+      "size": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "L019",
+      "title": "Patient chairs + scale",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L020",
+      "title": "Medical bed + sink",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L021",
+      "title": "Patient chairs + medical desk",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L022",
+      "title": "Benches + mixed lockers",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L024",
+      "title": "Security monitors + HAM desk",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L026",
+      "title": "Bed + trailer kitchenette",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L027",
+      "title": "Hospital bed + microwave / water",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L029",
+      "title": "Simple bed + sink / antique TV",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L031",
+      "title": "Fully empty 2\u00d74",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L034",
+      "title": "Oak double-bed room",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L036",
+      "title": "Bed + toaster counters",
+      "size": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "L037",
+      "title": "Large medical bed + sink",
+      "size": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "L038",
+      "title": "Hospital bed + drawers",
+      "size": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "L039",
+      "title": "Medical bed + counters",
+      "size": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "L145",
+      "title": "Fully empty 3\u00d73",
+      "size": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "L041",
+      "title": "Fully empty 2\u00d75",
+      "size": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "L042",
+      "title": "Bed + oven / fridge / washer",
+      "size": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "L046",
+      "title": "Large medical bed + sink",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L047",
+      "title": "Hospital bed + theatre seats",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L048",
+      "title": "Patient chairs + bloodbag",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L049",
+      "title": "Medical desk + bed + radio",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L051",
+      "title": "Fully empty 3\u00d74",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L055",
+      "title": "Bed + oven / microwave / toilet",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L056",
+      "title": "Bed + toaster / toilet",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L057",
+      "title": "Bed + microwave / toilet",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L058",
+      "title": "Hospital bed + full kitchen / TV",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L059",
+      "title": "Hospital bed + military storage",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L060",
+      "title": "Crafted bed + full kitchen / TV",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L061",
+      "title": "Blue bed + full kitchen / TV",
+      "size": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "L063",
+      "title": "Bench seats + crate / chest",
+      "size": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "L066",
+      "title": "Lockers + benches + crate",
+      "size": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "L146",
+      "title": "Fully empty 3\u00d75",
+      "size": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "L067",
+      "title": "Military locker + bar seating",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L068",
+      "title": "Plain bar seating",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L069",
+      "title": "Military storage + reduced seating",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L071",
+      "title": "Custody seats + locker",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L073",
+      "title": "Dining bus",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L075",
+      "title": "Curtained utility bus",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L077",
+      "title": "Fully empty 3\u00d76",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L081",
+      "title": "Living quarters",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L091",
+      "title": "Double bed + full kitchen",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L092",
+      "title": "Dinette + microwave kitchen",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L093",
+      "title": "Trailer dinette + oven",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L094",
+      "title": "Lounge + oven kitchen",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L095",
+      "title": "Fancy bed + microwave kitchen",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L096",
+      "title": "Benches + military lockers",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L098",
+      "title": "Benches + crate / chest / lockers",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L099",
+      "title": "Benches + metal lockers / counters",
+      "size": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "L100",
+      "title": "Blue bed + kitchenette",
+      "size": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "L101",
+      "title": "Twin simple beds + trailer kitchen",
+      "size": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "L102",
+      "title": "Bunks + kitchenette",
+      "size": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "L103",
+      "title": "Fancy bed + full washroom",
+      "size": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "L147",
+      "title": "Fully empty 3\u00d77",
+      "size": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "L106",
+      "title": "Custom Complete Repair home",
+      "size": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "L111",
+      "title": "Fully empty 3\u00d79",
+      "size": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "L118",
+      "title": "Plain bar seating",
+      "size": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "L119",
+      "title": "Curtained utility + microwave",
+      "size": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "L121",
+      "title": "Bunks + sink / mini fridge",
+      "size": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "L122",
+      "title": "Mess hall + oven",
+      "size": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "L126",
+      "title": "Fully empty 3\u00d711",
+      "size": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "L133",
+      "title": "Fully empty 3\u00d713",
+      "size": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "L137",
+      "title": "Living quarters + empty extension",
+      "size": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "L139",
+      "title": "Custom Ford home",
+      "size": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "L140",
+      "title": "Passenger seating, two decks",
+      "size": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "L150",
+      "title": "Fully empty 3\u00d78 \u00b7 two decks",
+      "size": [
+        3,
+        8
+      ]
+    }
+  ],
+  "additional_fixed_layouts": [
+    "Nomad compact 3x5",
+    "Nomad large 3x8"
+  ],
+  "cargo_replacements": [
+    {
+      "pool": "Base.f700box",
+      "slot": 1,
+      "before": "L076",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 3,
+      "before": "L082",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 4,
+      "before": "L079",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 8,
+      "before": "L076",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 9,
+      "before": "L082",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 10,
+      "before": "L082",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 11,
+      "before": "L076",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 12,
+      "before": "L079",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 13,
+      "before": "L079",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 18,
+      "before": "L079",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 19,
+      "before": "L076",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 20,
+      "before": "L082",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 21,
+      "before": "L082",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 22,
+      "before": "L076",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.f700box",
+      "slot": 25,
+      "before": "L079",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 1,
+      "before": "L050",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 3,
+      "before": "L052",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 4,
+      "before": "L050",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 5,
+      "before": "L054",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 7,
+      "before": "L054",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 8,
+      "before": "L050",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 9,
+      "before": "L052",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 10,
+      "before": "L052",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 11,
+      "before": "L054",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 12,
+      "before": "L050",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 13,
+      "before": "L054",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 15,
+      "before": "L052",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 16,
+      "before": "L054",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 19,
+      "before": "L052",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 20,
+      "before": "L050",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 21,
+      "before": "L054",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 22,
+      "before": "L050",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 23,
+      "before": "L050",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.isuzubox",
+      "slot": 25,
+      "before": "L052",
+      "after": "L051"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 1,
+      "before": "L116",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 3,
+      "before": "L112",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 4,
+      "before": "L113",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 5,
+      "before": "L112",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 6,
+      "before": "L113",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 7,
+      "before": "L116",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 9,
+      "before": "L113",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 10,
+      "before": "L112",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 12,
+      "before": "L116",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 13,
+      "before": "L113",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 14,
+      "before": "L112",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 15,
+      "before": "L116",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 16,
+      "before": "L112",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 17,
+      "before": "L112",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 18,
+      "before": "L113",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 20,
+      "before": "L116",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 21,
+      "before": "L116",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 23,
+      "before": "L112",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.88navistarbox",
+      "slot": 25,
+      "before": "L113",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 4,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 5,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 7,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 8,
+      "before": "L089",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 9,
+      "before": "L089",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 11,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 12,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 13,
+      "before": "L089",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 15,
+      "before": "L089",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 16,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 17,
+      "before": "L089",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 19,
+      "before": "L089",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 20,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 21,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 22,
+      "before": "L089",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 24,
+      "before": "L089",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.isoContainer2",
+      "slot": 25,
+      "before": "L088",
+      "after": "L077"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 2,
+      "before": "L120",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 5,
+      "before": "L123",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 7,
+      "before": "L120",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 8,
+      "before": "L123",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 9,
+      "before": "L123",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 12,
+      "before": "L123",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 14,
+      "before": "L120",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 16,
+      "before": "L123",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 19,
+      "before": "L120",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 20,
+      "before": "L120",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 22,
+      "before": "L120",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 23,
+      "before": "L120",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerM128van",
+      "slot": 25,
+      "before": "L123",
+      "after": "L111"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 1,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 3,
+      "before": "L136",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 4,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 5,
+      "before": "L136",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 7,
+      "before": "L136",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 9,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 10,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 12,
+      "before": "L136",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 14,
+      "before": "L136",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 15,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 16,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 17,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 18,
+      "before": "L136",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 19,
+      "before": "L136",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 23,
+      "before": "L136",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 24,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.TrailerTSMega",
+      "slot": 25,
+      "before": "L135",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 1,
+      "before": "L043",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 4,
+      "before": "L043",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 5,
+      "before": "L044",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 7,
+      "before": "L045",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 9,
+      "before": "L044",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 10,
+      "before": "L043",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 11,
+      "before": "L045",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 12,
+      "before": "L044",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 15,
+      "before": "L043",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 16,
+      "before": "L045",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 18,
+      "before": "L044",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 20,
+      "before": "L045",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 21,
+      "before": "L043",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 23,
+      "before": "L045",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailermovingbig",
+      "slot": 25,
+      "before": "L044",
+      "after": "L041"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 2,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 4,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 5,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 6,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 8,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 11,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 14,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 16,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 18,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 21,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 22,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.Trailersemi",
+      "slot": 25,
+      "before": "L138",
+      "after": "L133"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 2,
+      "before": "L127",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 3,
+      "before": "L127",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 4,
+      "before": "L129",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 5,
+      "before": "L130",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 6,
+      "before": "L130",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 8,
+      "before": "L129",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 9,
+      "before": "L127",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 10,
+      "before": "L130",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 11,
+      "before": "L127",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 12,
+      "before": "L130",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 13,
+      "before": "L127",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 15,
+      "before": "L127",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 16,
+      "before": "L129",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 17,
+      "before": "L130",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 19,
+      "before": "L129",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 20,
+      "before": "L130",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 21,
+      "before": "L129",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 23,
+      "before": "L127",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.88w900",
+      "slot": 25,
+      "before": "L129",
+      "after": "L126"
+    },
+    {
+      "pool": "Base.chevystepvan",
+      "slot": 5,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.chevystepvan",
+      "slot": 8,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.chevystepvan",
+      "slot": 11,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.chevystepvan",
+      "slot": 17,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.chevystepvan",
+      "slot": 21,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.chevystepvan",
+      "slot": 24,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.93G10van",
+      "slot": 3,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.93G10van",
+      "slot": 8,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.93G10van",
+      "slot": 12,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.93G10van",
+      "slot": 16,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.93G10van",
+      "slot": 18,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.93G10van",
+      "slot": 24,
+      "before": "L035",
+      "after": "L031"
+    },
+    {
+      "pool": "Base.StepVan",
+      "slot": 5,
+      "before": "L017",
+      "after": "L004"
+    },
+    {
+      "pool": "Base.StepVan",
+      "slot": 7,
+      "before": "L017",
+      "after": "L004"
+    },
+    {
+      "pool": "Base.StepVan",
+      "slot": 11,
+      "before": "L017",
+      "after": "L004"
+    },
+    {
+      "pool": "Base.StepVan",
+      "slot": 15,
+      "before": "L017",
+      "after": "L004"
+    },
+    {
+      "pool": "Base.StepVan",
+      "slot": 17,
+      "before": "L017",
+      "after": "L004"
+    },
+    {
+      "pool": "Base.StepVan",
+      "slot": 19,
+      "before": "L017",
+      "after": "L004"
+    },
+    {
+      "pool": "Base.StepVan",
+      "slot": 21,
+      "before": "L017",
+      "after": "L004"
+    },
+    {
+      "pool": "Base.StepVan",
+      "slot": 22,
+      "before": "L017",
+      "after": "L004"
+    }
+  ],
+  "fresh_world_only": true
+}

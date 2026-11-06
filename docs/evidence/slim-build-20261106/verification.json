@@ -1,0 +1,52 @@
+{
+  "verified": true,
+  "canonical_pools": 37,
+  "vehicle_aliases": 148,
+  "room_identities": 925,
+  "map_cells": 122,
+  "removed_boat_tile_records": 181475,
+  "retained_checked_squares": 1573734,
+  "replacement_squares": 3468,
+  "cargo_slots": 166,
+  "lua_files": 50,
+  "catalog_designs": 73,
+  "additional_fixed_designs": 2,
+  "runtime_bytes": 140376031,
+  "saved_bytes": 3013626,
+  "categories": {
+    "maps": {
+      "files": 367,
+      "bytes": 84687865
+    },
+    "models_X": {
+      "files": 88,
+      "bytes": 21533349
+    },
+    "textures": {
+      "files": 78,
+      "bytes": 28373881
+    },
+    "texturepacks": {
+      "files": 2,
+      "bytes": 1596687
+    },
+    "shaders": {
+      "files": 36,
+      "bytes": 185703
+    },
+    "lua": {
+      "files": 66,
+      "bytes": 216093
+    },
+    "scripts": {
+      "files": 13,
+      "bytes": 164099
+    }
+  },
+  "archive_sha256": "c8087a4bf0813131a3226b54cbcf67deb4eb3610d4ebc0771ecd9770c9414034",
+  "native_acceptance": "pending; host and binary checks only",
+  "source_payload_bytes": 143389657,
+  "archive_bytes": 50642379,
+  "runtime_files": 656,
+  "reproducible_archive": true
+}
