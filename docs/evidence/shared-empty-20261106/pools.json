@@ -1,0 +1,2128 @@
+{
+  "version": 1,
+  "capacity_per_shared_footprint": 25,
+  "groups": {
+    "L004": {
+      "theme": "L004",
+      "capacity": 25,
+      "rooms": [
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 1
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 2
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 4
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 5
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 7
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 10
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 11
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 14
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 15
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 17
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 18
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 19
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 21
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 22
+        },
+        {
+          "vehicleName": "Base.StepVan",
+          "interiorInstance": 24
+        },
+        {
+          "vehicleName": "Base.86fordE150",
+          "interiorInstance": 1
+        },
+        {
+          "vehicleName": "Base.86fordE150",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.86fordE150",
+          "interiorInstance": 15
+        },
+        {
+          "vehicleName": "Base.86fordE150",
+          "interiorInstance": 18
+        },
+        {
+          "vehicleName": "Base.86fordE150",
+          "interiorInstance": 21
+        },
+        {
+          "vehicleName": "Base.86fordE150",
+          "interiorInstance": 23
+        },
+        {
+          "vehicleName": "Base.93vandurashort",
+          "interiorInstance": 2
+        },
+        {
+          "vehicleName": "Base.93vandurashort",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.93vandurashort",
+          "interiorInstance": 14
+        }
+      ],
+      "source_pools": [
+        "Base.86fordE150",
+        "Base.93vandurashort",
+        "Base.StepVan"
+      ]
+    },
+    "L031": {
+      "theme": "L031",
+      "capacity": 25,
+      "rooms": [
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 1
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 2
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 5
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 6
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 11
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 13
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 14
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 17
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 20
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 21
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 22
+        },
+        {
+          "vehicleName": "Base.chevystepvan",
+          "interiorInstance": 24
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 2
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 3
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 6
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 12
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 13
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 16
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 18
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 19
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 21
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 23
+        },
+        {
+          "vehicleName": "Base.93G10van",
+          "interiorInstance": 24
+        }
+      ],
+      "source_pools": [
+        "Base.93G10van",
+        "Base.93c10vanambulance",
+        "Base.Trailercamperscamp",
+        "Base.chevystepvan",
+        "Base.chevystepvanswat"
+      ]
+    },
+    "L051": {
+      "theme": "L051",
+      "capacity": 25,
+      "rooms": [
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 1
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 2
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 3
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 4
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 5
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 6
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 7
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 9
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 10
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 11
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 12
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 13
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 14
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 15
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 16
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 17
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 18
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 19
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 20
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 21
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 22
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 23
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 24
+        },
+        {
+          "vehicleName": "Base.isuzubox",
+          "interiorInstance": 25
+        }
+      ],
+      "source_pools": [
+        "Base.93c10boxambulance",
+        "Base.TrailerHome",
+        "Base.TrailerHomeExplorer",
+        "Base.TrailerHomeHartman",
+        "Base.isuzubox"
+      ]
+    },
+    "L077": {
+      "theme": "L077",
+      "capacity": 25,
+      "rooms": [
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 1
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 2
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 3
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 4
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 5
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 6
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 7
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 9
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 10
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 11
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 12
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 13
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 14
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 15
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 16
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 17
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 18
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 19
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 20
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 21
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 22
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 23
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 24
+        },
+        {
+          "vehicleName": "Base.isoContainer2",
+          "interiorInstance": 25
+        }
+      ],
+      "source_pools": [
+        "Base.86econolinerv",
+        "Base.88W900swat",
+        "Base.ATAArmyBus",
+        "Base.ATAPrisonBus",
+        "Base.ATASchoolBus",
+        "Base.f700box",
+        "Base.isoContainer2",
+        "Base.schoolbusshort"
+      ]
+    },
+    "L111": {
+      "theme": "L111",
+      "capacity": 25,
+      "rooms": [
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 1
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 2
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 3
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 4
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 5
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 6
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 7
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 9
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 10
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 11
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 12
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 13
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 14
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 15
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 16
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 17
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 18
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 19
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 20
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 21
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 22
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 23
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 24
+        },
+        {
+          "vehicleName": "Base.88navistarbox",
+          "interiorInstance": 25
+        }
+      ],
+      "source_pools": [
+        "Base.88navistarbox",
+        "Base.TrailerM128van",
+        "Base.schoolbus"
+      ]
+    },
+    "L133": {
+      "theme": "L133",
+      "capacity": 25,
+      "rooms": [
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 1
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 2
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 3
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 4
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 5
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 6
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 7
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 8
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 9
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 10
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 11
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 12
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 13
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 14
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 15
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 16
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 17
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 18
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 19
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 20
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 21
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 22
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 23
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 24
+        },
+        {
+          "vehicleName": "Base.TrailerTSMega",
+          "interiorInstance": 25
+        }
+      ],
+      "source_pools": [
+        "Base.TrailerTSMega",
+        "Base.Trailersemi"
+      ]
+    }
+  },
+  "sources": {
+    "Base.86fordE150": "L004",
+    "Base.93vandurashort": "L004",
+    "Base.StepVan": "L004",
+    "Base.93c10vanambulance": "L031",
+    "Base.chevystepvanswat": "L031",
+    "Base.Trailercamperscamp": "L031",
+    "Base.chevystepvan": "L031",
+    "Base.93G10van": "L031",
+    "Base.93c10boxambulance": "L051",
+    "Base.isuzubox": "L051",
+    "Base.TrailerHomeExplorer": "L051",
+    "Base.TrailerHomeHartman": "L051",
+    "Base.TrailerHome": "L051",
+    "Base.ATAArmyBus": "L077",
+    "Base.ATAPrisonBus": "L077",
+    "Base.ATASchoolBus": "L077",
+    "Base.f700box": "L077",
+    "Base.schoolbusshort": "L077",
+    "Base.isoContainer2": "L077",
+    "Base.86econolinerv": "L077",
+    "Base.88W900swat": "L077",
+    "Base.88navistarbox": "L111",
+    "Base.schoolbus": "L111",
+    "Base.TrailerM128van": "L111",
+    "Base.TrailerTSMega": "L133",
+    "Base.Trailersemi": "L133"
+  },
+  "retired": {
+    "Base.93vandurashort": {
+      "16": true,
+      "17": true,
+      "21": true
+    },
+    "Base.93c10vanambulance": {
+      "2": true
+    },
+    "Base.chevystepvanswat": {
+      "2": true,
+      "6": true,
+      "7": true,
+      "10": true,
+      "11": true,
+      "15": true,
+      "18": true,
+      "23": true
+    },
+    "Base.Trailercamperscamp": {
+      "3": true,
+      "4": true,
+      "8": true,
+      "11": true,
+      "14": true
+    },
+    "Base.93c10boxambulance": {
+      "1": true
+    },
+    "Base.TrailerHomeExplorer": {
+      "1": true
+    },
+    "Base.TrailerHomeHartman": {
+      "1": true
+    },
+    "Base.TrailerHome": {
+      "4": true,
+      "6": true,
+      "9": true,
+      "11": true,
+      "14": true,
+      "19": true
+    },
+    "Base.ATAArmyBus": {
+      "1": true
+    },
+    "Base.ATAPrisonBus": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "7": true,
+      "8": true,
+      "10": true,
+      "11": true,
+      "14": true,
+      "16": true,
+      "18": true,
+      "21": true,
+      "24": true
+    },
+    "Base.ATASchoolBus": {
+      "4": true,
+      "7": true,
+      "14": true,
+      "15": true,
+      "23": true
+    },
+    "Base.f700box": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "6": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "11": true,
+      "12": true,
+      "13": true,
+      "14": true,
+      "17": true,
+      "18": true,
+      "19": true,
+      "20": true,
+      "21": true,
+      "22": true,
+      "24": true,
+      "25": true
+    },
+    "Base.schoolbusshort": {
+      "1": true,
+      "2": true,
+      "4": true,
+      "5": true,
+      "7": true,
+      "9": true,
+      "10": true,
+      "11": true,
+      "12": true,
+      "16": true,
+      "20": true,
+      "23": true
+    },
+    "Base.86econolinerv": {
+      "3": true
+    },
+    "Base.88W900swat": {
+      "2": true,
+      "5": true,
+      "10": true,
+      "12": true,
+      "18": true,
+      "21": true
+    },
+    "Base.schoolbus": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "8": true,
+      "19": true
+    },
+    "Base.TrailerM128van": {
+      "1": true,
+      "2": true,
+      "5": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "12": true,
+      "14": true,
+      "16": true,
+      "19": true,
+      "20": true,
+      "22": true,
+      "23": true,
+      "25": true
+    },
+    "Base.Trailersemi": {
+      "1": true,
+      "2": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "8": true,
+      "11": true,
+      "14": true,
+      "16": true,
+      "18": true,
+      "21": true,
+      "22": true,
+      "25": true
+    }
+  },
+  "removed": [
+    {
+      "vehicleName": "Base.93vandurashort",
+      "interiorInstance": 16,
+      "theme": "L004",
+      "region": [
+        24300,
+        12780,
+        3,
+        4
+      ]
+    },
+    {
+      "vehicleName": "Base.93vandurashort",
+      "interiorInstance": 17,
+      "theme": "L004",
+      "region": [
+        24360,
+        12780,
+        3,
+        4
+      ]
+    },
+    {
+      "vehicleName": "Base.93vandurashort",
+      "interiorInstance": 21,
+      "theme": "L004",
+      "region": [
+        24300,
+        12840,
+        3,
+        4
+      ]
+    },
+    {
+      "vehicleName": "Base.93c10vanambulance",
+      "interiorInstance": 2,
+      "theme": "L031",
+      "region": [
+        24060,
+        12600,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.chevystepvanswat",
+      "interiorInstance": 2,
+      "theme": "L031",
+      "region": [
+        23760,
+        13200,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.chevystepvanswat",
+      "interiorInstance": 6,
+      "theme": "L031",
+      "region": [
+        23700,
+        13260,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.chevystepvanswat",
+      "interiorInstance": 7,
+      "theme": "L031",
+      "region": [
+        23760,
+        13260,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.chevystepvanswat",
+      "interiorInstance": 10,
+      "theme": "L031",
+      "region": [
+        23940,
+        13260,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.chevystepvanswat",
+      "interiorInstance": 11,
+      "theme": "L031",
+      "region": [
+        23700,
+        13320,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.chevystepvanswat",
+      "interiorInstance": 15,
+      "theme": "L031",
+      "region": [
+        23940,
+        13320,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.chevystepvanswat",
+      "interiorInstance": 18,
+      "theme": "L031",
+      "region": [
+        23820,
+        13380,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.chevystepvanswat",
+      "interiorInstance": 23,
+      "theme": "L031",
+      "region": [
+        23820,
+        13440,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailercamperscamp",
+      "interiorInstance": 3,
+      "theme": "L031",
+      "region": [
+        22620,
+        12002,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailercamperscamp",
+      "interiorInstance": 4,
+      "theme": "L031",
+      "region": [
+        22680,
+        12002,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailercamperscamp",
+      "interiorInstance": 8,
+      "theme": "L031",
+      "region": [
+        22620,
+        12062,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailercamperscamp",
+      "interiorInstance": 11,
+      "theme": "L031",
+      "region": [
+        22500,
+        12122,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailercamperscamp",
+      "interiorInstance": 14,
+      "theme": "L031",
+      "region": [
+        22680,
+        12122,
+        3,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.93c10boxambulance",
+      "interiorInstance": 1,
+      "theme": "L051",
+      "region": [
+        24000,
+        12000,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerHomeExplorer",
+      "interiorInstance": 1,
+      "theme": "L051",
+      "region": [
+        22500,
+        12901,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerHomeHartman",
+      "interiorInstance": 1,
+      "theme": "L051",
+      "region": [
+        22800,
+        12901,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerHome",
+      "interiorInstance": 4,
+      "theme": "L051",
+      "region": [
+        23280,
+        12601,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerHome",
+      "interiorInstance": 6,
+      "theme": "L051",
+      "region": [
+        23100,
+        12661,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerHome",
+      "interiorInstance": 9,
+      "theme": "L051",
+      "region": [
+        23280,
+        12661,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerHome",
+      "interiorInstance": 11,
+      "theme": "L051",
+      "region": [
+        23100,
+        12721,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerHome",
+      "interiorInstance": 14,
+      "theme": "L051",
+      "region": [
+        23280,
+        12721,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerHome",
+      "interiorInstance": 19,
+      "theme": "L051",
+      "region": [
+        23280,
+        12781,
+        4,
+        5
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAArmyBus",
+      "interiorInstance": 1,
+      "theme": "L077",
+      "region": [
+        23100,
+        12001,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 1,
+      "theme": "L077",
+      "region": [
+        22800,
+        12601,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 3,
+      "theme": "L077",
+      "region": [
+        22920,
+        12601,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 4,
+      "theme": "L077",
+      "region": [
+        22980,
+        12601,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 7,
+      "theme": "L077",
+      "region": [
+        22860,
+        12661,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 8,
+      "theme": "L077",
+      "region": [
+        22920,
+        12661,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 10,
+      "theme": "L077",
+      "region": [
+        23040,
+        12661,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 11,
+      "theme": "L077",
+      "region": [
+        22800,
+        12721,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 14,
+      "theme": "L077",
+      "region": [
+        22980,
+        12721,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 16,
+      "theme": "L077",
+      "region": [
+        22800,
+        12781,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 18,
+      "theme": "L077",
+      "region": [
+        22920,
+        12781,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 21,
+      "theme": "L077",
+      "region": [
+        22800,
+        12841,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATAPrisonBus",
+      "interiorInstance": 24,
+      "theme": "L077",
+      "region": [
+        22980,
+        12841,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATASchoolBus",
+      "interiorInstance": 4,
+      "theme": "L077",
+      "region": [
+        22680,
+        12601,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATASchoolBus",
+      "interiorInstance": 7,
+      "theme": "L077",
+      "region": [
+        22560,
+        12661,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATASchoolBus",
+      "interiorInstance": 14,
+      "theme": "L077",
+      "region": [
+        22680,
+        12721,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATASchoolBus",
+      "interiorInstance": 15,
+      "theme": "L077",
+      "region": [
+        22740,
+        12721,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.ATASchoolBus",
+      "interiorInstance": 23,
+      "theme": "L077",
+      "region": [
+        22620,
+        12841,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 1,
+      "theme": "L077",
+      "region": [
+        23400,
+        12900,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 2,
+      "theme": "L077",
+      "region": [
+        23460,
+        12900,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 3,
+      "theme": "L077",
+      "region": [
+        23520,
+        12900,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 4,
+      "theme": "L077",
+      "region": [
+        23580,
+        12900,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 6,
+      "theme": "L077",
+      "region": [
+        23400,
+        12960,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 8,
+      "theme": "L077",
+      "region": [
+        23520,
+        12960,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 9,
+      "theme": "L077",
+      "region": [
+        23580,
+        12960,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 10,
+      "theme": "L077",
+      "region": [
+        23640,
+        12960,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 11,
+      "theme": "L077",
+      "region": [
+        23400,
+        13020,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 12,
+      "theme": "L077",
+      "region": [
+        23460,
+        13020,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 13,
+      "theme": "L077",
+      "region": [
+        23520,
+        13020,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 14,
+      "theme": "L077",
+      "region": [
+        23580,
+        13020,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 17,
+      "theme": "L077",
+      "region": [
+        23460,
+        13080,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 18,
+      "theme": "L077",
+      "region": [
+        23520,
+        13080,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 19,
+      "theme": "L077",
+      "region": [
+        23580,
+        13080,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 20,
+      "theme": "L077",
+      "region": [
+        23640,
+        13080,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 21,
+      "theme": "L077",
+      "region": [
+        23400,
+        13140,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 22,
+      "theme": "L077",
+      "region": [
+        23460,
+        13140,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 24,
+      "theme": "L077",
+      "region": [
+        23580,
+        13140,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.f700box",
+      "interiorInstance": 25,
+      "theme": "L077",
+      "region": [
+        23640,
+        13140,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 1,
+      "theme": "L077",
+      "region": [
+        23100,
+        12301,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 2,
+      "theme": "L077",
+      "region": [
+        23160,
+        12301,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 4,
+      "theme": "L077",
+      "region": [
+        23280,
+        12301,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 5,
+      "theme": "L077",
+      "region": [
+        23340,
+        12301,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 7,
+      "theme": "L077",
+      "region": [
+        23160,
+        12361,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 9,
+      "theme": "L077",
+      "region": [
+        23280,
+        12361,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 10,
+      "theme": "L077",
+      "region": [
+        23340,
+        12361,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 11,
+      "theme": "L077",
+      "region": [
+        23100,
+        12421,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 12,
+      "theme": "L077",
+      "region": [
+        23160,
+        12421,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 16,
+      "theme": "L077",
+      "region": [
+        23100,
+        12481,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 20,
+      "theme": "L077",
+      "region": [
+        23340,
+        12481,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbusshort",
+      "interiorInstance": 23,
+      "theme": "L077",
+      "region": [
+        23220,
+        12541,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.86econolinerv",
+      "interiorInstance": 3,
+      "theme": "L077",
+      "region": [
+        22920,
+        12301,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.88W900swat",
+      "interiorInstance": 2,
+      "theme": "L077",
+      "region": [
+        23760,
+        12600,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.88W900swat",
+      "interiorInstance": 5,
+      "theme": "L077",
+      "region": [
+        23940,
+        12600,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.88W900swat",
+      "interiorInstance": 10,
+      "theme": "L077",
+      "region": [
+        23940,
+        12660,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.88W900swat",
+      "interiorInstance": 12,
+      "theme": "L077",
+      "region": [
+        23760,
+        12720,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.88W900swat",
+      "interiorInstance": 18,
+      "theme": "L077",
+      "region": [
+        23820,
+        12780,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.88W900swat",
+      "interiorInstance": 21,
+      "theme": "L077",
+      "region": [
+        23700,
+        12840,
+        4,
+        7
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbus",
+      "interiorInstance": 1,
+      "theme": "L111",
+      "region": [
+        22800,
+        12003,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbus",
+      "interiorInstance": 3,
+      "theme": "L111",
+      "region": [
+        22920,
+        12003,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbus",
+      "interiorInstance": 4,
+      "theme": "L111",
+      "region": [
+        22980,
+        12003,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbus",
+      "interiorInstance": 8,
+      "theme": "L111",
+      "region": [
+        22920,
+        12063,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.schoolbus",
+      "interiorInstance": 19,
+      "theme": "L111",
+      "region": [
+        22980,
+        12183,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 1,
+      "theme": "L111",
+      "region": [
+        22800,
+        13200,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 2,
+      "theme": "L111",
+      "region": [
+        22860,
+        13200,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 5,
+      "theme": "L111",
+      "region": [
+        23040,
+        13200,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 7,
+      "theme": "L111",
+      "region": [
+        22860,
+        13260,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 8,
+      "theme": "L111",
+      "region": [
+        22920,
+        13260,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 9,
+      "theme": "L111",
+      "region": [
+        22980,
+        13260,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 12,
+      "theme": "L111",
+      "region": [
+        22860,
+        13320,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 14,
+      "theme": "L111",
+      "region": [
+        22980,
+        13320,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 16,
+      "theme": "L111",
+      "region": [
+        22800,
+        13380,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 19,
+      "theme": "L111",
+      "region": [
+        22980,
+        13380,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 20,
+      "theme": "L111",
+      "region": [
+        23040,
+        13380,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 22,
+      "theme": "L111",
+      "region": [
+        22860,
+        13440,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 23,
+      "theme": "L111",
+      "region": [
+        22920,
+        13440,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.TrailerM128van",
+      "interiorInstance": 25,
+      "theme": "L111",
+      "region": [
+        23040,
+        13440,
+        4,
+        10
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 1,
+      "theme": "L133",
+      "region": [
+        23400,
+        13200,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 2,
+      "theme": "L133",
+      "region": [
+        23460,
+        13200,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 4,
+      "theme": "L133",
+      "region": [
+        23580,
+        13200,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 5,
+      "theme": "L133",
+      "region": [
+        23640,
+        13200,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 6,
+      "theme": "L133",
+      "region": [
+        23400,
+        13260,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 8,
+      "theme": "L133",
+      "region": [
+        23520,
+        13260,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 11,
+      "theme": "L133",
+      "region": [
+        23400,
+        13320,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 14,
+      "theme": "L133",
+      "region": [
+        23580,
+        13320,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 16,
+      "theme": "L133",
+      "region": [
+        23400,
+        13380,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 18,
+      "theme": "L133",
+      "region": [
+        23520,
+        13380,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 21,
+      "theme": "L133",
+      "region": [
+        23400,
+        13440,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 22,
+      "theme": "L133",
+      "region": [
+        23460,
+        13440,
+        4,
+        14
+      ]
+    },
+    {
+      "vehicleName": "Base.Trailersemi",
+      "interiorInstance": 25,
+      "theme": "L133",
+      "region": [
+        23640,
+        13440,
+        4,
+        14
+      ]
+    }
+  ]
+}

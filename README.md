@@ -58,6 +58,12 @@ See [the slim build and remaining asset inventory](docs/slim-build-20261106.md)
 for the verified package, build commands, exact scope and native acceptance limits.
 The regular preview-sync script continues deploying the full repair payload.
 
+The newer [shared empty-room variant](docs/shared-empty-pools-20261106.md) gives
+six repeated footprints 25 shared, independently owned empty rooms each. It
+preserves furnished/fixed homes, has the separate ID `RVInteriorRepairSlimShared`,
+and also requires a new world. The measured extra saving is about 74 KiB;
+substantial map-footprint reduction still requires background/cell work.
+
 ### Full repair preview
 
 Run `./scripts/validate.sh`, then `./scripts/sync-previews.sh` to synchronize

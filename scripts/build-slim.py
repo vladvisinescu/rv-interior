@@ -84,6 +84,11 @@ def prune_cell(stem, header, pack, regions, edits):
     palette, metadata = codec.palette_header(header, True)
     cx, cy = map(int, stem.split('_'))
     targets = {p: ts for p, ts in edits.items() if p[0] // 256 == cx and p[1] // 256 == cy}
+    regions = [(x, y, w, h) for x, y, w, h in regions
+               if x < (cx + 1) * 256 and x + w > cx * 256 and y < (cy + 1) * 256 and y + h > cy * 256]
+    if not regions and not targets:
+        return (header, pack), dict(removed_records=0, replaced_squares=0,
+                                    native_metadata_sha256=digest(metadata))
     palette += sorted({t for ts in targets.values() for t in ts} - set(palette))
     ids = {name: i for i, name in enumerate(palette)}
     blocks, used, found = [], set(), set()
@@ -127,7 +132,7 @@ def prune_cell(stem, header, pack, regions, edits):
     return (new_header, bytes(output)), stats
 
 
-def build(output):
+def build(output, shared_empty=False):
     local = ROOT / '.local'
     assert local.resolve() == local, 'Refuse a symlinked development root'
     output = output.resolve()
@@ -136,6 +141,15 @@ def build(output):
     assert config['fresh_world_only'] and config['mod_id'] != 'RVInteriorRepair'
     source = json.loads((ROOT / 'tools/interior-curation/selection.json').read_text())
     selection, regions, edits, changes = plan(config, source)
+    shared_data, runtime_changes = None, []
+    if shared_empty:
+        sharing = module('slim_shared_empty', 'tools/slim/shared_empty.py')
+        selection, shared_data, retired_regions = sharing.plan(selection)
+        regions += retired_regions
+        edits = {p: ts for p, ts in edits.items() if not in_region(p[0], p[1], retired_regions)}
+        config['mod_id'] = 'RVInteriorRepairSlimShared'
+        config['name'] = 'Nomad Wheels - Shared Empty Rooms'
+        config['shared_empty_capacity'] = 25
     before = {str(p.relative_to(ROOT)): dict(bytes=p.stat().st_size, sha256=digest(p.read_bytes()))
               for folder in ('common', '42') for p in sorted((ROOT / folder).rglob('*'))
               if p.is_file() and p.name != '.DS_Store'}
@@ -147,6 +161,8 @@ def build(output):
         (package / 'common/media/lua/server' / name).unlink()
     policy = package / 'common/media/lua/shared/rvInteriorCuratedLayouts.lua'
     policy.write_text(curator.allocation_lua(selection))
+    if shared_empty:
+        runtime_changes = sharing.integrate(package, shared_data)
     map_root = package / 'common/media/maps/vehicle_interior'
     modified, deleted = {}, []
     for header_path in sorted(map_root.glob('*.lotheader')):
@@ -169,14 +185,19 @@ def build(output):
                      description='Fresh worlds only. Walkable living/empty interiors; no boats or themed cargo. '
                      'Private repair fork of RV Interior 1.4.14 by Maxwelt and RobRendell. '
                      'Enable only one RV Interior version. Existing saves require the full repair.')
+    if shared_empty:
+        overrides['description'] = overrides['description'].replace('Walkable living/empty interiors;',
+            'Walkable living interiors and shared empty rooms (25 per shared footprint);')
     info.write_text('\n'.join(k + '=' + overrides[k] if k in overrides else line
                               for line in lines for k in [line.partition('=')[0]]) + '\n')
     shutil.copy2(ROOT / 'UPSTREAM.md', package / 'UPSTREAM.md')
     (package / 'SLIM-README.txt').write_text(
-        'Nomad Wheels - Slim / RVInteriorRepairSlim\n\n'
+        config['name'] + ' / ' + config['mod_id'] + '\n\n'
         'Create a NEW world with this mod enabled and vehicle_interior selected.\n'
         'Use only one RV Interior version. Do not add this package to an existing save.\n'
         'The full RVInteriorRepair package remains the choice for older saves.\n'
+        + ('Shared empty footprints have 25 independently owned rooms across compatible families.\n'
+           'This layout is incompatible with saves from earlier slim builds.\n' if shared_empty else '') +
         'Boats have no interiors here. Cargo variants become same-footprint empty rooms.\n'
         'Ordinary living layouts, fixed homes and exact compatible vehicle aliases remain.\n'
         'Compatibility follows registered canonical pools; unknown vehicles are not guessed.\n'
@@ -195,6 +216,7 @@ def build(output):
                     cargo_replacements=changes, boat_regions=regions,
                     changed_cells=modified, deleted_map_files=deleted,
                     remaining_catalog_layouts=layouts,
+                    shared_empty=shared_data, runtime_changes=runtime_changes,
                     additional_fixed_layouts=['Nomad compact 3x5', 'Nomad large 3x8'],
                     note='Shared-cell native metadata retained; physical boat tiles removed. No installation or native test.')
     (output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
@@ -219,4 +241,6 @@ def build(output):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True, help='New build directory under ignored .local/')
-    build(parser.parse_args().output)
+    parser.add_argument('--shared-empty-pools', action='store_true', help='Fresh-world shared empty-room variant')
+    args = parser.parse_args()
+    build(args.output, args.shared_empty_pools)

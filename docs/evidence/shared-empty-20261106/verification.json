@@ -1,0 +1,62 @@
+{
+  "verified": true,
+  "canonical_pools": 37,
+  "vehicle_aliases": 148,
+  "room_identities": 810,
+  "map_cells": 122,
+  "removed_boat_tile_records": 181475,
+  "retained_checked_squares": 2463531,
+  "shared_empty_groups": 6,
+  "retired_empty_rooms": 115,
+  "removed_shared_tile_records": 5521,
+  "replacement_squares": 2631,
+  "cargo_slots": 166,
+  "lua_files": 52,
+  "catalog_designs": 73,
+  "additional_fixed_designs": 2,
+  "runtime_bytes": 140300092,
+  "saved_bytes": 3089565,
+  "categories": {
+    "maps": {
+      "files": 367,
+      "bytes": 84596233
+    },
+    "models_X": {
+      "files": 88,
+      "bytes": 21533349
+    },
+    "textures": {
+      "files": 78,
+      "bytes": 28373881
+    },
+    "texturepacks": {
+      "files": 2,
+      "bytes": 1596687
+    },
+    "shaders": {
+      "files": 36,
+      "bytes": 185703
+    },
+    "lua": {
+      "files": 68,
+      "bytes": 231723
+    },
+    "scripts": {
+      "files": 13,
+      "bytes": 164099
+    }
+  },
+  "archive_sha256": "b0fd77c13829a38a84eab8bce56e4722ef17fce4afb815fcda1da5db6f206cd8",
+  "native_acceptance": "pending; host and binary checks only",
+  "reproducible_archive": true,
+  "archive_bytes": 50646861,
+  "extra_saved_bytes": 75939,
+  "runtime_files": 658,
+  "host_lua_specs": 28,
+  "host_python_specs": 31,
+  "source_checked_require_contract": {
+    "game_jar_sha256": "e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33",
+    "require_return": "java.lang.Object",
+    "module_return_cache": "LuaManager.loadedReturn, read by RunLuaInternal"
+  }
+}
