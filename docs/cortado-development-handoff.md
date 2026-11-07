@@ -13,8 +13,8 @@ scope, authorization, saves, deployment and attribution.
 
 ## Source relocation — 31 October 2026
 
-External Cortado design workspaces and the earlier approved roof-rack master
-now live under `art/history/cortado/`. See the
+The remaining earlier Cortado design workspaces live under
+`art/history/cortado/`. See the
 [consolidation record](development-consolidation-20261031.md) for exact old/new
 paths, SHA-256 receipts and retained scope. Historical records retain their
 original paths. Current hash-pinned `.local/` sources have not moved; use the
@@ -45,8 +45,8 @@ family's current manifest for exports. No runtime payload or save changed.
    validate them on this family's assets. Keep design and gameplay scope explicit.
 
 The compact and larger Nomad motorhomes and their Block Camper predecessors
-were retired to the user's separate archives. The
-[end-plating study](nomad-end-plating-review-20261030.md) remains a saved review.
+were retired to the user's archives. The separate end-plating study and the
+older equipped Cortado plough work are in `Vehicle-Studies-25-27.zip`.
 
 ## Mac, Blender and MCP workflow
 
@@ -315,7 +315,7 @@ resolved chassis/plough comparison is tracked separately in COD-185; no new
 protective hull or real-time dent deformation is implied. The earlier sleeping
 Deck deferral ended with the user's explicit 27 October sync authorization.
 
-The [Run65 collision study](cortado-collision-20261028.md) verifies that three
+The archived Run65 collision study verifies that three
 equipped static-box candidates load with unchanged non-physics scripts, then
 observes grey plough removal/restoration on Mac. Both scripted boxes remain
 when the item is removed. The candidate is not promoted. `scriptReloaded()` is

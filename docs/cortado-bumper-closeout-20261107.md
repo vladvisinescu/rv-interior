@@ -16,8 +16,8 @@ uninstall path. The bumper mesh represents the occupied front slot until the
 old item is removed. The legacy item is retained solely for save compatibility.
 
 [COD-185](https://piurel.atlassian.net/browse/COD-185) is retired. Its two
-candidate boxes were never part of the canonical payload. The
-[collision study](cortado-collision-20261028.md) remains historical evidence.
+candidate boxes were never part of the canonical payload. The collision
+study and the pre-closeout plough masters are in `Vehicle-Studies-25-27.zip`.
 
 ## Authoring and verification
 
@@ -27,7 +27,8 @@ from the pinned colour sources by removing only the 33 objects belonging to
 the snowplough assembly. The Pewter Workbench render in that directory shows
 the retained bumper, grille and recovery hardware.
 
-Rebuild the authoring masters in a new directory:
+To replay the closeout, first restore the pre-closeout masters from the
+archive. Rebuild into a new directory:
 
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender --background --threads 2 \

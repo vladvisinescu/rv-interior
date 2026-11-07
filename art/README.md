@@ -5,13 +5,8 @@ on 31 October 2026. No model was edited, re-exported or newly approved by this
 operation. Original attribution and acquisition records remain authoritative;
 this directory does not grant a new license or publication permission.
 
-- `history/cortado/clark-cortez-study/`: the complete earlier independent design
-  workspace, including scripts, concepts, approval records, Blender sources,
-  backup scenes, renders and original workspace instructions.
-- `history/cortado/roof-rack-study/`: the original approved Nightcap checkpoint
-  and preceding roof/door studies. The approved master is
-  `Cortado_Nightcap_APPROVED_20261026.blend`, SHA-256
-  `feb51ffa2aa423aefa7b5c528887a186b43ecbd8169b8a68ee177f85515d6b79`.
+- `history/cortado/clark-cortez-study/`: the remaining earlier design workspace,
+  with Sunbrew and Critical Brew source art, concepts and development records.
 - `history/nomad/monster-rv-sketch-v1/`: the early compact RV sketch, builder,
   review record and renders. This historical sketch is not the current Nomad.
 - `acquired/vw-t2/volkswagen-t2-campervan.zip`: byte-exact user-provided original
