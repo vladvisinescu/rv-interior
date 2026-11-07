@@ -217,7 +217,7 @@ def build(output, shared_empty=False):
                     changed_cells=modified, deleted_map_files=deleted,
                     remaining_catalog_layouts=layouts,
                     shared_empty=shared_data, runtime_changes=runtime_changes,
-                    additional_fixed_layouts=['Nomad compact 3x5', 'Nomad large 3x8'],
+                    additional_fixed_layouts=[],
                     note='Shared-cell native metadata retained; physical boat tiles removed. No installation or native test.')
     (output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     # A deterministic archive supports reproducible package/hash review.

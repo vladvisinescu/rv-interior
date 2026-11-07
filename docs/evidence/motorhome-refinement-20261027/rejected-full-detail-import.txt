@@ -1,2 +1,0 @@
-Exception in thread "main" java.lang.AssertionError: Native vertex ceiling: .local/motorhome-refinement-20261026/compact-export-v1/models/NW_FinishedCompactForestArmored.fbx
-	at CheckNativeNormals.main(CheckNativeNormals.java:20)

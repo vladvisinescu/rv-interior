@@ -1,8 +1,0 @@
-{
-  "stage": "cold",
-  "fixtures": 8,
-  "parts_per_fixture": 35,
-  "passed_steps": 6,
-  "scope": "native action/state assertions; ordinary screenshots document visual observations separately",
-  "pending": "all-part window/damage/uninstall, broader driving/controller/performance/MP acceptance"
-}

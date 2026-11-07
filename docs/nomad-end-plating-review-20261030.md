@@ -8,9 +8,9 @@ No game was launched and no runtime asset or Deck file changed.
 
 Source: preserved all-eight windshield-guard review-v3 gallery, SHA-256
 `7555890e1e6478de81dc5e2497393608cd3fd08b024b8dd386e578f7fbe89c1c`.
-Current native baseline remains the integrated delivery in
-[motorhome-handoff.md](motorhome-handoff.md); the gallery is the editable visual
-source, not a replacement for the integrated native part pipeline.
+This study was derived from the original integrated delivery. Its rebuild
+source is in the motorhome archive.
+The editable plating review remains in its existing location.
 
 Saved review:
 `.local/nomad-end-plating-20261030/review-v1/Nomad_End_Plating_Review.blend`.

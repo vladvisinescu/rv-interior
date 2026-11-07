@@ -12,7 +12,7 @@ import sys
 import zlib
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path[:0] = [str(ROOT/'tests'), str(ROOT/'tools/motorhome')]
+sys.path.insert(0, str(ROOT/'tests'))
 from png_rgba import rgba8_png
 from camper_materials import atlas_texel
 

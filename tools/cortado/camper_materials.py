@@ -6,6 +6,9 @@ Colors and returned RGBA values use the exporter's existing sRGB convention.
 import hashlib
 import math
 
+GLASS_MASK = (.125, .5, .875)
+MIRROR_MASK = (.875, .5, .125)
+
 
 # Native B42 vehicle mask zones 18..23. Values are data, not display colors.
 LIGHT_ZONES = {

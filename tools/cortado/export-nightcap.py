@@ -16,9 +16,8 @@ import bmesh
 from mathutils import Vector
 
 ROOT=Path(__file__).resolve().parents[2]
-sys.path.insert(0,str(ROOT/'tools/motorhome'))
 from camper_materials import atlas_texel, LIGHT_ZONES, lit_lens_texel
-from finished_native import GLASS_MASK, MIRROR_MASK
+from camper_materials import GLASS_MASK, MIRROR_MASK
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 from finish_materials import MATERIAL_ZONES, finish_profile
 from fbx_normals import normalize_native_normals

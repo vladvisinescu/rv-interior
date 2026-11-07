@@ -1,8 +1,0 @@
-PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/compact-v1/models/NW_FinishedCompactForestArmored.fbx: 55065 imported vertices; 32175 contact receivers; 22890 unbaked sentinels
-PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/compact-v1/models/NW_FinishedCompactForestBase.fbx: 41530 imported vertices; 24948 contact receivers; 16582 unbaked sentinels
-PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/compact-v1/models/NW_FinishedCompactIvoryArmored.fbx: 55065 imported vertices; 32175 contact receivers; 22890 unbaked sentinels
-PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/compact-v1/models/NW_FinishedCompactIvoryBase.fbx: 41530 imported vertices; 24948 contact receivers; 16582 unbaked sentinels
-PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/large-v1/models/NW_FinishedMotorhomeForestArmored.fbx: 58706 imported vertices; 33128 contact receivers; 25578 unbaked sentinels
-PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/large-v1/models/NW_FinishedMotorhomeForestBase.fbx: 45185 imported vertices; 25723 contact receivers; 19462 unbaked sentinels
-PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/large-v1/models/NW_FinishedMotorhomeIvoryArmored.fbx: 58706 imported vertices; 33128 contact receivers; 25578 unbaked sentinels
-PASS /Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/motorhome-contact-20261027/large-v1/models/NW_FinishedMotorhomeIvoryBase.fbx: 45185 imported vertices; 25723 contact receivers; 19462 unbaked sentinels

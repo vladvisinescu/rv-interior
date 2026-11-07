@@ -1,2 +1,0 @@
-# Preserve raw engine transcript bytes, including its trailing spaces.
-*-console.txt -text whitespace=-blank-at-eol

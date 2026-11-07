@@ -33,9 +33,7 @@ def registry():
             "Events=setmetatable({}, {__index=function() return {Add=function()end} end})",
             "require 'rvInteriorShared'"]
     code += ['dofile(' + json.dumps(str(p)) + ')' for p in declarations]
-    code += ["local boot; Events.OnGameBoot={Add=function(f) boot=f end}",
-             "dofile('common/media/lua/shared/rvInteriorNomadLiving.lua'); boot()",
-             "local names={}; for name in pairs(RVInterior.interior) do names[#names+1]=name end; table.sort(names)",
+    code += ["local names={}; for name in pairs(RVInterior.interior) do names[#names+1]=name end; table.sort(names)",
              "for _,name in ipairs(names) do local p=RVInterior.interior[name]; "
              "if p.entryPoint then print(name..'\\t'..table.concat(p.entryPoint,',')) "
              "else print(name..'\\t'..RVInterior.getVehicleName(name)) end end"]
@@ -154,7 +152,7 @@ def main():
     report['map_totals'] = dict(sum((Counter({k: v for k, v in c.items() if isinstance(v, int)})
                                    for c in cells), Counter()))
     report['authored_map_groups'] = {}
-    for name in ['ford-workshop-map', 'stepvan-survival-map', 'nomad-interiors-map']:
+    for name in ['ford-workshop-map', 'stepvan-survival-map']:
         m = json.loads((ROOT / 'docs' / (name + '.json')).read_text())
         for row in m['files']:
             blob = (MAP / row['path']).read_bytes()

@@ -44,10 +44,9 @@ family's current manifest for exports. No runtime payload or save changed.
    material roles and costs before changes. Transfer proven techniques, then
    validate them on this family's assets. Keep design and gameplay scope explicit.
 
-For compact/larger vehicles, begin with [the current family handoff](motorhome-handoff.md),
-then [the motorhome build notes](../tools/motorhome/README.md) and
-[refinement plan](cod-123-model-refinement-plan.md). Their family-specific
-checkpoints can advance independently of this Cortado reference.
+The compact and larger Nomad motorhomes and their Block Camper predecessors
+were retired to the user's separate archives. The
+[end-plating study](nomad-end-plating-review-20261030.md) remains a saved review.
 
 ## Mac, Blender and MCP workflow
 
@@ -127,7 +126,7 @@ Use the actual isolated game's bundled importer and compare original corners.
   source coordinates only for the procedural classifier; preserve rendered
   positions, normal transforms and poses. `tools/motorhome/check-native-glazing.py`
   checks the actual flags/corners, and its shader harness rejects omitted Z
-  recovery. See [the Nomad bodywork record](motorhome-bodywork-prototype-20261027.md).
+  recovery.
 * Keep each model below the established 65,000 imported/split-vertex guard.
   UV/material/hard-normal seams increase native vertices. Count evaluated
   triangles, native vertices, complete vehicle cost including repeated wheels,

@@ -1,1 +1,0 @@
-PASS motorhome: compile/link; no skybox dependency; ambient/direct/transformed lighting; optical view/darkness; cab/living alpha/fade; legacy rust; all six lamp roles; bounded mask-alpha contact, sentinel and optical exclusion

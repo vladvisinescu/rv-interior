@@ -203,14 +203,12 @@ def verify(output):
            "Events=setmetatable({}, {__index=function() return {Add=function()end} end})",
            "require 'rvInteriorShared'; dofile('common/media/lua/shared/rvInteriorCuratedLayouts.lua')"]
     lua += ['dofile(' + json.dumps(str(p)) + ')' for p in declarations]
-    lua += ["local boot; Events.OnGameBoot={Add=function(f) boot=f end}",
-            "dofile('common/media/lua/shared/rvInteriorNomadLiving.lua'); boot()",
-            "local pools,aliases=0,0; for name,p in pairs(RVInterior.interior) do "
+    lua += ["local pools,aliases=0,0; for name,p in pairs(RVInterior.interior) do "
             "assert(not name:find('BoatMotor',1,true) and not name:find('BoatSailingYacht',1,true)); "
             "if p.entryPoint then pools=pools+1 else aliases=aliases+1 end; "
             "local choices=RVInterior.getRoomAllocationCandidates and RVInterior.getRoomAllocationCandidates(name) or RVInterior.getInteriorAllocationSlots(name); "
             "assert(#choices>0, 'No valid fallback for '..name) end; "
-            "assert(pools==37 and aliases==145); print('37 canonical pools / 145 aliases: allocation available')"]
+            "assert(pools==35 and aliases==139); print('35 canonical pools / 139 aliases: allocation available')"]
     subprocess.run(['/opt/homebrew/bin/lua', '-'], input='\n'.join(lua), text=True, cwd=package, check=True)
     lua_files = sorted((package / 'common').rglob('*.lua'))
     for path in lua_files:
