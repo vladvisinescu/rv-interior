@@ -1,6 +1,7 @@
-"""Stage original manual, recipes and native part scripts for all six IDs.
+"""Reproduce the historical bodywork-v1 scripts, including the former plough.
 
 Usage: python3 tools/cortado/stage-bodywork-scripts.py PART_STAGE FRESH_DIRECTORY
+The current scripts in common/ supersede this frozen Run47 input.
 Does not install, alter saved parts or change existing maintenance prerequisites.
 """
 from pathlib import Path

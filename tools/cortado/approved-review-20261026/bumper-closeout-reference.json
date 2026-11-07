@@ -1,0 +1,204 @@
+{
+  "revision": "bumper-closeout-20261107",
+  "predecessor": "7bfc3fad4f6434d4c0c4a274c9cfa4860a5795f0c2800ce28b782d3f66338c5a",
+  "editions": {
+    "Nightcap": {
+      "model": "Cortado_Nightcap_FrontAssembly",
+      "sha256": "b9653b6171ebdc2a675f46f33dc46b5ae0059a9ddec208c3f4641a07c9a56057",
+      "geometry": {
+        "digest": "d66d024f2208ad9e40a0148e77500c3763cd1f658e5f4ab95a63494b902a1e02",
+        "polygons": 236,
+        "triangles": 560,
+        "split_vertices": 417,
+        "owners": [
+          {
+            "owner": "Bumper flange bolt",
+            "start": 0,
+            "count": 8,
+            "digest": "add774bb8300d484584c0fe6846a5dab74c70cf295983ca477ae67f79d94dbd3"
+          },
+          {
+            "owner": "Bumper flange bolt.001",
+            "start": 8,
+            "count": 8,
+            "digest": "674c11666459068336d08ca5172b49a13b1c465968aee055b61608c3edfbef87"
+          },
+          {
+            "owner": "Bumper flange bolt.002",
+            "start": 16,
+            "count": 8,
+            "digest": "ad622cb04b2f0588bcb4a264cab60d557d24ca5d871b91d36c2ba167395e473e"
+          },
+          {
+            "owner": "Bumper flange bolt.003",
+            "start": 24,
+            "count": 8,
+            "digest": "47ced96d887cff57c66eb403bbc7d11f3f189ea27764e18b82398cd16cff9d46"
+          },
+          {
+            "owner": "Bumper flange bolt.004",
+            "start": 32,
+            "count": 8,
+            "digest": "f1169bd5cdcddbedf83ce7f5ceaaa5368b5693f562af5e1487699bc4c3b7c60a"
+          },
+          {
+            "owner": "Bumper flange bolt.005",
+            "start": 40,
+            "count": 8,
+            "digest": "987bbd7c0a115bfccf50d690db279b3a8b230f8faf4647d4d793cb3736b194de"
+          },
+          {
+            "owner": "Bumper flange bolt.006",
+            "start": 48,
+            "count": 8,
+            "digest": "2b2b3094f469e07a6bb22d05f27458ba2272ed05d5fab56be2c1324add6a5ca5"
+          },
+          {
+            "owner": "Bumper flange bolt.007",
+            "start": 56,
+            "count": 8,
+            "digest": "d58e761a81dcead35444aac729ca2db99ff36eadb85705e320f1a09ddecfc8bf"
+          },
+          {
+            "owner": "Reinforced front bumper",
+            "start": 64,
+            "count": 172,
+            "digest": "b7802d8d7e60a147cc4382d0681c77e74e37376d7ec7ab28395964d56229cc5f"
+          }
+        ]
+      }
+    },
+    "Sunbrew": {
+      "model": "Cortado_Sunbrew_FrontAssembly",
+      "sha256": "caaf893b1440f4459224d17499843bac94ee5573077bc11087a88767e3ed9107",
+      "geometry": {
+        "digest": "e76819bdb23c0b8dd77b80796a852cfea02030d69c9afc0fa6ce6a304145e153",
+        "polygons": 236,
+        "triangles": 560,
+        "split_vertices": 417,
+        "owners": [
+          {
+            "owner": "Bumper flange bolt",
+            "start": 0,
+            "count": 8,
+            "digest": "add774bb8300d484584c0fe6846a5dab74c70cf295983ca477ae67f79d94dbd3"
+          },
+          {
+            "owner": "Bumper flange bolt.001",
+            "start": 8,
+            "count": 8,
+            "digest": "674c11666459068336d08ca5172b49a13b1c465968aee055b61608c3edfbef87"
+          },
+          {
+            "owner": "Bumper flange bolt.002",
+            "start": 16,
+            "count": 8,
+            "digest": "ad622cb04b2f0588bcb4a264cab60d557d24ca5d871b91d36c2ba167395e473e"
+          },
+          {
+            "owner": "Bumper flange bolt.003",
+            "start": 24,
+            "count": 8,
+            "digest": "47ced96d887cff57c66eb403bbc7d11f3f189ea27764e18b82398cd16cff9d46"
+          },
+          {
+            "owner": "Bumper flange bolt.004",
+            "start": 32,
+            "count": 8,
+            "digest": "f1169bd5cdcddbedf83ce7f5ceaaa5368b5693f562af5e1487699bc4c3b7c60a"
+          },
+          {
+            "owner": "Bumper flange bolt.005",
+            "start": 40,
+            "count": 8,
+            "digest": "987bbd7c0a115bfccf50d690db279b3a8b230f8faf4647d4d793cb3736b194de"
+          },
+          {
+            "owner": "Bumper flange bolt.006",
+            "start": 48,
+            "count": 8,
+            "digest": "2b2b3094f469e07a6bb22d05f27458ba2272ed05d5fab56be2c1324add6a5ca5"
+          },
+          {
+            "owner": "Bumper flange bolt.007",
+            "start": 56,
+            "count": 8,
+            "digest": "d58e761a81dcead35444aac729ca2db99ff36eadb85705e320f1a09ddecfc8bf"
+          },
+          {
+            "owner": "Reinforced front bumper",
+            "start": 64,
+            "count": 172,
+            "digest": "c86b977dc5cbe7e4cd43e81cc9d822c522799d763de6a2e49784dae301d6e83d"
+          }
+        ]
+      }
+    },
+    "CriticalBrew": {
+      "model": "Cortado_CriticalBrew_FrontAssembly",
+      "sha256": "3b71cc3f1c6f8266bc2d7afdb7899c3bdb79bbb836f8ff6d3c0e67f7d5270237",
+      "geometry": {
+        "digest": "bb19820a1e3702dd15089762b25800ee9a347911eee021c4508708b56fc6997a",
+        "polygons": 236,
+        "triangles": 560,
+        "split_vertices": 417,
+        "owners": [
+          {
+            "owner": "Bumper flange bolt",
+            "start": 0,
+            "count": 8,
+            "digest": "add774bb8300d484584c0fe6846a5dab74c70cf295983ca477ae67f79d94dbd3"
+          },
+          {
+            "owner": "Bumper flange bolt.001",
+            "start": 8,
+            "count": 8,
+            "digest": "674c11666459068336d08ca5172b49a13b1c465968aee055b61608c3edfbef87"
+          },
+          {
+            "owner": "Bumper flange bolt.002",
+            "start": 16,
+            "count": 8,
+            "digest": "ad622cb04b2f0588bcb4a264cab60d557d24ca5d871b91d36c2ba167395e473e"
+          },
+          {
+            "owner": "Bumper flange bolt.003",
+            "start": 24,
+            "count": 8,
+            "digest": "47ced96d887cff57c66eb403bbc7d11f3f189ea27764e18b82398cd16cff9d46"
+          },
+          {
+            "owner": "Bumper flange bolt.004",
+            "start": 32,
+            "count": 8,
+            "digest": "f1169bd5cdcddbedf83ce7f5ceaaa5368b5693f562af5e1487699bc4c3b7c60a"
+          },
+          {
+            "owner": "Bumper flange bolt.005",
+            "start": 40,
+            "count": 8,
+            "digest": "987bbd7c0a115bfccf50d690db279b3a8b230f8faf4647d4d793cb3736b194de"
+          },
+          {
+            "owner": "Bumper flange bolt.006",
+            "start": 48,
+            "count": 8,
+            "digest": "2b2b3094f469e07a6bb22d05f27458ba2272ed05d5fab56be2c1324add6a5ca5"
+          },
+          {
+            "owner": "Bumper flange bolt.007",
+            "start": 56,
+            "count": 8,
+            "digest": "d58e761a81dcead35444aac729ca2db99ff36eadb85705e320f1a09ddecfc8bf"
+          },
+          {
+            "owner": "Reinforced front bumper",
+            "start": 64,
+            "count": 172,
+            "digest": "baf1f86211b162b614d8a56f410d1b92e56dfa7fe0d53e179af944549ae1103e"
+          }
+        ]
+      }
+    }
+  }
+}

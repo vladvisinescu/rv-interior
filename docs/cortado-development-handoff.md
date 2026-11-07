@@ -283,6 +283,12 @@ changes; keep transient window/world state in the dated family record.
 
 ## Cortado checkpoint and choices that stay specific
 
+**7 November model closeout.** The three equipped trims now use their original
+reinforced front bumpers. The visible plough and the collision experiment are
+retired. Start with the [bumper closeout](cortado-bumper-closeout-20261107.md)
+for the current masters, native contract and legacy item policy. The checkpoints
+below retain the scope of their original runs.
+
 The latest installed Cortado checkpoint is the
 [27 October bodywork/damage/manual delivery](cortado-bodywork-delivery-20261027.md):
 six stable equipped/stock IDs, 45 removable native meshes, all three animated

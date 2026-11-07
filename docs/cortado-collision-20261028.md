@@ -1,5 +1,9 @@
 # Cortado removable-plough collision study — 28 October 2026
 
+Retired on 7 November with the removal of the visible blade from all three
+equipped models. See the [Cortado bumper closeout](cortado-bumper-closeout-20261107.md)
+for the current payload. The study below records the historical candidate.
+
 ## Outcome
 
 The static compound candidate is **not promoted**. B42 loads the extra boxes,

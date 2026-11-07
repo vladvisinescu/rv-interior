@@ -12,7 +12,7 @@ import math
 import runpy
 
 ROOT = Path(__file__).resolve().parents[2]
-from six_variants import EDITIONS, REVISION, MASTER_SHA
+from six_variants import COLORS, EDITIONS, REVISION, MASTER_SHA
 SOURCE_PINS = ROOT/'tools/cortado/six-source-manifest.json'
 SOURCE_SHA = MASTER_SHA
 REFERENCE = ROOT/'tools/cortado/approved-review-20261026/six-reference.json'
@@ -26,6 +26,8 @@ COLOUR_ARMOUR_REFERENCES = {
 }
 BODYWORK_REFERENCE = REFERENCE.with_name('bodywork-v1-reference.json')
 BODYWORK_REFERENCE_SHA = '7bfc3fad4f6434d4c0c4a274c9cfa4860a5795f0c2800ce28b782d3f66338c5a'
+BUMPER_CLOSEOUT_REFERENCE = REFERENCE.with_name('bumper-closeout-reference.json')
+BUMPER_CLOSEOUT_REFERENCE_SHA = '6e24abe976836457a0800ea2a31475b4ff4824157145ff430581a9295c9ad195'
 
 
 def sha(path):
@@ -33,7 +35,15 @@ def sha(path):
 
 
 @lru_cache(None)
-def reference(revision=REVISION, appearance=True, bodywork=True):
+def plough_owners():
+    path = ROOT/'docs/evidence/cortado-roof-lights-v4-20261027/assembly-manifest.json'
+    owners = json.loads(path.read_text())['owners']
+    return frozenset(name for name, record in owners.items()
+                     if record['assembly'].endswith('01 Snowplough assembly'))
+
+
+@lru_cache(None)
+def reference(revision=REVISION, appearance=True, bodywork=True, bumper_closeout=True):
     if revision == 'approved-audit-20261026':
         path = REFERENCE.with_name('accepted-reference.json')
         digest = '842c776eb2ddb282541fa3e4bc0f18507387a763e25e2a33ea6512720983808f'
@@ -98,6 +108,21 @@ def reference(revision=REVISION, appearance=True, bodywork=True):
                     assert entry['source_sha256']==old['source_sha256']
                     old['models']=entry['models'];old['files']=entry['files']
                     old['bodywork_revision']=parts['revision']
+                if bumper_closeout:
+                    assert sha(BUMPER_CLOSEOUT_REFERENCE)==BUMPER_CLOSEOUT_REFERENCE_SHA
+                    closeout=json.loads(BUMPER_CLOSEOUT_REFERENCE.read_text())
+                    assert closeout['predecessor']==BODYWORK_REFERENCE_SHA
+                    assert set(closeout['editions'])==set(COLORS)
+                    for edition, entry in closeout['editions'].items():
+                        old=value['editions'][edition]
+                        name='Cortado_'+edition+'_FrontAssembly'
+                        assert entry['model']==name
+                        before=old['models'][name]['owners']
+                        after=entry['geometry']['owners']
+                        retained=[dict(o, start=0) for o in before if o['owner'] not in plough_owners()]
+                        assert retained==[dict(o, start=0) for o in after]
+                        old['models'][name]=entry['geometry']
+                        old['files']['models/'+name+'.fbx']=entry['sha256']
     return value
 
 

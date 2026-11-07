@@ -5953,11 +5953,11 @@
     },
     {
       "path": "common/media/lua/shared/Translate/EN/IG_UI.json",
-      "sha256": "d207fe01fe56b29ddf28259cc4eca5130aba783b8761471039e474024200c83e"
+      "sha256": "591ecba0b768673f20adec584d04398429da2b175cfd06034ad73761b37de0de"
     },
     {
       "path": "common/media/lua/shared/Translate/EN/Recipes.json",
-      "sha256": "8bcdc110709d198d9e99f95b0eafc34e8be26dd62fef0b9606ce452fae9a08b6"
+      "sha256": "f8288ac2a34d367d2e28d4403eb595c945f31be3a16fd2b0cf545178dc3600c6"
     },
     {
       "path": "common/media/models_X/WorldItems/CortadoManual.fbx",
@@ -6001,11 +6001,11 @@
     },
     {
       "path": "common/media/scripts/vehicles/CortadoBodyworkItems.txt",
-      "sha256": "4e817a3579404be2039f544553adfa8547400819e53c7e53ef3f0056fff7c004"
+      "sha256": "04987ab051ed7250d6ab1a6cc2a59d592dced70333d8b1ee5a7b196306e4c050"
     },
     {
       "path": "common/media/scripts/vehicles/CortadoBodyworkRecipes.txt",
-      "sha256": "2c7546828bc59bf937ae7dff8d184235bd5fca248f37152555624cdfe2238281"
+      "sha256": "8c189ba98cb771e90260806220ee12f223a3fe000d07c1f96c01df73ad7a7c69"
     },
     {
       "path": "common/media/scripts/vehicles/CortadoManualWorld.txt",
@@ -6085,7 +6085,7 @@
     },
     {
       "path": "common/media/textures/Item_CortadoBodyworkManual.png",
-      "sha256": "a80680f24cc86e068c4f8e07c69f4a7e597edc9cc622c4504322f7159b51d8de"
+      "sha256": "93e85bfaa8dcf77bd972eabaacfe85e058eb837bb4d2728225d65e1033c95b40"
     },
     {
       "path": "common/media/textures/Vehicles/Cortado_CriticalBrewStock.png",
@@ -6105,7 +6105,7 @@
     },
     {
       "path": "common/media/textures/WorldItems/CortadoManual.png",
-      "sha256": "0c7e18620d19c380d2ffc5c3b0a32f030b097a4f9fa010ff546b8812f02e030f"
+      "sha256": "60441905b66ee5ba4cccc65a616f400d832d1d08d86108a4a78eb8f3558b827d"
     }
   ],
   "omitted_micro_details": [

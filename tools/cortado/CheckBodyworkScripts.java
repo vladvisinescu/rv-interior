@@ -23,7 +23,10 @@ public class CheckBodyworkScripts {
     }
    }
   }}
-  if(items.size()!=12||recipes.size()!=11||vehicles.size()!=6||repairs.size()!=7)throw new AssertionError("Incomplete catalogue");
+  boolean historical=args.length==2&&args[1].equals("--historical-plough");
+  if(items.size()!=12||recipes.size()!=(historical?11:10)||vehicles.size()!=6||repairs.size()!=7||
+     !items.containsKey("CortadoPlough")||recipes.containsKey("CortadoMakePlough")!=historical)
+   throw new AssertionError("Incomplete catalogue or invalid legacy plough scope");
   Set<String> repairedItems=new HashSet<>();
   for(var b:repairs){
    // Generic ScriptParser acceptance does not prove the actual Fixing loader
@@ -57,6 +60,10 @@ public class CheckBodyworkScripts {
   for(var vehicle:vehicles){
    String edition=vehicle.id.substring("Cortado65".length()),prefix="Cortado_"+edition;
    if(!value(vehicle,"template!").equals("StepVan"))throw new AssertionError("Original part template lost");
+   var front=vehicle.getBlock("part","CortadoFrontAssembly");
+   String bumper=historical&&!edition.endsWith("Stock")?"Base.CortadoPlough":"Base.CortadoFrontBumper";
+   if(!value(front,"itemType").equals(bumper))throw new AssertionError("Incorrect front part for "+edition);
+   if(vehicle.children.stream().anyMatch(b->"physics".equals(b.type)))throw new AssertionError("Unapproved physics shape");
    for(var part:vehicle.children){if(!"part".equals(part.type))continue;
     if(part.id.startsWith("DoorFront") && !value(part,"itemType").contains("Base.CortadoFrontDoor"))throw new AssertionError("Missing parsed front item "+vehicle.id+" "+part.id+" "+value(part,"itemType"));
     for(String item:value(part,"itemType").split(";"))if(item.startsWith("Base.Cortado")){
@@ -72,6 +79,6 @@ public class CheckBodyworkScripts {
    for(String side:List.of("Driver","Passenger","Rear"))if(!models.containsKey(prefix+"_"+side+"Door"))throw new AssertionError("Missing door");
   }
   if(!usable.equals(outputs))throw new AssertionError("Fabricated item lacks a native part slot: "+outputs+" / "+usable);
-  System.out.println("PASS installed B42 ScriptParser and Fixing.Load: six stable vehicles, eleven learned/usable outputs, original heavy rear items, registered native models, seven usable repair definitions; runtime actions separate");
+  System.out.println("PASS installed B42 ScriptParser and Fixing.Load: six stable vehicles, "+outputs.size()+" learned/usable outputs, legacy item definition, registered native models, no extra physics shapes, seven repair definitions");
  }
 }

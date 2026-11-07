@@ -9,7 +9,7 @@ module Base
         Icon = CortadoBodyworkManual,
         BoredomChange = -15,
         StressChange = -10,
-        LearnedRecipes = CortadoMakeFrontDoor;CortadoMakeRearDoor;CortadoMakeServicePanels;CortadoMakeWindshield;CortadoMakeRearWindshield;CortadoMakeCabWindow;CortadoMakeLivingWindow;CortadoMakeFrontBumper;CortadoMakePlough;CortadoMakeRearBumper;CortadoMakeBodyArmour,
+        LearnedRecipes = CortadoMakeFrontDoor;CortadoMakeRearDoor;CortadoMakeServicePanels;CortadoMakeWindshield;CortadoMakeRearWindshield;CortadoMakeCabWindow;CortadoMakeLivingWindow;CortadoMakeFrontBumper;CortadoMakeRearBumper;CortadoMakeBodyArmour,
         StaticModel = Magazine,
         WorldStaticModel = CortadoManualWorld,
         Tags = base:magazine,
@@ -118,6 +118,7 @@ module Base
         WorldStaticModel = CarHood,
         Tags = base:hasmetal,
     }
+    /* Legacy inventory type for already-fitted or stored items. */
     item CortadoPlough
     {
         DisplayName = Cortado snowplough assembly,

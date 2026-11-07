@@ -18,7 +18,7 @@ assert 'PASS negative: oversized scale-1 world model rejected' in (base/'manual-
 assert 'PASS negative: vehicle-long roof-stripe projection rejected' in (base/'shader-check-v6.log').read_text()
 assert rc.sha(rc.BODYWORK_REFERENCE)==rc.BODYWORK_REFERENCE_SHA
 copies={};manifests=[]
-before=rc.reference(bodywork=False);after=rc.reference()
+before=rc.reference(bodywork=False);after=rc.reference(bumper_closeout=False)
 for edition in rc.EDITIONS:
     old=before['editions'][edition];new=after['editions'][edition]
     for rel,digest in old['files'].items():

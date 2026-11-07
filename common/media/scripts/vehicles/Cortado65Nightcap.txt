@@ -312,7 +312,7 @@ module Base
         part CortadoFrontAssembly
         {
             specificItem = false,
-            itemType = Base.CortadoPlough,
+            itemType = Base.CortadoFrontBumper,
             area = CortadoFrontAssembly,
             mechanicArea = Engine,
             category = bodywork,

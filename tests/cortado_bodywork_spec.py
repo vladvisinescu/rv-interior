@@ -21,10 +21,13 @@ assert not {'IGUI_VehiclePartWindowRearLeft','IGUI_VehiclePartWindowRearRight'} 
 items=(scripts/'CortadoBodyworkItems.txt').read_text()
 recipes=(scripts/'CortadoBodyworkRecipes.txt').read_text()
 expected={'FrontDoor','RearDoor','ServicePanels','Windshield','RearWindshield','CabWindow',
-          'LivingWindow','FrontBumper','Plough','RearBumper','BodyArmour'}
+          'LivingWindow','FrontBumper','RearBumper','BodyArmour'}
 manual=block(items,'item','CortadoBodyworkManual')
 learned=set(re.search(r'LearnedRecipes\s*=\s*([^,]+),',manual)[1].split(';'))
 assert learned=={'CortadoMake'+name for name in expected}
+assert 'CortadoMakePlough' not in recipes
+assert 'ConditionMax = 100,' in block(items,'item','CortadoPlough'), 'Retired item must still load from saves'
+assert labels['IGUI_VehiclePartCortadoFrontAssembly']=='Front bumper'
 for name in expected:
     recipe=block(recipes,'craftRecipe','CortadoMake'+name)
     assert re.search(r'NeedToBeLearn\s*=\s*True,',recipe)
@@ -54,7 +57,10 @@ for edition in rc.EDITIONS:
     digest=hashlib.sha256(re.sub(r'\s+','',prefix).encode()).hexdigest()
     assert digest==mechanics[edition],'Unrelated native mechanics changed'
     part=block(vehicle,'part','CortadoFrontAssembly')
-    assert 'Base.Cortado'+('FrontBumper' if edition.endswith('Stock') else 'Plough')+',' in part
+    assert 'itemType = Base.CortadoFrontBumper,' in part
+    assert 'Base.CortadoPlough' not in vehicle
+    assert 'UninstallComplete.Default' in part, 'Previously fitted item needs its removal action'
+    assert not re.search(r'\bphysics\s*\{',vehicle), 'Retired plough collision boxes shipped'
     assert ('part CortadoBodyArmour' in vehicle)==(not edition.endswith('Stock'))
     for side in ('Left','Right'):
         window=block(vehicle,'part','WindowRear'+side)
@@ -65,4 +71,4 @@ for edition in rc.EDITIONS:
     assert all(v['split_vertices']<65000 for v in actual['bodywork_assets'].values())
 assert not list((ROOT/'common').rglob('CortadoBodyworkTrial.lua'))
 assert not list((ROOT/'common').rglob('CortadoBodyworkFollowup.lua'))
-print('Cortado bodywork: 11 learned/usable outputs, native B42 repair syntax, 45 bound parts, unchanged wheels/seats/mass/entry and stock omissions pass')
+print('Cortado bodywork: 10 usable recipes, legacy plough item, six bumper bindings, native repair syntax and preserved chassis pass')
