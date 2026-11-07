@@ -1,5 +1,10 @@
 # Cortado vehicle development handoff
 
+**Standalone package.** The current Cortado payload is under
+[`packages/Cortado`](../packages/Cortado/README.md). RV Interior Repair
+keeps the optional room integration. The pre-split promotion and fixture
+recipes below describe the historical combined checkout.
+
 Start here for new or resumed vehicle modeling, export, materials and native
 verification in RVInteriorRepair. Consolidated 26 October 2026 from the Cortado
 work. Apply the technical lessons to each vehicle's own approved design and

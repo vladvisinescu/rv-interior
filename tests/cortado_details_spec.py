@@ -2,6 +2,7 @@
 from pathlib import Path
 import copy,json,sys
 ROOT=Path(__file__).resolve().parents[1]
+CORTADO_MOD = ROOT / 'packages/Cortado'
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 import review_contract as rc
 from png_rgba import rgba8_png
@@ -54,11 +55,11 @@ def luminance(rgb):return sum(c*w for c,w in zip(rgb,(.2126,.7152,.0722)))
 
 for edition in ('Nightcap','Sunbrew','CriticalBrew'):
     name='Cortado_'+edition;expected=rc.reference()['editions'][edition]
-    faces,_=rc.assembly()['geometry'](ROOT/'common/media/models_X/vehicles'/(name+'.fbx'))
+    faces,_=rc.assembly()['geometry'](CORTADO_MOD/'common/media/models_X/vehicles'/(name+'.fbx'))
     owners=expected['models'][name]['owners']
     groups={}
     for model,r in expected['models'].items():
-        part,_=rc.assembly()['geometry'](ROOT/'common/media/models_X/vehicles'/(model+'.fbx'))
+        part,_=rc.assembly()['geometry'](CORTADO_MOD/'common/media/models_X/vehicles'/(model+'.fbx'))
         for o in r['owners']:groups.setdefault(o['owner'],[]).extend(part[o['start']:o['start']+o['count']])
     assert mounts(groups)==16
     broken=copy.deepcopy(groups)
@@ -68,7 +69,7 @@ for edition in ('Nightcap','Sunbrew','CriticalBrew'):
     try:mounts(broken)
     except AssertionError:pass
     else:raise AssertionError('Accepted a 15 mm floating mount')
-    path=ROOT/'common/media/textures/Vehicles'/(name+'.png')
+    path=CORTADO_MOD/'common/media/textures/Vehicles'/(name+'.png')
     _,_,rows=rgba8_png(path.read_bytes())
     tiles={m['alias']:m['tile'] for m in expected['materials']}
     roof=sample(rows,tiles['Nightcap | Lavender roof'])

@@ -26,7 +26,7 @@ boxes='''        /* Development-only static contact study; never canonical. */
 '''
 files={}
 for edition in ('Nightcap','Sunbrew','CriticalBrew'):
-    name='Cortado65'+edition+'.txt';source=rc.ROOT/'common/media/scripts/vehicles'/name
+    name='Cortado65'+edition+'.txt';source=rc.MOD_ROOT/'common/media/scripts/vehicles'/name
     text=source.read_text();at=text.rfind('    }\n}')
     assert at>0 and 'physics box' not in text
     target=out/name;target.write_text(text[:at]+boxes+text[at:]);files[name]=rc.sha(target)

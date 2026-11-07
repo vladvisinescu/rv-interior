@@ -43,7 +43,7 @@ negative=subprocess.run(base+['CheckNativeDoor',str(LIB),'--pivot','0','0','0',
     str(stage/editions[0]/'models'/('Cortado_'+editions[0]+'_DriverDoor.fbx'))],capture_output=True,text=True)
 assert negative.returncode!=0 and 'Unexpected hinge pivot' in negative.stderr, 'Wrong pivot accepted'
 logs.append('PASS negative control: incorrect native hinge pivot rejected\n')
-result=subprocess.run(base+['CheckNativeScripts']+[str(ROOT/'common/media/scripts/vehicles'/('Cortado65'+e+'.txt')) for e in editions],capture_output=True,text=True)
+result=subprocess.run(base+['CheckNativeScripts']+[str((ROOT/'packages/Cortado')/'common/media/scripts/vehicles'/('Cortado65'+e+'.txt')) for e in editions],capture_output=True,text=True)
 assert result.returncode == 0, result.stderr
 logs.append(result.stdout)
 (stage/'native-verification.log').write_text(''.join(logs))

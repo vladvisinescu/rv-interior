@@ -59,13 +59,16 @@ if map_manifest_path.is_file():
     for manifest_name, builder in curations:
         if (ROOT / manifest_name).is_file():
             subprocess.run(['python3', str(ROOT / builder), '--check'], check=True)
-for payload in ('common', '42'):
-    for path in (ROOT / payload).rglob('*'):
+payloads = [mod / version for mod in (ROOT, ROOT / 'packages/Cortado')
+            for version in ('common', '42')]
+for payload in payloads:
+    for path in payload.rglob('*'):
         if path.is_file() and path.suffix in ('.java', '.class', '.jar'):
             raise SystemExit(f'Development Java tooling leaked into runtime payload: {path}')
 
-files = sorted((ROOT / 'common').rglob('*.lua')) + sorted((ROOT / '42').rglob('*.lua'))
-translations = sorted((ROOT / 'common/media/lua/shared/Translate').rglob('*.json'))
+files = sorted(path for payload in payloads for path in payload.rglob('*.lua'))
+translations = sorted(path for payload in payloads
+                      for path in (payload / 'media/lua/shared/Translate').rglob('*.json'))
 for path in translations:
     entries = json.loads(path.read_text(encoding='utf-8'))
     if not isinstance(entries, dict) or not all(isinstance(k, str) and isinstance(v, str) for k, v in entries.items()):

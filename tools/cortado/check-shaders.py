@@ -17,7 +17,7 @@ exe = stage / 'check-shaders'
 subprocess.run(['clang', '-Wno-deprecated-declarations', str(Path(__file__).with_suffix('.c')),
                 '-framework', 'OpenGL', '-o', str(exe)], check=True)
 for name in ('CortadoBody', 'CortadoWheel', 'CortadoSatinBody', 'CortadoSatinWheel'):
-    shader = ROOT / 'common/media/shaders' / name
+    shader = (ROOT/'packages/Cortado') / 'common/media/shaders' / name
     vertex = Path(str(shader) + '_static.vert').read_text().replace('#version 330', '#version 120')
     vertex = re.sub(r'layout\(location = \d+\) in ', 'attribute ', vertex)
     target = stage / (name + '.vert')
@@ -26,7 +26,7 @@ for name in ('CortadoBody', 'CortadoWheel', 'CortadoSatinBody', 'CortadoSatinWhe
 
 # Moving doors use the same approved fragment/material response with native bones.
 for name in ('CortadoDriverDoor',):
-    shader = ROOT / 'common/media/shaders' / name
+    shader = (ROOT/'packages/Cortado') / 'common/media/shaders' / name
     vertex = shader.with_suffix('.vert').read_text().replace('#version 330', '#version 120')
     vertex = re.sub(r'layout\(location = \d+\) in ', 'attribute ', vertex)
     target = stage / (name + '-skinned.vert')

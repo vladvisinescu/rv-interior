@@ -17,6 +17,7 @@ import struct
 import zlib
 
 ROOT = Path(__file__).resolve().parents[3]
+MOD_ROOT = ROOT / 'packages/Cortado'
 PARTITIONS = {26788, 26789, 27384, 27389, 27407, 27416}
 PARTITION_PLANE = -12.317
 MOVING = {
@@ -786,10 +787,10 @@ def check_installed(edition):
         import review_contract
         return review_contract.check(edition, manifest=manifest)
     reference = json.loads((ROOT/'tools/cortado/doors'/('closed-reference-'+edition.lower()+'.json')).read_text())
-    actual, _ = records(ROOT/'common/media/models_X/vehicles', reference)
+    actual, _ = records(MOD_ROOT/'common/media/models_X/vehicles', reference)
     result = check_assembly(actual, reference)
-    result['native_script'] = script_contract(ROOT/'common/media/scripts/vehicles'/('Cortado65'+edition+'.txt'))
-    result['skeletal'] = skeletal_contract(ROOT/'common/media/models_X/vehicles'/('Cortado_'+edition+'_DriverDoor.fbx'))
+    result['native_script'] = script_contract(MOD_ROOT/'common/media/scripts/vehicles'/('Cortado65'+edition+'.txt'))
+    result['skeletal'] = skeletal_contract(MOD_ROOT/'common/media/models_X/vehicles'/('Cortado_'+edition+'_DriverDoor.fbx'))
     return result
 
 

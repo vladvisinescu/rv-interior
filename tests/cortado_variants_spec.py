@@ -7,6 +7,7 @@ import sys
 from png_rgba import rgba8_png
 
 ROOT=Path(__file__).resolve().parents[1]
+CORTADO_MOD = ROOT / 'packages/Cortado'
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 from finish_materials import MATERIAL_ZONES
 from review_contract import budget, REVISION
@@ -22,11 +23,11 @@ for key in ('Sunbrew','CriticalBrew'):
     assert {'Cortado_'+key}<=set(assets)<={'Cortado_'+key,'Cortado_'+key+'_DriverDoor'}
     source_body=assets['Cortado_'+key]
     assert 0<source_body['split_vertices']<65000 and source_body['triangles']<budget(m)
-    door_path=ROOT/'common/media/models_X/vehicles'/('Cortado_'+key+'_DriverDoor.fbx')
+    door_path=CORTADO_MOD/'common/media/models_X/vehicles'/('Cortado_'+key+'_DriverDoor.fbx')
     if door_path.is_file():
         assembly=runpy.run_path(str(ROOT/'tools/cortado/doors/check-assembly.py'))
         assembly['check_installed'](key)
-        assert str(door_path.relative_to(ROOT)) in {f['path'] for f in m['files']}
+        assert str(door_path.relative_to(CORTADO_MOD)) in {f['path'] for f in m['files']}
         for path in (door_path,door_path.with_name('Cortado_'+key+'.fbx')):
             faces,_=assembly['geometry'](path)
             assert sum(len(face)-2 for face in faces)<budget(m),path
@@ -38,9 +39,9 @@ for key in ('Sunbrew','CriticalBrew'):
     else:
         assert m['source_sha256']!=baseline['source_sha256']
     for record in m['files']:
-        data=(ROOT/record['path']).read_bytes()
+        data=(CORTADO_MOD/record['path']).read_bytes()
         assert hashlib.sha256(data).hexdigest()==record['sha256'],record['path']
-    stem=ROOT/'common/media/textures/Vehicles'/('Cortado_'+key)
+    stem=CORTADO_MOD/'common/media/textures/Vehicles'/('Cortado_'+key)
     _,_,rgba=rgba8_png(stem.with_suffix('.png').read_bytes())
     _,_,mask=rgba8_png(Path(str(stem)+'_Mask.png').read_bytes())
     by_alias={t['alias']:t for t in m['materials']}
@@ -59,7 +60,7 @@ for key in ('Sunbrew','CriticalBrew'):
         assert any(t['material_kind']==kind and tuple(t['mask_rgb'])==MATERIAL_ZONES[kind] for t in m['materials'])
     paint=by_alias['Nightcap | Faded plum paint'];x=paint['tile']%8*128+64;y=paint['tile']//8*64+32
     colors.append(rgba[y][x*4:x*4+3])
-    script=(ROOT/'common/media/scripts/vehicles'/('Cortado65'+key+'.txt')).read_text()
+    script=(CORTADO_MOD/'common/media/scripts/vehicles'/('Cortado65'+key+'.txt')).read_text()
     assert 'vehicle Cortado65'+key in script and 'template! = StepVan,' in script
     assert 'Cortado65Nightcap' not in script and 'shader = CortadoSatinBody,' in script
     assert script.count('showPassenger = true')==2

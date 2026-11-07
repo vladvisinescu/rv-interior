@@ -12,6 +12,7 @@ import math
 import runpy
 
 ROOT = Path(__file__).resolve().parents[2]
+MOD_ROOT = ROOT / 'packages/Cortado'
 from six_variants import COLORS, EDITIONS, REVISION, MASTER_SHA
 SOURCE_PINS = ROOT/'tools/cortado/six-source-manifest.json'
 SOURCE_SHA = MASTER_SHA
@@ -205,8 +206,8 @@ def check(edition, model_dir=None, texture_dir=None, manifest=None):
     revision = manifest['revision'] if manifest is not None else REVISION
     contract = reference(revision)
     expected = contract['editions'][edition]
-    model_dir = model_dir or ROOT/'common/media/models_X/vehicles'
-    texture_dir = texture_dir or ROOT/'common/media/textures/Vehicles'
+    model_dir = model_dir or MOD_ROOT/'common/media/models_X/vehicles'
+    texture_dir = texture_dir or MOD_ROOT/'common/media/textures/Vehicles'
     if manifest is not None:
         assert manifest['source_sha256'] == (expected['source_sha256'] if revision == REVISION else contract['source_sha256'])
         if revision == REVISION:assert manifest['source_master_sha256'] == SOURCE_SHA
@@ -228,7 +229,7 @@ def check(edition, model_dir=None, texture_dir=None, manifest=None):
         enclosure(fixed, expected['models'][prefix])
     return dict(protected_fixed=len(fixed), protected_moving=len(leaf),
         omitted_cab_owners=len(cab), aperture_rays=aperture(fixed, leaf, contract.get('driver_pivot_fbx')),
-        native_script=a['script_contract'](ROOT/'common/media/scripts/vehicles'/('Cortado65'+edition+'.txt')),
+        native_script=a['script_contract'](MOD_ROOT/'common/media/scripts/vehicles'/('Cortado65'+edition+'.txt')),
         skeletal=a['skeletal_contract'](model_dir/(prefix+'_DriverDoor.fbx')))
 
 
@@ -250,7 +251,7 @@ def enclosure(faces, expected):
 def negative_controls():
     edition = 'Nightcap'; name = 'Cortado_'+edition
     expected = reference()['editions'][edition]['models'][name]
-    faces, _ = assembly()['geometry'](ROOT/'common/media/models_X/vehicles'/(name+'.fbx'))
+    faces, _ = assembly()['geometry'](MOD_ROOT/'common/media/models_X/vehicles'/(name+'.fbx'))
     rejected = []
     for field in ('p', 'n', 'uv'):
         changed = list(faces); changed[0] = copy.deepcopy(changed[0])

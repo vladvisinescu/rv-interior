@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib,json,re,sys
 ROOT=Path(__file__).resolve().parents[1]
+CORTADO_MOD = ROOT / 'packages/Cortado'
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 import review_contract as rc
 from bodywork_source import source_file
@@ -15,8 +16,8 @@ def block(text,kind,name):
         depth+=(text[pos]=='{')-(text[pos]=='}');pos+=1
     return text[start:pos-1]
 
-scripts=ROOT/'common/media/scripts/vehicles'
-labels=json.loads((ROOT/'common/media/lua/shared/Translate/EN/IG_UI.json').read_text())
+scripts=CORTADO_MOD/'common/media/scripts/vehicles'
+labels=json.loads((CORTADO_MOD/'common/media/lua/shared/Translate/EN/IG_UI.json').read_text())
 assert not {'IGUI_VehiclePartWindowRearLeft','IGUI_VehiclePartWindowRearRight'} & labels.keys(), 'Cortado renamed shared vanilla window IDs for unrelated vehicles'
 items=(scripts/'CortadoBodyworkItems.txt').read_text()
 recipes=(scripts/'CortadoBodyworkRecipes.txt').read_text()
@@ -69,6 +70,6 @@ for edition in rc.EDITIONS:
     actual=json.loads((ROOT/'tools/cortado'/('native-assets.json' if edition=='Nightcap' else 'assets-'+edition.lower()+'.json')).read_text())
     assert len(actual['bodywork_assets'])==(7 if edition.endswith('Stock') else 8)
     assert all(v['split_vertices']<65000 for v in actual['bodywork_assets'].values())
-assert not list((ROOT/'common').rglob('CortadoBodyworkTrial.lua'))
-assert not list((ROOT/'common').rglob('CortadoBodyworkFollowup.lua'))
+assert not list((CORTADO_MOD/'common').rglob('CortadoBodyworkTrial.lua'))
+assert not list((CORTADO_MOD/'common').rglob('CortadoBodyworkFollowup.lua'))
 print('Cortado bodywork: 10 usable recipes, legacy plough item, six bumper bindings, native repair syntax and preserved chassis pass')

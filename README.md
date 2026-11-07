@@ -66,6 +66,9 @@ substantial map-footprint reduction still requires background/cell work.
 
 ### Full repair preview
 
+The six Cortados are in [a separate Build 42 mod](packages/Cortado/README.md).
+Enable RV Interior Repair alongside Cortado to add its walkable interiors.
+
 Run `./scripts/validate.sh`, then `./scripts/sync-previews.sh` to synchronize
 only `common/` and `42/` to the isolated Mac sandbox and the Steam Deck. Both
 copies are checksum verified. Deployment scripts never enable the mod, modify

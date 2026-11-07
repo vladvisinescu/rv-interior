@@ -100,32 +100,31 @@ assert(responses[1].command == 'serverEnterInterior')
 request('RVInterior', 'clientStartEnterInterior', {vehicleId = 123})
 assert(data.rvInteriorMod.interiors['Base.TestRV'].interiorCount == 1, 'repeated entry duplicated the room allocation')
 
--- Numbered paints share the furnished pool, not one vehicle's room ownership.
+-- Two original Complete Repair Step-Vans share a pool and own separate rooms.
 player, vehicle, data, responses, request = fixture()
 dofile('common/media/lua/server/VanChevyServerDeal.lua')
-local nomadNames={'Base.ANomadStepVan','Base.ANomadStepVan2','Base.ANomadStepVan3'}
-local nomadOwners, nomadRooms = {}, {}
-for i, name in ipairs(nomadNames) do
+local completeRepair='Base.85chevyStepVanTheCompleteRepair'
+local vanOwners, vanRooms = {}, {}
+for i = 1, 2 do
     -- The deployed baseline retries random slots; current main samples a free
     -- list. Give both a valid sequence rather than an always-colliding stub.
     ZombRand=function() return i-1 end
     vehicle.id=123+i
     vehicle.data={cargo='kept-'..i}
-    vehicle:getScript().getFullName=function() return name end
+    vehicle:getScript().getFullName=function() return completeRepair end
     request('RVInterior','clientStartEnterInterior',{vehicleId=vehicle.id})
     assert(vehicle.data.rvInterior and vehicle.data.cargo=='kept-'..i)
     local room=vehicle.data.rvInterior.interiorInstance
-    assert(not nomadRooms[room], 'two numbered vans allocated the same owned room')
-    nomadRooms[room]=true
-    nomadOwners[i]=vehicle.data
+    assert(not vanRooms[room], 'two Step-Vans allocated the same owned room')
+    vanRooms[room]=true
+    vanOwners[i]=vehicle.data
 end
-local nomadPool='Base.85chevyStepVanTheCompleteRepair'
-assert(data.rvInteriorMod.interiors[nomadPool].interiorCount==3)
-vehicle.id=124;vehicle.data=nomadOwners[1]
-vehicle:getScript().getFullName=function() return nomadNames[1] end
+assert(data.rvInteriorMod.interiors[completeRepair].interiorCount==2)
+vehicle.id=124;vehicle.data=vanOwners[1]
+vehicle:getScript().getFullName=function() return completeRepair end
 request('RVInterior','clientStartEnterInterior',{vehicleId=vehicle.id})
-assert(vehicle.data==nomadOwners[1] and vehicle.data.cargo=='kept-1')
-assert(data.rvInteriorMod.interiors[nomadPool].interiorCount==3, 're-entry allocated another numbered van room')
+assert(vehicle.data==vanOwners[1] and vehicle.data.cargo=='kept-1')
+assert(data.rvInteriorMod.interiors[completeRepair].interiorCount==2, 're-entry allocated another Step-Van room')
 
 local function rejectedEntry(configure)
     local p, v, d, r, send = fixture()

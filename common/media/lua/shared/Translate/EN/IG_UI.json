@@ -1,7 +1,4 @@
 {
-  "IGUI_VehicleNameANomadStepVan": "A Nomad Step-Van 1",
-  "IGUI_VehicleNameANomadStepVan2": "A Nomad Step-Van 2",
-  "IGUI_VehicleNameANomadStepVan3": "A Nomad Step-Van 3",
   "IGUI_VehicleNameNWBlockCamperIvory": "Nomad Compact - Ivory Base",
   "IGUI_VehicleNameNWBlockCamperForest": "Nomad Compact - Forest Base",
   "IGUI_VehicleNameNWBlockCamperIvoryArmored": "Nomad Compact - Ivory Armored",
@@ -13,14 +10,5 @@
   "IGUI_VehicleNameNWNomadMotorhomeIvory": "Nomad Motorhome - Ivory Base",
   "IGUI_VehicleNameNWNomadMotorhomeForest": "Nomad Motorhome - Forest Base",
   "IGUI_VehicleNameNWNomadMotorhomeIvoryArmored": "Nomad Motorhome - Ivory Armored",
-  "IGUI_VehicleNameNWNomadMotorhomeForestArmored": "Nomad Motorhome - Forest Armored",
-  "IGUI_VehicleNameCortado65Nightcap": "65 Cortado Pewter (Equipped)",
-  "IGUI_VehicleNameCortado65Sunbrew": "65 Cortado Sunbrew (Equipped)",
-  "IGUI_VehicleNameCortado65CriticalBrew": "65 Cortado Critical Brew (Equipped)",
-  "IGUI_VehicleNameCortado65NightcapStock": "65 Cortado Pewter (Stock)",
-  "IGUI_VehicleNameCortado65SunbrewStock": "65 Cortado Sunbrew (Stock)",
-  "IGUI_VehicleNameCortado65CriticalBrewStock": "65 Cortado Critical Brew (Stock)",
-  "IGUI_VehiclePartCortadoFrontAssembly": "Front bumper",
-  "IGUI_VehiclePartCortadoRearBumper": "Rear bumper",
-  "IGUI_VehiclePartCortadoBodyArmour": "Body armour and guards"
+  "IGUI_VehicleNameNWNomadMotorhomeForestArmored": "Nomad Motorhome - Forest Armored"
 }

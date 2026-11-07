@@ -57,7 +57,7 @@ for obj in objects:
     if obj.name.startswith(('Lens optical flute', 'Wound steel recovery cable')) or 'silver bus' in obj.name:
         omitted.append(obj.name)
 deps = bpy.context.evaluated_depsgraph_get()
-source = options.source_fbx.resolve() if options.source_fbx else ROOT/'common/media/models_X/vehicles'/(PREFIX+'.fbx')
+source = options.source_fbx.resolve() if options.source_fbx else (ROOT/'packages/Cortado')/'common/media/models_X/vehicles'/(PREFIX+'.fbx')
 tree = nodes(source.read_bytes())
 geometry = next(n for n in walk(tree) if n[0] == 'Geometry')
 fields = {n: p[0] for n, p, c in geometry[2] if n in ('Vertices', 'PolygonVertexIndex')}

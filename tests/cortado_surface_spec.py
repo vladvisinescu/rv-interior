@@ -9,17 +9,18 @@ from fbx_mesh import nodes, walk
 from png_rgba import rgba8_png
 
 ROOT = Path(__file__).resolve().parents[1]
+CORTADO_MOD = ROOT / 'packages/Cortado'
 reference = json.loads((ROOT / 'tools/cortado/surface-reference.json').read_text())
 for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
     name = 'Cortado_' + edition
-    geometry = next(n for n in walk(nodes((ROOT / 'common/media/models_X/vehicles' /
+    geometry = next(n for n in walk(nodes((CORTADO_MOD / 'common/media/models_X/vehicles' /
                     (name + '.fbx')).read_bytes())) if n[0] == 'Geometry')
     arrays = {n: p[0] for n, p, c in walk([geometry])
               if n in ('Vertices', 'PolygonVertexIndex', 'Normals')}
     uv_layers = [c for n, p, c in geometry[2] if n == 'LayerElementUV']
     assert len(uv_layers) == 2, edition + ': missing separate contact charts'
     primary = {n: p[0] for n, p, c in uv_layers[0] if n in ('UV', 'UVIndex')}
-    door = ROOT / 'common/media/models_X/vehicles' / (name + '_DriverDoor.fbx')
+    door = CORTADO_MOD / 'common/media/models_X/vehicles' / (name + '_DriverDoor.fbx')
     if door.is_file():
         # A working aperture legitimately changes the fixed mesh arrays. The
         # assembly check reconstructs the closed fixed/leaf surface against the
@@ -36,7 +37,7 @@ for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
     assert all((u == v == -1) or (0 <= u <= 1 and 0 <= v <= .5) for u, v in charts)
     assert sum(u >= 0 for u, v in charts) > 5000 and sum(u < 0 for u, v in charts) > 500
     assert len(contact['UVIndex']) == len(arrays['PolygonVertexIndex'])
-    w, h, rows = rgba8_png((ROOT / 'common/media/textures/Vehicles' /
+    w, h, rows = rgba8_png((CORTADO_MOD / 'common/media/textures/Vehicles' /
                            (name + '_Surface.png')).read_bytes(), max_size=2048)
     assert (w, h) == (2048, 2048) and rows == list(reversed(rows)), edition + ': V-flip-safe bake lost'
     # Find the flat roof cap from its geometry; reconstruct its affine contact
@@ -80,6 +81,6 @@ for edition in ('Nightcap', 'Sunbrew', 'CriticalBrew'):
         assert visibility(0, -15) > visibility(3.4, 20.6) + 35, edition + ': contact shading does not reach the rear tray recess'
     else:
         assert visibility(-6.5, -20.5) > visibility(0, -20.5) + 35, edition + ': contact shading does not reach the case recess'
-    script = (ROOT / 'common/media/scripts/vehicles' / ('Cortado65' + edition + '.txt')).read_text()
+    script = (CORTADO_MOD / 'common/media/scripts/vehicles' / ('Cortado65' + edition + '.txt')).read_text()
     assert 'textureRust = Vehicles/' + name + '_Surface,' in script
 print('Cortado surfaces: approved corner data preserved outside bounded driver-door work; independent charts and mirrored contact shading reach the actual roof-case recess')

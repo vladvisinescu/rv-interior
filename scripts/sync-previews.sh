@@ -3,16 +3,20 @@ set -euo pipefail
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd -- "${SCRIPT_DIR}/.." && pwd)"
 MAC_ROOT="/Users/visinescu/Applications/PZ Testing"
-MAC_MOD="${MAC_ROOT}/UserData/mods/RVInteriorRepair"
 DECK_HOST="steamdeck"
 STEAM_ROOT="/home/deck/.local/share/Steam"
 PZ_ROOT="${STEAM_ROOT}/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid"
-DECK_MOD="${PZ_ROOT}/mods/RVInteriorRepair"
 MODE="${1:---all}"
-case "${MODE}" in --all|--mac|--deck|--mac-pewter|--deck-pewter) ;; *) echo 'Usage: sync-previews.sh [--all|--mac|--deck|--mac-pewter|--deck-pewter]' >&2; exit 2 ;; esac
+case "${MODE}" in
+    --all|--mac|--deck|--mac-pewter|--deck-pewter) MOD_ID=RVInteriorRepair; SOURCE_ROOT="${REPO_ROOT}" ;;
+    --all-cortado|--mac-cortado|--deck-cortado) MOD_ID=Cortado; SOURCE_ROOT="${REPO_ROOT}/packages/Cortado" ;;
+    *) echo 'Usage: sync-previews.sh [--all|--mac|--deck|--all-cortado|--mac-cortado|--deck-cortado|--mac-pewter|--deck-pewter]' >&2; exit 2 ;;
+esac
+MAC_MOD="${MAC_ROOT}/UserData/mods/${MOD_ID}"
+DECK_MOD="${PZ_ROOT}/mods/${MOD_ID}"
 test "$#" -le 1
-test -d "${REPO_ROOT}/common/media"
-grep -qx 'id=RVInteriorRepair' "${REPO_ROOT}/42/mod.info"
+test -d "${SOURCE_ROOT}/common/media"
+grep -qx "id=${MOD_ID}" "${SOURCE_ROOT}/42/mod.info"
 "${SCRIPT_DIR}/validate.sh"
 
 # A reviewed grey-only delivery must not deploy another chat's concurrent
@@ -54,9 +58,9 @@ sync_payload() {
         "${MAC_MOD}/${payload}/"|"${DECK_HOST}:${DECK_MOD}/${payload}/") ;;
         *) echo 'Unexpected preview destination' >&2; return 2 ;;
     esac
-    rsync -a --delete --exclude=.DS_Store "${REPO_ROOT}/${payload}/" "${destination}"
+    rsync -a --delete --exclude=.DS_Store "${SOURCE_ROOT}/${payload}/" "${destination}"
     local differences
-    differences=$(rsync -acni --delete --exclude=.DS_Store "${REPO_ROOT}/${payload}/" "${destination}")
+    differences=$(rsync -acni --delete --exclude=.DS_Store "${SOURCE_ROOT}/${payload}/" "${destination}")
     if [[ -n "${differences}" ]]; then
         printf '%s\n' "${differences}" >&2
         echo '[RVInteriorRepair deploy] Checksum parity failed.' >&2
@@ -65,7 +69,7 @@ sync_payload() {
     echo "[RVInteriorRepair deploy] Verified ${destination}"
 }
 
-if [[ "${MODE}" != --deck && "${MODE}" != --deck-pewter ]]; then
+if [[ "${MODE}" != --deck* ]]; then
     test -f "${MAC_ROOT}/AGENTS.md"
     test -d "${MAC_ROOT}/Game/PZ Testing.app"
     test -d "${MAC_ROOT}/UserData/mods"
@@ -82,14 +86,14 @@ if [[ "${MODE}" != --deck && "${MODE}" != --deck-pewter ]]; then
         sync_payload common "${MAC_MOD}/common/"
         sync_payload 42 "${MAC_MOD}/42/"
     fi
-    if grep -Eq '^[[:space:]]*mod = RVInteriorRepair([,[:space:]]|$)' "${MAC_ROOT}/UserData/mods/default.txt"; then
+    if grep -Eq "^[[:space:]]*mod = ${MOD_ID}([,[:space:]]|$)" "${MAC_ROOT}/UserData/mods/default.txt"; then
         echo '[RVInteriorRepair deploy] Mac preview ENABLED in default.txt; no configuration changed.'
     else
         echo '[RVInteriorRepair deploy] Mac preview disabled in default.txt; no configuration changed.'
     fi
 fi
 
-if [[ "${MODE}" != --mac && "${MODE}" != --mac-pewter ]]; then
+if [[ "${MODE}" != --mac* ]]; then
     REMOTE_CHECK=$(cat <<EOF
 set -eu
 test -f '${STEAM_ROOT}/steamapps/libraryfolders.vdf'
@@ -102,7 +106,7 @@ test ! -L '${DECK_MOD}'
 test ! -L '${DECK_MOD}/common'
 test ! -L '${DECK_MOD}/42'
 mkdir -p '${DECK_MOD}/common' '${DECK_MOD}/42'
-if grep -Eq '^[[:space:]]*mod = RVInteriorRepair([,[:space:]]|$)' '${PZ_ROOT}/mods/default.txt'; then
+if grep -Eq '^[[:space:]]*mod = ${MOD_ID}([,[:space:]]|$)' '${PZ_ROOT}/mods/default.txt'; then
     echo '[RVInteriorRepair deploy] Deck preview ENABLED in default.txt; no configuration changed.'
 else
     echo '[RVInteriorRepair deploy] Deck preview disabled in default.txt; no configuration changed.'

@@ -7,6 +7,7 @@ import runpy
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+CORTADO_MOD = ROOT / 'packages/Cortado'
 sys.path.insert(0,str(ROOT/'tools/cortado'))
 import review_contract
 tools = runpy.run_path(str(ROOT/'tools/cortado/derive-opaque-glass.py'))
@@ -14,7 +15,7 @@ reference = json.loads((ROOT/'tools/cortado/opaque-glass-reference.json').read_t
 stage = os.environ.get('CORTADO_OPAQUE_GLASS_STAGE')
 for edition in tools['EDITIONS']:
     name = 'Cortado_'+edition
-    path = (Path(stage)/(name+'.png') if stage else ROOT/'common/media/textures/Vehicles'/(name+'.png'))
+    path = (Path(stage)/(name+'.png') if stage else CORTADO_MOD/'common/media/textures/Vehicles'/(name+'.png'))
     _, _, rows = tools['rgba8_png'](path.read_bytes())
     manifest = tools['manifest'](edition)
     materials = manifest['materials']
@@ -28,7 +29,7 @@ for edition in tools['EDITIONS']:
         pixel = rows[y][x*4:x*4+4]
         assert pixel[3] == 255 and max(pixel[:3]) <= 50, edition+': clear or bright window texel'
     for suffix, digest in expected['unchanged_support_pngs'].items():
-        source = ROOT/'common/media/textures/Vehicles'/(name+suffix+'.png')
+        source = CORTADO_MOD/'common/media/textures/Vehicles'/(name+suffix+'.png')
         assert hashlib.sha256(source.read_bytes()).hexdigest() == digest, edition+': mask/lamp texture changed'
     # Prove both defects are caught using actual staged/installed image bytes.
     def reject(x, y, channel, value):

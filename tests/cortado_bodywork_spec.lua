@@ -11,7 +11,7 @@ require=function(name)
  if name=='Items/ProceduralDistributions' then return end
  return originalRequire(name)
 end
-local file='common/media/lua/server/Items/CortadoBodyworkManualLoot.lua'
+local file='packages/Cortado/common/media/lua/server/Items/CortadoBodyworkManualLoot.lua'
 dofile(file);dofile(file)
 for name,expected in pairs({BookstoreMisc=7,CrateMagazines=2,MechanicShelfBooks=3}) do
  local items=tables[name].items

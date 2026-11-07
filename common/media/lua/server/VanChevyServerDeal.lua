@@ -55,9 +55,3 @@ end
 -- retain their existing Chevy/SWAT rooms and rear-entry contracts.
 RVInterior.addInterior("Base.85chevyStepVanTheCompleteRepair", {26373, 13825, 0}, {1, 9, 0})
 RVInterior.canEnterFromBack("Base.85chevyStepVanTheCompleteRepair", true)
-
--- Same furnished home, independently owned instances from the same pool.
-for _, name in ipairs({"Base.ANomadStepVan", "Base.ANomadStepVan2", "Base.ANomadStepVan3"}) do
-    RVInterior.shareInterior(name, "Base.85chevyStepVanTheCompleteRepair")
-    RVInterior.canEnterFromBack(name, true)
-end

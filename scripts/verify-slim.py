@@ -210,7 +210,7 @@ def verify(output):
             "if p.entryPoint then pools=pools+1 else aliases=aliases+1 end; "
             "local choices=RVInterior.getRoomAllocationCandidates and RVInterior.getRoomAllocationCandidates(name) or RVInterior.getInteriorAllocationSlots(name); "
             "assert(#choices>0, 'No valid fallback for '..name) end; "
-            "assert(pools==37 and aliases==148); print('37 canonical pools / 148 aliases: allocation available')"]
+            "assert(pools==37 and aliases==145); print('37 canonical pools / 145 aliases: allocation available')"]
     subprocess.run(['/opt/homebrew/bin/lua', '-'], input='\n'.join(lua), text=True, cwd=package, check=True)
     lua_files = sorted((package / 'common').rglob('*.lua'))
     for path in lua_files:

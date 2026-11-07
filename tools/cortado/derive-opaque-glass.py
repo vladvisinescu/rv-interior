@@ -96,7 +96,7 @@ def main():
             materials = manifest(edition)['materials']
             check_atlas(rows, materials, reference['editions'][edition])
             target = ROOT/record['path']
-            assert target == ROOT/'common/media/textures/Vehicles'/('Cortado_'+edition+'.png')
+            assert target == (ROOT/'packages/Cortado')/'common/media/textures/Vehicles'/('Cortado_'+edition+'.png')
             _, _, current = rgba8_png(target.read_bytes())
             assert nonwindow_digest(current, materials) == reference['editions'][edition]['nonwindow_rgba_sha256']
             plans.append((target, data))
@@ -107,7 +107,7 @@ def main():
     assert not args.stage.exists(), 'Use a fresh staging directory'
     plans, report = [], {'baseline_commit': 'e352b9f', 'atlases': {}}
     for edition in EDITIONS:
-        target = ROOT/'common/media/textures/Vehicles'/('Cortado_'+edition+'.png')
+        target = (ROOT/'packages/Cortado')/'common/media/textures/Vehicles'/('Cortado_'+edition+'.png')
         data = target.read_bytes(); _, _, rows = rgba8_png(data)
         materials = manifest(edition)['materials']
         ref = reference['editions'][edition]

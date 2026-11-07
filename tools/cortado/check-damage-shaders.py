@@ -15,8 +15,8 @@ checks=json.loads(fixture.with_name('checks.json').read_text())
 assert checks['omitted_handedness_rejected'] and len(checks['assets'])==24
 sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
 assert sha(fixture)==checks['native_points_sha256']
-assert all(sha(ROOT/'common/media/models_X/vehicles'/(a['model']+'.fbx'))==a['sha256'] for a in checks['assets'])
-assert {row[0] for row in native}=={str(ROOT/'common/media/models_X/vehicles'/(a['model']+'.fbx')) for a in checks['assets']}
+assert all(sha((ROOT/'packages/Cortado')/'common/media/models_X/vehicles'/(a['model']+'.fbx'))==a['sha256'] for a in checks['assets'])
+assert {row[0] for row in native}=={str((ROOT/'packages/Cortado')/'common/media/models_X/vehicles'/(a['model']+'.fbx')) for a in checks['assets']}
 work=stage/'offscreen';work.mkdir(exist_ok=True)
 extra=r'''
     {

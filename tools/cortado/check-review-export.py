@@ -119,7 +119,7 @@ def inspect(stage,edition,appearance_pin=None):
         assert len({rows[yy][xx*4:xx*4+3] for yy in range(y+3,y+61) for xx in range(x+3,x+125)})>64, 'Generator artwork flattened'
     for side in ('Driver','Passenger'):
         filename='Cortado_Wheel'+side+'.fbx'
-        assert (out/'models'/filename).read_bytes()==(ROOT/'common/media/models_X/vehicles'/filename).read_bytes(), 'Shared road wheel changed'
+        assert (out/'models'/filename).read_bytes()==((ROOT/'packages/Cortado')/'common/media/models_X/vehicles'/filename).read_bytes(), 'Shared road wheel changed'
     paint_tile=next(t['tile'] for t in m['materials'] if t['alias']=='Nightcap | Faded plum paint')
     paint=rows[paint_tile//8*64+32][(paint_tile%8*128+64)*4:][:3].hex()
     return dict(edition=edition,models=records,paint_sample=paint),groups,p,full

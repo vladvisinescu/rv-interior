@@ -16,7 +16,7 @@ rows=[];records=[];coverage={}
 for edition,ref in rc.reference()['editions'].items():
     found=set()
     for model,contract in ref['models'].items():
-        path=rc.ROOT/'common/media/models_X/vehicles'/(model+'.fbx')
+        path=rc.MOD_ROOT/'common/media/models_X/vehicles'/(model+'.fbx')
         faces,_=rc.assembly()['geometry'](path)
         points=set()
         for owner in contract['owners']:

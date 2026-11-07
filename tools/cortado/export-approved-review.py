@@ -323,7 +323,7 @@ shutil.copy2(OUT/'models'/(PREFIX+'.fbx'),reference/(PREFIX+'_CompleteBody.fbx')
 (reference/'face-owners.json').write_text(json.dumps(body_face_owners))
 parts=export_review_parts(FULL_OBJECT,COMPONENTS,OUT/'models',EDITION,pivots)
 for side in ('Driver','Passenger'):
-    path=ROOT/'common/media/models_X/vehicles'/('Cortado_Wheel'+side+'.fbx')
+    path=(ROOT/'packages/Cortado')/'common/media/models_X/vehicles'/('Cortado_Wheel'+side+'.fbx')
     shutil.copy2(path,OUT/'models'/path.name)
 files=[dict(path=str(p.relative_to(OUT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for folder in ('models','textures') for p in sorted((OUT/folder).iterdir()) if p.is_file()]
 manifest=dict(revision=SOURCE_REVISIONS[source_hash],edition=EDITION,vehicle='Base.Cortado65'+EDITION,

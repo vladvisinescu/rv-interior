@@ -22,7 +22,7 @@ samples=[];reports=[]
 for edition in rc.EDITIONS:
     ref=rc.reference()['editions'][edition];coverage={};count=0
     for model,contract in ref['models'].items():
-        path=rc.ROOT/'common/media/models_X/vehicles'/(model+'.fbx')
+        path=rc.MOD_ROOT/'common/media/models_X/vehicles'/(model+'.fbx')
         faces,_=rc.assembly()['geometry'](path)
         for owner in contract['owners']:
             name=owner['owner']

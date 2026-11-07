@@ -3,10 +3,11 @@ from pathlib import Path
 import sys,tempfile
 
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'tools/cortado'))
+CORTADO_MOD = ROOT / 'packages/Cortado'
 import review_contract as rc
 from part_fbx import extract
 
-name='Cortado_Nightcap';path=ROOT/'common/media/models_X/vehicles'/(name+'.fbx')
+name='Cortado_Nightcap';path=CORTADO_MOD/'common/media/models_X/vehicles'/(name+'.fbx')
 faces,_=rc.assembly()['geometry'](path)
 owners=rc.reference()['editions']['Nightcap']['models'][name]['owners']
 selected=[]
@@ -27,7 +28,7 @@ for indices in ([],[selected[0],selected[0]],[-1],[len(faces)]):
     try:extract(path.read_bytes(),faces,indices,'Bad')
     except AssertionError:pass
     else:raise AssertionError('Invalid/duplicate source face accepted')
-rig=ROOT/'common/media/models_X/vehicles/Cortado_Nightcap_DriverDoor.fbx'
+rig=CORTADO_MOD/'common/media/models_X/vehicles/Cortado_Nightcap_DriverDoor.fbx'
 moving,_=rc.assembly()['geometry'](rig)
 try:extract(rig.read_bytes(),moving,[0],'BadRig')
 except AssertionError as error:assert 'Static subsets only' in str(error)

@@ -10,12 +10,13 @@ import runpy
 from fbx_mesh import nodes, walk
 
 ROOT = Path(__file__).resolve().parents[1]
+CORTADO_MOD = ROOT / 'packages/Cortado'
 stems = ['Cortado_Nightcap', 'Cortado_Sunbrew', 'Cortado_CriticalBrew',
          'Cortado_WheelDriver', 'Cortado_WheelPassenger']
 stems += [stem+'_DriverDoor' for stem in stems[:3]
-          if (ROOT / 'common/media/models_X/vehicles' / (stem+'_DriverDoor.fbx')).is_file()]
+          if (CORTADO_MOD / 'common/media/models_X/vehicles' / (stem+'_DriverDoor.fbx')).is_file()]
 for stem in stems:
-    path = ROOT / 'common/media/models_X/vehicles' / (stem + '.fbx')
+    path = CORTADO_MOD / 'common/media/models_X/vehicles' / (stem + '.fbx')
     if stem.endswith('_DriverDoor'):
         # Read the geometry directly without interpreting animation bool arrays.
         # Header assertions remain the same native-import regression as bodies.
