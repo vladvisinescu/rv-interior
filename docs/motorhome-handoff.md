@@ -1,5 +1,10 @@
 # Motorhome handoff — 28 October 2026
 
+**7 November hold.** The compact and larger Nomad motorhomes are parked.
+Preserve the integrated eight-variant build and the separate
+[front/rear plating preview](nomad-end-plating-review-20261030.md) for any
+future resumption. The open acceptance work listed below is parked with them.
+
 Scope: compact + larger Nomads, ivory/forest, base/armored (eight). COD-97 and
 COD-123 remain In Progress. User now requests exclusive focus on these two
 families, substantial reviewable chunks, and Mac-only runtime testing.
