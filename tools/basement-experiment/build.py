@@ -18,6 +18,9 @@ CELL = (100, 55)
 SLOTS = ((56, 56), (168, 168))
 ROOM_NAME = "rvi_probe_stepvan"
 WIDTH, HEIGHT = 2, 3
+WORKSHOP_LAYOUT = ROOT / "tools/ford-interior/layout.json"
+WORKSHOP_ROOM = "rvi_probe_workshop"
+WORKSHOP_TEMPLATE = "rvi_probe_workshop_3x13"
 FLOOR = "floors_exterior_street_01_14"
 MASK = "f_rvinterior1_0"
 
@@ -52,54 +55,92 @@ def room_squares():
     return squares
 
 
-def encode_template(squares):
-    """Encode the one-chunk, one-level subset of B42's native PZBY format."""
-    assert all(0 <= x < 8 and 0 <= y < 8 for x, y in squares)
+def workshop_squares(layout):
+    codec = load_script("native_cell_reader", "curate-semi-interiors.py")
+    map_root = ROOT / "common/media/maps/vehicle_interior"
+    stem = "_".join(map(str, layout["cell"]))
+    palette, _ = codec.palette_header((map_root / f"{stem}.lotheader").read_bytes(), True)
+    ox, oy = layout["origin"]
+    width, height = layout["size"]
+    squares = {}
+    for chunk, data in codec.chunks((map_root / f"world_{stem}.lotpack").read_bytes(), True):
+        for index, _, ids in codec.records(data):
+            x = chunk // 32 * 8 + index // 8 % 8 - ox
+            y = chunk % 32 * 8 + index % 8 - oy
+            if index < 64 and 0 <= x <= width and 0 <= y <= height:
+                squares[x, y] = [palette[i] for i in ids if palette[i] != MASK]
+    assert len(squares) == (width + 1) * (height + 1) and all(squares.values())
+    return squares
+
+
+def encode_template(squares, width=WIDTH, height=HEIGHT, room_name=ROOM_NAME):
+    """Encode the one-level subset of B42's native PZBY format."""
+    chunks_x = max(x for x, _ in squares) // 8 + 1
+    chunks_y = max(y for _, y in squares) // 8 + 1
     palette = sorted({tile for tiles in squares.values() for tile in tiles})
     ids = {tile: i for i, tile in enumerate(palette)}
     data = bytearray(b"PZBY" + int32(1, len(palette)))
     for tile in palette:
         data.extend(tile.encode("ascii") + b"\n")
-    data.extend(int32(1, 1, 1, 1))  # Chunk width, chunk height, levels, rooms.
-    data.extend(ROOM_NAME.encode("ascii") + b"\n")
-    data.extend(int32(0, 1, 0, 0, WIDTH, HEIGHT, 0))  # Room level, rectangle, zero meta objects.
+    data.extend(int32(chunks_x, chunks_y, 1, 1))  # Chunk width, chunk height, levels, rooms.
+    data.extend(room_name.encode("ascii") + b"\n")
+    data.extend(int32(0, 1, 0, 0, width, height, 0))  # Room level, rectangle, zero meta objects.
     data.extend(int32(1, 1, 0))  # One building, containing only room zero.
-    data.extend(struct.pack("<Q", len(data) + 8))
-    data.extend(int32(-1, 64))  # No keep-existing-tile attributes.
-    empty = 0
-    for x in range(8):
-        for y in range(8):
-            tiles = squares.get((x, y))
-            if tiles is None:
-                empty += 1
-                continue
+    offsets = len(data)
+    data.extend(bytes(chunks_x * chunks_y * 8))
+    for cy in range(chunks_y):
+        for cx in range(chunks_x):
+            struct.pack_into("<Q", data, offsets + (cy * chunks_x + cx) * 8, len(data))
+            data.extend(int32(-1, 64))  # No keep-existing-tile attributes.
+            empty = 0
+            for x in range(cx * 8, (cx + 1) * 8):
+                for y in range(cy * 8, (cy + 1) * 8):
+                    tiles = squares.get((x, y))
+                    if tiles is None:
+                        empty += 1
+                        continue
+                    if empty:
+                        data.extend(int32(-1, empty))
+                        empty = 0
+                    data.extend(int32(len(tiles) + 1, *(ids[tile] for tile in tiles)))
             if empty:
                 data.extend(int32(-1, empty))
-                empty = 0
-            data.extend(int32(len(tiles) + 1, *(ids[tile] for tile in tiles)))
-    if empty:
-        data.extend(int32(-1, empty))
     return bytes(data)
 
 
-def build(output, vehicle=False):
+def build(output, vehicle=False, workshop=False):
     local = (ROOT / ".local").resolve()
     output = output.resolve()
     if local != ROOT / ".local" or local not in output.parents or output.exists():
         raise ValueError("Use a new output directory under this checkout's .local/")
     encoder = load_script("native_cell", "build-ford-interior.py")
-    squares = room_squares()
+    width, height = WIDTH, HEIGHT
+    room_name, template_name = ROOM_NAME, TEMPLATE
+    layout_name, entry = "Base.StepVan L015", (0, 0)
+    cabinet = (1, 2, "furniture_storage_01_9")
+    if workshop:
+        assert vehicle
+        layout = json.loads(WORKSHOP_LAYOUT.read_text())
+        width, height = layout["size"]
+        entry = tuple(layout["entry"])
+        room_name, template_name = WORKSHOP_ROOM, WORKSHOP_TEMPLATE
+        layout_name = "Ford 3x13 workshop"
+        cabinet = (0, 0, "location_military_generic_01_22")
+        squares = workshop_squares(layout)
+    else:
+        squares = room_squares()
+    generator = (width + 1, 1)
     if vehicle:
         # The hidden service generator needs an actual square beside the room.
-        squares[3, 1] = [FLOOR]
-    template = encode_template(squares)
+        squares[generator] = [FLOOR]
+    template = encode_template(squares, width, height, room_name)
     map_id = "vehicle_interior" if vehicle else MAP_ID
     surface = {}
     for ox, oy in SLOTS:
-        for x in range(WIDTH):
-            for y in range(HEIGHT):
+        for x in range(width):
+            for y in range(height):
                 surface[ox + x, oy + y, 0] = [FLOOR]
-    anchor = encoder.encode_cell(CELL, surface, [], ROOM_NAME)
+    anchor = encoder.encode_cell(CELL, surface, [], room_name)
 
     # Compare identical room count/footprints in the same cell, using the
     # existing static black-background technique without a neighboring halo.
@@ -107,16 +148,16 @@ def build(output, vehicle=False):
     black_static = {(x, y, 0): [MASK] for x in range(256) for y in range(256)}
     rooms = []
     for ox, oy in SLOTS:
-        rooms.append((ox, oy, WIDTH, HEIGHT))
+        rooms.append((ox, oy, width, height))
         for (x, y), tiles in squares.items():
             sparse_static[ox + x, oy + y, 0] = tiles
-            black_static[ox + x, oy + y, 0] = tiles if x < WIDTH and y < HEIGHT else [MASK, *tiles]
-        for x in range(WIDTH):
-            for y in range(HEIGHT):
+            black_static[ox + x, oy + y, 0] = tiles if x < width and y < height else [MASK, *tiles]
+        for x in range(width):
+            for y in range(height):
                 sparse_static[ox + x, oy + y, 1] = [FLOOR]
                 black_static[ox + x, oy + y, 1] = [FLOOR]
-    static_bytes = sum(map(len, encoder.encode_cell(CELL, black_static, rooms, ROOM_NAME).values()))
-    sparse_bytes = sum(map(len, encoder.encode_cell(CELL, sparse_static, rooms, ROOM_NAME).values()))
+    static_bytes = sum(map(len, encoder.encode_cell(CELL, black_static, rooms, room_name).values()))
+    sparse_bytes = sum(map(len, encoder.encode_cell(CELL, sparse_static, rooms, room_name).values()))
 
     cache = output / "cache"
     package = cache / "mods" / MOD_ID
@@ -132,18 +173,26 @@ def build(output, vehicle=False):
     (map_root / "basements.lua").write_text(
         "local api = Basements.getAPIv1()\n"
         f'api:addBasementDefinitions("{map_id}", {{\n'
-        f'    {TEMPLATE} = {{width={4 if vehicle else 3}, height=4, stairx=0, stairy=0, stairDir="N"}},\n'
+        f'    {template_name} = {{width={width + (2 if vehicle else 1)}, height={height + 1}, stairx=0, stairy=0, stairDir="N"}},\n'
         "})\n"
         f'api:addSpawnLocations("{map_id}", {{\n'
-        + "".join(f'    {{x={x}, y={y}, stairDir="N", choices={{"{TEMPLATE}"}}}},\n' for x, y in world_slots)
+        + "".join(f'    {{x={x}, y={y}, stairDir="N", choices={{"{template_name}"}}}},\n' for x, y in world_slots)
         + "})\n"
     )
     (media / "binmap").mkdir()
-    (media / "binmap" / f"{TEMPLATE}.pzby").write_bytes(template)
+    (media / "binmap" / f"{template_name}.pzby").write_bytes(template)
     for name in ("rvinterior.tiles", "texturepacks/rvinterior2x.pack"):
         (media / name).parent.mkdir(exist_ok=True)
         shutil.copyfile(ROOT / "common/media" / name, media / name)
     slots_lua = "local slots = {" + ", ".join(f"{{x={x}, y={y}}}" for x, y in world_slots) + "}\n"
+    if vehicle:
+        world = "RVBasementWorkshopProbe" if workshop else "RVBasementVehicleProbe"
+        slots_lua += (
+            f'local fixture = {{world="{world}", room="{room_name}", width={width}, height={height}, '
+            f'entryX={entry[0]}, entryY={entry[1]}, genX={generator[0]}, genY={generator[1]}, '
+            f'cabinetX={cabinet[0]}, cabinetY={cabinet[1]}, cabinetSprite="{cabinet[2]}", '
+            f'zoomTour={str(workshop).lower()}}}\n'
+        )
     fixtures = (("client", "probe-vehicle.lua"),) if vehicle else (
         ("client", "probe.lua"), ("server", "probe-server.lua")
     )
@@ -152,7 +201,7 @@ def build(output, vehicle=False):
         fixture.parent.mkdir(parents=True)
         fixture.write_text(slots_lua + (HERE / source).read_text())
     if vehicle:
-        stage_vehicle_runtime(media, world_slots[0])
+        stage_vehicle_runtime(media, world_slots[0], entry, generator)
     version = package / "42"
     version.mkdir()
     (version / "mod.info").write_text(
@@ -169,7 +218,7 @@ def build(output, vehicle=False):
         (cache / "mods/reset-mods-42_00.txt").write_text("Fresh B42 experiment cache.\n")
     anchor_bytes = sum(map(len, anchor.values()))
     report = {
-        "layout": "Base.StepVan L015",
+        "layout": layout_name,
         "destinations": [[x, y, -1] for x, y in world_slots],
         "static_black_cell_bytes": static_bytes,
         "static_sparse_cell_bytes": sparse_bytes,
@@ -182,7 +231,7 @@ def build(output, vehicle=False):
     print(result, end="")
 
 
-def stage_vehicle_runtime(media, entry):
+def stage_vehicle_runtime(media, origin, entry, generator):
     source = ROOT / "common/media"
     for path in (
         "lua/client/rvInteriorClient.lua",
@@ -198,9 +247,10 @@ def stage_vehicle_runtime(media, entry):
         shutil.copyfile(source / path, target)
     for path in ("lua/shared/Translate", "textures"):
         shutil.copytree(source / path, media / path)
-    x, y = entry
+    x, y = (start + offset for start, offset in zip(origin, entry))
+    dx, dy = (pad - offset for pad, offset in zip(generator, entry))
     (media / "lua/server/RVBasementStepVan.lua").write_text(
-        f'RVInterior.addInterior("Base.StepVan", {{{x}, {y}, -1}}, {{3, 1, 0}})\n'
+        f'RVInterior.addInterior("Base.StepVan", {{{x}, {y}, -1}}, {{{dx}, {dy}, 0}})\n'
         'RVInterior.canEnterFromBack("Base.StepVan", true)\n'
         'RVInteriorCuratedLayouts = {["Base.StepVan"] = {slots={"L015"}, blocked={}, restricted={}}}\n'
     )
@@ -210,5 +260,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("--vehicle", action="store_true", help="Stage the isolated Step Van client fixture")
+    parser.add_argument("--workshop", action="store_true", help="Stage the 3x13 workshop zoom fixture")
     args = parser.parse_args()
-    build(args.output, vehicle=args.vehicle)
+    build(args.output, vehicle=args.vehicle or args.workshop, workshop=args.workshop)

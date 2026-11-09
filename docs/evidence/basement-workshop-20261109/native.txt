@@ -1,0 +1,37 @@
+Build 42.21.0, isolated Mac single-player, RVBasementWorkshopProbe
+
+First process
+LOG  : Lua          f:0> RV_BASEMENT_VEHICLE	BOOT	fresh
+LOG  : Lua          f:1> RV_BASEMENT_VEHICLE	VEHICLE	Base.StepVan	0.6499999761581421
+LOG  : Lua          f:3> RV_BASEMENT_VEHICLE	REAR_ENTRY_REQUEST	251
+LOG  : Lua          f:13> RV_BASEMENT_VEHICLE	ENTER	15481553215815680	25658.5	14136.5	-1
+LOG  : Lua          f:15> RV_BASEMENT_VEHICLE	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:17> RV_BASEMENT_VEHICLE	LIGHT	true	true
+LOG  : Lua          f:45> RV_BASEMENT_VEHICLE	VIEW	workshop-default	1	25658.49609375	14136.5166015625	-1
+LOG  : Lua          f:93> RV_BASEMENT_VEHICLE	VIEW	workshop-close	0.5	25658.49609375	14136.5166015625	-1
+LOG  : Lua          f:430> RV_BASEMENT_VEHICLE	WALK	15481553215815680	25657	14147	-1
+LOG  : Lua          f:523> RV_BASEMENT_VEHICLE	VIEW	workshop-wide	2	25657.5	14147.5	-1
+LOG  : Lua          f:532> RV_BASEMENT_VEHICLE	RETURN	1	65	seat	-1
+LOG  : Lua          f:534> RV_BASEMENT_VEHICLE	REAR_ENTRY_REQUEST	255
+LOG  : Lua          f:540> RV_BASEMENT_VEHICLE	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:541> RV_BASEMENT_VEHICLE	LIGHT	true	true
+LOG  : Lua          f:541> RV_BASEMENT_VEHICLE	COLD_READY	15481553215815680
+LOG  : General      f:541> GameThread exited.
+
+Cold restart
+LOG  : Lua          f:0> RV_BASEMENT_VEHICLE	BOOT	reload
+LOG  : Lua          f:1> RV_BASEMENT_VEHICLE	COLD_CARGO	15481553215815680
+LOG  : Lua          f:2> RV_BASEMENT_VEHICLE	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:3> RV_BASEMENT_VEHICLE	LIGHT	true	true
+LOG  : Lua          f:11> RV_BASEMENT_VEHICLE	RETURN	1	65	seat	-1
+LOG  : Lua          f:11> RV_BASEMENT_VEHICLE	PASS
+LOG  : General      f:11> GameThread exited.
+
+Native placements after restart (byte-identical to first save)
+PASS 2 basement placements in independent native buildings
+  25656, 14136, -1: 3 x 13
+  25768, 14248, -1: 3 x 13
+SHA-256: 7ef0f5e46a0e268bb90f1cf30d507dd996dd9db2c38bf5446b78f937e9791b77
+
+Saved player after return (id, x, y, z, isDead)
+1|10630.0|9943.0|0.0|0

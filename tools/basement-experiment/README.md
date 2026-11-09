@@ -91,3 +91,47 @@ returns to the tagged van. Look for `RV_BASEMENT_VEHICLE` in the cache log.
 
 [Native log and save verification](../../docs/evidence/basement-vehicle-20261109/native.txt)
 and [in-game screenshot](../../docs/evidence/basement-vehicle-20261109/room.png).
+
+## Two-chunk workshop and zoom test
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 tools/basement-experiment/build.py .local/basement-workshop-NEW --workshop
+```
+
+This variant uses the shipped furnished Ford 3×13 workshop tile stacks in a
+two-chunk template. The Step Van serves as the disposable exterior fixture.
+It creates or reopens `RVBasementWorkshopProbe`. The Mac Build 42.21.0
+single-player run passed rear-door entry, 65% battery power with mains off,
+walking the aisle across the chunk boundary, return, re-entry and cold cargo
+reload. Two native placements and their building records survived restart.
+
+The background stayed black at the 50%, 100% and 200% zooms tested at 1920×1200.
+The far end was hidden from the entrance and became visible after the walk.
+At the far end the wide view shows the furnished room across both chunks.
+
+[50% close view](../../docs/evidence/basement-workshop-20261109/close.png),
+[100% default view](../../docs/evidence/basement-workshop-20261109/default.png),
+[200% wide view](../../docs/evidence/basement-workshop-20261109/wide.png),
+[native log](../../docs/evidence/basement-workshop-20261109/native.txt) and
+[map byte counts](../../docs/evidence/basement-workshop-20261109/sizes.json).
+
+## Installed-size estimate
+
+The current main package totals 78,744,124 raw file bytes, including 73,181,409
+for maps and 5,562,715 for the rest of `common/` and `42/`. Cortado is a separate
+package. The 3×13 sample replaces an 807,435-byte black map cell with a 19,479-byte
+sparse cell, a 1,658-byte template and 368 bytes of registration for two slots.
+
+For the full catalogue, the estimate uses 924 usable slots across 37 room
+pools. It encodes one sample per active pool and layout pair, including the
+two fixed layouts, for 132 templates and 125,653 bytes. Generic perimeter
+tiles and a generator pad approximate the regular templates. The 924 roof
+pads occupy 915,399 bytes in 37 sparse cells, with a 96,360-byte allowance for
+placement and template registration. That gives 6.70 MB installed. Budgeting
+the overhead of all 106 current cells with the same roof coverage raises it to
+7.98 MB. Both scenarios retain the current 5.56 MB of non-map files.
+
+Allow about 7–9 MB for a fresh-world basement package if the rest of the
+catalogue can drop the black cells. These are projections from encoded samples
+and modeled placement, and any legacy maps shipped for existing worlds would
+add to the installed size.

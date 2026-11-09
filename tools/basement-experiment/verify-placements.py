@@ -4,13 +4,19 @@
 import argparse
 import hashlib
 from io import BytesIO
+import json
 from pathlib import Path
 import struct
 
-from build import CELL, HEIGHT, ROOM_NAME, SLOTS, TEMPLATE, WIDTH
+from build import CELL, HEIGHT, ROOM_NAME, SLOTS, TEMPLATE, WIDTH, WORKSHOP_LAYOUT, WORKSHOP_ROOM, WORKSHOP_TEMPLATE
 
 
-def verify(path):
+def verify(path, workshop=False):
+    width, height = WIDTH, HEIGHT
+    template, room_name = TEMPLATE, ROOM_NAME
+    if workshop:
+        width, height = json.loads(WORKSHOP_LAYOUT.read_text())["size"]
+        template, room_name = WORKSHOP_TEMPLATE, WORKSHOP_ROOM
     data = path.read_bytes()
     source = BytesIO(data)
 
@@ -28,7 +34,7 @@ def verify(path):
     placements = []
     for _ in range(count):
         placement = read("iiihh")
-        if name() == TEMPLATE.encode("ascii"):
+        if name() == template.encode("ascii"):
             placements.append(placement)
 
     buildings = []
@@ -39,10 +45,10 @@ def verify(path):
             room = name()
             level, rect_count = read("bh")
             rectangles = [read("hhhh") for _ in range(rect_count)]
-            if room == ROOM_NAME.encode("ascii"):
+            if room == room_name.encode("ascii"):
                 buildings.append((building, level, rectangles))
 
-    destinations = [(CELL[0] * 256 + x, CELL[1] * 256 + y, -1, WIDTH, HEIGHT) for x, y in SLOTS]
+    destinations = [(CELL[0] * 256 + x, CELL[1] * 256 + y, -1, width, height) for x, y in SLOTS]
     assert sorted(placements) == sorted(destinations), placements
     assert len({index for index, _, _ in buildings}) == len(destinations), buildings
     assert sorted((z, rects) for _, z, rects in buildings) == sorted(
@@ -58,4 +64,6 @@ def verify(path):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("save_file", type=Path)
-    verify(parser.parse_args().save_file)
+    parser.add_argument("--workshop", action="store_true", help="Check the 3x13 workshop placements")
+    args = parser.parse_args()
+    verify(args.save_file, workshop=args.workshop)

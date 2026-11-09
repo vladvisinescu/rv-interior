@@ -1,0 +1,20 @@
+{
+  "layout": "Ford 3x13 workshop",
+  "destinations": [
+    [
+      25656,
+      14136,
+      -1
+    ],
+    [
+      25768,
+      14248,
+      -1
+    ]
+  ],
+  "static_black_cell_bytes": 807435,
+  "static_sparse_cell_bytes": 22307,
+  "basement_anchor_cell_bytes": 19479,
+  "basement_template_bytes": 1658,
+  "basement_registration_bytes": 368
+}

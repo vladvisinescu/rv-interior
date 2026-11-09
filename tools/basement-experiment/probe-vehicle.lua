@@ -1,5 +1,5 @@
--- Disposable single-player fixture. The builder prepends the slot coordinates.
-local worldName = "RVBasementVehicleProbe"
+-- Disposable single-player fixture. The builder prepends the layout and slots.
+local worldName = fixture.world
 local tag = "RV_BASEMENT_VEHICLE"
 local markerName = "Basement round-trip hammer"
 local slot = slots[1]
@@ -41,13 +41,14 @@ end
 local function roomReady(player)
     local square = player:getCurrentSquare()
     local room = square and square:getRoom()
-    return square and square:getZ() == -1 and room and room:getName() == "rvi_probe_stepvan"
-        and square:getX() >= slot.x and square:getX() < slot.x + 2
-        and square:getY() >= slot.y and square:getY() < slot.y + 3
+    return square and square:getZ() == -1 and room and room:getName() == fixture.room
+        and square:getX() >= slot.x and square:getX() < slot.x + fixture.width
+        and square:getY() >= slot.y and square:getY() < slot.y + fixture.height
 end
 
 local function cabinet()
-    local object = assert(objectAt(slot.x + 1, slot.y + 2, nil, "furniture_storage_01_9"), "cabinet missing")
+    local object = assert(objectAt(slot.x + fixture.cabinetX, slot.y + fixture.cabinetY,
+        nil, fixture.cabinetSprite), "cabinet missing")
     return assert(object:getContainer(), "cabinet has no container")
 end
 
@@ -127,8 +128,8 @@ local function checkPower(player, done)
         local power = RVInteriorAPI.getPowerSnapshot(room)
         return power and power.freshness == "loaded" and math.abs(power.reservePercent - 65) <= 2
     end, function()
-        local generator = assert(objectAt(slot.x + 3, slot.y + 1, "IsoGenerator"))
-        local light = assert(objectAt(slot.x, slot.y, "IsoLightSwitch"))
+        local generator = assert(objectAt(slot.x + fixture.genX, slot.y + fixture.genY, "IsoGenerator"))
+        local light = assert(objectAt(slot.x + fixture.entryX, slot.y + fixture.entryY, "IsoLightSwitch"))
         assert(not getWorld():isHydroPowerOn(), "mains electricity is on")
         assert(generator:isActivated(), "generator did not start")
         log("POWER", generator:getFuel(), "generator", generator:isActivated(),
@@ -140,6 +141,44 @@ local function checkPower(player, done)
         waitFor("light switch", function() return light:isActivated() end, function()
             log("LIGHT", light:isActivated(), light:getSquare():haveElectricity())
             done()
+        end)
+    end)
+end
+
+local function captureView(player, label, zoom, done)
+    local core = getCore()
+    local captureAt
+    waitFor(label .. " view", function()
+        if math.abs(core:getZoom(0) - zoom) > 0.01 then return false end
+        captureAt = captureAt or getTimestampMs() + 500
+        return getTimestampMs() >= captureAt
+    end, function()
+        core:TakeFullScreenshot("rv-basement-" .. label .. ".png")
+        log("VIEW", label, core:getZoom(0), player:getX(), player:getY(), player:getZ())
+        done()
+    end)
+end
+
+local function recordViews(player, done)
+    local core = getCore()
+    captureView(player, fixture.zoomTour and "workshop-default" or "room", core:getZoom(0), function()
+        if not fixture.zoomTour then done(); return end
+        core:setAutoZoom(0, false)
+        local close, wide = core:getMinZoom(), core:getMaxZoom()
+        assert(wide > close, "workshop zoom levels unavailable")
+        for _ = 1, 12 do core:doZoomScroll(0, -1) end
+        captureView(player, "workshop-close", close, function()
+            local far = assert(getSquare(slot.x + 1, slot.y + 11, -1), "far aisle missing")
+            assert(objectAt(slot.x, slot.y + 12, nil, "furniture_bedding_01_76"), "far bed missing")
+            ISTimedActionQueue.add(ISWalkToTimedAction:new(player, far))
+            waitFor("walk across the basement chunk boundary", function()
+                return player:getCurrentSquare() == far
+            end, function()
+                assert(roomReady(player), "far aisle has different room metadata")
+                log("WALK", far:getRoomIDString(), far:getX(), far:getY(), far:getZ())
+                for _ = 1, 12 do core:doZoomScroll(0, 1) end
+                captureView(player, "workshop-wide", wide, done)
+            end)
         end)
     end)
 end
@@ -164,9 +203,7 @@ local function fresh(player, state)
             assert(cabinet():AddItem("Base.Hammer")):setName(markerName)
             log("ENTER", state.room, player:getX(), player:getY(), player:getZ())
             checkPower(player, function()
-                local captureAt = getTimestampMs() + 750
-                waitFor("lit room render", function() return getTimestampMs() >= captureAt end, function()
-                    getCore():TakeFullScreenshot("rv-basement-room.png")
+                recordViews(player, function()
                     exit(player, function()
                         assert(not player:getVehicle(), "rear access returned the player to a seat")
                         enter(player, function()
@@ -197,6 +234,8 @@ end
 local function run()
     if getWorld():getWorld() ~= worldName then return end
     local player = assert(getPlayer())
+    local console = UIManager.getDebugConsole()
+    if console then console:setVisible(false) end
     player:setGodMod(true)
     -- Set the outage in the loaded fixture; fresh-world defaults can reroll it.
     getSandboxOptions():set("ElecShutModifier", 0)
@@ -232,7 +271,8 @@ Events.OnMainMenuEnter.Add(function()
         MainScreen.continueLatestSave("Sandbox", worldName)
         return
     end
-    if MainScreen.instance.hasSaveFiles then return end
+    if MainScreen.instance.hasSaveFiles and not (fixture.zoomTour
+            and MainScreen.latestSaveWorld == "RVBasementVehicleProbe") then return end
     log("BOOT", "fresh")
     -- The normal Solo flow copies the defaults before writing the save's mods.txt.
     ActiveMods.getById("currentGame"):copyFrom(ActiveMods.getById("default"))
