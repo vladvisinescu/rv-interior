@@ -52,9 +52,8 @@ Adding the hammer to one cabinet increased only that cabinet's item count.
 The probe uses the native string IDs to preserve all 64 bits through Lua.
 
 Two independent builds matched byte-for-byte. Generated Lua syntax checks
-and the repository host validator passed. The desktop probe did not reach a
-playable world. Rendering, vehicle entry and return, vehicle power, and
-cargo persistence across a player save and reload still need client tests.
+and the repository host validator passed. This initial run used the headless
+server. The subsequent single-player client result is below.
 
 ## Step Van round-trip fixture
 
@@ -69,11 +68,26 @@ and server handlers with one experimental `Base.StepVan` allocation. The
 normal vehicle entry and exit requests run against that allocation. A native
 floor beside the underground room supports the hidden generator.
 
-The first boot checks entry, mains-off battery power, the light switch,
-driver-seat return, and re-entry. It captures the lit room and saves while
-inside. The second boot checks the room ID and named cargo marker, then
+The first run checks rear-door entry, mains-off battery power, the light
+switch, return to the van, and re-entry. It captures the lit room and saves
+while inside. The second run checks the room ID and named cargo marker, then
 returns to the tagged van. Look for `RV_BASEMENT_VEHICLE` in the cache log.
 
-The staged fixture built reproducibly and passed Lua parsing and the repository
-host validator. The native client reached the fresh cache's Terms of Service
-and Privacy Notice. The round trip is pending a manual acknowledgement.
+### Mac single-player result
+
+- The normal rear-door request put the player in slot 1 at Z −1. A 65%
+  vehicle battery supplied 6.5 L to the active hidden generator. The light
+  switch square had electricity with mains off.
+- The 1920×1200 client screenshot shows the lit room against a black surround,
+  with no visible surface terrain at the tested camera position.
+- The player returned outside the tagged van at Z 0, re-entered the same room,
+  and saved inside. After a full process restart, the room ID, named cabinet
+  hammer, powered light and return to the van passed again. The battery still
+  read 65% and the native placement file was byte-identical.
+- The harness now initializes its timeout on the first simulation tick and
+  preserves fractional coordinates at the rear interaction point. The initial
+  disposable save was missing its mod list and was corrected before the run.
+  Future fixture creation copies the default mod list as the native Solo flow does.
+
+[Native log and save verification](../../docs/evidence/basement-vehicle-20261109/native.txt)
+and [in-game screenshot](../../docs/evidence/basement-vehicle-20261109/room.png).

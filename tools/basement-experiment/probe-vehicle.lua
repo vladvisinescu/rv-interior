@@ -4,19 +4,24 @@ local tag = "RV_BASEMENT_VEHICLE"
 local markerName = "Basement round-trip hammer"
 local slot = slots[1]
 local exteriorX, exteriorY = 10630, 9943
-local vehicle, job, deadline
+local vehicle, job
 
 local function log(...)
     print(tag, ...)
 end
 
 local function waitFor(name, condition, done)
-    deadline = getTimestampMs() + 30000
+    local deadline
     job = function()
-        if getTimestampMs() > deadline then error(name .. " timed out") end
+        local now = getTimestampMs()
+        -- The survival guide can pause the game before its first tick.
+        deadline = deadline or now + 30000
         if condition() then
             job = nil
             done()
+        elseif now > deadline then
+            log("FAIL", name .. " timed out")
+            job = nil
         end
     end
 end
@@ -55,11 +60,38 @@ local function hasMarker(container)
 end
 
 local function enter(player, done)
-    local target = assert(RVInteriorAPI.getEntryEligibility(player))
-    assert(target.scriptName == "Base.StepVan" and target.vehicleId == vehicle:getId())
-    local accepted, reason = RVInteriorAPI.requestEnter(player, target)
-    assert(accepted, reason)
-    waitFor("vehicle entry", function() return roomReady(player) end, done)
+    if player:getVehicle() == vehicle then vehicle:exit(player) end
+    assert(not player:getVehicle(), "player is in a different vehicle")
+    vehicle:setTrunkLocked(false)
+    local door = assert(vehicle:getPartById("TrunkDoor") or vehicle:getPartById("DoorRear"))
+    local area = assert(vehicle:getScript():getAreaById(door:getArea()))
+    local rear = assert(vehicle:areaPositionWorld4PlayerInteract(area))
+    local attempts, repositionAt, target = 0, 0
+    waitFor("Step Van rear access", function()
+        target = RVInteriorAPI.getEntryEligibility(player)
+        if target and target.vehicleId == vehicle:getId() then return true end
+        local now = getTimestampMs()
+        if now >= repositionAt and attempts < 25 then
+            local x = rear:getX() + (attempts % 5 - 2) * 0.15
+            local y = rear:getY() + (math.floor(attempts / 5) - 2) * 0.15
+            -- B42 teleportTo snaps to integer coordinates, outside narrow vehicle use areas.
+            player:teleportTo(x, y, 0)
+            player:setX(x)
+            player:setY(y)
+            player:setLastX(x)
+            player:setLastY(y)
+            player:faceLocation(vehicle:getX(), vehicle:getY())
+            attempts = attempts + 1
+            repositionAt = now + 150
+        end
+        return false
+    end, function()
+        assert(target.scriptName == "Base.StepVan")
+        local accepted, reason = RVInteriorAPI.requestEnter(player, target)
+        assert(accepted, reason)
+        log("REAR_ENTRY_REQUEST", target.vehicleId)
+        waitFor("vehicle entry", function() return roomReady(player) end, done)
+    end)
 end
 
 local function exit(player, done)
@@ -112,24 +144,21 @@ local function checkPower(player, done)
     end)
 end
 
-local function seat(player)
-    if player:getVehicle() == vehicle then return end
-    assert(not player:getVehicle(), "player entered a different vehicle")
-    local position = assert(vehicle:getPassengerPosition(0, "inside"))
-    vehicle:enter(0, player, position:getOffset())
-    assert(player:getVehicle() == vehicle, "could not seat the fixture player")
-end
-
 local function fresh(player, state)
     waitFor("outdoor vehicle pad", function() return getSquare(exteriorX, exteriorY, 0) ~= nil end, function()
         local pad = assert(getSquare(exteriorX, exteriorY, 0))
-        vehicle = assert(addVehicleDebug("Base.StepVan", IsoDirections.E, nil, pad))
-        vehicle:repair()
-        vehicle:getModData().rvBasementVehicleProbe = true
+        for _, loaded in ipairs(RVInterior.getLoadedVehicles()) do
+            if loaded:getModData().rvBasementVehicleProbe then vehicle = loaded end
+        end
+        if not vehicle then
+            vehicle = assert(addVehicleDebug("Base.StepVan", IsoDirections.E, nil, pad))
+            vehicle:repair()
+            vehicle:getModData().rvBasementVehicleProbe = true
+        end
+        assert(vehicle:getScriptName() == "Base.StepVan")
         local battery = assert(vehicle:getPartById("Battery"):getInventoryItem())
         battery:setCurrentUses(math.floor(battery:getMaxUses() * 0.65 + 0.5))
         log("VEHICLE", vehicle:getScriptName(), battery:getCurrentUsesFloat())
-        seat(player)
         enter(player, function()
             state.room = player:getCurrentSquare():getRoomIDString()
             assert(cabinet():AddItem("Base.Hammer")):setName(markerName)
@@ -139,7 +168,7 @@ local function fresh(player, state)
                 waitFor("lit room render", function() return getTimestampMs() >= captureAt end, function()
                     getCore():TakeFullScreenshot("rv-basement-room.png")
                     exit(player, function()
-                        assert(player:getVehicle() == vehicle and vehicle:getSeat(player) == 0, "driver seat was not restored")
+                        assert(not player:getVehicle(), "rear access returned the player to a seat")
                         enter(player, function()
                             assert(player:getCurrentSquare():getRoomIDString() == state.room and hasMarker(cabinet()))
                             checkPower(player, function()
@@ -165,10 +194,13 @@ local function update()
     end
 end
 
-Events.OnGameStart.Add(function()
+local function run()
     if getWorld():getWorld() ~= worldName then return end
     local player = assert(getPlayer())
     player:setGodMod(true)
+    -- Set the outage in the loaded fixture; fresh-world defaults can reroll it.
+    getSandboxOptions():set("ElecShutModifier", 0)
+    getWorld():setHydroPowerOn(false)
     local state = player:getModData().rvBasementVehicleState or {}
     player:getModData().rvBasementVehicleState = state
     Events.OnTick.Add(update)
@@ -189,7 +221,9 @@ Events.OnGameStart.Add(function()
     else
         fresh(player, state)
     end
-end)
+end
+
+Events.OnGameStart.Add(run)
 
 Events.OnMainMenuEnter.Add(function()
     if not getDebug() or not MainScreen.instance then return end
@@ -200,6 +234,9 @@ Events.OnMainMenuEnter.Add(function()
     end
     if MainScreen.instance.hasSaveFiles then return end
     log("BOOT", "fresh")
+    -- The normal Solo flow copies the defaults before writing the save's mods.txt.
+    ActiveMods.getById("currentGame"):copyFrom(ActiveMods.getById("default"))
+    getCore():setOptionShowSurvivalGuide(false)
     MainScreen.instance:setDefaultSandboxVars()
     getSandboxOptions():set("Zombies", 6)
     getSandboxOptions():set("ElecShutModifier", 0)

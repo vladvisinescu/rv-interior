@@ -1,0 +1,33 @@
+Build 42.21.0, isolated Mac single-player, RVBasementVehicleProbe
+
+First successful process
+LOG  : Lua          f:0> RV_BASEMENT_VEHICLE	BOOT	reload
+LOG  : Lua          f:1> RV_BASEMENT_VEHICLE	VEHICLE	Base.StepVan	0.6499999761581421
+LOG  : Lua          f:2> RV_BASEMENT_VEHICLE	REAR_ENTRY_REQUEST	250
+LOG  : Lua          f:8> RV_BASEMENT_VEHICLE	ENTER	15481553215815680	25656.5	14136.5	-1
+LOG  : Lua          f:10> RV_BASEMENT_VEHICLE	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:11> RV_BASEMENT_VEHICLE	LIGHT	true	true
+LOG  : Lua          f:62> RV_BASEMENT_VEHICLE	RETURN	1	65	seat	-1
+LOG  : Lua          f:64> RV_BASEMENT_VEHICLE	REAR_ENTRY_REQUEST	254
+LOG  : Lua          f:71> RV_BASEMENT_VEHICLE	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:72> RV_BASEMENT_VEHICLE	LIGHT	true	true
+LOG  : Lua          f:72> RV_BASEMENT_VEHICLE	COLD_READY	15481553215815680
+LOG  : General      f:72> GameThread exited.
+
+Cold restart
+LOG  : Lua          f:0> RV_BASEMENT_VEHICLE	BOOT	reload
+LOG  : Lua          f:1> RV_BASEMENT_VEHICLE	COLD_CARGO	15481553215815680
+LOG  : Lua          f:2> RV_BASEMENT_VEHICLE	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:3> RV_BASEMENT_VEHICLE	LIGHT	true	true
+LOG  : Lua          f:16> RV_BASEMENT_VEHICLE	RETURN	1	65	seat	-1
+LOG  : Lua          f:16> RV_BASEMENT_VEHICLE	PASS
+LOG  : General      f:16> GameThread exited.
+
+Native placements after restart (byte-identical to the initial save)
+PASS 2 basement placements in independent native buildings
+  25656, 14136, -1: 2 x 3
+  25768, 14248, -1: 2 x 3
+SHA-256: f35eb5a1f6fed3032525ec5c63e6f6a2f7b5819be5ea5e0f75a555e2bfc96280
+
+Saved player after return (id, x, y, z, isDead)
+1|10630.0|9943.0|0.0|0
