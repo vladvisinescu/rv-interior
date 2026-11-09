@@ -14,8 +14,14 @@ assert metadata['id'] == 'Cortado' and 'require' not in metadata
 assert not (CORTADO_MOD / 'common/media/maps').exists()
 assert not list((root / 'common/media/scripts').rglob('Cortado*.txt'))
 assert not list((root / 'common/media/models_X/vehicles').glob('Cortado*.fbx'))
-manual = 'common/media/models_X/WorldItems/CortadoManual.fbx'
-assert (root / manual).read_bytes() == (CORTADO_MOD / manual).read_bytes()
+manual_assets = (
+    'common/media/models_X/WorldItems/CortadoManual.fbx',
+    'common/media/textures/Item_CortadoBodyworkManual.png',
+    'common/media/textures/WorldItems/CortadoManual.png',
+)
+for asset in manual_assets:
+    assert (CORTADO_MOD / asset).stat().st_size > 0, asset
+    assert not (root / asset).exists(), f'Cortado manual asset in Nomad Wheels: {asset}'
 assert {path.name for path in (CORTADO_MOD / 'common/media/lua').rglob('*.lua')} == {'CortadoBodyworkManualLoot.lua'}
 sys.path.insert(0,str(root/'tools/cortado'))
 from review_contract import budget

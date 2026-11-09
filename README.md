@@ -69,7 +69,7 @@ room allocation policy or vehicle pool registration. The generator preserves
 the curated room slots and stamps native building templates below their original
 map coordinates. The repository validator checks the generated payload.
 
-The install payload (`common/` and `42/`) is 7.39 MB, down from 78.74 MB.
+The install payload (`common/` and `42/`) is 7.30 MB, down from 78.74 MB.
 The isolated Build 42.21.0 server created all 924 usable room placements across
 37 pools from 126 templates. Native checks sampled entries and generator pads
 in all pools and checked the second deck and the 13-tile semi aisle. A Step Van
@@ -78,7 +78,8 @@ verification after a full Solo restart.
 [Native results](docs/evidence/basement-catalogue-20261109/native.txt) and
 [in-game screenshot](docs/evidence/basement-catalogue-20261109/step-van.png).
 
-The six Cortados are in [a separate Build 42 mod](packages/Cortado/README.md).
+The six Cortados and their bodywork manual are in
+[a separate Build 42 mod](packages/Cortado/README.md).
 Enable RV Interior Repair alongside Cortado to add its walkable interiors.
 
 Run `./scripts/validate.sh`, then `./scripts/sync-previews.sh` to synchronize
