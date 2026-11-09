@@ -1,0 +1,9 @@
+LOG  : Lua          f:0> RV_BASEMENT_VEHICLE	BOOT	fresh
+LOG  : Lua          f:1> RV_BASEMENT_VEHICLE	VEHICLE	Base.StepVan	0.6499999761581421
+LOG  : Lua          f:3> RV_BASEMENT_VEHICLE	REAR_ENTRY_REQUEST	251
+LOG  : Lua          f:16> RV_BASEMENT_VEHICLE	ENTER	15481553215815680	25658.5	14136.5	-1
+LOG  : Lua          f:18> RV_BASEMENT_VEHICLE	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:20> RV_BASEMENT_VEHICLE	LIGHT	true	true
+LOG  : Lua          f:21> RV_BASEMENT_VEHICLE	IRREGULAR_FOOTPRINT	15481553215815680	both legs inside, cutout outside
+LOG  : Lua          f:1823> RV_BASEMENT_VEHICLE	FAIL	walk into the wing timed out
+LOG  : General      f:5438> GameThread exited.

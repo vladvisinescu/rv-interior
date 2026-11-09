@@ -135,3 +135,19 @@ Allow about 7–9 MB for a fresh-world basement package if the rest of the
 catalogue can drop the black cells. These are projections from encoded samples
 and modeled placement, and any legacy maps shipped for existing worlds would
 add to the installed size.
+
+## L-shaped smoke test
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 tools/basement-experiment/build.py .local/basement-irregular-NEW --irregular
+```
+
+The disposable `RVBasementIrregularProbe` uses a 6×4 wing joined to a 3×9
+aisle. On Mac Build 42.21.0 single-player, the game assigned both legs the
+same room ID and excluded the cutout. Rear entry and battery lighting worked.
+The scripted walk into the wing timed out. Using normal movement and the
+game's Walk To command, the player crossed from the wing into the aisle, then
+used Exit to return to the Step Van.
+
+[In-game screenshot](../../docs/evidence/basement-irregular-20261109/room.png)
+and [native log](../../docs/evidence/basement-irregular-20261109/native.txt).

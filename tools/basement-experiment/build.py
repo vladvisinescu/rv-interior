@@ -21,6 +21,7 @@ WIDTH, HEIGHT = 2, 3
 WORKSHOP_LAYOUT = ROOT / "tools/ford-interior/layout.json"
 WORKSHOP_ROOM = "rvi_probe_workshop"
 WORKSHOP_TEMPLATE = "rvi_probe_workshop_3x13"
+IRREGULAR_RECTS = ((0, 0, 6, 4), (0, 4, 3, 9))
 FLOOR = "floors_exterior_street_01_14"
 MASK = "f_rvinterior1_0"
 
@@ -73,7 +74,7 @@ def workshop_squares(layout):
     return squares
 
 
-def encode_template(squares, width=WIDTH, height=HEIGHT, room_name=ROOM_NAME):
+def encode_template(squares, width=WIDTH, height=HEIGHT, room_name=ROOM_NAME, rectangles=None):
     """Encode the one-level subset of B42's native PZBY format."""
     chunks_x = max(x for x, _ in squares) // 8 + 1
     chunks_y = max(y for _, y in squares) // 8 + 1
@@ -84,7 +85,11 @@ def encode_template(squares, width=WIDTH, height=HEIGHT, room_name=ROOM_NAME):
         data.extend(tile.encode("ascii") + b"\n")
     data.extend(int32(chunks_x, chunks_y, 1, 1))  # Chunk width, chunk height, levels, rooms.
     data.extend(room_name.encode("ascii") + b"\n")
-    data.extend(int32(0, 1, 0, 0, width, height, 0))  # Room level, rectangle, zero meta objects.
+    rectangles = rectangles or ((0, 0, width, height),)
+    data.extend(int32(0, len(rectangles)))  # Room level and rectangle count.
+    for rectangle in rectangles:
+        data.extend(int32(*rectangle))
+    data.extend(int32(0))  # Zero meta objects.
     data.extend(int32(1, 1, 0))  # One building, containing only room zero.
     offsets = len(data)
     data.extend(bytes(chunks_x * chunks_y * 8))
@@ -108,7 +113,7 @@ def encode_template(squares, width=WIDTH, height=HEIGHT, room_name=ROOM_NAME):
     return bytes(data)
 
 
-def build(output, vehicle=False, workshop=False):
+def build(output, vehicle=False, workshop=False, irregular=False):
     local = (ROOT / ".local").resolve()
     output = output.resolve()
     if local != ROOT / ".local" or local not in output.parents or output.exists():
@@ -118,7 +123,7 @@ def build(output, vehicle=False, workshop=False):
     room_name, template_name = ROOM_NAME, TEMPLATE
     layout_name, entry = "Base.StepVan L015", (0, 0)
     cabinet = (1, 2, "furniture_storage_01_9")
-    if workshop:
+    if workshop or irregular:
         assert vehicle
         layout = json.loads(WORKSHOP_LAYOUT.read_text())
         width, height = layout["size"]
@@ -129,17 +134,33 @@ def build(output, vehicle=False, workshop=False):
         squares = workshop_squares(layout)
     else:
         squares = room_squares()
+    rectangles = ((0, 0, width, height),)
+    if irregular:
+        room_name, template_name = "rvi_probe_irregular", "rvi_probe_irregular_l"
+        layout_name, width = "L-shaped workshop", 6
+        rectangles = IRREGULAR_RECTS
+        # Widen the workshop's first four rows to form the second leg.
+        floor = squares[2, 1][0]
+        for x in range(3, 6):
+            for y in range(4):
+                squares[x, y] = [floor, "f_rvinterior1_61"] if y == 0 else [floor]
+            squares.setdefault((x, 4), []).append("f_rvinterior1_41")
+        squares[3, 4] = ["f_rvinterior1_43"]
+        for y in range(4):
+            squares[6, y] = ["f_rvinterior1_40"]
+        squares[6, 4] = ["f_rvinterior1_43"]
     generator = (width + 1, 1)
     if vehicle:
         # The hidden service generator needs an actual square beside the room.
         squares[generator] = [FLOOR]
-    template = encode_template(squares, width, height, room_name)
+    template = encode_template(squares, width, height, room_name, rectangles)
     map_id = "vehicle_interior" if vehicle else MAP_ID
     surface = {}
     for ox, oy in SLOTS:
-        for x in range(width):
-            for y in range(height):
-                surface[ox + x, oy + y, 0] = [FLOOR]
+        for rx, ry, rw, rh in rectangles:
+            for x in range(rx, rx + rw):
+                for y in range(ry, ry + rh):
+                    surface[ox + x, oy + y, 0] = [FLOOR]
     anchor = encoder.encode_cell(CELL, surface, [], room_name)
 
     # Compare identical room count/footprints in the same cell, using the
@@ -186,12 +207,14 @@ def build(output, vehicle=False, workshop=False):
         shutil.copyfile(ROOT / "common/media" / name, media / name)
     slots_lua = "local slots = {" + ", ".join(f"{{x={x}, y={y}}}" for x, y in world_slots) + "}\n"
     if vehicle:
-        world = "RVBasementWorkshopProbe" if workshop else "RVBasementVehicleProbe"
+        world = "RVBasementIrregularProbe" if irregular else (
+            "RVBasementWorkshopProbe" if workshop else "RVBasementVehicleProbe"
+        )
         slots_lua += (
             f'local fixture = {{world="{world}", room="{room_name}", width={width}, height={height}, '
             f'entryX={entry[0]}, entryY={entry[1]}, genX={generator[0]}, genY={generator[1]}, '
             f'cabinetX={cabinet[0]}, cabinetY={cabinet[1]}, cabinetSprite="{cabinet[2]}", '
-            f'zoomTour={str(workshop).lower()}}}\n'
+            f'zoomTour={str(workshop).lower()}, irregular={str(irregular).lower()}}}\n'
         )
     fixtures = (("client", "probe-vehicle.lua"),) if vehicle else (
         ("client", "probe.lua"), ("server", "probe-server.lua")
@@ -261,5 +284,7 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     parser.add_argument("--vehicle", action="store_true", help="Stage the isolated Step Van client fixture")
     parser.add_argument("--workshop", action="store_true", help="Stage the 3x13 workshop zoom fixture")
+    parser.add_argument("--irregular", action="store_true", help="Stage a one-run L-shaped workshop fixture")
     args = parser.parse_args()
-    build(args.output, vehicle=args.vehicle or args.workshop, workshop=args.workshop)
+    build(args.output, vehicle=args.vehicle or args.workshop or args.irregular,
+          workshop=args.workshop, irregular=args.irregular)

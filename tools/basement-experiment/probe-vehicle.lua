@@ -161,6 +161,31 @@ end
 
 local function recordViews(player, done)
     local core = getCore()
+    if fixture.irregular then
+        local id = player:getCurrentSquare():getRoomIDString()
+        local wing, far
+        waitFor("both L-shaped room legs to stream", function()
+            wing = getSquare(slot.x + 4, slot.y + 2, -1)
+            far = getSquare(slot.x + 1, slot.y + 11, -1)
+            return wing and far
+        end, function()
+            local cutout = getSquare(slot.x + 4, slot.y + 8, -1)
+            assert(wing:getRoomIDString() == id and far:getRoomIDString() == id, "legs have different room IDs")
+            assert(not cutout or cutout:getRoomIDString() == "-1", "cutout assigned to a room")
+            log("IRREGULAR_FOOTPRINT", id, "both legs inside, cutout outside")
+            ISTimedActionQueue.add(ISWalkToTimedAction:new(player, wing))
+            waitFor("walk into the wing", function() return player:getCurrentSquare() == wing end, function()
+                ISTimedActionQueue.add(ISWalkToTimedAction:new(player, far))
+                waitFor("walk around the inside corner", function() return player:getCurrentSquare() == far end, function()
+                    log("IRREGULAR_WALK", id, far:getX(), far:getY(), far:getZ())
+                    core:setAutoZoom(0, false)
+                    for _ = 1, 12 do core:doZoomScroll(0, 1) end
+                    captureView(player, "irregular", core:getMaxZoom(), done)
+                end)
+            end)
+        end)
+        return
+    end
     captureView(player, fixture.zoomTour and "workshop-default" or "room", core:getZoom(0), function()
         if not fixture.zoomTour then done(); return end
         core:setAutoZoom(0, false)
@@ -206,6 +231,13 @@ local function fresh(player, state)
                 recordViews(player, function()
                     exit(player, function()
                         assert(not player:getVehicle(), "rear access returned the player to a seat")
+                        if fixture.irregular then
+                            state.complete = true
+                            save(true)
+                            log("IRREGULAR_PASS")
+                            MainScreen.instance:quitToDesktop()
+                            return
+                        end
                         enter(player, function()
                             assert(player:getCurrentSquare():getRoomIDString() == state.room and hasMarker(cabinet()))
                             checkPower(player, function()
@@ -271,7 +303,7 @@ Events.OnMainMenuEnter.Add(function()
         MainScreen.continueLatestSave("Sandbox", worldName)
         return
     end
-    if MainScreen.instance.hasSaveFiles and not (fixture.zoomTour
+    if MainScreen.instance.hasSaveFiles and not ((fixture.zoomTour or fixture.irregular)
             and MainScreen.latestSaveWorld == "RVBasementVehicleProbe") then return end
     log("BOOT", "fresh")
     -- The normal Solo flow copies the defaults before writing the save's mods.txt.
