@@ -164,5 +164,20 @@ local a,b=ground(25604,13828),ground(25605,13828)
 groundHandler(a);assert(placed==0,'tanks intersect moved freezer');groundHandler(b);assert(placed==5)
 groundHandler(a);load();groundHandler(b);assert(placed==5,'ground supplies duplicated')
 groundHandler(ground(25606,13828));groundHandler(ground(25604,13828,1));assert(placed==5)
+
+dofile('common/media/lua/shared/rvInteriorBasementLocations.lua')
+local fordZ=assert(RVInteriorBasementFloors['Base.FordTranscontinentalTrailer'])
+local basement, basementItems=fixture('magazines',{shiftX=60,z=fordZ})
+fill(basement)
+assert(#basementItems==65,'The Ford basement crate did not receive its starter kit')
+for i=#basementItems,1,-1 do basementItems[i]=nil end
+load();local reopened, reopenedItems=fixture('magazines',{shiftX=60,z=fordZ})
+fill(reopened);assert(#reopenedItems==0,'The basement kit repeated after reload')
+local roof, roofItems=fixture('magazines',{shiftX=120})
+fill(roof);assert(#roofItems==0,'A surface square received the basement kit')
+groundHandler(ground(25665,13828,fordZ))
+groundHandler(ground(25665,13828,fordZ))
+assert(placed==10,'Basement propane did not spawn exactly once')
+
 client=true;load();assert(handler==nil,'client registered a stock mutation');client=false
 print('Ford supplies: exact physical targets, independent durable claims, capacity bounds and server-only mutation pass')

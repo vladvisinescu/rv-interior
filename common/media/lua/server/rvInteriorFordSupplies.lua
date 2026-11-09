@@ -89,7 +89,8 @@ for _, row in ipairs(lists.books) do lists.magazines[#lists.magazines + 1] = row
 lists.books = nil
 
 local function coordinates(square)
-    if not square or square:getZ() ~= 0 then return end
+    local z = RVInteriorBasementFloors and RVInteriorBasementFloors['Base.FordTranscontinentalTrailer'] or 0
+    if not square or square:getZ() ~= z then return end
     local x, y = square:getX() - 25604, square:getY() - 13825
     if x < 0 or x > 242 or y < 0 or y > 252 then return end
     local room = square:getRoom()

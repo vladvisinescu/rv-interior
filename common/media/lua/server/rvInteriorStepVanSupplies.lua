@@ -80,7 +80,8 @@ local crateRoles = {'tools','nails','reading','pantry','kitchen','emergency'}
 local function identify(container)
     local object = container:getParent()
     local square = object and object:getSquare()
-    if not square or square:getZ() ~= 0 then return end
+    local z = RVInteriorBasementFloors and RVInteriorBasementFloors['Base.85chevyStepVanTheCompleteRepair'] or 0
+    if not square or square:getZ() ~= z then return end
     local room = square:getRoom()
     if not room or room:getName() ~= roomName then return end
     local x, y = square:getX()-26372, square:getY()-13825
