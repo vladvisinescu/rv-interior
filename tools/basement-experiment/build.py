@@ -82,14 +82,18 @@ def encode_template(squares):
     return bytes(data)
 
 
-def build(output):
+def build(output, vehicle=False):
     local = (ROOT / ".local").resolve()
     output = output.resolve()
     if local != ROOT / ".local" or local not in output.parents or output.exists():
         raise ValueError("Use a new output directory under this checkout's .local/")
     encoder = load_script("native_cell", "build-ford-interior.py")
     squares = room_squares()
+    if vehicle:
+        # The hidden service generator needs an actual square beside the room.
+        squares[3, 1] = [FLOOR]
     template = encode_template(squares)
+    map_id = "vehicle_interior" if vehicle else MAP_ID
     surface = {}
     for ox, oy in SLOTS:
         for x in range(WIDTH):
@@ -117,7 +121,7 @@ def build(output):
     cache = output / "cache"
     package = cache / "mods" / MOD_ID
     media = package / "common/media"
-    map_root = media / "maps" / MAP_ID
+    map_root = media / "maps" / map_id
     map_root.mkdir(parents=True)
     for name, data in anchor.items():
         (map_root / name).write_bytes(data)
@@ -127,10 +131,10 @@ def build(output):
     world_slots = [(CELL[0] * 256 + x, CELL[1] * 256 + y) for x, y in SLOTS]
     (map_root / "basements.lua").write_text(
         "local api = Basements.getAPIv1()\n"
-        f'api:addBasementDefinitions("{MAP_ID}", {{\n'
-        f'    {TEMPLATE} = {{width=3, height=4, stairx=0, stairy=0, stairDir="N"}},\n'
+        f'api:addBasementDefinitions("{map_id}", {{\n'
+        f'    {TEMPLATE} = {{width={4 if vehicle else 3}, height=4, stairx=0, stairy=0, stairDir="N"}},\n'
         "})\n"
-        f'api:addSpawnLocations("{MAP_ID}", {{\n'
+        f'api:addSpawnLocations("{map_id}", {{\n'
         + "".join(f'    {{x={x}, y={y}, stairDir="N", choices={{"{TEMPLATE}"}}}},\n' for x, y in world_slots)
         + "})\n"
     )
@@ -140,10 +144,15 @@ def build(output):
         (media / name).parent.mkdir(exist_ok=True)
         shutil.copyfile(ROOT / "common/media" / name, media / name)
     slots_lua = "local slots = {" + ", ".join(f"{{x={x}, y={y}}}" for x, y in world_slots) + "}\n"
-    for side, source in (("client", "probe.lua"), ("server", "probe-server.lua")):
+    fixtures = (("client", "probe-vehicle.lua"),) if vehicle else (
+        ("client", "probe.lua"), ("server", "probe-server.lua")
+    )
+    for side, source in fixtures:
         fixture = media / f"lua/{side}/RVBasementProbe{side.capitalize()}.lua"
         fixture.parent.mkdir(parents=True)
         fixture.write_text(slots_lua + (HERE / source).read_text())
+    if vehicle:
+        stage_vehicle_runtime(media, world_slots[0])
     version = package / "42"
     version.mkdir()
     (version / "mod.info").write_text(
@@ -154,6 +163,10 @@ def build(output):
     (cache / "mods/default.txt").write_text(
         f"VERSION = 1,\nmods\n{{\n    mod = {MOD_ID},\n}}\nmaps\n{{\n}}\n"
     )
+    if vehicle:
+        # This is a new, dedicated cache with an explicit Build 42 mod list.
+        # Keep the engine's one-time B41-to-B42 reset from clearing that list.
+        (cache / "mods/reset-mods-42_00.txt").write_text("Fresh B42 experiment cache.\n")
     anchor_bytes = sum(map(len, anchor.values()))
     report = {
         "layout": "Base.StepVan L015",
@@ -169,7 +182,33 @@ def build(output):
     print(result, end="")
 
 
+def stage_vehicle_runtime(media, entry):
+    source = ROOT / "common/media"
+    for path in (
+        "lua/client/rvInteriorClient.lua",
+        "lua/client/rvInteriorGeneratorVisuals.lua",
+        "lua/server/rvInteriorServer.lua",
+        "lua/shared/RVInterior_API.lua",
+        "lua/shared/rvInteriorShared.lua",
+        "sandbox-options.txt",
+        "tileDepthTextureAssignments.txt",
+    ):
+        target = media / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source / path, target)
+    for path in ("lua/shared/Translate", "textures"):
+        shutil.copytree(source / path, media / path)
+    x, y = entry
+    (media / "lua/server/RVBasementStepVan.lua").write_text(
+        f'RVInterior.addInterior("Base.StepVan", {{{x}, {y}, -1}}, {{3, 1, 0}})\n'
+        'RVInterior.canEnterFromBack("Base.StepVan", true)\n'
+        'RVInteriorCuratedLayouts = {["Base.StepVan"] = {slots={"L015"}, blocked={}, restricted={}}}\n'
+    )
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    build(parser.parse_args().output)
+    parser.add_argument("--vehicle", action="store_true", help="Stage the isolated Step Van client fixture")
+    args = parser.parse_args()
+    build(args.output, vehicle=args.vehicle)
