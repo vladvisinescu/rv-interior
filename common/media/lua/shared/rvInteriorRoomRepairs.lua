@@ -6,6 +6,7 @@ local rooms = {}
 -- Run before chunks load: the engine assigns its exact 64-bit room IDs itself.
 -- Passing those IDs through Lua numbers would lose precision on Build 42.
 local function expandSemiRooms()
+    if RVInteriorBasementMap then return end
     rooms = {}
     local meta = getWorld():getMetaGrid()
     for column = 0, 4 do
@@ -99,7 +100,7 @@ local function repairBoundary(square, dx, dy)
 end
 
 local function repairSquare(square)
-    if isClient() or square:getZ() ~= 0 then return end
+    if RVInteriorBasementMap or isClient() or square:getZ() ~= 0 then return end
     local x, y = square:getX(), square:getY()
     -- Decorative north doors are opaque, non-interactive overlays. Limit removal
     -- to the original interior map region; actual doors and storage survive.

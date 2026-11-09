@@ -13,7 +13,7 @@ import struct
 
 ROOT = Path(__file__).resolve().parent.parent
 LAYOUT = ROOT / 'tools/ford-interior/layout.json'
-MAP = ROOT / 'common/media/maps/vehicle_interior'
+MAP = ROOT / 'tools/static-map/vehicle_interior'
 MANIFEST = ROOT / 'docs/ford-workshop-map.json'
 
 

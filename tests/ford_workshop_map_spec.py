@@ -4,7 +4,7 @@ from pathlib import Path
 import struct
 
 ROOT = Path(__file__).resolve().parent.parent
-MAP = ROOT / 'common/media/maps/vehicle_interior'
+MAP = ROOT / 'tools/static-map/vehicle_interior'
 f = BytesIO((MAP / '100_54.lotheader').read_bytes())
 assert f.read(4) == b'LOTH'
 def integer():

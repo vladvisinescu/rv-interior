@@ -12,7 +12,7 @@ from pathlib import Path
 import struct
 
 ROOT = Path(__file__).resolve().parent.parent
-MAP = ROOT / 'common/media/maps/vehicle_interior'
+MAP = ROOT / 'tools/static-map/vehicle_interior'
 SELECTION = ROOT / 'tools/interior-curation/selection.json'
 MANIFEST = ROOT / 'docs/interior-curation-map.json'
 spec = importlib.util.spec_from_file_location('interior_codec', ROOT / 'scripts/curate-semi-interiors.py')

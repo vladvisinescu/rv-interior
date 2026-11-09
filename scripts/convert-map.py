@@ -27,7 +27,7 @@ if not java.is_file() or not game_jar.is_file():
 if hashlib.sha256(game_jar.read_bytes()).hexdigest() != SUPPORTED_GAME_JAR_SHA256:
     raise SystemExit('Converter wrapper verified only against the recorded B42.21.0 game archive')
 source = ROOT / 'upstream/RV_Interior/media/maps/vehicle_interior'
-active = ROOT / 'common/media/maps/vehicle_interior'
+active = ROOT / 'tools/static-map/vehicle_interior'
 local = ROOT / '.local'
 tools = local / 'tools'
 tools.mkdir(parents=True, exist_ok=True)

@@ -150,20 +150,22 @@ def build(output, shared_empty=False):
         config['mod_id'] = 'RVInteriorRepairSlimShared'
         config['name'] = 'Nomad Wheels - Shared Empty Rooms'
         config['shared_empty_capacity'] = 25
-    before = {str(p.relative_to(ROOT)): dict(bytes=p.stat().st_size, sha256=digest(p.read_bytes()))
-              for folder in ('common', '42') for p in sorted((ROOT / folder).rglob('*'))
-              if p.is_file() and p.name != '.DS_Store'}
     output.mkdir(parents=True)
     package = output / config['mod_id']
     for folder in ('common', '42'):
-        shutil.copytree(ROOT / folder, package / folder, ignore=shutil.ignore_patterns('.DS_Store'))
+        shutil.copytree(ROOT / folder, package / folder, ignore=shutil.ignore_patterns(
+            '.DS_Store', 'vehicle_interior_basements', 'rvi_b_*.pzby', 'rvInteriorBasementLocations.lua'))
+    map_root = package / 'common/media/maps/vehicle_interior'
+    static_map = ROOT / 'tools/static-map/vehicle_interior'
+    shutil.copytree(static_map, map_root,
+                    ignore=shutil.ignore_patterns('.DS_Store'))
+    before = inventory(package)
     for name in config['removed_registration_files']:
         (package / 'common/media/lua/server' / name).unlink()
     policy = package / 'common/media/lua/shared/rvInteriorCuratedLayouts.lua'
     policy.write_text(curator.allocation_lua(selection))
     if shared_empty:
         runtime_changes = sharing.integrate(package, shared_data)
-    map_root = package / 'common/media/maps/vehicle_interior'
     modified, deleted = {}, []
     for header_path in sorted(map_root.glob('*.lotheader')):
         stem = header_path.stem
@@ -229,7 +231,10 @@ def build(output, shared_empty=False):
             entry.external_attr = 0o100644 << 16
             z.writestr(entry, (package / relative).read_bytes(), compresslevel=9)
     for relative, row in before.items():
-        assert digest((ROOT / relative).read_bytes()) == row['sha256'], 'Source payload changed during build'
+        path = ROOT / relative
+        if relative.startswith('common/media/maps/vehicle_interior/'):
+            path = static_map / path.name
+        assert digest(path.read_bytes()) == row['sha256'], 'Source payload changed during build'
     print(json.dumps(dict(package=str(package), archive=str(archive), archive_bytes=archive.stat().st_size,
                           source_bytes=manifest['source_bytes'], runtime_bytes=manifest['runtime_bytes'],
                           saved_bytes=manifest['source_bytes'] - manifest['runtime_bytes'],

@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LAYOUT = ROOT / 'tools/stepvan-interior/layout.json'
-MAP = ROOT / 'common/media/maps/vehicle_interior'
+MAP = ROOT / 'tools/static-map/vehicle_interior'
 MANIFEST = ROOT / 'docs/stepvan-survival-map.json'
 _spec = importlib.util.spec_from_file_location('rv_ford_encoder', ROOT / 'scripts/build-ford-interior.py')
 _encoder = importlib.util.module_from_spec(_spec)

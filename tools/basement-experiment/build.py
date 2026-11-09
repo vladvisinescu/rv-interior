@@ -58,7 +58,7 @@ def room_squares():
 
 def workshop_squares(layout):
     codec = load_script("native_cell_reader", "curate-semi-interiors.py")
-    map_root = ROOT / "common/media/maps/vehicle_interior"
+    map_root = ROOT / "tools/static-map/vehicle_interior"
     stem = "_".join(map(str, layout["cell"]))
     palette, _ = codec.palette_header((map_root / f"{stem}.lotheader").read_bytes(), True)
     ox, oy = layout["origin"]
@@ -75,39 +75,48 @@ def workshop_squares(layout):
 
 
 def encode_template(squares, width=WIDTH, height=HEIGHT, room_name=ROOM_NAME, rectangles=None):
-    """Encode the one-level subset of B42's native PZBY format."""
-    chunks_x = max(x for x, _ in squares) // 8 + 1
-    chunks_y = max(y for _, y in squares) // 8 + 1
+    rectangles = rectangles or ((0, 0, width, height),)
+    return encode_building({(x, y, 0): tiles for (x, y), tiles in squares.items()},
+                           [(room_name, 0, rectangles, ())], 1)
+
+
+def encode_building(squares, rooms, levels):
+    """Encode a B42 PZBY building with local room rectangles and tile stacks."""
+    chunks_x = max(x for x, _, _ in squares) // 8 + 1
+    chunks_y = max(y for _, y, _ in squares) // 8 + 1
     palette = sorted({tile for tiles in squares.values() for tile in tiles})
     ids = {tile: i for i, tile in enumerate(palette)}
     data = bytearray(b"PZBY" + int32(1, len(palette)))
     for tile in palette:
         data.extend(tile.encode("ascii") + b"\n")
-    data.extend(int32(chunks_x, chunks_y, 1, 1))  # Chunk width, chunk height, levels, rooms.
-    data.extend(room_name.encode("ascii") + b"\n")
-    rectangles = rectangles or ((0, 0, width, height),)
-    data.extend(int32(0, len(rectangles)))  # Room level and rectangle count.
-    for rectangle in rectangles:
-        data.extend(int32(*rectangle))
-    data.extend(int32(0))  # Zero meta objects.
-    data.extend(int32(1, 1, 0))  # One building, containing only room zero.
+    data.extend(int32(chunks_x, chunks_y, levels, len(rooms)))
+    for name, level, rectangles, objects in rooms:
+        data.extend(name.encode("ascii") + b"\n")
+        data.extend(int32(level, len(rectangles)))
+        for rectangle in rectangles:
+            data.extend(int32(*rectangle))
+        data.extend(int32(len(objects)))
+        for obj in objects:
+            data.extend(int32(*obj))
+    data.extend(int32(1, len(rooms), *range(len(rooms))))
     offsets = len(data)
     data.extend(bytes(chunks_x * chunks_y * 8))
     for cy in range(chunks_y):
         for cx in range(chunks_x):
             struct.pack_into("<Q", data, offsets + (cy * chunks_x + cx) * 8, len(data))
-            data.extend(int32(-1, 64))  # No keep-existing-tile attributes.
+            data.extend(int32(-1, levels * 64))  # No keep-existing-tile attributes.
             empty = 0
-            for x in range(cx * 8, (cx + 1) * 8):
-                for y in range(cy * 8, (cy + 1) * 8):
-                    tiles = squares.get((x, y))
-                    if tiles is None:
-                        empty += 1
-                        continue
-                    if empty:
-                        data.extend(int32(-1, empty))
-                        empty = 0
-                    data.extend(int32(len(tiles) + 1, *(ids[tile] for tile in tiles)))
+            for z in range(levels):
+                for x in range(cx * 8, (cx + 1) * 8):
+                    for y in range(cy * 8, (cy + 1) * 8):
+                        tiles = squares.get((x, y, z))
+                        if tiles is None:
+                            empty += 1
+                            continue
+                        if empty:
+                            data.extend(int32(-1, empty))
+                            empty = 0
+                        data.extend(int32(len(tiles) + 1, *(ids[tile] for tile in tiles)))
             if empty:
                 data.extend(int32(-1, empty))
     return bytes(data)

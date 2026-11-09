@@ -7,7 +7,7 @@ from pathlib import Path
 import struct
 
 ROOT = Path(__file__).resolve().parent.parent
-WORK = ROOT / 'common/media/maps/vehicle_interior'
+WORK = ROOT / 'tools/static-map/vehicle_interior'
 UPSTREAM = ROOT / 'upstream/RV_Interior/media/maps/vehicle_interior'
 CELLS = {(91, 51), (91, 52), (92, 51), (92, 52)}
 # Golden pre-curation B42 room/building/light/zombie metadata. Palette edits may

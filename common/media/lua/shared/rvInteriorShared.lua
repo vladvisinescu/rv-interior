@@ -12,8 +12,9 @@ RVInterior.isInteriorMapSelected = function()
     local world = getWorld()
     local maps = world and world:getMap()
     if type(maps) ~= "string" then return false end
+    local interiorMap = RVInteriorBasementMap or "vehicle_interior"
     for map in string.gmatch(maps, "[^;]+") do
-        if map == "vehicle_interior" then return true end
+        if map == interiorMap then return true end
     end
     return false
 end
@@ -141,17 +142,20 @@ RVInterior.getInteriorCoordinates = function(vehicleName, interiorInstance)
     local interiorY = math.floor((interiorInstance - 1) / RVInterior.interiorSquare);
     local x = interiorParams.entryPoint[1] + RVInterior.interiorStride * interiorX
     local y = interiorParams.entryPoint[2] + RVInterior.interiorStride * interiorY
-    local z = interiorParams.entryPoint[3]
+    local basementZ = RVInteriorBasementFloors and RVInteriorBasementFloors[RVInterior.getVehicleName(vehicleName)]
+    local z = basementZ or interiorParams.entryPoint[3]
     return { x = x, y = y, z = z }
 end
 
 RVInterior.getGeneratorCoordinates = function(vehicleName, interiorInstance)
     local entryPoint = RVInterior.getInteriorCoordinates(vehicleName, interiorInstance)
-    local interiorParams = RVInterior.getInteriorParameters(vehicleName)
+    local name = RVInterior.getVehicleName(vehicleName)
+    local offset = RVInteriorBasementGeneratorOffsets and RVInteriorBasementGeneratorOffsets[name]
+    offset = offset or RVInterior.getInteriorParameters(name).generatorOffset
     return {
-        x = entryPoint.x + interiorParams.generatorOffset[1],
-        y = entryPoint.y + interiorParams.generatorOffset[2],
-        z = entryPoint.z + interiorParams.generatorOffset[3]
+        x = entryPoint.x + offset[1],
+        y = entryPoint.y + offset[2],
+        z = entryPoint.z + offset[3]
     }
 end
 
@@ -164,6 +168,10 @@ RVInterior.hideInteriorGenerator = function(generator)
 end
 
 RVInterior.getDeleteGeneratorCoordinates = function(vehicleName, interiorInstance)
+    -- Old generator locations were on the static map. Fresh basements have no legacy generator to clean.
+    if RVInteriorBasementFloors and RVInteriorBasementFloors[RVInterior.getVehicleName(vehicleName)] then
+        return {}
+    end
     local interiorParams = RVInterior.getInteriorParameters(vehicleName)
     local result = {}
     if interiorParams.deleteGeneratorOffsets then
@@ -179,14 +187,22 @@ RVInterior.getDeleteGeneratorCoordinates = function(vehicleName, interiorInstanc
     return result
 end
 
--- Iterate over all added interiors and return the vehicleName of the map region the player's X & Y coords are inside.
+-- A roof or an unrelated surface square above a basement is not an interior.
+local function isInteriorLevel(player, vehicleName)
+    local basementZ = RVInteriorBasementFloors and RVInteriorBasementFloors[vehicleName]
+    if not basementZ then return true end
+    local z = math.floor(player:getZ())
+    return z >= basementZ and z < 0
+end
+
+-- Return the vehicle name for the interior region containing the player.
 RVInterior.playerInsideInterior = function(player)
     local x = player:getX()
     local y = player:getY()
     local margin = RVInterior.interiorStride / 3
     local max = (RVInterior.interiorSquare - 1) * RVInterior.interiorStride + margin
     for vehicleName, params in pairs(RVInterior.interior) do
-        if params.entryPoint and
+        if params.entryPoint and isInteriorLevel(player, vehicleName) and
                 x > params.entryPoint[1] - margin and x < params.entryPoint[1] + max and
                 y > params.entryPoint[2] - margin and y < params.entryPoint[2] + max then
             return vehicleName
@@ -204,6 +220,7 @@ RVInterior.calculatePlayerInteriorInstance = function(player, vehicleName)
         end
     else
         vehicleName = RVInterior.getVehicleName(vehicleName)
+        if not isInteriorLevel(player, vehicleName) then return nil end
     end
     local interiorParams = RVInterior.getInteriorParameters(vehicleName)
     local instanceX = math.floor(0.5 + (player:getX() - interiorParams.entryPoint[1]) / RVInterior.interiorStride)

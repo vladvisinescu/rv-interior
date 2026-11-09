@@ -72,7 +72,10 @@ def verify(output):
         blob = (package / name).read_bytes()
         assert len(blob) == row['bytes'] and sha(blob) == row['sha256'], name
     for name, row in manifest['source_payload'].items():
-        assert sha((ROOT / name).read_bytes()) == row['sha256'], 'Full source payload changed: ' + name
+        path = ROOT / name
+        if name.startswith('common/media/maps/vehicle_interior/'):
+            path = ROOT / 'tools/static-map/vehicle_interior' / path.name
+        assert sha(path.read_bytes()) == row['sha256'], 'Full source payload changed: ' + name
     # Independently derive exact replacements from the approved empty templates.
     selection = json.loads((ROOT / 'tools/interior-curation/selection.json').read_text())
     edits, cargo_changes, expected_cargo = {}, [], set()
@@ -142,7 +145,7 @@ def verify(output):
                  if not any(x <= pos[0] < x + w and y <= pos[1] < y + h for x, y, w, h in regions[2:])}
     else:
         assert len(regions) == 2
-    source_map = ROOT / 'common/media/maps/vehicle_interior'
+    source_map = ROOT / 'tools/static-map/vehicle_interior'
     target_map = package / 'common/media/maps/vehicle_interior'
     seen, removed, shared_removed, retained = set(), 0, 0, 0
     for stem, stats in manifest['changed_cells'].items():

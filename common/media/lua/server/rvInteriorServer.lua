@@ -406,6 +406,7 @@ clientCommandHandlers.clientFinishEnterInterior = function(player)
     if generatorJobs[player] then Events.OnTick.Remove(generatorJobs[player]) end
     -- Because the generator tile isn't always immediately available, keep trying in onTick for a while.
     local retries = 20
+    local basementDeadline = RVInteriorBasementMap and getTimestampMs() + 5000
     local updateGeneratorClosure
     updateGeneratorClosure = function()
         -- Consume the budget before calling native code. Exceptions must not leave a ticking callback.
@@ -419,7 +420,8 @@ clientCommandHandlers.clientFinishEnterInterior = function(player)
         end
         if not generator then
             -- Generator tile is not yet loaded, try again next tick or give up.
-            if retries <= 0 then
+            if (basementDeadline and getTimestampMs() >= basementDeadline) or
+                    (not basementDeadline and retries <= 0) then
                 print("RVInterior WARNING: clientFinishEnterInterior was unable to access the interior's generator, giving up.")
                 Events.OnTick.Remove(updateGeneratorClosure)
                 generatorJobs[player] = nil

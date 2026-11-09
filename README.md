@@ -6,16 +6,12 @@ the Steam Deck's Proton installation. The displayed name is Nomad Wheels;
 the technical mod ID and directory remain `RVInteriorRepair`.
 Repository: https://github.com/vladvisinescu/rv-interior (private).
 
-This is a private development preview. Native Mac checks cover school-bus and
-Step-Van entry/return, power, save/reload inside, and existing-save map setup.
-The original compiled maps have been converted using the bundled game converter
-with full edge coverage. See docs/validation.md for tested scope and remaining
-checks. Keep the preview disabled unless explicitly testing it. Do not enable
-the original RV Interior alongside it:
-upstream runtime globals, map name, tile definition and persistence names are
-still shared. Existing saves require explicit preparation and a verified full
-backup; enabling the mod alone does not select its interior map. The requested
-private Deck trial and its repair are documented in docs/existing-save-20261021.md.
+This is a private development preview for fresh worlds. Enable Nomad Wheels
+before creating the world. The map folder is `vehicle_interior_basements`
+(Nomad Wheels Interiors). For a dedicated server, put
+`vehicle_interior_basements;Muldraugh, KY` in the map list.
+Enable only one RV Interior version. The earlier static-map builds and their
+save setup are documented in docs/existing-save-20261021.md.
 
 Unlike Camper Van UI, this separate project intentionally preserves RV
 Interior's walkable mapped rooms and teleportation. It does not depend on
@@ -26,9 +22,11 @@ redesigns and integrations require a separate decision.
 
 - `upstream/`: untouched Workshop snapshot, original metadata and optional
   vanilla addon, plus a SHA-256 inventory. Never edit this reference tree.
-- `common/media/`: working copy of the original main payload.
+- `common/media/`: working payload, including the generated basement assets.
 - `42/`: B42 development metadata and original poster/icon; mod ID
   `RVInteriorRepair` separates selection from the original mod.
+- `tools/static-map/`: converted and curated map sources used to build the
+  basement assets. They sit outside the install payload.
 - `scripts/`: local validation and guarded preview deployment.
 - `tests/`: focused host regression checks as repairs are implemented.
 - `docs/`: compatibility investigation, validation scope and handoff notes.
@@ -49,7 +47,7 @@ engine APIs.
 
 ### Fresh-world slim package
 
-The optional `RVInteriorRepairSlim` build removes boat interiors and replaces
+The optional static-map `RVInteriorRepairSlim` build removes boat interiors and replaces
 24 themed cargo designs with same-size empty shells. Ordinary living layouts,
 fixed homes and registered vehicle aliases remain. It has a separate selection
 ID and is for new worlds only; enable only one RV Interior version.
@@ -65,6 +63,20 @@ and also requires a new world. The measured extra saving is about 74 KiB;
 substantial map-footprint reduction still requires background/cell work.
 
 ### Full repair preview
+
+Run `python3 scripts/build-basements.py` after editing the static map sources,
+room allocation policy or vehicle pool registration. The generator preserves
+the curated room slots and stamps native building templates below their original
+map coordinates. The repository validator checks the generated payload.
+
+The install payload (`common/` and `42/`) is 7.39 MB, down from 78.74 MB.
+The isolated Build 42.21.0 server created all 924 usable room placements across
+37 pools from 126 templates. Native checks sampled entries and generator pads
+in all pools and checked the second deck and the 13-tile semi aisle. A Step Van
+completed rear entry, battery lighting, return, re-entry, and cargo and power
+verification after a full Solo restart.
+[Native results](docs/evidence/basement-catalogue-20261109/native.txt) and
+[in-game screenshot](docs/evidence/basement-catalogue-20261109/step-van.png).
 
 The six Cortados are in [a separate Build 42 mod](packages/Cortado/README.md).
 Enable RV Interior Repair alongside Cortado to add its walkable interiors.
@@ -92,11 +104,9 @@ and SWAT. Standard/Library/SWAT were tested on the isolated Mac. Use the unlocke
 rear-door V menu; this retains RV Interior's existing rear-entry rule. See
 docs/installed-ki5-20261020.md for tested scope and other installed KI5 candidates.
 
-Existing-save protection now rejects entry before teleporting when the interior
-map is absent. The offline setup tool changes only the saved map chain after a
-verified full backup. Fresh generator creation, energy-preserving recreation,
-entry, save/reload inside and return passed in the isolated Mac game; see
-docs/existing-save-20261021.md. Deck and multiplayer results remain separate.
+The basement build checks the new map chain before opening a room. The offline
+save setup tool in docs/existing-save-20261021.md applies to the historical
+static-map build.
 
 Both GMC vans, three enclosed F700 trucks and six Campers! trailers now have
 exact optional registrations and passed isolated Mac round trips. See

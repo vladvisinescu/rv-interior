@@ -21,6 +21,7 @@
   "UI_rvdebug_reset": "Hacer que el interior actual de este vehículo vuelva a estar disponible.",
   "UI_rvdebug_reset_confirm": "Esto eliminará la asignación interior existente de este vehículo, por lo que la próxima vez que alguien ingrese a su interior, irá a un interior aleatorio disponible.\n\nTambién hará que el interior (en su estado actual) esté disponible para que lo descubran los jugadores. ingresar este tipo de vehículo en el futuro.\n\n¿Continuar?",
   "UI_rvdebug_isreset": "El interior del vehículo está disponible para el descubrimiento y el reinicio del vehículo para que no tenga asignación de interior.",
+  "UI_rvInteriorBasementMapMissing": "Para entrar en una autocaravana, crea un mundo nuevo con el mapa Nomad Wheels Interiors.",
   "UI_rvInteriorMapNotSelected": "A esta partida le falta el mapa de interiores. Sal del juego y prepara la partida antes de entrar.",
   "UI_rvInteriorEntryFailed": "El interior no se ha cargado correctamente. Regresando al vehículo.",
   "UI_rvInteriorNoSeatOutside": "No había asientos libres. Has vuelto junto al vehículo.",

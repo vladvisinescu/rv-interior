@@ -13,7 +13,7 @@ import struct
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-MAP = ROOT / 'common/media/maps/vehicle_interior'
+MAP = ROOT / 'tools/static-map/vehicle_interior'
 
 
 def files(root):
@@ -113,7 +113,8 @@ def decode_cell(header):
 def main():
     payload = files(ROOT / 'common') + files(ROOT / '42')
     original = ROOT / 'upstream/RV_Interior'
-    report = dict(measurement='logical bytes; static source review; no runtime acceptance',
+    report = dict(measurement='logical bytes; roots and categories describe the installed payload; '
+                  'map cell records describe the static authoring source',
                   roots={name: inventory(ROOT / name) for name in
                          ['common', '42', 'upstream/RV_Interior', 'upstream/RV_Interior_Vanilla']},
                   categories={p.name: inventory(p) if p.is_dir() else

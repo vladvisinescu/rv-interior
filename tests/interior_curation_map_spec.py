@@ -7,7 +7,7 @@ from pathlib import Path
 import struct
 
 ROOT = Path(__file__).resolve().parent.parent
-MAP = ROOT / 'common/media/maps/vehicle_interior'
+MAP = ROOT / 'tools/static-map/vehicle_interior'
 selection = json.loads((ROOT / 'tools/interior-curation/selection.json').read_text())
 retired = set(selection['retired'])
 assert len(retired) == 43 and len(selection['empty_library']) == 15

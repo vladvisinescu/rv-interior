@@ -3,7 +3,7 @@ from io import BytesIO
 from pathlib import Path
 import struct
 
-MAP = Path(__file__).resolve().parent.parent / 'common/media/maps/vehicle_interior'
+MAP = Path(__file__).resolve().parent.parent / 'tools/static-map/vehicle_interior'
 f = BytesIO((MAP / '103_54.lotheader').read_bytes())
 rd = lambda: struct.unpack('<i', f.read(4))[0]
 assert f.read(4) == b'LOTH' and rd() == 1

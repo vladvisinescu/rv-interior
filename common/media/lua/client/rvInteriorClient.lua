@@ -37,7 +37,7 @@ end
 -- Callback to signal the server that a player is trying to enter a vehicle interior
 local function onPlayerEnterInterior(player)
     if not RVInterior.isInteriorMapSelected() then
-        player:Say(getText("UI_rvInteriorMapNotSelected"))
+        player:Say(getText(RVInteriorBasementMap and "UI_rvInteriorBasementMapMissing" or "UI_rvInteriorMapNotSelected"))
         return
     end
     -- Turns out you can exit a vehicle while still interacting with the radial menu, so re-check validity.
@@ -275,7 +275,7 @@ serverCommandHandlers.serverLegacyRoomsPending = function(player)
 end
 
 serverCommandHandlers.serverInteriorMapMissing = function(player)
-    player:Say(getText("UI_rvInteriorMapNotSelected"))
+    player:Say(getText(RVInteriorBasementMap and "UI_rvInteriorBasementMapMissing" or "UI_rvInteriorMapNotSelected"))
 end
 
 -- A seat container can outlive its streamed-out VehiclePart during teleportation.
@@ -339,7 +339,7 @@ local entryCleanups = {}
 --- Handle the player entering a vehicle interior
 serverCommandHandlers.serverEnterInterior = function(player, arguments)
     if not RVInterior.isInteriorMapSelected() then
-        player:Say(getText("UI_rvInteriorMapNotSelected"))
+        player:Say(getText(RVInteriorBasementMap and "UI_rvInteriorBasementMapMissing" or "UI_rvInteriorMapNotSelected"))
         return
     end
     local pending = pendingEntries[player]

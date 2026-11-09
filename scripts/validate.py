@@ -27,7 +27,7 @@ for row in manifest['files']:
 map_manifest_path = ROOT / 'docs/map-conversion.json'
 if map_manifest_path.is_file():
     converted = json.loads(map_manifest_path.read_text())
-    map_root = ROOT / 'common/media/maps/vehicle_interior'
+    map_root = ROOT / 'tools/static-map/vehicle_interior'
     authored = [('docs/ford-workshop-map.json', 'scripts/build-ford-interior.py'),
                 ('docs/stepvan-survival-map.json', 'scripts/build-stepvan-interior.py')]
     extra = [row for manifest_name, _ in authored
@@ -58,6 +58,7 @@ if map_manifest_path.is_file():
     for manifest_name, builder in curations:
         if (ROOT / manifest_name).is_file():
             subprocess.run(['python3', str(ROOT / builder), '--check'], check=True)
+subprocess.run(['python3', str(ROOT / 'scripts/build-basements.py'), '--check'], check=True)
 payloads = [mod / version for mod in (ROOT, ROOT / 'packages/Cortado')
             for version in ('common', '42')]
 for payload in payloads:

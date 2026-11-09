@@ -13,7 +13,7 @@ from pathlib import Path
 import struct
 
 ROOT = Path(__file__).resolve().parent.parent
-MAP = ROOT / 'common/media/maps/vehicle_interior'
+MAP = ROOT / 'tools/static-map/vehicle_interior'
 SOURCE = ROOT / 'upstream/RV_Interior/media/maps/vehicle_interior'
 SELECTION = ROOT / 'tools/stepvan-interiors/selection.json'
 MANIFEST = ROOT / 'docs/stepvan-interiors-map.json'

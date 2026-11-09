@@ -1,0 +1,34 @@
+Project Zomboid Build 42.21.0, isolated Mac
+
+Private loopback server, fresh world
+LOG  : Lua          f:0 st:696.387.601> RVI_BASEMENT_DOUBLE_DECK	12948252655616003	12948252655616004
+LOG  : Lua          f:0 st:696.387.726> RVI_BASEMENT_SEMI_EXTENSION	14355614654267402	13
+LOG  : Lua          f:0 st:696.387.813> RVI_BASEMENT_CATALOGUE_PASS	924	37
+LOG  : General      f:0 st:696.429.628> Shutdown handling finished
+924 native placements matched generated template names and coordinates.
+899 single-level rooms start at Z -1. 25 double-decker placements start at Z -2.
+
+Fresh Solo world with the default map chain and a furnished Step Van test slot
+LOG  : Lua          f:0> RVI_BASEMENT_SOLO	BOOT	fresh
+LOG  : Lua          f:1> RVI_BASEMENT_SOLO	VEHICLE	Base.StepVan	0.6499999761581421
+LOG  : Lua          f:3> RVI_BASEMENT_SOLO	REAR_ENTRY_REQUEST	244
+LOG  : Lua          f:12> RVI_BASEMENT_SOLO	ENTER	14355631834136577	24420.5	13200.5	-1
+LOG  : Lua          f:14> RVI_BASEMENT_SOLO	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:16> RVI_BASEMENT_SOLO	LIGHT	true	true
+LOG  : Lua          f:48> RVI_BASEMENT_SOLO	VIEW	catalogue-room	1	24420.490234375	13200.5029296875	-1
+LOG  : Lua          f:56> RVI_BASEMENT_SOLO	RETURN	3	65	seat	-1
+LOG  : Lua          f:58> RVI_BASEMENT_SOLO	REAR_ENTRY_REQUEST	254
+LOG  : Lua          f:65> RVI_BASEMENT_SOLO	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:66> RVI_BASEMENT_SOLO	LIGHT	true	true
+LOG  : Lua          f:66> RVI_BASEMENT_SOLO	COLD_READY	14355631834136577
+LOG  : General      f:66> GameThread exited.
+
+Cold process restart
+LOG  : Lua          f:0> RVI_BASEMENT_SOLO	BOOT	reload
+LOG  : Lua          f:1> RVI_BASEMENT_SOLO	COLD_CARGO	14355631834136577
+LOG  : Lua          f:2> RVI_BASEMENT_SOLO	POWER	6.5	generator	true	square_electricity	true
+LOG  : Lua          f:3> RVI_BASEMENT_SOLO	LIGHT	true	true
+LOG  : Lua          f:16> RVI_BASEMENT_SOLO	RETURN	3	65	seat	-1
+LOG  : Lua          f:16> RVI_BASEMENT_SOLO	PASS
+LOG  : General      f:16> GameThread exited.
+map_basements.bin was byte-identical across the cold restart.
