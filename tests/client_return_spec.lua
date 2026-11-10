@@ -458,6 +458,79 @@ end
 for _, mode in ipairs({'alternate', 'outside', 'blocked', 'unloaded', 'moving', 'boat', 'exception'}) do noSeatReturn(mode) end
 print('real-seat fallback, native exterior eligibility and explicit interior recovery regressions passed')
 
+-- The Transcontinental trailer has no seats. Its rear tile can be obstructed
+-- or still streaming when the trailer itself becomes available.
+local function trailerReturn(mode)
+    local ps, leaveRoom, counts = fixture()
+    local player = ps[0]
+    player.square = {}
+    RVInterior.canEnterFromBack('Base.TestRV', true)
+    local rear = {}
+    local position = {getX = function() return 106 end, getY = function() return 200 end}
+    local script = {
+        getFullName = function() return 'Base.TestRV' end,
+        getPassengerCount = function() return 0 end,
+        getAreaById = function(_, id) assert(id == 'TruckBed'); return rear end,
+    }
+    local vehicle = {
+        getScript = function() return script end,
+        getModData = function() return {rvInterior = {interiorInstance = 1}} end,
+        getId = function() return 42 end,
+        getZ = function() return 0 end,
+        getCurrentSpeedKmHour = function() return mode == 'moving' and 10 or 0 end,
+        areaPositionWorld = function(_, area) assert(area == rear); return position end,
+        areaPositionWorld4PlayerInteract = function(_, area) assert(area == rear); return position end,
+    }
+    local landing = {
+        getFloor = function() return {} end,
+        isFree = function() return true end,
+        has = function() return false end,
+        isVehicleIntersecting = function() return false end,
+    }
+    local blocked = {
+        getFloor = function() return {} end,
+        isFree = function() return false end,
+        has = function() return false end,
+        isVehicleIntersecting = function() return true end,
+        isBlockedTo = function(_, tile) return tile ~= landing or mode == 'wall' end,
+    }
+    IsoFlagType = {water = {}}
+    local streamed, probes = mode ~= 'streaming', 0
+    getSquare = function(x, y, z)
+        assert(z == 0)
+        probes = probes + 1
+        if x == 106 and y == 201 then return streamed and landing or nil end
+        return blocked
+    end
+    RVInterior.getLoadedVehicles = function() return {vehicle} end
+    leaveRoom(6)
+    Events.OnTick.fire()
+    if mode == 'streaming' then
+        assert(select(2, counts()) == 0 and Events.OnTick.count() == 1, 'return gave up before the exterior streamed')
+        streamed = true
+        Events.OnTick.fire()
+    end
+    if mode == 'blocked rear' or mode == 'streaming' then
+        assert(select(2, counts()) == 1 and player.X == 106 and player.Y == 201,
+            'seatless trailer failed to use a clear tile beside the blocked rear exit')
+    else
+        assert(select(2, counts()) == 0 and player.X == 1000.5 and player.Y == 1000.5,
+            'seatless trailer bypassed a wall or returned a player into traffic')
+        if mode == 'moving' then assert(probes == 0, 'searched for a landing while the trailer was moving') end
+    end
+end
+for _, mode in ipairs({'blocked rear', 'streaming', 'wall', 'moving'}) do trailerReturn(mode) end
+print('seatless trailer return, streaming and obstruction regressions passed')
+
+players = fixture()
+Events.OnServerCommand.fire('RVInterior', 'serverLeaveInterior', {
+    playerId = 6, returnToken = 1, vehicleName = 'Base.TestRV', interiorInstance = 1,
+})
+assert(players[0].moves == 0 and Events.OnTick.count() == 0
+    and players[0].messages[1] == 'UI_rvInteriorReturnPositionMissing',
+    'missing return position reached native teleport or failed silently')
+print('missing return position is rejected before teleport')
+
 local tokenNow
 players, inspect, enterRequest, requested, reply, tokenNow = entering(true)
 local superseded = tokenNow()
