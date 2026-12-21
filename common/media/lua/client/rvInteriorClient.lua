@@ -12,8 +12,35 @@ local entrySequence = 0
 -- Entering vehicles
 ------------------------------------------------------------------------------------------------------------------------
 
---- Test if its unsafe for a player to enter their vehicle interior, based on the sandbox settings.  This can only be
---- tested client-side because IsoCell:getNearestVisibleZombie() appears to be client only.
+-- Only a still-loaded zombie within the configured 3D radius blocks entry.
+local function blocksEntry(zombie, player, limitSq)
+    if not zombie or zombie:isDead() then return false end
+    local square = zombie:getSquare()
+    if not square or square:getMovingObjects():indexOf(zombie) < 0 then return false end
+    if zombie.isReanimatedForGrappleOnly and zombie:isReanimatedForGrappleOnly() then return false end
+    -- Living World uses IsoZombie bodies for its human survivors.
+    if zombie:hasModData() and zombie:getModData().LWPersonId then return false end
+    return IsoUtils.DistanceToSquared(zombie:getX(), zombie:getY(), zombie:getZ(),
+        player:getX(), player:getY(), player:getZ()) < limitSq
+end
+
+local function visibleZombieNearby(player, radius)
+    if radius <= 0 then return false end
+    local limitSq = radius * radius
+    local cell = getCell()
+    if cell.getNearestVisibleZombie then
+        return blocksEntry(cell:getNearestVisibleZombie(player:getPlayerNum()), player, limitSq)
+    end
+    -- 42.23 removed the cell lookup. updateLOS refreshes this player's
+    -- spotted list, which also includes the player and other moving objects.
+    local spotted = player:getSpottedList()
+    for i = 0, spotted:size() - 1 do
+        local object = spotted:get(i)
+        if instanceof(object, "IsoZombie") and blocksEntry(object, player, limitSq) then return true end
+    end
+    return false
+end
+
 local function getPlayerHassledByZombiesReason(vehicle, player)
     if math.abs(vehicle:getCurrentSpeedKmHour()) >= stationaryThreshold then
         -- Zombies nearby shouldn't stop someone entering if the vehicle is on the move.
@@ -22,14 +49,8 @@ local function getPlayerHassledByZombiesReason(vehicle, player)
     if SandboxVars.RVInterior.NotWhenChased and player:getStats():getNumChasingZombies() > 0 then
         return getText("UI_zombiesChasing")
     end
-    local zombie = getCell():getNearestVisibleZombie(player:getPlayerNum())
-    if SandboxVars.RVInterior.SafeZombieDistance > 0 and zombie and
-            zombie:getSquare():getMovingObjects():indexOf(zombie) >= 0 then -- to ignore deleted zombies
-        local distance = IsoUtils.DistanceToSquared(zombie:getX(), zombie:getY(), zombie:getZ(),
-                player:getX(), player:getY(), player:getZ())
-        if distance < SandboxVars.RVInterior.SafeZombieDistance * SandboxVars.RVInterior.SafeZombieDistance then
-            return getText("UI_zombiesNearby")
-        end
+    if visibleZombieNearby(player, SandboxVars.RVInterior.SafeZombieDistance) then
+        return getText("UI_zombiesNearby")
     end
     return nil
 end
