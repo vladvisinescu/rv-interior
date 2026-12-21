@@ -79,3 +79,67 @@ assert(not target and reason == "locked")
 locked, moving = false, true
 assert(API.getEntryEligibility(player) == nil)
 print("RV client eligibility preserves rear locks/movement and defers unloaded access to authority")
+
+-- 42.23 removed the cell's nearest-zombie lookup. Both entry menus must
+-- still honour the sight list of the player who opened them.
+moving = false
+getWorld = function() return {getMap=function() return "vehicle_interior;Muldraugh, KY" end,
+    getGameMode=function() return "Sandbox" end} end
+local cell = {}
+getCell = function() return cell end
+getTexture = function(path) return path end
+local icon
+getPlayerRadialMenu = function(id)
+    assert(id == 1)
+    return {addSlice=function(_, _, texture) icon = texture end}
+end
+local seen = {player}
+function player:getSpottedList()
+    return {size=function() return #seen end, get=function(_, i) return seen[i + 1] end}
+end
+function player:getZ() return 0 end
+function instanceof(item, kind) return item.kind == kind end
+IsoUtils = {DistanceToSquared=function(x,y,z,a,b,c) return (x-a)^2+(y-b)^2+(z-c)^2 end}
+local function zombie(x)
+    local z = {kind="IsoZombie", data={}}
+    function z:getX() return x end
+    function z:getY() return 10 end
+    function z:getZ() return 0 end
+    function z:isDead() return self.dead end
+    function z:isReanimatedForGrappleOnly() return self.grapple end
+    function z:getModData() return self.data end
+    function z:hasModData() return next(self.data) ~= nil end
+    function z:getSquare() return self.square end
+    z.square = {getMovingObjects=function()
+        return {indexOf=function(_, obj) return obj == z and not z.removed and 0 or -1 end}
+    end}
+    return z
+end
+local function checkEntry(block)
+    icon = nil
+    ISVehicleMenu.showRadialMenuOutside(player)
+    local expected = block and "rvInteriorEnterGrey.png" or "rvInteriorEnter.png"
+    assert(icon == "media/textures/" .. expected, tostring(icon))
+    local entry, why = API.getEntryEligibility(player)
+    assert((entry ~= nil) == (block == nil) and why == block, tostring(why))
+end
+SandboxVars.RVInterior.SafeZombieDistance = 20
+checkEntry()
+local npc, dead, removed, unloaded, grapple = zombie(11), zombie(11), zombie(11), zombie(11), zombie(11)
+npc.data.LWPersonId, dead.dead, removed.removed, unloaded.square, grapple.grapple = 7, true, true, nil, true
+seen = {player, npc, dead, removed, unloaded, grapple, zombie(30)}
+checkEntry()
+local near = zombie(29)
+seen[#seen + 1] = near
+checkEntry("UI_zombiesNearby")
+SandboxVars.RVInterior.SafeZombieDistance = 0
+checkEntry()
+SandboxVars.RVInterior.NotWhenChased = true
+function player:getStats() return {getNumChasingZombies=function() return 1 end} end
+checkEntry("UI_zombiesChasing")
+SandboxVars.RVInterior.NotWhenChased = false
+SandboxVars.RVInterior.SafeZombieDistance = 20
+cell.getNearestVisibleZombie = function(_, id) assert(id == 1); return near end
+player.getSpottedList = nil
+checkEntry("UI_zombiesNearby")
+print("RV radial and entry API passed 42.23 sight, companion, chase, disabled and legacy checks")
