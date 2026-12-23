@@ -13,7 +13,8 @@ EXPECTED+=['common/media/textures/Vehicles/Cortado_Nightcap'+s+'.png' for s in (
 
 with tempfile.TemporaryDirectory(prefix='cortado-sync-') as temp:
     root=Path(temp);(root/'scripts').mkdir();(root/'tools/cortado').mkdir(parents=True)
-    (root/'common/media').mkdir(parents=True);(root/'42').mkdir();(root/'42/mod.info').write_text('id=RVInteriorRepair\n')
+    (root/'common/media').mkdir(parents=True);(root/'42').mkdir()
+    shutil.copy2(ROOT/'42/mod.info',root/'42/mod.info')
     shutil.copy2(ROOT/'scripts/sync-previews.sh',root/'scripts/sync-previews.sh')
     validate=root/'scripts/validate.sh';validate.write_text('#!/bin/sh\nexit 0\n');validate.chmod(0o755)
     files=[]

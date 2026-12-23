@@ -8,12 +8,13 @@ STEAM_ROOT="/home/deck/.local/share/Steam"
 PZ_ROOT="${STEAM_ROOT}/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid"
 MODE="${1:---all}"
 case "${MODE}" in
-    --all|--mac|--deck|--mac-pewter|--deck-pewter) MOD_ID=RVInteriorRepair; SOURCE_ROOT="${REPO_ROOT}" ;;
-    --all-cortado|--mac-cortado|--deck-cortado) MOD_ID=Cortado; SOURCE_ROOT="${REPO_ROOT}/packages/Cortado" ;;
+    --all|--mac|--deck|--mac-pewter|--deck-pewter) MOD_ID=NomadWheels; MOD_DIR=RVInteriorRepair; SOURCE_ROOT="${REPO_ROOT}" ;;
+    --all-cortado|--mac-cortado|--deck-cortado) MOD_ID=Cortado; MOD_DIR=Cortado; SOURCE_ROOT="${REPO_ROOT}/packages/Cortado" ;;
     *) echo 'Usage: sync-previews.sh [--all|--mac|--deck|--all-cortado|--mac-cortado|--deck-cortado|--mac-pewter|--deck-pewter]' >&2; exit 2 ;;
 esac
-MAC_MOD="${MAC_ROOT}/UserData/mods/${MOD_ID}"
-DECK_MOD="${PZ_ROOT}/mods/${MOD_ID}"
+# Keep the existing install directories independent of the in-game selection ID.
+MAC_MOD="${MAC_ROOT}/UserData/mods/${MOD_DIR}"
+DECK_MOD="${PZ_ROOT}/mods/${MOD_DIR}"
 test "$#" -le 1
 test -d "${SOURCE_ROOT}/common/media"
 grep -qx "id=${MOD_ID}" "${SOURCE_ROOT}/42/mod.info"

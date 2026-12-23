@@ -3,7 +3,7 @@
 Nomad Wheels is a private development fork of RV Interior 1.4.14 by Maxwelt and
 RobRendell, targeting the isolated Project Zomboid 42.21.0 Mac installation and
 the Steam Deck's Proton installation. The displayed name is Nomad Wheels;
-the technical mod ID and directory remain `RVInteriorRepair`.
+the mod ID is `NomadWheels` and the installation folder remains `RVInteriorRepair`.
 Repository: https://github.com/vladvisinescu/rv-interior (private).
 
 This is a private development preview for fresh worlds. Enable Nomad Wheels
@@ -24,7 +24,7 @@ redesigns and integrations require a separate decision.
   vanilla addon, plus a SHA-256 inventory. Never edit this reference tree.
 - `common/media/`: working payload, including the generated basement assets.
 - `42/`: B42 development metadata and original poster/icon; mod ID
-  `RVInteriorRepair` separates selection from the original mod.
+  `NomadWheels` separates selection from the original mod.
 - `tools/static-map/`: converted and curated map sources used to build the
   basement assets. They sit outside the install payload.
 - `scripts/`: local validation and guarded preview deployment.
