@@ -1,5 +1,12 @@
 # Nomad Wheels
 
+**Build 42.23 rewrite in progress.** See [standalone](standalone/README.md)
+for the isolated candidate and its tests. The root payload and preview
+instructions below belong to the existing private fork. Do not deploy them
+as the rewrite.
+
+## Existing fork
+
 Nomad Wheels is a private development fork of RV Interior 1.4.14 by Maxwelt and
 RobRendell, targeting the isolated Project Zomboid 42.21.0 Mac installation and
 the Steam Deck's Proton installation. The displayed name is Nomad Wheels;

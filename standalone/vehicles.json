@@ -1,0 +1,727 @@
+[
+  {
+    "id": "Base.85chevyStepVanTheCompleteRepair",
+    "key": "repair",
+    "cell": [
+      103,
+      54
+    ],
+    "length": 8,
+    "scripts": [
+      "Base.85chevyStepVanTheCompleteRepair"
+    ]
+  },
+  {
+    "id": "Base.FordTranscontinentalTrailer",
+    "key": "workshop",
+    "cell": [
+      100,
+      54
+    ],
+    "length": 13,
+    "scripts": [
+      "Base.FordTranscontinentalTrailer"
+    ]
+  },
+  {
+    "id": "Base.StepVan",
+    "key": "courier",
+    "cell": [
+      87,
+      46
+    ],
+    "length": 4,
+    "scripts": [
+      "Base.StepVan",
+      "Base.StepVanAirportCatering",
+      "Base.StepVanMail",
+      "Base.StepVan_Blacksmith",
+      "Base.StepVan_Butchers",
+      "Base.StepVan_Cereal",
+      "Base.StepVan_Citr8",
+      "Base.StepVan_CompleteRepairShop",
+      "Base.StepVan_Florist",
+      "Base.StepVan_Genuine_Beer",
+      "Base.StepVan_Glass",
+      "Base.StepVan_Heralds",
+      "Base.StepVan_HuangsLaundry",
+      "Base.StepVan_Jorgensen",
+      "Base.StepVan_LouisvilleMotorShop",
+      "Base.StepVan_LouisvilleSWAT",
+      "Base.StepVan_MarineBites",
+      "Base.StepVan_Masonry",
+      "Base.StepVan_Mechanic",
+      "Base.StepVan_MobileLibrary",
+      "Base.StepVan_Plonkies",
+      "Base.StepVan_Propane",
+      "Base.StepVan_RandisPlants",
+      "Base.StepVan_Scarlet",
+      "Base.StepVan_SmartKut",
+      "Base.StepVan_SouthEasternHosp",
+      "Base.StepVan_SouthEasternPaint",
+      "Base.StepVan_USL",
+      "Base.StepVan_Zippee"
+    ],
+    "banks": [
+      "L.CC",
+      "..MM"
+    ]
+  },
+  {
+    "id": "Base.86bounder",
+    "key": "touring",
+    "cell": [
+      87,
+      47
+    ],
+    "length": 8,
+    "scripts": [
+      "Base.86bounder"
+    ],
+    "banks": [
+      "LFS.TW..",
+      ".C...CBb"
+    ]
+  },
+  {
+    "id": "Base.86econolineambulance",
+    "key": "response",
+    "cell": [
+      87,
+      48
+    ],
+    "length": 4,
+    "scripts": [
+      "Base.80f350ambulance",
+      "Base.86econolineambulance"
+    ],
+    "banks": [
+      "L.S.",
+      ".CMM"
+    ]
+  },
+  {
+    "id": "Base.86econolinerv",
+    "key": "hiking",
+    "cell": [
+      87,
+      49
+    ],
+    "length": 6,
+    "scripts": [
+      "Base.86econolinerv"
+    ],
+    "banks": [
+      "LTF.S.",
+      ".C..Bb"
+    ]
+  },
+  {
+    "id": "Base.86fordE150",
+    "key": "florist",
+    "cell": [
+      87,
+      50
+    ],
+    "length": 3,
+    "scripts": [
+      "Base.86econoline",
+      "Base.86econolineflorist",
+      "Base.86fordE150",
+      "Base.86fordE150dnd",
+      "Base.86fordE150mm",
+      "Base.86fordE150pd",
+      "Base.86fordE150slide",
+      "Base.SC_FordF700ArmoredBank",
+      "Base.SC_FordF700ArmoredPolice"
+    ],
+    "banks": [
+      "L.C",
+      ".MM"
+    ]
+  },
+  {
+    "id": "Base.87macktruckswat",
+    "key": "patrol",
+    "cell": [
+      87,
+      51
+    ],
+    "length": 6,
+    "scripts": [
+      "Base.87fordF700bank",
+      "Base.87fordF700swat",
+      "Base.87macktruckswat",
+      "Base.93FL70swat"
+    ],
+    "banks": [
+      "LAC..C",
+      "..C.Bb"
+    ]
+  },
+  {
+    "id": "Base.88W900swat",
+    "key": "command",
+    "cell": [
+      87,
+      52
+    ],
+    "length": 7,
+    "scripts": [
+      "Base.88W900swat",
+      "Base.88w900firedept"
+    ],
+    "banks": [
+      "LA.T..C",
+      ".C...Bb"
+    ]
+  },
+  {
+    "id": "Base.88navistarbox",
+    "key": "freight",
+    "cell": [
+      88,
+      46
+    ],
+    "length": 8,
+    "scripts": [
+      "Base.88navistarbox",
+      "Base.88navistarboxknoxdistillery",
+      "Base.88navistarboxlectromax",
+      "Base.88navistarboxmail",
+      "Base.88navistarboxspiffo"
+    ],
+    "banks": [
+      "LCC.C.C.",
+      ".C.C..MM"
+    ]
+  },
+  {
+    "id": "Base.88w900",
+    "key": "hauler",
+    "cell": [
+      88,
+      47
+    ],
+    "length": 10,
+    "scripts": [
+      "Base.88w900",
+      "Base.88w900fossoil",
+      "Base.88w900massgenfacvo",
+      "Base.88w900scarletdist",
+      "Rotators.SemiTrailerVan"
+    ],
+    "banks": [
+      "LFC.T.S..W",
+      ".C..C...Bb"
+    ]
+  },
+  {
+    "id": "Base.93G10van",
+    "key": "trades",
+    "cell": [
+      88,
+      48
+    ],
+    "length": 4,
+    "scripts": [
+      "Base.83gmcG1500aTeam",
+      "Base.83gmcG1500lwb",
+      "Base.86fordE150long",
+      "Base.93G10KnoxDisti",
+      "Base.93G10Scarlet",
+      "Base.93G10fossoil",
+      "Base.93G10massgenfacvo",
+      "Base.93G10van",
+      "Base.93G10vanlectromax"
+    ],
+    "banks": [
+      "LC.T",
+      ".CMM"
+    ]
+  },
+  {
+    "id": "Base.93c10boxambulance",
+    "key": "medic",
+    "cell": [
+      88,
+      49
+    ],
+    "length": 5,
+    "scripts": [
+      "Base.87gmcc7000ambulance",
+      "Base.93c10boxambulance",
+      "Base.93frieghtlignerambulance",
+      "Base.93frieghtlignerambulancefire"
+    ],
+    "banks": [
+      "L.S.C",
+      ".C.MM"
+    ]
+  },
+  {
+    "id": "Base.93c10vanambulance",
+    "key": "rescue",
+    "cell": [
+      88,
+      50
+    ],
+    "length": 4,
+    "scripts": [
+      "Base.93c10vanambulance",
+      "Base.97bushAmbulance"
+    ],
+    "banks": [
+      "LS..",
+      ".CMM"
+    ]
+  },
+  {
+    "id": "Base.93vandurashort",
+    "key": "city",
+    "cell": [
+      88,
+      51
+    ],
+    "length": 3,
+    "scripts": [
+      "Base.87gmcarmouredcar",
+      "Base.93c10vanshortlectromax",
+      "Base.93vandurashort",
+      "Base.93vandurashortspiffo",
+      "Base.ATA_VanDeRumba",
+      "Base.SC_G30BoxVan",
+      "Base.SC_G30Mail",
+      "Base.SC_G30McCoy",
+      "Base.SC_G30VanNormal",
+      "Base.SC_G30VanWindowless"
+    ],
+    "banks": [
+      "L..",
+      "CMM"
+    ]
+  },
+  {
+    "id": "Base.ATAArmyBus",
+    "key": "field",
+    "cell": [
+      88,
+      52
+    ],
+    "length": 8,
+    "scripts": [
+      "Base.ATAArmyBus"
+    ],
+    "banks": [
+      "LAA.C..W",
+      ".C.C..Bb"
+    ]
+  },
+  {
+    "id": "Base.ATAPrisonBus",
+    "key": "escort",
+    "cell": [
+      89,
+      46
+    ],
+    "length": 7,
+    "scripts": [
+      "Base.ATAPrisonBus"
+    ],
+    "banks": [
+      "LA.C..A",
+      ".C...MM"
+    ]
+  },
+  {
+    "id": "Base.ATASchoolBus",
+    "key": "classroom",
+    "cell": [
+      89,
+      47
+    ],
+    "length": 8,
+    "scripts": [
+      "Base.ATASchoolBus"
+    ],
+    "banks": [
+      "LT..C.T.",
+      ".C.T..Bb"
+    ]
+  },
+  {
+    "id": "Base.BoatMotor",
+    "key": "angler",
+    "cell": [
+      89,
+      48
+    ],
+    "length": 7,
+    "scripts": [
+      "Base.BoatMotor",
+      "Base.BoatMotor_Ground"
+    ],
+    "banks": [
+      "L..S.F.",
+      ".C.C.MM"
+    ]
+  },
+  {
+    "id": "Base.BoatSailingYacht",
+    "key": "marina",
+    "cell": [
+      89,
+      49
+    ],
+    "length": 9,
+    "scripts": [
+      "Base.BoatSailingYacht",
+      "Base.BoatSailingYacht_Ground"
+    ],
+    "banks": [
+      "LSF.T...W",
+      ".C.....Bb"
+    ]
+  },
+  {
+    "id": "Base.DoubleDeckerBus",
+    "key": "express",
+    "cell": [
+      89,
+      50
+    ],
+    "length": 11,
+    "scripts": [
+      "Base.DoubleDeckerBus"
+    ],
+    "banks": [
+      "LT..S.F..CW",
+      ".C.C..C..Bb"
+    ]
+  },
+  {
+    "id": "Base.TrailerHome",
+    "key": "homestead",
+    "cell": [
+      89,
+      51
+    ],
+    "length": 5,
+    "scripts": [
+      "Base.Trailer61Bambi16",
+      "Base.TrailerHome"
+    ],
+    "banks": [
+      "LFS.W",
+      ".C.Bb"
+    ]
+  },
+  {
+    "id": "Base.TrailerHomeExplorer",
+    "key": "explorer",
+    "cell": [
+      89,
+      52
+    ],
+    "length": 5,
+    "scripts": [
+      "Base.Trailer54FlyingCloud22",
+      "Base.TrailerHomeExplorer"
+    ],
+    "banks": [
+      "LT.F.",
+      "..CBb"
+    ]
+  },
+  {
+    "id": "Base.TrailerHomeHartman",
+    "key": "vacation",
+    "cell": [
+      90,
+      46
+    ],
+    "length": 5,
+    "scripts": [
+      "Base.Trailer61Airflyte",
+      "Base.Trailer61Astrodome",
+      "Base.TrailerHomeHartman"
+    ],
+    "banks": [
+      "LS..F",
+      ".C.Bb"
+    ]
+  },
+  {
+    "id": "Base.TrailerM128van",
+    "key": "depot",
+    "cell": [
+      90,
+      47
+    ],
+    "length": 9,
+    "scripts": [
+      "Base.TrailerM128van",
+      "Base.TrailerM129van"
+    ],
+    "banks": [
+      "LAC..C..W",
+      ".C.C...MM"
+    ]
+  },
+  {
+    "id": "Base.TrailerTSMega",
+    "key": "warehouse",
+    "cell": [
+      90,
+      48
+    ],
+    "length": 13,
+    "scripts": [
+      "Base.TrailerTSMega"
+    ],
+    "banks": [
+      "LCC..C.T.C..W",
+      ".C..C.C.C..Bb"
+    ]
+  },
+  {
+    "id": "Base.Trailercamperscamp",
+    "key": "camper",
+    "cell": [
+      90,
+      49
+    ],
+    "length": 4,
+    "scripts": [
+      "Base.Cortado65CriticalBrew",
+      "Base.Cortado65CriticalBrewStock",
+      "Base.Cortado65Nightcap",
+      "Base.Cortado65NightcapStock",
+      "Base.Cortado65Sunbrew",
+      "Base.Cortado65SunbrewStock",
+      "Base.Trailer87Scamp13",
+      "Base.Trailer87Scamp16",
+      "Base.Trailercamperscamp"
+    ],
+    "banks": [
+      "LF..",
+      "..MM"
+    ]
+  },
+  {
+    "id": "Base.Trailermovingbig",
+    "key": "mover",
+    "cell": [
+      90,
+      50
+    ],
+    "length": 5,
+    "scripts": [
+      "Base.Trailermovingbig"
+    ],
+    "banks": [
+      "LCC..",
+      "..CMM"
+    ]
+  },
+  {
+    "id": "Base.Trailersemi",
+    "key": "logistics",
+    "cell": [
+      90,
+      51
+    ],
+    "length": 12,
+    "scripts": [
+      "Base.TrailerM747lowbed",
+      "Base.Trailersemi",
+      "Rotators.SemiTruckBox"
+    ],
+    "banks": [
+      "L.CC..T.S..W",
+      ".C.C..C...Bb"
+    ]
+  },
+  {
+    "id": "Base.chevystepvan",
+    "key": "service",
+    "cell": [
+      90,
+      52
+    ],
+    "length": 5,
+    "scripts": [
+      "Base.85chevyStepVan",
+      "Base.85chevyStepVanBlacksmith",
+      "Base.85chevyStepVanButchers",
+      "Base.85chevyStepVanCitrusWave",
+      "Base.85chevyStepVanDelirosPlonkies",
+      "Base.85chevyStepVanFlorist",
+      "Base.85chevyStepVanGenuine",
+      "Base.85chevyStepVanHerald",
+      "Base.85chevyStepVanJorgensen",
+      "Base.85chevyStepVanLibrary",
+      "Base.85chevyStepVanLvAirportCatering",
+      "Base.85chevyStepVanLvMotorshop",
+      "Base.85chevyStepVanMarineBites",
+      "Base.85chevyStepVanMasonry",
+      "Base.85chevyStepVanMrHuangsLaundry",
+      "Base.85chevyStepVanPostal",
+      "Base.85chevyStepVanPropane",
+      "Base.85chevyStepVanRandys",
+      "Base.85chevyStepVanScarletOak",
+      "Base.85chevyStepVanSeHospitality",
+      "Base.85chevyStepVanSePaintingServices",
+      "Base.85chevyStepVanSmartCut",
+      "Base.85chevyStepVanSunBallz",
+      "Base.85chevyStepVanTimelessGlass",
+      "Base.85chevyStepVanUsLogistics",
+      "Base.85chevyStepVanZippeeMarket",
+      "Base.93vandura",
+      "Base.93vanduraKnoxDisti",
+      "Base.93vanduraScarlet",
+      "Base.93vandurafossoil",
+      "Base.93vanduramassgenfacvo",
+      "Base.93vanduraspiffo",
+      "Base.chevystepvan"
+    ],
+    "banks": [
+      "LTC..",
+      ".C.MM"
+    ]
+  },
+  {
+    "id": "Base.chevystepvanswat",
+    "key": "tactical",
+    "cell": [
+      91,
+      46
+    ],
+    "length": 5,
+    "scripts": [
+      "Base.85chevyStepVanSWAT",
+      "Base.97bushmaster",
+      "Base.chevystepvanswat"
+    ],
+    "banks": [
+      "LA..C",
+      ".C.MM"
+    ]
+  },
+  {
+    "id": "Base.f700box",
+    "key": "mechanic",
+    "cell": [
+      91,
+      47
+    ],
+    "length": 7,
+    "scripts": [
+      "Base.87fordF700box",
+      "Base.87macktruckbox",
+      "Base.93fl70box",
+      "Base.SC_FordF700BoxTruck",
+      "Base.SC_FordF700GigaMart",
+      "Base.SC_FordF700Greenes",
+      "Base.SC_FordF700MacTools",
+      "Base.f700box"
+    ],
+    "banks": [
+      "LCC.T..",
+      ".C.C.MM"
+    ]
+  },
+  {
+    "id": "Base.isoContainer2",
+    "key": "container",
+    "cell": [
+      91,
+      48
+    ],
+    "length": 6,
+    "scripts": [
+      "Base.isoContainer2",
+      "Base.isoContainer4"
+    ],
+    "banks": [
+      "LCC.C.",
+      ".C..MM"
+    ]
+  },
+  {
+    "id": "Base.isuzubox",
+    "key": "delivery",
+    "cell": [
+      91,
+      49
+    ],
+    "length": 5,
+    "scripts": [
+      "Base.ATA_Luton",
+      "Base.isuzubox",
+      "Base.isuzuboxelec",
+      "Base.isuzuboxfood"
+    ],
+    "banks": [
+      "LC.T.",
+      ".C.MM"
+    ]
+  },
+  {
+    "id": "Base.schoolbus",
+    "key": "library",
+    "cell": [
+      91,
+      50
+    ],
+    "length": 9,
+    "scripts": [
+      "Base.87fordB700military",
+      "Base.87fordB700prison",
+      "Base.87fordB700school",
+      "Base.87rtsbus",
+      "Base.prisonbus_jefferson",
+      "Base.prisonbus_meade",
+      "Base.schoolbus"
+    ],
+    "banks": [
+      "LT.T..C.W",
+      ".C.T...Bb"
+    ]
+  },
+  {
+    "id": "Base.schoolbusshort",
+    "key": "scout",
+    "cell": [
+      91,
+      51
+    ],
+    "length": 6,
+    "scripts": [
+      "Base.87rtsbusshort",
+      "Base.schoolbusshort"
+    ],
+    "banks": [
+      "L.T.C.",
+      ".C..MM"
+    ]
+  },
+  {
+    "id": "Rotators.SemiTruck",
+    "key": "sleeper",
+    "cell": [
+      91,
+      52
+    ],
+    "length": 3,
+    "scripts": [
+      "Base.ATAPetyarbuiltSleeper",
+      "Base.ATAPetyarbuiltSleeperLong",
+      "Rotators.SemiTruck"
+    ],
+    "banks": [
+      "L.T",
+      ".MM"
+    ]
+  }
+]

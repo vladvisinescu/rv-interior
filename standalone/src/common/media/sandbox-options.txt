@@ -1,0 +1,12 @@
+VERSION = 1,
+
+option NomadWheels.NotWhenChased
+{
+    type = boolean, default = true,
+    page = NomadWheels, translation = NomadWheels_NotWhenChased,
+}
+option NomadWheels.SafeZombieDistance
+{
+    type = integer, default = 20, min = 0, max = 100,
+    page = NomadWheels, translation = NomadWheels_SafeZombieDistance,
+}
