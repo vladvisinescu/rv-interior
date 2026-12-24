@@ -1,6 +1,6 @@
-# RV Interior API 1.0.0
+# Nomad Wheels API 2.0.0
 
-`require "RVInterior_API"` returns `RVInteriorAPI`. API versioning is independent
+`require "NomadWheels_API"` returns `NomadWheelsAPI`. API versioning is independent
 of the mod. Existing registration helpers and save schemas remain supported.
 Consumers must check `hasCapability`; `getCapabilities()` returns a copy.
 Never require the optional provider unconditionally: use the global after game
@@ -38,7 +38,7 @@ request. Returns true for dispatch only, false/reason for local rejection.
 Eligibility is never authorization: native/server access, occupancy, movement,
 locks and safehouse checks still apply. Existing MP teleport limitations remain.
 
-`on("RVInterior.transition", "myaddon.listener", callback)` rejects invalid or
+`on("NomadWheels.transition", "myaddon.listener", callback)` rejects invalid or
 duplicate IDs; `off(event,id)` removes it. IDs use letters/numbers/underscore,
 dot/hyphen and must contain a namespace dot (max 80 chars). Each callback receives
 its own copy and errors are isolated. Keep callbacks short and nonblocking.
@@ -48,6 +48,12 @@ entered (room loaded and finish-entry sent), entry_failed (load timeout), exitin
 exit_recovered (return failure, recovered inside). They describe local lifecycle,
 not server-acknowledged completion. Payload: phase, playerId, playerNum,
 vehicleName, interiorInstance and optional vehicleId. Filter the local player.
+
+## Moving from version 1
+
+Use the new global and module name above. Subscribe to `NomadWheels.transition`
+for entry and exit notifications. Version 2 has no compatibility alias. The
+methods, payload fields, registration helpers and saved room identities are unchanged.
 
 ## Acceptance
 

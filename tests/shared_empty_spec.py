@@ -134,7 +134,7 @@ for _,mp in ipairs({true,false}) do
     local emptyOnly=RVInterior.getRoomAllocationCandidates('Addon.EmptyOnly')
     assert(#emptyOnly==25)
     for _,room in ipairs(emptyOnly)do assert(room.vehicleName=='Base.isuzubox')end
-    local api=dofile('common/media/lua/shared/RVInterior_API.lua')
+    local api=dofile('common/media/lua/shared/NomadWheels_API.lua')
     assert(api.getVehicleSnapshot(v).vehicleName=='Base.isuzubox')
     -- Saved native ownership outlives fresh profession restrictions.
     local security

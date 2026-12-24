@@ -184,7 +184,7 @@ def verify(output):
     allowed = {'42/mod.info', 'common/media/lua/shared/rvInteriorCuratedLayouts.lua'}
     if shared:
         runtime = {'common/media/lua/' + p for p in ['shared/rvInteriorShared.lua',
-                   'server/rvInteriorServer.lua', 'client/rvInteriorClient.lua', 'shared/RVInterior_API.lua',
+                   'server/rvInteriorServer.lua', 'client/rvInteriorClient.lua', 'shared/NomadWheels_API.lua',
                    'shared/rvInteriorRoomRepairs.lua', 'shared/rvInteriorSharedEmptyPools.lua',
                    'shared/rvInteriorSharedEmptyData.lua', 'client/rvInteriorGeneratorVisuals.lua']}
         assert set(manifest['runtime_changes']) == runtime

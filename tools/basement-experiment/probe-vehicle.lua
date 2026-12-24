@@ -69,7 +69,7 @@ local function enter(player, done)
     local rear = assert(vehicle:areaPositionWorld4PlayerInteract(area))
     local attempts, repositionAt, target = 0, 0
     waitFor("Step Van rear access", function()
-        target = RVInteriorAPI.getEntryEligibility(player)
+        target = NomadWheelsAPI.getEntryEligibility(player)
         if target and target.vehicleId == vehicle:getId() then return true end
         local now = getTimestampMs()
         if now >= repositionAt and attempts < 25 then
@@ -88,7 +88,7 @@ local function enter(player, done)
         return false
     end, function()
         assert(target.scriptName == "Base.StepVan")
-        local accepted, reason = RVInteriorAPI.requestEnter(player, target)
+        local accepted, reason = NomadWheelsAPI.requestEnter(player, target)
         assert(accepted, reason)
         log("REAR_ENTRY_REQUEST", target.vehicleId)
         waitFor("vehicle entry", function() return roomReady(player) end, done)
@@ -96,8 +96,8 @@ local function enter(player, done)
 end
 
 local function exit(player, done)
-    local room = assert(RVInteriorAPI.getExitEligibility(player))
-    local accepted, reason = RVInteriorAPI.requestExit(player, room)
+    local room = assert(NomadWheelsAPI.getExitEligibility(player))
+    local accepted, reason = NomadWheelsAPI.requestExit(player, room)
     assert(accepted, reason)
     waitFor("vehicle return", function()
         if player:getZ() ~= 0 or math.abs(player:getX() - exteriorX) > 12
@@ -111,10 +111,10 @@ local function exit(player, done)
         end
         return false
     end, function()
-        local assigned = assert(RVInteriorAPI.getVehicleSnapshot(vehicle))
+        local assigned = assert(NomadWheelsAPI.getVehicleSnapshot(vehicle))
         assert(assigned.interiorInstance == 1 and assigned.scriptName == "Base.StepVan")
-        assert(not RVInteriorAPI.getPlayerContext(player))
-        local power = RVInteriorAPI.getConnectedPowerSnapshot(vehicle)
+        assert(not NomadWheelsAPI.getPlayerContext(player))
+        local power = NomadWheelsAPI.getConnectedPowerSnapshot(vehicle)
         assert(power.batteryPercent and math.abs(power.batteryPercent - 65) <= 2, "vehicle battery did not retain its charge")
         log("RETURN", assigned.interiorInstance, power.batteryPercent, "seat", vehicle:getSeat(player))
         done()
@@ -122,10 +122,10 @@ local function exit(player, done)
 end
 
 local function checkPower(player, done)
-    local room = assert(RVInteriorAPI.getPlayerContext(player))
+    local room = assert(NomadWheelsAPI.getPlayerContext(player))
     assert(room.vehicleName == "Base.StepVan" and room.interiorInstance == 1)
     waitFor("battery-powered basement generator", function()
-        local power = RVInteriorAPI.getPowerSnapshot(room)
+        local power = NomadWheelsAPI.getPowerSnapshot(room)
         return power and power.freshness == "loaded" and math.abs(power.reservePercent - 65) <= 2
     end, function()
         local generator = assert(objectAt(slot.x + fixture.genX, slot.y + fixture.genY, "IsoGenerator"))

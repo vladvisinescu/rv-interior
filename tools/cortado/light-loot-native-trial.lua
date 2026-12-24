@@ -56,7 +56,7 @@ local function exterior(v)
  end;return out
 end
 local function roomScan(fn)
- local p=guard();local r=assert(RVInteriorAPI.getPlayerContext(p));local at=RVInterior.getInteriorCoordinates(r.vehicleName,r.interiorInstance)
+ local p=guard();local r=assert(NomadWheelsAPI.getPlayerContext(p));local at=RVInterior.getInteriorCoordinates(r.vehicleName,r.interiorInstance)
  for x=at.x-2,at.x+2 do for y=at.y-4,at.y+5 do local q=getSquare(x,y,at.z)
   if q then local a=q:getObjects();for i=0,a:size()-1 do fn(a:get(i),q,i) end end
  end end;return r
@@ -72,7 +72,7 @@ function S.lights()
    S.switches[#S.switches+1]=o;log('ROOM_SWITCH',#S.switches,q:getX(),q:getY(),i,o:isActivated(),q:haveElectricity())
   end
  end)
- local power=RVInteriorAPI.getPowerSnapshot(r);log('ROOM_LIGHT_SURVEY',#S.switches,power.freshness,power.reservePercent)
+ local power=NomadWheelsAPI.getPowerSnapshot(r);log('ROOM_LIGHT_SURVEY',#S.switches,power.freshness,power.reservePercent)
  setGameSpeed(0)
 end
 function S.toggle(index)
@@ -84,20 +84,20 @@ function S.toggle(index)
 end
 function S.enter()
  local p=guard();local s=state();local v=assert(vehicle(),'Owned Cortado not streamed')
- assert(not p:getVehicle() and not RVInteriorAPI.getPlayerContext(p));s.exteriorBefore=exterior(v);s.batteryBefore=v:getBatteryCharge()
+ assert(not p:getVehicle() and not NomadWheelsAPI.getPlayerContext(p));s.exteriorBefore=exterior(v);s.batteryBefore=v:getBatteryCharge()
  local at=v:areaPositionWorld(v:getScript():getAreaById('TruckBed'));local tries=0
  wait('REAR_ELIGIBILITY',20,function()
-  local target=RVInteriorAPI.getEntryEligibility(p);if target and target.scriptName==v:getScriptName() then return true end
+  local target=NomadWheelsAPI.getEntryEligibility(p);if target and target.scriptName==v:getScriptName() then return true end
   if tries<25 then p:teleportTo(at:getX()+(tries%5-2)*.35,at:getY()+(math.floor(tries/5)-2)*.35,0);p:faceLocation(v:getX(),v:getY());tries=tries+1 end
   return false
  end,function()
-  local target=assert(RVInteriorAPI.getEntryEligibility(p));assert(ISVehicleMenu.getVehicleToInteractWith(p)==v)
-  local ok,why=RVInteriorAPI.requestEnter(p,target);assert(ok,why);local began=getTimestampMs()
+  local target=assert(NomadWheelsAPI.getEntryEligibility(p));assert(ISVehicleMenu.getVehicleToInteractWith(p)==v)
+  local ok,why=NomadWheelsAPI.requestEnter(p,target);assert(ok,why);local began=getTimestampMs()
   wait('OWNED_ROOM_SETTLED',45,function()
-   local r=RVInteriorAPI.getPlayerContext(p);if not r or getTimestampMs()-began<8000 then return false end
-   local power=RVInteriorAPI.getPowerSnapshot(r);return power and power.freshness=='loaded' and power.reservePercent>0
+   local r=NomadWheelsAPI.getPlayerContext(p);if not r or getTimestampMs()-began<8000 then return false end
+   local power=NomadWheelsAPI.getPowerSnapshot(r);return power and power.freshness=='loaded' and power.reservePercent>0
   end,function()
-   local r=assert(RVInteriorAPI.getPlayerContext(p));assert(r.vehicleName=='Base.Trailercamperscamp' and r.interiorInstance==1)
+   local r=assert(NomadWheelsAPI.getPlayerContext(p));assert(r.vehicleName=='Base.Trailercamperscamp' and r.interiorInstance==1)
    s.phase='inside';log('EXISTING_ROOM_ENTERED',r.vehicleName,r.interiorInstance,p:getX(),p:getY());S.lights()
   end)
  end)
@@ -108,17 +108,17 @@ function S.baseline()
  s.phase='cold_ready';log('COLD_READY','initialized room/vehicle containers; no injected items');setGameSpeed(0)
 end
 function S.checkCold()
- local s=state();assert(s.phase=='cold_ready');local r=assert(RVInteriorAPI.getPlayerContext(guard()))
+ local s=state();assert(s.phase=='cold_ready');local r=assert(NomadWheelsAPI.getPlayerContext(guard()))
  assert(r.vehicleName=='Base.Trailercamperscamp' and r.interiorInstance==1);assert(equal(s.roomBefore,roomItems()),'Room contents changed')
  local switches={};roomScan(function(o,q)if instanceof(o,'IsoLightSwitch') then switches[q:getX()..','..q:getY()]=o:isActivated() end end)
- assert(equal(s.switchBefore,switches),'Switch state changed');local power=RVInteriorAPI.getPowerSnapshot(r)
+ assert(equal(s.switchBefore,switches),'Switch state changed');local power=NomadWheelsAPI.getPowerSnapshot(r)
  assert(power.freshness=='loaded' and power.reservePercent>0);s.coldPassed=true
  log('OCCUPIED_COLD_PASS','exact initialized room contents and switch state',power.reservePercent);setGameSpeed(0)
 end
 function S.leave()
- local p=guard();local s=state();assert(s.coldPassed);local r=assert(RVInteriorAPI.getPlayerContext(p))
- local ok,why=RVInteriorAPI.requestExit(p,r);assert(ok,why);local began=getTimestampMs()
- wait('RETURN_SETTLED',50,function()return getTimestampMs()-began>8000 and not RVInteriorAPI.getPlayerContext(p) and vehicle()~=nil end,function()
+ local p=guard();local s=state();assert(s.coldPassed);local r=assert(NomadWheelsAPI.getPlayerContext(p))
+ local ok,why=NomadWheelsAPI.requestExit(p,r);assert(ok,why);local began=getTimestampMs()
+ wait('RETURN_SETTLED',50,function()return getTimestampMs()-began>8000 and not NomadWheelsAPI.getPlayerContext(p) and vehicle()~=nil end,function()
   local v=assert(vehicle());assert(equal(s.exteriorBefore,exterior(v)),'Initialized vehicle inventory/parts changed')
   assert(v:getModData().rvInterior.interiorInstance==1 and p:getInventory():haveThisKeyId(v:getKeyId()))
   assert(v:getBatteryCharge()>0 and v:getBatteryCharge()<=s.batteryBefore+.0001)
@@ -134,7 +134,7 @@ function S.locations()
  for i=1,math.min(#out,12) do local r=out[i];log('BOOKSTORE_LOCATION',i,r.x,r.y,r.w,r.h) end;setGameSpeed(0)
 end
 function S.travel(index)
- local p=guard();assert(state().phase=='returned' and not p:getVehicle() and not RVInteriorAPI.getPlayerContext(p));assert(index<=12)
+ local p=guard();assert(state().phase=='returned' and not p:getVehicle() and not NomadWheelsAPI.getPlayerContext(p));assert(index<=12)
  local r=assert(S.rooms and S.rooms[index]);S.lootRoom=r;p:teleportTo(r.x+math.floor(r.w/2),r.y+math.floor(r.h/2),0);local began=getTimestampMs()
  wait('SHOP_STREAMING',25,function()return getTimestampMs()-began>8000 and getSquare(r.x,r.y,0)~=nil end,function()log('SHOP_READY',index,r.x,r.y) end)
 end

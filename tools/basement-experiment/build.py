@@ -269,7 +269,7 @@ def stage_vehicle_runtime(media, origin, entry, generator):
         "lua/client/rvInteriorClient.lua",
         "lua/client/rvInteriorGeneratorVisuals.lua",
         "lua/server/rvInteriorServer.lua",
-        "lua/shared/RVInterior_API.lua",
+        "lua/shared/NomadWheels_API.lua",
         "lua/shared/rvInteriorShared.lua",
         "sandbox-options.txt",
         "tileDepthTextureAssignments.txt",
