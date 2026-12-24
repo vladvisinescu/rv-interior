@@ -2,7 +2,6 @@
 -- No periodic restocking, capacity changes, or changes to other vehicle rooms.
 if isClient() or isServer() then return end
 require 'Items/Distributions'
-local armory = require 'Nomad/FordArmory'
 
 local roomName = 'nomad_workshop'
 local roomDistribution = {}
@@ -104,9 +103,7 @@ local function target(container)
     local dx, dy = coordinates(square)
     if dx == nil then return end
     local sprite, kind = object:getSpriteName(), container:getType()
-    if (dx == 0 or dx == 1) and dy == 0 and kind == 'militarylocker' and sprite == 'location_military_generic_01_22' then
-        return dx == 0 and 'armoryA' or 'armoryB', object, square
-    elseif dx == 0 and dy == 4 and kind == 'counter' and sprite == 'fixtures_counters_01_31' then
+    if dx == 0 and dy == 4 and kind == 'counter' and sprite == 'fixtures_counters_01_31' then
         return 'kitchen', object, square
     elseif dx == 0 and dy == 4 and kind == 'counter' and sprite == 'fixtures_counters_01_35' then
         return 'pantry', object, square
@@ -144,12 +141,6 @@ local function fill(_, _, container)
     if container:getItems():size() > 0 or container:isHasBeenLooted() then return end
     local added, missing, overflow = 0, {}, {}
     local stockLimit = container:getCapacity()
-    if role == 'armoryA' or role == 'armoryB' then
-        -- Native hasRoomFor rounds the remaining contents to two decimals
-        -- before adding a returned item's weight. A .01 reserve prevents a
-        -- nominally sub-50 load from rejecting a withdrawn rifle on return.
-        stockLimit = stockLimit - 0.01
-    end
     local function addItem(item)
         if not item then return false end
         if container:getContentsWeight() + item:getUnequippedWeight() > stockLimit + 0.0001 then return false end
@@ -189,12 +180,8 @@ local function fill(_, _, container)
         end
         return true
     end
-    if role == 'armoryA' or role == 'armoryB' then
-        armory.stock(role, addItem)
-    else
-        for _, row in ipairs(lists[role]) do
-            for i = 1, row[2] do add(row[1]) end
-        end
+    for _, row in ipairs(lists[role]) do
+        for i = 1, row[2] do add(row[1]) end
     end
     -- Useful consumable spares fill the tool crate without exceeding its native
     -- 60 capacity. The bound prevents a zero-weight/missing-item loop.

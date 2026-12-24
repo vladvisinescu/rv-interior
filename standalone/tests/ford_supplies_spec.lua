@@ -8,9 +8,6 @@ local client, server = false, false
 function isClient() return client end
 function isServer() return server end
 package.preload['Items/Distributions'] = function() end
-local armorySides={}
-local roundTripStock
-package.preload['Nomad/FordArmory'] = function() return {stock=function(side,add) armorySides[side]=true;if roundTripStock then roundTripStock(add) end end} end
 FluidType={Water='water'}
 local inherited = {fridge = {sentinel = 'original living room'}}
 Distributions = {{livingroom = inherited}}
@@ -56,8 +53,8 @@ local function fixture(role, opts)
         nails={0,8,'crate','carpentry_01_16',32},
         magazines={0,8,'crate','carpentry_01_16',64},
         books={1,8,'crate','carpentry_01_16',0},
-        armoryA={0,0,'militarylocker','location_military_generic_01_22',0},
-        armoryB={1,0,'militarylocker','location_military_generic_01_22',0},
+        lockerA={0,0,'militarylocker','location_military_generic_01_22',0},
+        lockerB={1,0,'militarylocker','location_military_generic_01_22',0},
         kitchen={0,4,'counter','fixtures_counters_01_31',0},
         pantry={0,4,'counter','fixtures_counters_01_35',0},
         emergency={2,3,'crate','carpentry_01_16',0},
@@ -124,22 +121,11 @@ i2[1]=nil;fill(c2);assert(#i2==0)
 local c3, i3=fixture('magazines',{shiftY=120,looted=true});fill(c3);assert(#i3==0)
 -- Capacity failures remain bounded and never bypass the native limit.
 local tiny, ti=fixture('medicine',{shiftY=180,capacity=0.25});fill(tiny);assert(tiny:getContentsWeight()<=0.25)
-for _,side in ipairs({'armoryA','armoryB'}) do local c=fixture(side);fill(c);assert(armorySides[side]) end
--- Native rounds the weight left in a locker before adding the returned gun.
--- These two items total less than 50, but the 8.6135 gun cannot return to
--- 41.38598 rounded to 41.39. A small reserve must reject that last filler.
-roundTripStock=function(add)
- local function item(w) return {getUnequippedWeight=function() return w end} end
- assert(add(item(41.38598)))
- assert(not add(item(8.6135)),'native rounding leaves rifle unable to return')
- assert(add(item(8.60)))
+for _,side in ipairs({'lockerA','lockerB'}) do
+    local c,items,marks=fixture(side)
+    fill(c)
+    assert(#items==0 and next(marks)==nil, 'locker must remain available for storage')
 end
-local precise, pi=fixture('armoryA',{shiftY=60,capacity=50});fill(precise)
-for _,it in ipairs(pi) do
- local remaining=precise:getContentsWeight()-it:getUnequippedWeight()
- assert(math.floor(remaining*100+0.5)/100+it:getUnequippedWeight()<=50,'return blocked by native rounding')
-end
-roundTripStock=nil
 bagCapacity=0.25
 local smallBag, smallBagItems=fixture('emergency',{shiftY=120});fill(smallBag)
 for _,it in ipairs(smallBagItems) do if it.name=='Base.Bag_ALICEpack_Army' then assert(it:getInventory():getContentsWeight()<=bagCapacity) end end

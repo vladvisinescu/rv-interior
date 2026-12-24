@@ -1,10 +1,10 @@
 {
-  "candidate": "a6b4c5336f8515c6",
-  "zip_sha256": "6308e04847684fbab174a2978e566223c97fcfc0dd90c7aff62651d4c26a3142",
+  "candidate": "1243f132a009654a",
+  "zip_sha256": "a154930400196b2440cb677dc233871bd1f98328eae8810ac5c1ff2d8a3e5386",
   "archived_files": 188,
   "archived_lua": 41,
-  "files": 89,
-  "lua": 14,
+  "files": 88,
+  "lua": 13,
   "identical_upstream_files": 0,
   "vanilla_sprites": [
     "appliances_com_01_11",
@@ -172,11 +172,6 @@
       "rvInteriorClient.lua",
       "( ) for ID = 0 , ID : size ( ) - 1 do local ID = ID : get ( ID ) if ID"
     ],
-    "FordArmory.lua": [
-      21,
-      "VanStepServerDeal.lua",
-      "ID = { STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING }"
-    ],
     "FordSupplies.lua": [
       19,
       "VanShortServerDeal.lua",
@@ -219,9 +214,8 @@
     ]
   },
   "project_module_token_similarity": {
-    "FordArmory.lua": 0.998,
-    "FordSupplies.lua": 0.9931,
-    "StepVanSupplies.lua": 0.9944
+    "FordSupplies.lua": 0.9758,
+    "StepVanSupplies.lua": 0.9848
   },
   "upstream_layouts": 139,
   "furniture_match_count_total_and_closest": {

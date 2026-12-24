@@ -15,7 +15,7 @@ from check import check
 ART = HERE / 'workshop'
 MOD = 'NomadWheels'
 GAME = Path.home() / 'Applications/PZ Testing/Game/PZ Testing.app/Contents/Java'
-PIN = '6308e04847684fbab174a2978e566223c97fcfc0dd90c7aff62651d4c26a3142'
+PIN = 'a154930400196b2440cb677dc233871bd1f98328eae8810ac5c1ff2d8a3e5386'
 
 def checksums(root):
     if root.is_symlink() or any(p.is_symlink() for p in root.rglob('*')):

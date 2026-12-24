@@ -2,7 +2,6 @@
 -- No periodic refill, capacity overrides, or dependency on other user projects.
 if isClient() or isServer() then return end
 require 'Items/Distributions'
-local armory = require 'Nomad/FordArmory'
 local roomName = 'nomad_repair'
 local distribution = {}
 for _, group in ipairs(Distributions) do
@@ -87,9 +86,7 @@ local function identify(container)
     local x, y = square:getX()-26372, square:getY()-13825
     if x < 0 or x > 242 or y < 0 or y > 247 then return end
     local dx, dy, kind, sprite = x%60, y%60, container:getType(), object:getSpriteName()
-    if dx==0 and dy==1 and kind=='militarylocker' and sprite=='location_military_generic_01_23' then
-        return 'armory', object, square
-    elseif dx==2 and dy>=0 and dy<=5 and kind=='crate' and sprite=='carpentry_01_16'
+    if dx==2 and dy>=0 and dy<=5 and kind=='crate' and sprite=='carpentry_01_16'
             and math.abs(object:getRenderYOffset())<0.01 then
         return crateRoles[dy+1],object,square
     elseif dx==0 and dy==3 and kind=='counter' and sprite=='fixtures_counters_01_35' then
@@ -150,12 +147,7 @@ local function fill(_, _, container)
         end
         if not addItem(item) then overflow[#overflow+1]=name end
     end
-    if role=='armory' then
-        -- The same private optional preset data, with CAR15/M24/M1903 in one locker.
-        armory.stock('armoryB',addItem)
-    else
-        for _,row in ipairs(kits[role]) do for i=1,row[2] do add(row[1]) end end
-    end
+    for _,row in ipairs(kits[role]) do for i=1,row[2] do add(row[1]) end end
     object:getModData().nomadWheelsStepVanSupplies=role
     if isServer() then object:transmitModData() end
     print('[NomadWheels] Step-Van supplies '..role..': '..added..' items, weight '

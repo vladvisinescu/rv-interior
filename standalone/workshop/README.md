@@ -1,8 +1,8 @@
-# Nomad Wheels 1.0.0 · private release candidate
+# Nomad Wheels 1.0.1 · private Workshop update
 
 [Listing](workshop.txt) · [Change notes](change-notes.txt) · [Compatibility](vehicles.md) · [Independence audit](AUDIT.md)
 
-The local Workshop draft is a single mod with a private visibility setting and no published item ID. No submission is authorized by these scripts. The first upload would be a separate decision. Use only the standalone build from the private rewrite branch.
+The offline template stays private and ID-free. The local Steam submission folder retains the existing [Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3862525947). The preparation script does not submit updates. Use only the standalone build from the private rewrite branch.
 
 ## Reproduce locally
 
@@ -17,7 +17,7 @@ The game reads workshop.txt and preview.png at the draft root. Contents/mods/Nom
 
 ## Playtest record
 
-The player reported a good experience on the regular Deck copy and specifically confirmed saving and reloading inside a van. The installed gameplay build corresponds to 293d655. No Deck access or game changes were made during release preparation. Living World remains separate.
+The player confirmed saving and reloading inside a van on development build 293d655. The regular Deck then loaded Workshop 1.0.0 with the local copy disabled. Van entry succeeded. The locker change in 1.0.1 needs separate checks in Sandbox and in the Doe Valley challenge. Living World remains separate.
 
 The automated tests cover the registry, power and recovery with simulated game objects. A fresh ordinary Sandbox world with only Nomad Wheels and a vanilla Step Van is the most useful remaining check. Confirm the world loads vehicle_interior_basements without relying on a challenge or another mod, enter, leave supplies, reload and exit. Check two identical vans retain different contents, try a trailer on tow power and compare a charged battery to a flat one. Verify blocked returns and nearby room isolation. Record only results actually observed.
 
@@ -25,4 +25,4 @@ The automated tests cover the registry, power and recovery with simulated game o
 
 For the real screenshot gallery, use the rewrite on a new world. Capture the parked Complete Repair van with its entry action, the full aisle and six crates, and one contrasting interior such as the Flying Cloud galley. Hide debug overlays and personal information. No old-fork screenshots are suitable evidence for this build.
 
-Review the compatibility data in AUDIT.md and confirm the wording and artwork before authorizing any submission. Keep the first upload private. Test a new world from a subscription with the local copy disabled before separately approving public visibility. The two builds share an ID and map name. Loading both obscures which one is working.
+Review the compatibility data in AUDIT.md and confirm the wording and artwork before authorizing any submission. Keep updates private until separately approved. Test a new world from a subscription with the local copy disabled before separately approving public visibility. The two builds share an ID and map name. Loading both obscures which one is working.

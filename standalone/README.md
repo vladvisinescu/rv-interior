@@ -103,11 +103,13 @@ directions of travel before considering an active installation.
 The builder packages only `standalone/src` plus generated files. It uses our
 existing PZBY and LOTH/LOTP writers as development tools. It reads the two
 project-authored furniture manifests in `tools/stepvan-interior` and
-`tools/ford-interior`. The Complete Repair and Ford supply modules, optional
-armory presets and their tests were adapted from the project's earlier custom
+`tools/ford-interior`. The Complete Repair and Ford supply modules
+and their tests were adapted from the project's earlier custom
 work. The vehicle script names are compatibility identifiers from the working
 installation. Artwork and tile packs from the archived mod are excluded.
 The generated rooms use vanilla sprite names and no bundled sprite images.
+The military lockers in both homes stay empty for storage. Scenario mods can
+provision them independently using the game’s first-loot event.
 
 The archive manifest is used for rejection checks. An exact hash comparison
 cannot establish independent authorship of modified material. Preserve the

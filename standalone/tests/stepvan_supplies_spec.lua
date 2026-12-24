@@ -8,10 +8,6 @@ local client,server=false,false
 function isClient() return client end
 function isServer() return server end
 package.preload['Items/Distributions']=function() end
-local armoryCalls=0
-package.preload['Nomad/FordArmory']=function() return {stock=function(side,add)
-    assert(side=='armoryB');armoryCalls=armoryCalls+1
-end} end
 local hook
 Events={OnFillContainer={Add=function(fn)hook=fn end}}
 Distributions={{livingroom={fridge={native=true}}}}
@@ -76,7 +72,7 @@ local targets={
     tools={2,0,'crate','carpentry_01_16',0,60},
     nails={2,1,'crate','carpentry_01_16',0,60},
     reading={2,2,'crate','carpentry_01_16',0,60},
-    armory={0,1,'militarylocker','location_military_generic_01_23',0,50},
+    locker={0,1,'militarylocker','location_military_generic_01_23',0,50},
     pantry={2,3,'crate','carpentry_01_16',0,60},
     kitchen={2,4,'crate','carpentry_01_16',0,60},
     cleaning={0,3,'counter','fixtures_counters_01_35',0,50},
@@ -119,10 +115,14 @@ hook('Container','Bag_Schoolbag',lootDefinition)
 hook('mechanic','shelves',nil)
 assert(next(durable)==nil,'Nonphysical loot event wrote the durable supply ledger')
 assert(Distributions[1].nomad_repair.fridge.native)
+local locker, stock, marks=fixture('locker')
+fill(locker)
+assert(#stock==0 and next(marks)==nil and next(durable)==nil, 'locker must remain available for storage')
+targets.locker=nil
 for role in pairs(targets) do
     local c,items,data=fixture(role);fill(c)
     assert(data.nomadWheelsStepVanSupplies==role and c:getContentsWeight()<=c:getCapacity())
-    if role~='armory'then assert(#items>0)end
+    assert(#items>0)
     local counts={}
     for _,it in ipairs(items)do counts[it.name]=(counts[it.name] or 0)+1 end
     for name,n in pairs(original[role] or {})do
@@ -173,7 +173,6 @@ for role in pairs(targets) do
     for i=#items,1,-1 do items[i]=nil end
     load();local replacement,ri=fixture(role);fill(replacement);assert(#ri==0,'replacement refilled '..role)
 end
-assert(armoryCalls==1)
 -- Independent physical rooms, blocked wrong identity/position, and player stock preserved.
 local c,items=fixture('reading',{shiftX=240,shiftY=240});fill(c);server=false;assert(#items==79)
 for _,opts in ipairs({{room='nomad_workshop'},{shiftX=-60},{shiftY=300},{z=1},{sprite='player_built_crate'},{offset=16},{offset=32},{offset=64},{kind='counter',sprite='fixtures_counters_01_39'}})do

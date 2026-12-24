@@ -8,7 +8,7 @@ description=[h2]What's inside[/h2]
 description=[list]
 description=[*]37 layouts, from a two-tile-wide sleeper to a trailer with three stock aisles and a dispatch desk.
 description=[*]A hospital bed and handwashing station in a box ambulance, paired benches in a garage truck, and a microwave galley in the Flying Cloud 22.
-description=[*]Vehicle-specific supplies, plus two fully stocked homes for the Complete Repair step van and Ford Transcontinental trailer.
+description=[*]Vehicle-specific supplies, with extra tools, food and medical supplies in the Complete Repair step van and Ford Transcontinental trailer. Their lockers are free for your gear.
 description=[*]Battery-powered lights and appliances. A trailer without its own battery slot draws from its tow vehicle. Power use is tracked while you are inside and applied when you return.
 description=[/list]
 description=
@@ -22,7 +22,7 @@ description=
 description=[h2]Compatibility and limits[/h2]
 description=178 vehicle script IDs are registered. Local script checks matched 86 IDs. The other 92 are unconfirmed. Coverage depends on the model and version. A vehicle group has 25 permanent interior slots per world, shared across its variants. The double-decker has one usable floor.
 description=
-description=New worlds only. Multiplayer and split-screen are unsupported. Use one copy of Nomad Wheels. Disable older repair builds and RV Interior before starting. Knox Deck, Zom-Boy and Doe Valley Departure are optional. Guns of Marz items are used only when available.
+description=New worlds only. Multiplayer and split-screen are unsupported. Use one copy of Nomad Wheels. Disable older repair builds and RV Interior before starting. Knox Deck, Zom-Boy and Doe Valley Departure are optional.
 description=
 description=[h2]Credits[/h2]
 description=Inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2822286426]RV Interior[/url] by Maxwelt44 and RobRendell, with contributions by AuD. Nomad Wheels began as a private repair project. This edition uses a new runtime and new room maps built with Project Zomboid tiles. Thanks to the vehicle authors whose models make these trips possible.

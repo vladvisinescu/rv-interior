@@ -1,2 +1,2 @@
-Nomad Wheels 1.0.0 for Build 42.23
-First single-player release for new worlds. Includes 37 interior layouts, separate persistent storage, vehicle-specific supplies, battery-powered appliances, seated and exterior entry, and return recovery. Optional Knox Deck and Zom-Boy integration.
+Nomad Wheels 1.0.1 for Build 42.23
+The Complete Repair step van and Ford Transcontinental trailer now leave their lockers empty for player storage. Other supplies and layouts are unchanged. Existing inventory stays in place.
