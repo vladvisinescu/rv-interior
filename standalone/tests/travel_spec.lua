@@ -33,7 +33,7 @@ for _,g in ipairs(require "Nomad/Registry") do
         local pos=rooms.address(g,i)
         local family, slot=rooms.locate(pos.x,pos.y,pos.z)
         assert(family==g and slot==i and not rooms.locate(pos.x,pos.y,0))
-        assert(not rooms.locate(pos.x+4,pos.y,-1))
+        assert(not rooms.locate(pos.x-g.door+g.width,pos.y,-1))
         d.nomadWheels.serial=-1
         local ok,reason=rooms.claim(ledger,g,d)
         assert(not ok and reason=="invalid_ticket")

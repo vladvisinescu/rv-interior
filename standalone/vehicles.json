@@ -26,11 +26,16 @@
   {
     "id": "Base.StepVan",
     "key": "courier",
-    "cell": [
-      87,
-      46
+    "block": 0,
+    "theme": "Parcel sorting room",
+    "floor": 42,
+    "rug": 2,
+    "plan": [
+      "D@Q",
+      "T.C",
+      ".~.",
+      "MML"
     ],
-    "length": 4,
     "scripts": [
       "Base.StepVan",
       "Base.StepVanAirportCatering",
@@ -61,69 +66,82 @@
       "Base.StepVan_SouthEasternPaint",
       "Base.StepVan_USL",
       "Base.StepVan_Zippee"
-    ],
-    "banks": [
-      "L.CC",
-      "..MM"
     ]
   },
   {
     "id": "Base.86bounder",
     "key": "touring",
-    "cell": [
-      87,
-      47
+    "block": 1,
+    "theme": "Split galley and rear berth",
+    "floor": 10,
+    "rug": 3,
+    "rearFloor": 40,
+    "rearRow": 5,
+    "plan": [
+      "S@.F",
+      "O..U",
+      "T..P",
+      "..C.",
+      "Z...",
+      ".~.l",
+      "BB.."
     ],
-    "length": 8,
     "scripts": [
       "Base.86bounder"
-    ],
-    "banks": [
-      "LFS.TW..",
-      ".C...CBb"
     ]
   },
   {
     "id": "Base.86econolineambulance",
     "key": "response",
-    "cell": [
-      87,
-      48
+    "block": 2,
+    "theme": "Rear-loading stretcher",
+    "floor": 16,
+    "rug": 5,
+    "plan": [
+      "@.A",
+      "G..",
+      "G.~",
+      "S.L"
     ],
-    "length": 4,
     "scripts": [
       "Base.80f350ambulance",
       "Base.86econolineambulance"
-    ],
-    "banks": [
-      "L.S.",
-      ".CMM"
     ]
   },
   {
     "id": "Base.86econolinerv",
     "key": "hiking",
-    "cell": [
-      87,
-      49
+    "block": 3,
+    "theme": "Trail kitchen and gear locker",
+    "floor": 52,
+    "rug": 2,
+    "rearFloor": 21,
+    "rearRow": 4,
+    "plan": [
+      "K@C",
+      "X..",
+      "I.f",
+      "..L",
+      ".~.",
+      "BB."
     ],
-    "length": 6,
     "scripts": [
       "Base.86econolinerv"
-    ],
-    "banks": [
-      "LTF.S.",
-      ".C..Bb"
     ]
   },
   {
     "id": "Base.86fordE150",
     "key": "florist",
-    "cell": [
-      87,
-      50
+    "block": 4,
+    "theme": "Flower display and potting table",
+    "floor": 8,
+    "rug": 0,
+    "plan": [
+      "P@p",
+      "S.L",
+      ".~.",
+      "MM."
     ],
-    "length": 3,
     "scripts": [
       "Base.86econoline",
       "Base.86econolineflorist",
@@ -134,96 +152,122 @@
       "Base.86fordE150slide",
       "Base.SC_FordF700ArmoredBank",
       "Base.SC_FordF700ArmoredPolice"
-    ],
-    "banks": [
-      "L.C",
-      ".MM"
     ]
   },
   {
     "id": "Base.87macktruckswat",
     "key": "patrol",
-    "cell": [
-      87,
-      51
+    "block": 5,
+    "theme": "Equipment check and radio desk",
+    "floor": 24,
+    "rug": 1,
+    "plan": [
+      "K@.R",
+      "K..D",
+      ".J..",
+      "..~.",
+      "...L",
+      "MM.."
     ],
-    "length": 6,
     "scripts": [
       "Base.87fordF700bank",
       "Base.87fordF700swat",
       "Base.87macktruckswat",
       "Base.93FL70swat"
-    ],
-    "banks": [
-      "LAC..C",
-      "..C.Bb"
     ]
   },
   {
     "id": "Base.88W900swat",
     "key": "command",
-    "cell": [
-      87,
-      52
+    "block": 6,
+    "theme": "Twin console command post",
+    "floor": 29,
+    "rug": 1,
+    "rearFloor": 24,
+    "rearRow": 5,
+    "plan": [
+      "R@.E",
+      "D..D",
+      ".T..",
+      "....",
+      "K..K",
+      ".~.L",
+      "BB.C"
     ],
-    "length": 7,
     "scripts": [
       "Base.88W900swat",
       "Base.88w900firedept"
-    ],
-    "banks": [
-      "LA.T..C",
-      ".C...Bb"
     ]
   },
   {
     "id": "Base.88navistarbox",
     "key": "freight",
-    "cell": [
-      88,
-      46
+    "block": 7,
+    "theme": "Paired cargo bays",
+    "floor": 30,
+    "rug": 6,
+    "rearFloor": 47,
+    "rearRow": 6,
+    "plan": [
+      "C.@C",
+      "...J",
+      ".CC.",
+      "....",
+      "Q..C",
+      "....",
+      ".~.L",
+      "MM.."
     ],
-    "length": 8,
     "scripts": [
       "Base.88navistarbox",
       "Base.88navistarboxknoxdistillery",
       "Base.88navistarboxlectromax",
       "Base.88navistarboxmail",
       "Base.88navistarboxspiffo"
-    ],
-    "banks": [
-      "LCC.C.C.",
-      ".C.C..MM"
     ]
   },
   {
     "id": "Base.88w900",
     "key": "hauler",
-    "cell": [
-      88,
-      47
+    "block": 8,
+    "theme": "Tyre service bay and sleeper",
+    "floor": 29,
+    "rug": 1,
+    "rearFloor": 43,
+    "rearRow": 6,
+    "plan": [
+      ".@.",
+      "X.J",
+      "W..",
+      "W.C",
+      "...",
+      "F.S",
+      ".~L",
+      "B..",
+      "B..",
+      "T.."
     ],
-    "length": 10,
     "scripts": [
       "Base.88w900",
       "Base.88w900fossoil",
       "Base.88w900massgenfacvo",
       "Base.88w900scarletdist",
       "Rotators.SemiTrailerVan"
-    ],
-    "banks": [
-      "LFC.T.S..W",
-      ".C..C...Bb"
     ]
   },
   {
     "id": "Base.93G10van",
     "key": "trades",
-    "cell": [
-      88,
-      48
+    "block": 9,
+    "theme": "Carpenter’s bench",
+    "floor": 52,
+    "rug": 2,
+    "plan": [
+      "W@.",
+      "W.X",
+      ".~.",
+      "MML"
     ],
-    "length": 4,
     "scripts": [
       "Base.83gmcG1500aTeam",
       "Base.83gmcG1500lwb",
@@ -234,56 +278,61 @@
       "Base.93G10massgenfacvo",
       "Base.93G10van",
       "Base.93G10vanlectromax"
-    ],
-    "banks": [
-      "LC.T",
-      ".CMM"
     ]
   },
   {
     "id": "Base.93c10boxambulance",
     "key": "medic",
-    "cell": [
-      88,
-      49
+    "block": 10,
+    "theme": "Central hospital bed and handwash",
+    "floor": 11,
+    "rug": 5,
+    "rearFloor": 2,
+    "rearRow": 4,
+    "plan": [
+      "A.@S",
+      "....",
+      ".H.T",
+      ".H~.",
+      "VL.f"
     ],
-    "length": 5,
     "scripts": [
       "Base.87gmcc7000ambulance",
       "Base.93c10boxambulance",
       "Base.93frieghtlignerambulance",
       "Base.93frieghtlignerambulancefire"
-    ],
-    "banks": [
-      "L.S.C",
-      ".C.MM"
     ]
   },
   {
     "id": "Base.93c10vanambulance",
     "key": "rescue",
-    "cell": [
-      88,
-      50
+    "block": 11,
+    "theme": "Transverse rescue stretcher",
+    "floor": 15,
+    "rug": 0,
+    "plan": [
+      "A@.",
+      ".~L",
+      "...",
+      "SGG"
     ],
-    "length": 4,
     "scripts": [
       "Base.93c10vanambulance",
       "Base.97bushAmbulance"
-    ],
-    "banks": [
-      "LS..",
-      ".CMM"
     ]
   },
   {
     "id": "Base.93vandurashort",
     "key": "city",
-    "cell": [
-      88,
-      51
+    "block": 12,
+    "theme": "Photo editing desk",
+    "floor": 40,
+    "rug": 4,
+    "plan": [
+      "@.D",
+      ".~E",
+      "LMM"
     ],
-    "length": 3,
     "scripts": [
       "Base.87gmcarmouredcar",
       "Base.93c10vanshortlectromax",
@@ -295,203 +344,268 @@
       "Base.SC_G30McCoy",
       "Base.SC_G30VanNormal",
       "Base.SC_G30VanWindowless"
-    ],
-    "banks": [
-      "L..",
-      "CMM"
     ]
   },
   {
     "id": "Base.ATAArmyBus",
     "key": "field",
-    "cell": [
-      88,
-      52
+    "block": 13,
+    "theme": "Twin mattresses and supply island",
+    "floor": 47,
+    "rug": 1,
+    "rearFloor": 24,
+    "rearRow": 5,
+    "plan": [
+      "..@K",
+      ".C..",
+      ".N..",
+      "R..L",
+      "....",
+      "M.~M",
+      "M..M",
+      "...."
     ],
-    "length": 8,
     "scripts": [
       "Base.ATAArmyBus"
-    ],
-    "banks": [
-      "LAA.C..W",
-      ".C.C..Bb"
     ]
   },
   {
     "id": "Base.ATAPrisonBus",
     "key": "escort",
-    "cell": [
-      89,
-      46
+    "block": 14,
+    "theme": "Property intake and guard bunk",
+    "floor": 20,
+    "rug": 6,
+    "plan": [
+      "D@K",
+      "T.J",
+      "...",
+      "M.C",
+      "M~.",
+      "..R",
+      "L.K"
     ],
-    "length": 7,
     "scripts": [
       "Base.ATAPrisonBus"
-    ],
-    "banks": [
-      "LA.C..A",
-      ".C...MM"
     ]
   },
   {
     "id": "Base.ATASchoolBus",
     "key": "classroom",
-    "cell": [
-      89,
-      47
+    "block": 15,
+    "theme": "School desks and reading nook",
+    "floor": 42,
+    "rug": 7,
+    "rearFloor": 3,
+    "rearRow": 6,
+    "plan": [
+      "Q@.Q",
+      "E...",
+      ".T.T",
+      "....",
+      "T.T.",
+      "...L",
+      "..~.",
+      "PBB."
     ],
-    "length": 8,
     "scripts": [
       "Base.ATASchoolBus"
-    ],
-    "banks": [
-      "LT..C.T.",
-      ".C.T..Bb"
     ]
   },
   {
     "id": "Base.BoatMotor",
     "key": "angler",
-    "cell": [
-      89,
-      48
+    "block": 16,
+    "theme": "Fish prep and cold storage",
+    "floor": 52,
+    "rug": 5,
+    "plan": [
+      "@.I",
+      "X..",
+      "..Y",
+      "C..",
+      ".~.",
+      "M.L",
+      "M.."
     ],
-    "length": 7,
     "scripts": [
       "Base.BoatMotor",
       "Base.BoatMotor_Ground"
-    ],
-    "banks": [
-      "L..S.F.",
-      ".C.C.MM"
     ]
   },
   {
     "id": "Base.BoatSailingYacht",
     "key": "marina",
-    "cell": [
-      89,
-      49
+    "block": 17,
+    "theme": "Chart desk and washroom",
+    "floor": 46,
+    "rug": 0,
+    "rearFloor": 2,
+    "rearRow": 6,
+    "plan": [
+      "R.@T",
+      "D..P",
+      ".t..",
+      ".S.F",
+      "....",
+      "Z..C",
+      ".~.l",
+      "BB..",
+      "...V"
     ],
-    "length": 9,
     "scripts": [
       "Base.BoatSailingYacht",
       "Base.BoatSailingYacht_Ground"
-    ],
-    "banks": [
-      "LSF.T...W",
-      ".C.....Bb"
     ]
   },
   {
     "id": "Base.DoubleDeckerBus",
     "key": "express",
-    "cell": [
-      89,
-      50
+    "block": 18,
+    "theme": "Passenger kiosk and arcade",
+    "floor": 45,
+    "rug": 4,
+    "rearFloor": 4,
+    "rearRow": 7,
+    "plan": [
+      "U@.F",
+      "V..Q",
+      "....",
+      "J.T.",
+      "....",
+      ".T..",
+      "..a.",
+      "Q..L",
+      ".~..",
+      ".BB.",
+      "...."
     ],
-    "length": 11,
     "scripts": [
       "Base.DoubleDeckerBus"
-    ],
-    "banks": [
-      "LT..S.F..CW",
-      ".C.C..C..Bb"
     ]
   },
   {
     "id": "Base.TrailerHome",
     "key": "homestead",
-    "cell": [
-      89,
-      51
+    "block": 19,
+    "theme": "Pantry and baking counter",
+    "floor": 43,
+    "rug": 2,
+    "plan": [
+      "@.O",
+      "S.F",
+      ".~L",
+      "B..",
+      "B.T"
     ],
-    "length": 5,
     "scripts": [
       "Base.Trailer61Bambi16",
       "Base.TrailerHome"
-    ],
-    "banks": [
-      "LFS.W",
-      ".C.Bb"
     ]
   },
   {
     "id": "Base.TrailerHomeExplorer",
     "key": "explorer",
-    "cell": [
-      89,
-      52
+    "block": 20,
+    "theme": "Microwave galley and toilet",
+    "floor": 41,
+    "rug": 5,
+    "plan": [
+      "U@f",
+      "S.Z",
+      "...",
+      "L~.",
+      "BB."
     ],
-    "length": 5,
     "scripts": [
       "Base.Trailer54FlyingCloud22",
       "Base.TrailerHomeExplorer"
-    ],
-    "banks": [
-      "LT.F.",
-      "..CBb"
     ]
   },
   {
     "id": "Base.TrailerHomeHartman",
     "key": "vacation",
-    "cell": [
-      90,
-      46
+    "block": 21,
+    "theme": "Laundry and vanity",
+    "floor": 51,
+    "rug": 3,
+    "plan": [
+      "Z.@z",
+      "S...",
+      "P..C",
+      ".~.l",
+      "BB.."
     ],
-    "length": 5,
     "scripts": [
       "Base.Trailer61Airflyte",
       "Base.Trailer61Astrodome",
       "Base.TrailerHomeHartman"
-    ],
-    "banks": [
-      "LS..F",
-      ".C.Bb"
     ]
   },
   {
     "id": "Base.TrailerM128van",
     "key": "depot",
-    "cell": [
-      90,
-      47
+    "block": 22,
+    "theme": "Welding and parts stores",
+    "floor": 24,
+    "rug": 1,
+    "plan": [
+      "J@.K",
+      "W..N",
+      "W...",
+      "X.J.",
+      "...J",
+      ".T..",
+      "C..L",
+      ".~..",
+      "..MM"
     ],
-    "length": 9,
     "scripts": [
       "Base.TrailerM128van",
       "Base.TrailerM129van"
-    ],
-    "banks": [
-      "LAC..C..W",
-      ".C.C...MM"
     ]
   },
   {
     "id": "Base.TrailerTSMega",
     "key": "warehouse",
-    "cell": [
-      90,
-      48
+    "block": 23,
+    "theme": "Three stock aisles and dispatch office",
+    "floor": 29,
+    "rug": 6,
+    "rearFloor": 52,
+    "rearRow": 10,
+    "plan": [
+      "Q.@.Q",
+      "C.C.C",
+      ".....",
+      "J.J.J",
+      ".....",
+      "C.C.C",
+      ".....",
+      "Q.Q.Q",
+      ".....",
+      "D..E.",
+      ".~..V",
+      "B..TL",
+      "B...."
     ],
-    "length": 13,
     "scripts": [
       "Base.TrailerTSMega"
-    ],
-    "banks": [
-      "LCC..C.T.C..W",
-      ".C..C.C.C..Bb"
     ]
   },
   {
     "id": "Base.Trailercamperscamp",
     "key": "camper",
-    "cell": [
-      90,
-      49
+    "block": 24,
+    "theme": "Compact kitchenette",
+    "floor": 49,
+    "rug": 2,
+    "plan": [
+      "@f",
+      ".U",
+      "~L",
+      "MM"
     ],
-    "length": 4,
     "scripts": [
       "Base.Cortado65CriticalBrew",
       "Base.Cortado65CriticalBrewStock",
@@ -502,54 +616,69 @@
       "Base.Trailer87Scamp13",
       "Base.Trailer87Scamp16",
       "Base.Trailercamperscamp"
-    ],
-    "banks": [
-      "LF..",
-      "..MM"
     ]
   },
   {
     "id": "Base.Trailermovingbig",
     "key": "mover",
-    "cell": [
-      90,
-      50
+    "block": 25,
+    "theme": "Furniture blankets and packing table",
+    "floor": 46,
+    "rug": 3,
+    "plan": [
+      ".@.C",
+      "T..C",
+      ".J..",
+      ".~.L",
+      "MM.."
     ],
-    "length": 5,
     "scripts": [
       "Base.Trailermovingbig"
-    ],
-    "banks": [
-      "LCC..",
-      "..CMM"
     ]
   },
   {
     "id": "Base.Trailersemi",
     "key": "logistics",
-    "cell": [
-      90,
-      51
+    "block": 26,
+    "theme": "Dispatch desk and pallet lanes",
+    "floor": 30,
+    "rug": 6,
+    "rearFloor": 42,
+    "rearRow": 9,
+    "plan": [
+      ".@..",
+      "D..E",
+      "Q..C",
+      "....",
+      "CC..",
+      "....",
+      "..JJ",
+      "....",
+      "F..S",
+      ".~.L",
+      ".BB.",
+      "...."
     ],
-    "length": 12,
     "scripts": [
       "Base.TrailerM747lowbed",
       "Base.Trailersemi",
       "Rotators.SemiTruckBox"
-    ],
-    "banks": [
-      "L.CC..T.S..W",
-      ".C.C..C...Bb"
     ]
   },
   {
     "id": "Base.chevystepvan",
     "key": "service",
-    "cell": [
-      90,
-      52
+    "block": 27,
+    "theme": "Mobile repair bench",
+    "floor": 24,
+    "rug": 1,
+    "plan": [
+      "X@C",
+      "W..",
+      "W.L",
+      ".~.",
+      "MM."
     ],
-    "length": 5,
     "scripts": [
       "Base.85chevyStepVan",
       "Base.85chevyStepVanBlacksmith",
@@ -584,38 +713,46 @@
       "Base.93vanduramassgenfacvo",
       "Base.93vanduraspiffo",
       "Base.chevystepvan"
-    ],
-    "banks": [
-      "LTC..",
-      ".C.MM"
     ]
   },
   {
     "id": "Base.chevystepvanswat",
     "key": "tactical",
-    "cell": [
-      91,
-      46
+    "block": 28,
+    "theme": "Field radio and kit locker",
+    "floor": 20,
+    "rug": 1,
+    "plan": [
+      "R.@",
+      "K.J",
+      "..L",
+      "M~.",
+      "M.."
     ],
-    "length": 5,
     "scripts": [
       "Base.85chevyStepVanSWAT",
       "Base.97bushmaster",
       "Base.chevystepvanswat"
-    ],
-    "banks": [
-      "LA..C",
-      ".C.MM"
     ]
   },
   {
     "id": "Base.f700box",
     "key": "mechanic",
-    "cell": [
-      91,
-      47
+    "block": 29,
+    "theme": "Garage with paired workbenches",
+    "floor": 24,
+    "rug": 6,
+    "rearFloor": 40,
+    "rearRow": 6,
+    "plan": [
+      "X.@X",
+      "W..W",
+      "W..W",
+      "....",
+      "I..L",
+      ".~..",
+      "..MM"
     ],
-    "length": 7,
     "scripts": [
       "Base.87fordF700box",
       "Base.87macktruckbox",
@@ -625,56 +762,69 @@
       "Base.SC_FordF700Greenes",
       "Base.SC_FordF700MacTools",
       "Base.f700box"
-    ],
-    "banks": [
-      "LCC.T..",
-      ".C.C.MM"
     ]
   },
   {
     "id": "Base.isoContainer2",
     "key": "container",
-    "cell": [
-      91,
-      48
+    "block": 30,
+    "theme": "Salvage stacks and a side bunk",
+    "floor": 47,
+    "rug": 1,
+    "plan": [
+      "C@J",
+      "C..",
+      ".~M",
+      "..M",
+      "X..",
+      "T.L"
     ],
-    "length": 6,
     "scripts": [
       "Base.isoContainer2",
       "Base.isoContainer4"
-    ],
-    "banks": [
-      "LCC.C.",
-      ".C..MM"
     ]
   },
   {
     "id": "Base.isuzubox",
     "key": "delivery",
-    "cell": [
-      91,
-      49
+    "block": 31,
+    "theme": "Chilled delivery and paperwork",
+    "floor": 15,
+    "rug": 2,
+    "plan": [
+      "@.Y",
+      "D.F",
+      "T..",
+      ".~L",
+      ".MM"
     ],
-    "length": 5,
     "scripts": [
       "Base.ATA_Luton",
       "Base.isuzubox",
       "Base.isuzuboxelec",
       "Base.isuzuboxfood"
-    ],
-    "banks": [
-      "LC.T.",
-      ".C.MM"
     ]
   },
   {
     "id": "Base.schoolbus",
     "key": "library",
-    "cell": [
-      91,
-      50
+    "block": 32,
+    "theme": "Reading islands between bookshelves",
+    "floor": 41,
+    "rug": 3,
+    "rearFloor": 45,
+    "rearRow": 7,
+    "plan": [
+      "Q.@Q",
+      "Q..Q",
+      "....",
+      ".T..",
+      "...T",
+      "Q..Q",
+      "..~.",
+      ".B.L",
+      ".B.P"
     ],
-    "length": 9,
     "scripts": [
       "Base.87fordB700military",
       "Base.87fordB700prison",
@@ -683,45 +833,44 @@
       "Base.prisonbus_jefferson",
       "Base.prisonbus_meade",
       "Base.schoolbus"
-    ],
-    "banks": [
-      "LT.T..C.W",
-      ".C.T...Bb"
     ]
   },
   {
     "id": "Base.schoolbusshort",
     "key": "scout",
-    "cell": [
-      91,
-      51
+    "block": 33,
+    "theme": "Map table and scout gear",
+    "floor": 52,
+    "rug": 7,
+    "plan": [
+      ".@P",
+      "T.C",
+      "...",
+      "..K",
+      ".~.",
+      "MML"
     ],
-    "length": 6,
     "scripts": [
       "Base.87rtsbusshort",
       "Base.schoolbusshort"
-    ],
-    "banks": [
-      "L.T.C.",
-      ".C..MM"
     ]
   },
   {
     "id": "Rotators.SemiTruck",
     "key": "sleeper",
-    "cell": [
-      91,
-      52
+    "block": 34,
+    "theme": "Cab sleeper with a crosswise mattress",
+    "floor": 44,
+    "rug": 6,
+    "plan": [
+      "@L",
+      "~f",
+      "MM"
     ],
-    "length": 3,
     "scripts": [
       "Base.ATAPetyarbuiltSleeper",
       "Base.ATAPetyarbuiltSleeperLong",
       "Rotators.SemiTruck"
-    ],
-    "banks": [
-      "L.T",
-      ".MM"
     ]
   }
 ]

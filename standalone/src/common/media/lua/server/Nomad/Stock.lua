@@ -1,4 +1,4 @@
--- Native room-specific loot rolls. Each plan has a crate below the lamp.
+-- Native room-specific loot rolls. Each plan includes a dedicated supply crate.
 if isClient() or isServer() then return end
 require "Items/Distributions"
 local stock = {

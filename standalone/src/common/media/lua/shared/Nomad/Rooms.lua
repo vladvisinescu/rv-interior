@@ -1,8 +1,13 @@
--- One cell per family. Slots are permanent even if a vehicle later unloads.
+-- Shared map cells hold at most four families. Only a room ticket owns a slot.
 local Rooms = {}
 local scripts, cells, families = {}, {}, {}
+local function cellKey(x,y)
+    return math.floor(x/256) * 1000 + math.floor(y/256)
+end
 for _, plan in ipairs(require "Nomad/Registry") do
-    cells[plan.cx * 1000 + plan.cy] = plan
+    local id = cellKey(plan.x, plan.y)
+    cells[id] = cells[id] or {}
+    table.insert(cells[id], plan)
     families[plan.name] = plan
     for _, script in ipairs(plan.scripts) do scripts[script] = plan end
 end
@@ -11,17 +16,20 @@ function Rooms.family(script) return scripts[script] end
 
 function Rooms.locate(x, y, z)
     if z ~= -1 then return nil end
-    local plan = cells[math.floor(x/256) * 1000 + math.floor(y/256)]
-    if not plan then return nil end
-    local dx, dy = x % 256 - 4, y % 256 - 1
-    if dx < 0 or dy < 0 or dx >= 243 or dy >= 240 + plan.height
-        or dx % 60 >= 3 or dy % 60 >= plan.height then return nil end
-    return plan, 1 + math.floor(dx/60) + 5 * math.floor(dy/60)
+    local candidates = cells[cellKey(x, y)]
+    if not candidates then return nil end
+    for _, plan in ipairs(candidates) do
+        local dx, dy, step = x-plan.x, y-plan.y, plan.step
+        if dx >= 0 and dy >= 0 and dx < 5*step and dy < 5*step
+            and dx % step < plan.width and dy % step < plan.height then
+            return plan, 1 + math.floor(dx/step) + 5 * math.floor(dy/step)
+        end
+    end
 end
 
 function Rooms.address(plan, slot)
-    return {x=plan.cx*256 + 4 + 60*((slot-1)%5) + plan.door + 0.5,
-        y=plan.cy*256 + 1 + 60*math.floor((slot-1)/5) + 0.5, z=-1}
+    return {x=plan.x + plan.step*((slot-1)%5) + plan.door + 0.5,
+        y=plan.y + plan.step*math.floor((slot-1)/5) + 0.5, z=-1}
 end
 
 function Rooms.find(book, name, slot)

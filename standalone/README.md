@@ -34,12 +34,45 @@ deploy the old fork and must stay out of this workflow.
   numbers count registrations and generated data, not playable vehicles tested.
   The double-decker has one floor in this prototype. The slot limit is permanent
   per group and new worlds do not import historical assignments.
-- 35 new designs use left and right furniture rows in `vehicles.json`. Read
-  from the entrance toward the rear. A dot leaves the tile clear. L puts a red
-  lamp on a crate, C a crate, F a fridge, A a locker, T a table, W a counter,
-  S a sink, Bb a bed and MM a mattress. The middle aisle stays clear.
+- 35 new rooms use 16 footprints, from a 2×3 cab sleeper to a 5×13 warehouse.
   Each design has a different native crate loot table. Complete Repair and
   Ford use the custom layouts and inventories described below.
+
+## Layout authoring
+
+Read each plan in `vehicles.json` from north to south. Use one character per
+tile. The entry and switch (`@`) go on the north wall. A dot leaves the tile
+clear and `~` places walkable shag carpet. The floor index is for the game's
+interior floor tileset. Optional rearRow (one-based) changes to rearFloor.
+The build flood-fills the open floor, checks fixture access, points directional
+items into the aisle and verifies paired footprints. The palette lives in
+`designs.py`. Add new symbols there and check their native tile properties.
+
+| Use | Symbols |
+| --- | --- |
+| Sleep | MM mattress, BB bed, GG stretcher, HH hospital bed |
+| Workshop | WW workbench, X rolling tool cabinet, J metal crate |
+| Storage | C crate, N military crate, K locker, Q oak shelves, D file cabinet |
+| Lighting | L red lamp on a crate, l red lamp on a table |
+| Kitchen | S sink, I industrial sink, U microwave, O oven, F fridge, f mini fridge, Y freezer, V water dispenser, t counter |
+| Other | T table, A first aid counter, E computer, R ham radio, Z chemical toilet, z washer, P flowers, p orange plant, a arcade |
+
+## Size and placement
+
+Each family reuses one basement template for 25 distinct locations. The 35
+new groups occupy nine surface cells, up to four stable numbered blocks per
+cell. Each block contains a 5×5 grid at 28-tile intervals. Do not renumber
+blocks. The two fixed designs retain their dedicated cells and 60-tile spacing.
+The map load script expands one row per family into the full spawn table.
+No shell is shared at the same coordinates. Build and room indexing tests
+check for overlaps, empty borders, independent claims and incorrect landings.
+
+The positions changed from the first prototype. Start a fresh test world.
+Check for light or sound leaking between nearby basements, nearby roofs
+appearing during cutaways and power reaching another vehicle in-game.
+The access checks model floor space and facing, not native interaction rules.
+Confirm paired objects, workbench use, appliances, light color and both
+directions of travel before considering an active installation.
 
 ## Source boundaries
 
