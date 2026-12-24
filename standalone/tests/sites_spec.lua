@@ -45,3 +45,16 @@ for id in pairs(definitions) do
 end
 assert(families==37 and book.sequence==925)
 print("925 distinct claims match map sites, every floor tile and perimeter checked")
+dofile("common/media/maps/vehicle_interior_basements/objects.lua")
+assert(#objects==37)
+for _,site in ipairs(sites) do
+    local count=0
+    local plan=rooms.locate(site.x,site.y,-1)
+    for _,zone in ipairs(objects) do
+        assert(zone.type=="NoPower" and zone.z==0)
+        if zone.x<=site.x and zone.y<=site.y and zone.x+zone.width>=site.x+plan.width
+            and zone.y+zone.height>=site.y+plan.height then count=count+1 end
+    end
+    assert(count==1)
+end
+print("Each room has exactly one mains power exclusion zone")

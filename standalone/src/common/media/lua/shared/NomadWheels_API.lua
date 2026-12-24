@@ -1,4 +1,5 @@
 local rooms = require "Nomad/Rooms"
+local battery = require "Nomad/Battery"
 local api = {API_VERSION="2.0.0"}
 local listeners = {}
 local capabilities = {
@@ -33,7 +34,9 @@ local function snapshot(plan, slot)
 end
 function api.getVehicleSnapshot(vehicle)
     if not vehicle then return nil, "no_vehicle" end
-    local script = vehicle:getScript():getFullName()
+    local definition = vehicle:getScript()
+    if not definition then return nil, "unloaded" end
+    local script = definition:getFullName()
     local plan = rooms.family(script)
     if not plan then return nil, "unsupported_vehicle" end
     local slot, err = rooms.ticket(ModData.get("NomadWheels.Rooms") or {}, plan, vehicle:getModData())
@@ -51,18 +54,22 @@ function api.getPlayerContext(player)
 end
 
 function api.getConnectedPowerSnapshot(vehicle)
-    if vehicle and vehicle:getSquare() then
-        local lead = not vehicle:getPartById("Battery") and vehicle:getVehicleTowedBy()
-        local source = lead or vehicle
-        local part = source:getPartById("Battery")
-        if source:getSquare() and part and part:getInventoryItem() then
-            return {freshness="loaded", source=lead and "tow_battery" or "vehicle_battery",
-                    batteryPercent=math.floor(100*source:getBatteryCharge()+0.5)}
+    local item,kind,charge = battery.connected(vehicle)
+    if not item then return {freshness="unavailable"} end
+    return {freshness="loaded",source=kind,batteryPercent=math.floor(100*charge+0.5)}
+end
+function api.getPowerSnapshot(state)
+    local current = state and api.getPlayerContext(getPlayer())
+    if current and current.vehicleName==state.vehicleName and current.interiorInstance==state.interiorInstance then
+        local row=rooms.find(ModData.get("NomadWheels.Rooms") or {},current.vehicleName,current.interiorInstance)
+        local power=row and row.power
+        if power then
+            return {freshness="loaded",source=power.source,reservePercent=math.floor(100*power.remaining+0.5),
+                load=power.load or 0, powered=power.remaining>0}
         end
     end
-    return {freshness="unavailable"}
+    return {freshness="unavailable",source="interior_reserve"}
 end
-function api.getPowerSnapshot() return {freshness="unavailable", source="interior_reserve"} end
 function api.identifyGenerator() return nil end
 
 function api.on(event, id, callback)

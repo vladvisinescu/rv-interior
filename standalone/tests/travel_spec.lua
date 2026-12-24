@@ -9,7 +9,7 @@ local function hook(name)
     return {Add=function(f) assert(not hooks[name]) hooks[name]=f end,
         Remove=function(f) if hooks[name] == f then hooks[name]=nil end end}
 end
-Events={OnTick=hook("tick"),OnFillWorldObjectContextMenu=hook("menu"),
+Events={EveryOneMinute=hook("minute"),OnPlayerDeath=hook("death"),OnTick=hook("tick"),OnFillWorldObjectContextMenu=hook("menu"),
     OnGameStart={Add=function(f) hooks[#hooks+1]=f end}}
 isServer=no
 isClient=no
@@ -43,27 +43,48 @@ end
 assert(count==178 and not rooms.family("Base.StepVanMadeUp"))
 local x,y,z=312.5,999.5,0
 local loaded, data,locked, speed, seat, chased, notices=true,{},false,0,nil,0,0
-local square={getX=function()return math.floor(x)end,getY=function()return math.floor(y)end,
+local actorData,seatVehicle,queue,blocked={},nil,{queue={}},false
+local wheel={slices={},isReallyVisible=no}
+function wheel:isEmpty() return #self.slices==0 end
+function wheel:addSlice(...) self.slices[#self.slices+1]={...} end
+getPlayerRadialMenu=fixed(wheel)
+getTexture=fixed("texture")
+ISTimedActionQueue={getTimedActionQueue=fixed(queue),isPlayerDoingAction=no}
+local gameHours=12
+getGameTime=fixed({getWorldAgeHours=function()return gameHours end})
+getCell=fixed({getGridSquare=nilValue})
+local square={isFree=function() return not blocked or z==-1 end,
+    getFire=nilValue,isWaterSquare=no,getVehicleContainer=nilValue,getMovingObjects=fixed({size=zero}),
+    getX=function()return math.floor(x)end,getY=function()return math.floor(y)end,
     getZ=function()return z end,TreatAsSolidFloor=fixed(true),
     getRoom=function() if z==-1 then return {getName=fixed("nomad_repair"),getLightSwitches=nilValue} end end}
 local p={getX=function() return x end,getY=function() return y end,getZ=function() return z end,
-    isDead=no,getVehicle=nilValue,isBlockMovement=no,getPlayerNum=zero,getOnlineID=fixed(19),
+    isDead=no,getModData=fixed(actorData),getVehicle=function()return seatVehicle end,isBlockMovement=no,getPlayerNum=zero,getOnlineID=fixed(19),
     getCurrentSquare=function() if loaded then return square end end,
     getSpottedList=fixed({size=zero}),getStats=fixed({getNumChasingZombies=function()return chased end}),
     Say=function() notices=notices+1 end,teleportTo=function(_,a,b,c)x,y,z=a,b,c end}
 local id=55
-local vehicle={getX=fixed(312),getY=fixed(999),getSquare=fixed({getZ=zero}),
+local doorLocked,hatch,seatBlocked=false,"DoorRear",false
+local door={isLocked=function()return doorLocked end,isOpen=no}
+local part={getId=function()return hatch end,getDoor=fixed(door)}
+local mechanical,charge=888,0.73
+local item={getID=fixed(289),setUsedDelta=function(_,v)charge=v end}
+local vehicle={getMechanicalID=function()return mechanical end,getPassengerPosition=nilValue,
+    getVehicleTowedBy=nilValue,getPassengerDoor=nilValue,getSeat=zero,
+    isExitBlocked=function()return seatBlocked end,getX=fixed(312),getY=fixed(999),getSquare=fixed({getZ=zero}),
     getModData=fixed(data),getId=function()return id end,
     getScript=fixed({getFullName=fixed("Base.85chevyStepVanTheCompleteRepair")}),
-    getUseablePart=fixed({getId=fixed("DoorRear")}),isTrunkLocked=function()return locked end,
+    getUseablePart=fixed(part),isTrunkLocked=function()return locked end,
     getCurrentSpeedKmHour=function()return speed end,getMaxPassengers=fixed(1),getCharacter=function()return seat end,
-    getBatteryCharge=fixed(0.73),getPartById=function(_,key)
-        if key=="Battery" then return {getInventoryItem=fixed({})} end
+    getBatteryCharge=function()return charge end,getPartById=function(_,key)
+        if key=="Battery" then return {getInventoryItem=fixed(item)} end
         if key=="GasTank" then return {getContainerCapacity=fixed(100),getContainerContentAmount=fixed(41)} end
     end}
 getPlayer=fixed(p)
 getVehicleById=fixed(vehicle)
-ISVehicleMenu={getVehicleToInteractWith=fixed(vehicle)}
+ISVehicleMenu={getVehicleToInteractWith=fixed(vehicle),
+    onExit=function(who,n) assert(who==p and n==0) queue.queue={true} end,
+    showRadialMenu=function() wheel.slices={{"native"}} end}
 local actions,road
 if mods then actions=dofile(mods.."/RadialReach/42/media/lua/client/RadialReach/RVInterior.lua") end
 local api=require "NomadWheels_API"
@@ -87,6 +108,7 @@ seat={} assert(not api.requestEnter(p,target)) seat=nil
 speed=3 assert(not api.requestEnter(p,target)) speed=0
 chased=1 assert(not api.requestEnter(p,target)) chased=0
 id=56 assert(not api.requestEnter(p,target)) id=55
+mechanical=887 assert(not api.requestEnter(p,target)) mechanical=888
 assert(not book and not hooks.tick)
 if actions then
     local entry=assert(actions.forOpening(p,{}))
@@ -98,6 +120,7 @@ assert(not api.getExitEligibility(p))
 hooks.tick()
 local room=assert(api.getPlayerContext(p))
 assert(room.interiorInstance==1 and not hooks.tick)
+if road then assert(road.update(p,2000).reserve==73) end
 assert(not api.requestExit(p,{vehicleName=room.vehicleName,interiorInstance=2}))
 if actions then
     local exit=assert(actions.forOpening(p,{}))
@@ -130,6 +153,78 @@ assert(phases[#phases]=="exit_recovered" and not hooks.tick)
 assert(api.requestExit(p,api.getExitEligibility(p)))
 hooks.tick()
 assert(z==0 and not hooks.tick)
+-- A captured wheel is intentionally not displayed, but must keep native slices.
+seatVehicle,seat=vehicle,p
+seatBlocked=true assert(not api.getEntryEligibility(p)) seatBlocked=false
+ISVehicleMenu.showRadialMenu(p)
+assert(#wheel.slices==2 and wheel.slices[1][1]=="native" and wheel.slices[2][1]=="UI_Nomad_Enter")
+local slice=wheel.slices[2]
+slice[3](slice[4],slice[5],slice[6])
+hooks.tick()
+assert(z==0 and #queue.queue==1 and not actorData.nomadTransit)
+seatVehicle,seat,queue.queue=nil,nil,{}
+chased=1 hooks.tick() chased=0
+assert(not hooks.tick and z==0,"A chase started during the native exit")
+seatVehicle,seat=vehicle,p
+Vector3f={new=fixed({})}
+vehicle.getPassengerPosition=fixed({})
+vehicle.getPassengerPositionWorldPos=fixed({x=fixed(x),y=fixed(y)})
+p.DistToSquared=zero
+assert(api.requestEnter(p,api.getEntryEligibility(p)))
+ISVehicleMenu.getVehicleToInteractWith=nilValue
+seatVehicle,seat,queue.queue=nil,nil,{}
+hooks.tick()
+assert(z==-1 and actorData.nomadTransit.enter)
+ISVehicleMenu.getVehicleToInteractWith=fixed(vehicle)
+-- Quit during travel. Resume using only the verified room and serial.
+for _,fn in ipairs(hooks) do fn() end
+hooks.tick()
+assert(not actorData.nomadTransit and not hooks.tick and z==-1)
+y=y+2
+for _,fn in ipairs(hooks) do fn() end
+assert(y==13827.5 and api.getExitEligibility(p) and not hooks.tick)
+blocked=true
+assert(api.requestExit(p,api.getExitEligibility(p)))
+hooks.tick() hooks.tick()
+assert(z==-1 and y==13827.5 and not hooks.tick)
+blocked=false
+-- Recycled ID, same model, another slot. Find the original ticket at the car instead.
+local impostor=setmetatable({getModData=fixed({})},{__index=vehicle})
+local owner=rooms.family(room.vehicleName)
+assert(rooms.claim(book,owner,impostor:getModData())==2)
+getVehicleById=fixed(impostor)
+id=212
+local paid=rooms.find(book,owner.name,1).power
+paid.spent=0.11
+getCell=fixed({getGridSquare=function(_,cx,cy,cz)
+    if cx==312 and cy==999 and cz==0 then return {getVehicleContainer=fixed(vehicle)} end
+end})
+assert(api.requestExit(p,api.getExitEligibility(p)))
+hooks.tick()
+assert(z==0 and math.abs(charge-0.62)<0.0001 and paid.spent==0)
+getCell=fixed({getGridSquare=nilValue})
+-- No vehicle at the old location. Bound the wait and retain the outstanding debit.
+assert(api.requestEnter(p,api.getEntryEligibility(p)))
+hooks.tick()
+local unpaid=rooms.find(book,owner.name,1).power
+unpaid.spent=0.02
+assert(api.requestExit(p,api.getExitEligibility(p)))
+hooks.tick() assert(hooks.tick)
+now=now+3100 hooks.tick()
+assert(not hooks.tick and unpaid.spent==0.02 and z==0)
+getVehicleById=fixed(vehicle)
+assert(api.requestEnter(p,api.getEntryEligibility(p)))
+hooks.tick()
+assert(math.abs(charge-0.60)<0.0001)
+assert(api.requestExit(p,api.getExitEligibility(p)))
+hooks.tick()
+print("Recycled session ID, parking lookup, missing vehicle and deferred debit passed")
+hatch="DoorFrontRight"
+local side=assert(api.getEntryEligibility(p))
+doorLocked=true assert(not api.requestEnter(p,side)) doorLocked=false
+hatch="EngineDoor" assert(not api.getEntryEligibility(p))
+hatch="DoorRear" assert(not api.requestEnter(p,side))
+print("Seated radial, interrupted dismount, side door, recovery and reload passed")
 getNumActivePlayers=fixed(2)
 assert(not api.getEntryEligibility(p))
 getNumActivePlayers=fixed(1)

@@ -2,6 +2,7 @@
   "UI_Nomad_Leave": "Step outside",
   "UI_Nomad_Enter": "Enter vehicle interior",
   "UI_Nomad_Blocked": "I can't get through right now.",
+  "UI_Nomad_MissingVehicle": "My vehicle is missing. I returned to the last parking spot.",
   "UI_Nomad_TravelFailed": "The destination failed to load. Check the Nomad Wheels log for my last position.",
   "UI_Nomad_Returned": "I couldn't get through. I'm back where I started."
 }

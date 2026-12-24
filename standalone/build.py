@@ -72,7 +72,7 @@ def generate(media):
     directory.mkdir(parents=True)
     (media / "binmap").mkdir()
     (directory / "map.info").write_text("title=Nomad Wheels Interiors\nlots=Muldraugh, KY\nfixed2x=true\n")
-    (directory / "objects.lua").write_text("objects = {}\n")
+    zones = ["objects = {"]
     groups = json.loads((HERE / "vehicles.json").read_text())
     ids, designs, reserved = set(), set(), set()
     roofs = {}
@@ -91,6 +91,8 @@ def generate(media):
         data = template_bytes(tiles, w, h, room)
         (media / "binmap" / (room + ".pzby")).write_bytes(data)
         x, y = cx*256+x0, cy*256+y0
+        # IsoGridSquare.isNoPower checks zones at z=0 even from a basement.
+        zones.append(f'    {{name="",type="NoPower",x={x},y={y},z=0,width={4*step+w},height={4*step+h}}},')
         locations.append(f'place("{room}",{x},{y},{step},{w+1},{h+1})')
         roof = roofs.setdefault(cell, {})
         for n in range(25):
@@ -109,6 +111,7 @@ def generate(media):
         index.append(f'    {{name="{g["id"]}",room="{room}",x={x},y={y},step={step},'
                      f'width={w},height={h},door={door},scripts={{{aliases}}}}},')
     assert len(roofs) == 11 and len(ids) == 178 and len(locations) == 37
+    (directory / "objects.lua").write_text("\n".join(zones + ["}", ""]))
     for cell, roof in roofs.items():
         for filename, content in cell_bytes(cell, roof, [], "unused").items():
             (directory / filename).write_bytes(content)

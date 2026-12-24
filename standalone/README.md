@@ -22,14 +22,20 @@ deploy the old fork and must stay out of this workflow.
 
 ## What's included
 
-- A new room registry, durable vehicle tickets, single-player travel, two sandbox
-  options, a world context menu and a controller prompt guard for 42.23.0.
-  Only standing at a usable rear door is implemented. Both the context menu
-  and Knox Deck recheck the selected vehicle immediately before entry.
-- The public NomadWheelsAPI v2 name and transition channel. Each read produces
-  a fresh snapshot. Battery readings require a loaded vehicle. There is no
-  interior battery drain or generator simulation yet. Generator identification
-  is not advertised. The terminal event `exit_failed` means both journeys failed.
+- A room registry, durable vehicle tickets, single-player travel, two sandbox
+  options, world and vehicle radial actions, and a controller prompt guard.
+  Entry checks the usable hatch or side door, a passenger access area or a
+  doorless trailer's cargo area. From a seat the vehicle wheel first runs the
+  normal dismount action. The car, seat exit, player, hazards and locks are
+  checked again before the room is claimed. A cancelled exit leaves you outside
+  or in your seat. Knox Deck can capture the same action on its vehicle wheel.
+- A blocked landing tries a clear adjacent tile without crossing a wall, door,
+  room boundary or window. If that fails, travel retries the origin. A saved
+  transition is replayed only against its room ticket. An ordinary save inside
+  keeps its position. A missing vehicle allows return to the last safe parking
+  spot after a short wait. The terminal event exit_failed means both trips failed.
+- NomadWheelsAPI v2 provides vehicle readings, occupied room reserve and transition
+  events. The mod creates no generator object and advertises no generator identity.
 - 178 exact script IDs, 37 designs and 25 independent slots per group. These
   numbers count registrations and generated data, not playable vehicles tested.
   The double-decker has one floor in this prototype. The slot limit is permanent
@@ -37,6 +43,24 @@ deploy the old fork and must stay out of this workflow.
 - 35 new rooms use 16 footprints, from a 2×3 cab sleeper to a 5×13 warehouse.
   Each design has a different native crate loot table. Complete Repair and
   Ford use the custom layouts and inventories described below.
+
+## Battery and appliances
+
+The player's vehicle supplies the room. A trailer without a battery part
+uses the tow vehicle. An empty battery slot supplies nothing. Each block has
+a NoPower zone at surface level because 42.23 checks mains exclusions there
+even for basement tiles. Only the occupied room's chunks receive a temporary
+power position in the reserved margin. Exit or death removes that position.
+Validate native lighting, appliance operation and neighbouring rooms in game.
+
+Once per game minute, read each loaded appliance's native generator load
+and debit elapsed world time against the room reserve. A steady 0.1 load
+uses a full battery in 24 game hours. This is an initial balance choice.
+No load means no drain. Simulation pauses outside and while the game is closed.
+On return, subtract usage from the current charge of the same battery item.
+The vehicle session ID is a lookup hint. The permanent ticket must match.
+If the vehicle is absent, retry on the next entry. If the battery is still
+absent or different then, drop the old draw to protect the replacement.
 
 ## Layout authoring
 
@@ -98,11 +122,11 @@ root fork, reference trees, tests, tooling and evidence out of Workshop content.
 2. Exercise Doe Valley Departure with its Complete Repair van. Verify the B1
    landing, six crates, bed, radio, cabinet, return location and stock after reload.
    Exercise the Ford C1 entry and cabinet separately.
-3. Test remaining access routes, including seated entry and vehicles without a
-   conventional rear hatch. Test a blocked exterior return, a failed load, a
+3. Test seated entry, side doors and trailers without a rear hatch. Test a blocked exterior return, a failed load, a
    second vehicle of the same model, and quitting inside. Check the native
    controller and mouse paths, icons, ZomBoy radar and power behavior.
-4. Finish power and safe placement, then repeat in a separate Deck test profile
+4. Compare appliance draw against the battery after exit, repeat with
+   a towed trailer and a flat battery, then test in a separate Deck profile
    at 1280×800. Keep Living World on its current build during testing.
 5. Review the final asset inventory and prepare original Workshop artwork and
    listing copy based on tested coverage. Only the validated standalone output
