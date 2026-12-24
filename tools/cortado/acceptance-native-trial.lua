@@ -26,7 +26,7 @@ local function wait(label,seconds,ready,done)
  local p=guard();local began=getTimestampMs();local ended=false;local tick
  local function stop(reason)
   if ended then return end;ended=true;Events.OnTick.Remove(tick);S.pending=nil
-  if S.returnListener then RVInteriorAPI.off('RVInterior.transition','cortado.acceptance69');S.returnListener=nil end
+  if S.returnListener then NomadWheelsAPI.off('NomadWheels.transition','cortado.acceptance69');S.returnListener=nil end
   if getWorld():getWorld()==WORLD and getPlayer()==p then setGameSpeed(0) end
   if reason then log('CHECK_FAILED',label,reason) end
  end
@@ -92,7 +92,7 @@ local function roomContents()
  return result,fridge
 end
 function S.prepare()
- local p=guard();assert(not state().phase and not p:getVehicle() and not RVInteriorAPI.getPlayerContext(p))
+ local p=guard();assert(not state().phase and not p:getVehicle() and not NomadWheelsAPI.getPlayerContext(p))
  for x=10625,10635 do for y=9939,9947 do
   local q=getSquare(x,y,0);assert(q and q:isOutside() and q:isFree(false),'Fixture pad not clear')
  end end
@@ -113,7 +113,7 @@ function S.prepare()
 end
 function S.enter()
  local p=guard();local s=state();local v=assert(findVehicle(),'Owned exterior unloaded')
- assert(not S.pending and not p:getVehicle() and not RVInteriorAPI.getPlayerContext(p))
+ assert(not S.pending and not p:getVehicle() and not NomadWheelsAPI.getPlayerContext(p))
  local point=v:areaPositionWorld(v:getScript():getAreaById('TruckBed'));local tries=0
  local function position()
   p:teleportTo(point:getX()+(tries%5-2)*.35,point:getY()+(math.floor(tries/5)-2)*.35,0)
@@ -121,24 +121,24 @@ function S.enter()
  end
  position()
  wait('REAR_ELIGIBILITY',20,function()
-  local target=RVInteriorAPI.getEntryEligibility(p)
+  local target=NomadWheelsAPI.getEntryEligibility(p)
   if target and target.scriptName==v:getScriptName() then return true end
   if tries<25 then position() end;return false
  end,function()
-  local target=assert(RVInteriorAPI.getEntryEligibility(p));assert(ISVehicleMenu.getVehicleToInteractWith(p)==v)
-  local accepted,why=RVInteriorAPI.requestEnter(p,target);assert(accepted,why)
+  local target=assert(NomadWheelsAPI.getEntryEligibility(p));assert(ISVehicleMenu.getVehicleToInteractWith(p)==v)
+  local accepted,why=NomadWheelsAPI.requestEnter(p,target);assert(accepted,why)
   wait('OWNED_ROOM_LOADED',45,function()
-   local r=RVInteriorAPI.getPlayerContext(p);if not r then return false end
-   local power=RVInteriorAPI.getPowerSnapshot(r)
+   local r=NomadWheelsAPI.getPlayerContext(p);if not r then return false end
+   local power=NomadWheelsAPI.getPowerSnapshot(r)
    return power and power.freshness=='loaded' and power.reservePercent>0
   end,function()
-   local r=assert(RVInteriorAPI.getPlayerContext(p));assert(r.vehicleName=='Base.Trailercamperscamp')
+   local r=assert(NomadWheelsAPI.getPlayerContext(p));assert(r.vehicleName=='Base.Trailercamperscamp')
    if s.room then assert(equal(s.room,{vehicleName=r.vehicleName,interiorInstance=r.interiorInstance}),'Room rerolled') end
    s.room={vehicleName=r.vehicleName,interiorInstance=r.interiorInstance}
    local _,fridge=roomContents();assert(fridge,'Cortado fridge not present')
    if not s.roomBefore then
     assert(fridge:AddItem('Base.Bandage'));assert(fridge:AddItem('Base.Hammer'))
-    s.roomBefore=roomContents();s.roomPower=RVInteriorAPI.getPowerSnapshot(r).reservePercent
+    s.roomBefore=roomContents();s.roomPower=NomadWheelsAPI.getPowerSnapshot(r).reservePercent
     local record=roomRecord();s.roomScript=record.vehicleScript;s.roomFurniture=record.cortadoFurnitureVersion
     assert(s.roomScript==s.before.script and s.roomFurniture==1,'Room finishing/identity not committed')
     s.phase='inside_cold_ready'
@@ -153,11 +153,11 @@ function S.enter()
 end
 function S.checkInside()
  local p=guard();local s=state();assert(s.phase=='inside_cold_ready','No saved occupied baseline')
- local r=assert(RVInteriorAPI.getPlayerContext(p),'Player did not reload inside')
+ local r=assert(NomadWheelsAPI.getPlayerContext(p),'Player did not reload inside')
  assert(r.vehicleName==s.room.vehicleName and r.interiorInstance==s.room.interiorInstance,'Occupied room changed')
  assert(equal(s.roomBefore,roomContents()),'Room container items changed across cold restart')
  local record=roomRecord();assert(record.vehicleScript==s.roomScript and record.cortadoFurnitureVersion==s.roomFurniture)
- local power=RVInteriorAPI.getPowerSnapshot(r);assert(power.freshness=='loaded' and power.reservePercent>0 and power.reservePercent<=s.roomPower+1)
+ local power=NomadWheelsAPI.getPowerSnapshot(r);assert(power.freshness=='loaded' and power.reservePercent>0 and power.reservePercent<=s.roomPower+1)
  s.coldInsidePassed=true;log('OCCUPIED_COLD_PASS',r.vehicleName,r.interiorInstance,p:getX(),p:getY(),power.reservePercent)
  for place,contents in pairs(roomContents()) do for id,item in pairs(contents) do log('ROOM_ITEM_AFTER',place,id,item.kind,item.condition) end end
  setGameSpeed(0)
@@ -165,17 +165,17 @@ end
 function S.leave()
  local p=guard();local s=state();assert(s.coldInsidePassed and not S.pending)
  S.returned=nil
- assert(RVInteriorAPI.on('RVInterior.transition','cortado.acceptance69',function(e)
+ assert(NomadWheelsAPI.on('NomadWheels.transition','cortado.acceptance69',function(e)
   if e.playerId==p:getOnlineID() and e.vehicleName==s.room.vehicleName and e.interiorInstance==s.room.interiorInstance then
    if e.phase=='exited' or e.phase=='exit_recovered' then S.returned=e.phase;log('RETURN_EVENT',e.phase,e.vehicleId,p:getX(),p:getY()) end
   end
  end))
  S.returnListener=true
- local accepted,why=RVInteriorAPI.requestExit(p,s.room);assert(accepted,why)
+ local accepted,why=NomadWheelsAPI.requestExit(p,s.room);assert(accepted,why)
  wait('OWNED_RETURN',50,function()
-  return S.returned and not RVInteriorAPI.getPlayerContext(p) and findVehicle()~=nil
+  return S.returned and not NomadWheelsAPI.getPlayerContext(p) and findVehicle()~=nil
  end,function()
-  RVInteriorAPI.off('RVInterior.transition','cortado.acceptance69')
+  NomadWheelsAPI.off('NomadWheels.transition','cortado.acceptance69')
   assert(S.returned=='exited','Return recovered instead of exiting')
   local v=assert(findVehicle());local now=exterior(v)
   assert(now.key==s.before.key and now.script==s.before.script and equal(now.parts,s.before.parts) and equal(now.cargo,s.before.cargo),'Exterior state changed')
@@ -205,7 +205,7 @@ function S.locations()
  setGameSpeed(0)
 end
 function S.travel(index)
- local p=guard();assert(state().phase=='returned' and not p:getVehicle() and not RVInteriorAPI.getPlayerContext(p))
+ local p=guard();assert(state().phase=='returned' and not p:getVehicle() and not NomadWheelsAPI.getPlayerContext(p))
  local r=assert(S.rooms and S.rooms[index]);assert(index<=12,'Bounded nearest-room survey')
  S.lootRoom=r;p:teleportTo(r.x+math.floor(r.w/2),r.y+math.floor(r.h/2),0)
  local began=getTimestampMs()

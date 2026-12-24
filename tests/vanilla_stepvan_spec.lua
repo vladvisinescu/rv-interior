@@ -13,7 +13,7 @@ Keyboard = {KEY_NONE = 0}
 SandboxVars = {RVInterior = {NotWhenChased = false, SafeZombieDistance = 0}}
 getCell = function() return {getNearestVisibleZombie = function() return nil end} end
 
-local API = require 'RVInterior_API'
+local API = require 'NomadWheels_API'
 dofile('common/media/lua/server/VanChevyServerDeal.lua')
 dofile('common/media/lua/server/VanStepServerDeal.lua')
 local params = RVInterior.getInteriorParameters('Base.StepVan')

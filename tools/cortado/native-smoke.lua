@@ -77,7 +77,7 @@ function CortadoCheck.exitRoom()
 end
 function CortadoCheck.lights()
     assert(getWorld():getWorld()==WORLD)
-    local p=getPlayer();local room=assert(RVInteriorAPI.getPlayerContext(p))
+    local p=getPlayer();local room=assert(NomadWheelsAPI.getPlayerContext(p))
     local at=RVInterior.getInteriorCoordinates(room.vehicleName,room.interiorInstance)
     local count=0
     for x=at.x-2,at.x+2 do for y=at.y-3,at.y+3 do

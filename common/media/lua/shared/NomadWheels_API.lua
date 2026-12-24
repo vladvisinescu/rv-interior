@@ -1,9 +1,9 @@
 if not RVInterior then require "rvInteriorShared" end
 
 -- Presentation boundary only. Never call the migrating ModData accessor here.
-RVInteriorAPI = RVInteriorAPI or {}
-local API = RVInteriorAPI
-API.API_VERSION = "1.0.0"
+NomadWheelsAPI = NomadWheelsAPI or {}
+local API = NomadWheelsAPI
+API.API_VERSION = "2.0.0"
 local capabilities = { ["context.read"] = true, ["vehicle.read"] = true,
     ["power.read"] = true, ["generators.identify"] = true, ["transitions.events"] = true }
 local listeners = {}
@@ -128,7 +128,7 @@ function API.requestExit(player, expected)
     return true
 end
 function API.on(event, id, callback)
-    if event ~= "RVInterior.transition" or type(id) ~= "string" or #id > 80
+    if event ~= "NomadWheels.transition" or type(id) ~= "string" or #id > 80
         or not id:match("^[%w][%w_.%-]+%.[%w_.%-]+$") or type(callback) ~= "function" then
         return false, "invalid_listener"
     end
@@ -137,7 +137,7 @@ function API.on(event, id, callback)
     return true
 end
 function API.off(event, id)
-    if event ~= "RVInterior.transition" or not listeners[id] then return false end
+    if event ~= "NomadWheels.transition" or not listeners[id] then return false end
     listeners[id] = nil
     return true
 end
@@ -149,7 +149,7 @@ function API._transition(phase, player, room, vehicleId)
     for id, callback in pairs(listeners) do pending[#pending + 1] = { id, callback } end
     for _, entry in ipairs(pending) do
         local ok, err = pcall(entry[2], copy(payload))
-        if not ok then print("[RVInterior] API listener failed: " .. entry[1] .. " // " .. tostring(err)) end
+        if not ok then print("[NomadWheels] API listener failed: " .. entry[1] .. " // " .. tostring(err)) end
     end
 end
 return API

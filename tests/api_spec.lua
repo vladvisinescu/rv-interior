@@ -1,5 +1,6 @@
 package.path = "common/media/lua/shared/?.lua;" .. package.path
-local API = require "RVInterior_API"
+local API = require "NomadWheels_API"
+assert(API == NomadWheelsAPI and API.getVersion() == "2.0.0")
 local writes, requests = 0, 0
 getWorld = function() return {getMap = function() return "vehicle_interior;Muldraugh, KY" end} end
 RVInterior.addInterior("Base.Test", {1000, 1000, 0})
@@ -36,15 +37,15 @@ assert(API.requestEnter(player, target) and requests == 1)
 RVInterior.apiEntryEligibility = function() return nil, "locked" end
 assert(API.requestEnter(player, target) == false and requests == 1)
 local calls = 0
-assert(not API.on("RVInterior.transition", "bad", function() end))
-assert(API.on("RVInterior.transition", "addon.broken", function(payload) payload.phase="wrong"; error("isolated") end))
-assert(not API.on("RVInterior.transition", "addon.broken", function() end))
-assert(API.on("RVInterior.transition", "addon.healthy", function(payload)
+assert(not API.on("NomadWheels.transition", "bad", function() end))
+assert(API.on("NomadWheels.transition", "addon.broken", function(payload) payload.phase="wrong"; error("isolated") end))
+assert(not API.on("NomadWheels.transition", "addon.broken", function() end))
+assert(API.on("NomadWheels.transition", "addon.healthy", function(payload)
     assert(payload.phase == "entering" and payload.playerNum == 1 and payload.playerId == 17)
     calls = calls + 1
 end))
 API._transition("entering", player, {vehicleName="Base.Test", interiorInstance=3}, 8)
-assert(calls == 1 and API.off("RVInterior.transition", "addon.broken"))
+assert(calls == 1 and API.off("NomadWheels.transition", "addon.broken"))
 print("RV API copied reads, legacy aliases without migration, unavailable power, stale requests and isolated listeners passed")
 
 Events = setmetatable({}, {__index=function(t,k)

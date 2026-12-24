@@ -1,6 +1,6 @@
 -- Do nothing in multiplayer on the server (isServer always returns false in single player)
 if isServer() then return end
-require "RVInterior_API"
+require "NomadWheels_API"
 
 -- The speed returned for a parked vehicle can sometimes end up non-zero, so set a threshold for "stationary"
 local stationaryThreshold = 0.2
@@ -111,10 +111,10 @@ function RVInterior.apiEntryEligibility(player)
     if not player or player:isDead() or (player.isBlockMovement and player:isBlockMovement()) then
         return nil, "player_blocked"
     end
-    if not RVInteriorAPI.isAvailable() then return nil, "map_unavailable" end
-    if RVInteriorAPI.getPlayerContext(player) then return nil, "already_inside" end
+    if not NomadWheelsAPI.isAvailable() then return nil, "map_unavailable" end
+    if NomadWheelsAPI.getPlayerContext(player) then return nil, "already_inside" end
     local vehicle = ISVehicleMenu.getVehicleToInteractWith(player)
-    local target, reason = RVInteriorAPI.getVehicleSnapshot(vehicle)
+    local target, reason = NomadWheelsAPI.getVehicleSnapshot(vehicle)
     if not target then return nil, reason end
     if not vehicle:getSquare() then return nil, "vehicle_unloaded" end
     local back = RVInterior.canEnterFromBackList[target.scriptName]
@@ -390,7 +390,7 @@ serverCommandHandlers.serverEnterInterior = function(player, arguments)
         -- Disable Aquatsar's onTick which makes players in water get wet etc.
         Events.OnTick.Remove(TickControl.main)
     end
-    RVInteriorAPI._transition("entering", player, arguments, vehicle:getId())
+    NomadWheelsAPI._transition("entering", player, arguments, vehicle:getId())
     vehicle:exit(player)
     if ChimeTick then
         -- Remove the Vehicle Light Chime mod's onTick callback, if present.
@@ -423,14 +423,14 @@ serverCommandHandlers.serverEnterInterior = function(player, arguments)
             if retries <= 0 then
                 cleanupEntry()
                 player:Say(getText("UI_rvInteriorEntryFailed"))
-                RVInteriorAPI._transition("entry_failed", player, arguments, arguments.vehicleId)
+                NomadWheelsAPI._transition("entry_failed", player, arguments, arguments.vehicleId)
                 onPlayerSelectExit(player)
             end
             return
         end
         cleanupEntry()
         sendClientCommand(player, "RVInterior", "clientFinishEnterInterior", {})
-        RVInteriorAPI._transition("entered", player, arguments, arguments.vehicleId)
+        NomadWheelsAPI._transition("entered", player, arguments, arguments.vehicleId)
         pushNearbyZombies(player)
     end
     Events.OnPlayerUpdate.Add(playerEnteredInteriorClosure)
@@ -501,7 +501,7 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
     if entryCleanups[player] then entryCleanups[player]() end
     if exitCleanups[player] then exitCleanups[player]() end
     clearTransitionLoot(player)
-    RVInteriorAPI._transition("exiting", player, arguments)
+    NomadWheelsAPI._transition("exiting", player, arguments)
     player:teleportTo(arguments.x, arguments.y, arguments.z)
     if arguments.isBoat and TickControl and TickControl.main then
         -- Disable Aquatsar's onTick which makes players in water get wet etc.
@@ -522,7 +522,7 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
         cleanupExit()
         sendPlayerToEntryCoordinates(player, arguments.vehicleName, arguments.interiorInstance)
         player:Say(getText("UI_rvInteriorReturnRecovered"))
-        RVInteriorAPI._transition("exit_recovered", player, arguments)
+        NomadWheelsAPI._transition("exit_recovered", player, arguments)
     end
     exitCleanups[player] = cleanupExit
     -- Teleports inside OnPlayerUpdate can be overwritten by native movement later
@@ -608,7 +608,7 @@ serverCommandHandlers.serverLeaveInterior = function(player, arguments)
         cleanupExit()
         sendClientCommand(player, "RVInterior", "clientFinishExitInterior",
                 { vehicleId = vehicle:getId(), returnToken = arguments.returnToken })
-        RVInteriorAPI._transition("exited", player, arguments, vehicle:getId())
+        NomadWheelsAPI._transition("exited", player, arguments, vehicle:getId())
         pushNearbyZombies(player)
     end
     Events.OnTick.Add(playerLeftInteriorClosure)

@@ -75,7 +75,7 @@ def integrate(package, data):
     """Fail closed on source drift; never patch the canonical full repair."""
     base = package / 'common/media/lua'
     paths = [base / 'shared/rvInteriorShared.lua', base / 'server/rvInteriorServer.lua',
-             base / 'client/rvInteriorClient.lua', base / 'shared/RVInterior_API.lua',
+             base / 'client/rvInteriorClient.lua', base / 'shared/NomadWheels_API.lua',
              base / 'shared/rvInteriorRoomRepairs.lua', base / 'client/rvInteriorGeneratorVisuals.lua']
     changes = {}
     for path in paths:
@@ -138,7 +138,7 @@ def integrate(package, data):
                            'if assigned and (assigned.interiorInstance ~= instance or\n            (assigned.interiorPool and assigned.interiorPool ~= arguments.vehicleName)) then')
             text = replace(text, 'RVInterior.getVehicleName(vehicle:getScript():getFullName(), true)',
                            'RVInterior.getVehicleRoomPool(vehicle)')
-        elif path.name == 'RVInterior_API.lua':
+        elif path.name == 'NomadWheels_API.lua':
             text = replace(text, 'RVInterior.getVehicleName(name, true)', 'RVInterior.getVehicleRoomPool(vehicle)')
             text = replace(text, 'return { vehicleName = name, interiorInstance = 1 + column + row * RVInterior.interiorSquare,',
                            'local slot = 1 + column + row * RVInterior.interiorSquare\n                if not RVInterior.isRetiredRoom(name, slot) then\n                return { vehicleName = name, interiorInstance = slot,')

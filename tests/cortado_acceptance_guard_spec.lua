@@ -19,7 +19,7 @@ function setGameSpeed(value) if value==0 then pauses=pauses+1 end end
 function getSquare() return {getRoom=function() return {getName=function() return 'bookstore' end} end,
  getObjects=function() return objects end} end
 UIManager={getDebugConsole=function() return nil end}
-RVInteriorAPI={getPlayerContext=function() return nil end}
+NomadWheelsAPI={getPlayerContext=function() return nil end}
 ItemPicker={fillContainer=function() fills=fills+1 end}
 local callback,removed
 Events={OnGameStart={Add=function() end},OnTick={Add=function(fn) assert(not callback);callback=fn end,
