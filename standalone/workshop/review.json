@@ -1,0 +1,416 @@
+{
+  "candidate": "a6b4c5336f8515c6",
+  "zip_sha256": "6308e04847684fbab174a2978e566223c97fcfc0dd90c7aff62651d4c26a3142",
+  "archived_files": 188,
+  "archived_lua": 41,
+  "files": 89,
+  "lua": 14,
+  "identical_upstream_files": 0,
+  "vanilla_sprites": [
+    "appliances_com_01_11",
+    "appliances_com_01_73",
+    "appliances_com_01_75",
+    "appliances_com_01_9",
+    "appliances_cooking_01_12",
+    "appliances_cooking_01_14",
+    "appliances_cooking_01_29",
+    "appliances_cooking_01_30",
+    "appliances_laundry_01_7",
+    "appliances_refrigeration_01_13",
+    "appliances_refrigeration_01_15",
+    "appliances_refrigeration_01_20",
+    "appliances_refrigeration_01_21",
+    "appliances_refrigeration_01_26",
+    "appliances_refrigeration_01_51",
+    "appliances_television_01_1",
+    "carpentry_01_16",
+    "carpentry_01_17",
+    "carpentry_01_18",
+    "carpentry_02_76",
+    "carpentry_02_77",
+    "carpentry_02_78",
+    "carpentry_02_79",
+    "constructedobjects_01_45",
+    "constructedobjects_01_46",
+    "constructedobjects_01_47",
+    "fixtures_bathroom_01_29",
+    "fixtures_bathroom_01_38",
+    "fixtures_bathroom_02_14",
+    "fixtures_bathroom_02_5",
+    "fixtures_counters_01_31",
+    "fixtures_counters_01_33",
+    "fixtures_counters_01_35",
+    "fixtures_counters_01_37",
+    "fixtures_counters_01_39",
+    "fixtures_sinks_01_10",
+    "fixtures_sinks_01_11",
+    "fixtures_sinks_01_32",
+    "fixtures_sinks_01_34",
+    "fixtures_sinks_01_8",
+    "floors_exterior_street_01_14",
+    "floors_interior_tilesandwood_01_10",
+    "floors_interior_tilesandwood_01_11",
+    "floors_interior_tilesandwood_01_15",
+    "floors_interior_tilesandwood_01_16",
+    "floors_interior_tilesandwood_01_2",
+    "floors_interior_tilesandwood_01_20",
+    "floors_interior_tilesandwood_01_21",
+    "floors_interior_tilesandwood_01_24",
+    "floors_interior_tilesandwood_01_29",
+    "floors_interior_tilesandwood_01_3",
+    "floors_interior_tilesandwood_01_30",
+    "floors_interior_tilesandwood_01_4",
+    "floors_interior_tilesandwood_01_40",
+    "floors_interior_tilesandwood_01_41",
+    "floors_interior_tilesandwood_01_42",
+    "floors_interior_tilesandwood_01_43",
+    "floors_interior_tilesandwood_01_44",
+    "floors_interior_tilesandwood_01_45",
+    "floors_interior_tilesandwood_01_46",
+    "floors_interior_tilesandwood_01_47",
+    "floors_interior_tilesandwood_01_49",
+    "floors_interior_tilesandwood_01_51",
+    "floors_interior_tilesandwood_01_52",
+    "floors_interior_tilesandwood_01_8",
+    "floors_rugs_02_0",
+    "floors_rugs_02_1",
+    "floors_rugs_02_2",
+    "floors_rugs_02_3",
+    "floors_rugs_02_4",
+    "floors_rugs_02_5",
+    "floors_rugs_02_6",
+    "floors_rugs_02_7",
+    "furniture_bedding_01_10",
+    "furniture_bedding_01_11",
+    "furniture_bedding_01_56",
+    "furniture_bedding_01_57",
+    "furniture_bedding_01_58",
+    "furniture_bedding_01_59",
+    "furniture_bedding_01_64",
+    "furniture_bedding_01_65",
+    "furniture_bedding_01_76",
+    "furniture_bedding_01_77",
+    "furniture_shelving_01_41",
+    "furniture_shelving_01_42",
+    "furniture_storage_01_36",
+    "furniture_storage_01_37",
+    "furniture_storage_02_20",
+    "furniture_storage_02_21",
+    "furniture_tables_high_01_16",
+    "furniture_tables_low_01_13",
+    "lighting_indoor_01_0",
+    "lighting_indoor_01_10",
+    "location_business_machinery_01_18",
+    "location_business_machinery_01_19",
+    "location_business_machinery_01_22",
+    "location_business_machinery_01_23",
+    "location_business_machinery_01_33",
+    "location_business_machinery_01_35",
+    "location_business_office_generic_01_17",
+    "location_business_office_generic_01_25",
+    "location_business_office_generic_01_48",
+    "location_business_office_generic_01_56",
+    "location_business_office_generic_01_57",
+    "location_community_medical_01_88",
+    "location_military_generic_01_0",
+    "location_military_generic_01_22",
+    "location_military_generic_01_23",
+    "location_military_generic_01_31",
+    "recreational_01_18",
+    "vegetation_indoor_01_2",
+    "vegetation_indoor_01_6",
+    "walls_interior_house_01_0",
+    "walls_interior_house_01_1",
+    "walls_interior_house_01_2",
+    "walls_interior_house_01_3"
+  ],
+  "exact_runs": {
+    "Access.lua": [
+      12,
+      "rvInteriorClient.lua",
+      ") if math . abs ( vehicle : getCurrentSpeedKmHour ( ) )"
+    ],
+    "Power.lua": [
+      10,
+      "rvInteriorServer.lua",
+      ": size ( ) - 1 do local obj ="
+    ],
+    "Travel.lua": [
+      14,
+      "rvInteriorClient.lua",
+      "and player : getStats ( ) : getNumChasingZombies ( ) > 0 then return"
+    ],
+    "Registry.lua": [
+      12,
+      "VanShortServerDeal.lua",
+      ", Base.ATA_VanDeRumba , Base.SC_G30BoxVan , Base.SC_G30Mail , Base.SC_G30McCoy , Base.SC_G30VanNormal , Base.SC_G30VanWindowless"
+    ],
+    "NomadWheels_API.lua": [
+      19,
+      "rvInteriorClient.lua",
+      "player : getX ( ) , player : getY ( ) , player : getZ ( ) ) if"
+    ]
+  },
+  "masked_runs": {
+    "Access.lua": [
+      15,
+      "rvInteriorClient.lua",
+      "( ) for ID = 0 , ID : size ( ) - 1 do"
+    ],
+    "Controller.lua": [
+      9,
+      "rvInteriorServer.lua",
+      "then return end local ID = ID ( ID"
+    ],
+    "Power.lua": [
+      26,
+      "rvInteriorClient.lua",
+      "( ) for ID = 0 , ID : size ( ) - 1 do local ID = ID : get ( ID ) if ID"
+    ],
+    "Travel.lua": [
+      26,
+      "rvInteriorClient.lua",
+      "( ) for ID = 0 , ID : size ( ) - 1 do local ID = ID : get ( ID ) if ID"
+    ],
+    "FordArmory.lua": [
+      21,
+      "VanStepServerDeal.lua",
+      "ID = { STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING }"
+    ],
+    "FordSupplies.lua": [
+      19,
+      "VanShortServerDeal.lua",
+      "{ STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING ,"
+    ],
+    "StepVanSupplies.lua": [
+      19,
+      "VanShortServerDeal.lua",
+      "{ STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING ,"
+    ],
+    "Stock.lua": [
+      11,
+      "rvInteriorServer.lua",
+      "for ID , ID in ID ( ID ) do ID"
+    ],
+    "Battery.lua": [
+      10,
+      "rvInteriorShared.lua",
+      "( ID , ID ) local ID = ID ."
+    ],
+    "Registry.lua": [
+      21,
+      "VanStepServerDeal.lua",
+      "ID = { STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING , STRING }"
+    ],
+    "Rooms.lua": [
+      12,
+      "rvInteriorShared.lua",
+      "ID ) return { ID = ID . x + ID ."
+    ],
+    "NomadWheels_API.lua": [
+      19,
+      "rvInteriorClient.lua",
+      "ID : getX ( ) , ID : getY ( ) , ID : getZ ( ) ) if"
+    ],
+    "basements.lua": [
+      12,
+      "rvInteriorShared.lua",
+      "[ ID ] = { ID = ID , ID = ID"
+    ]
+  },
+  "project_module_token_similarity": {
+    "FordArmory.lua": 0.998,
+    "FordSupplies.lua": 0.9931,
+    "StepVanSupplies.lua": 0.9944
+  },
+  "upstream_layouts": 139,
+  "furniture_match_count_total_and_closest": {
+    "repair": [
+      0,
+      21,
+      "L143"
+    ],
+    "workshop": [
+      6,
+      29,
+      "L135"
+    ],
+    "courier": [
+      1,
+      7,
+      "L050"
+    ],
+    "touring": [
+      0,
+      14,
+      ""
+    ],
+    "response": [
+      1,
+      7,
+      "L062"
+    ],
+    "hiking": [
+      1,
+      8,
+      "L079"
+    ],
+    "florist": [
+      1,
+      9,
+      "L056"
+    ],
+    "patrol": [
+      0,
+      9,
+      ""
+    ],
+    "command": [
+      0,
+      13,
+      ""
+    ],
+    "freight": [
+      0,
+      10,
+      ""
+    ],
+    "hauler": [
+      0,
+      12,
+      ""
+    ],
+    "trades": [
+      1,
+      6,
+      "L050"
+    ],
+    "medic": [
+      0,
+      10,
+      ""
+    ],
+    "rescue": [
+      1,
+      7,
+      "L062"
+    ],
+    "city": [
+      0,
+      6,
+      "L039"
+    ],
+    "field": [
+      0,
+      10,
+      ""
+    ],
+    "escort": [
+      0,
+      11,
+      "L105"
+    ],
+    "classroom": [
+      0,
+      13,
+      ""
+    ],
+    "angler": [
+      0,
+      7,
+      "L105"
+    ],
+    "marina": [
+      0,
+      16,
+      "L125"
+    ],
+    "express": [
+      0,
+      13,
+      ""
+    ],
+    "homestead": [
+      0,
+      8,
+      "L066"
+    ],
+    "explorer": [
+      0,
+      9,
+      "L066"
+    ],
+    "vacation": [
+      0,
+      10,
+      ""
+    ],
+    "depot": [
+      0,
+      13,
+      "L125"
+    ],
+    "warehouse": [
+      0,
+      22,
+      ""
+    ],
+    "camper": [
+      2,
+      6,
+      "L028"
+    ],
+    "mover": [
+      0,
+      7,
+      ""
+    ],
+    "logistics": [
+      0,
+      15,
+      ""
+    ],
+    "service": [
+      0,
+      7,
+      "L066"
+    ],
+    "tactical": [
+      1,
+      7,
+      "L066"
+    ],
+    "mechanic": [
+      0,
+      10,
+      ""
+    ],
+    "container": [
+      2,
+      8,
+      "L079"
+    ],
+    "delivery": [
+      0,
+      7,
+      "L066"
+    ],
+    "library": [
+      1,
+      13,
+      "L125"
+    ],
+    "scout": [
+      1,
+      8,
+      "L096"
+    ],
+    "sleeper": [
+      0,
+      4,
+      "L018"
+    ]
+  },
+  "registered_ids": 178,
+  "shared_identifier_count": 107
+}
