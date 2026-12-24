@@ -1,10 +1,10 @@
 {
-  "candidate": "6ab172841adeacb3",
-  "zip_sha256": "2c7c9f8c97473f78627d7cc6a9c3c7cf0f85fe4b6c82d2076b85c8a5d813c558",
+  "candidate": "e5612ea19dcd9e84",
+  "zip_sha256": "70ebe3b3fd4ee6ae082cc9d720d70bf4f0ad0261b1a5cd262fe049f432c4eadb",
   "archived_files": 188,
   "archived_lua": 41,
-  "files": 88,
-  "lua": 13,
+  "files": 89,
+  "lua": 14,
   "identical_upstream_files": 0,
   "vanilla_sprites": [
     "appliances_com_01_11",
@@ -156,6 +156,11 @@
       15,
       "rvInteriorClient.lua",
       "( ) for ID = 0 , ID : size ( ) - 1 do"
+    ],
+    "CamperGloveBox.lua": [
+      16,
+      "VanStepServerDeal.lua",
+      "local ID = { STRING , STRING , STRING , STRING , STRING , STRING ,"
     ],
     "Controller.lua": [
       9,

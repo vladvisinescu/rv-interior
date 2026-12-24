@@ -2,5 +2,5 @@ name=Nomad Wheels
 id=NomadWheels
 poster=poster.png
 description=Walk inside parked vans, campers, trailers and more. Each vehicle keeps its own inventory. Enable before starting a new single-player world. Use only one copy.
-modversion=1.0.2
+modversion=1.0.3
 versionMin=42.23.0

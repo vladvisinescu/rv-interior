@@ -1,4 +1,4 @@
-# Nomad Wheels 1.0.2 · single-player Workshop release
+# Nomad Wheels 1.0.3 · staged single-player update
 
 [Listing](workshop.txt) · [Change notes](change-notes.txt) · [Compatibility](vehicles.md) · [Independence audit](AUDIT.md)
 
@@ -13,9 +13,25 @@ From the repository root on the development Mac, run the following.
 3. Run `python3 -B standalone/prepare_workshop.py` for an offline draft under .local/Workshop/NomadWheels. It tests the standalone build and checks the exact candidate hash and audit results.
 4. For updates, stage in a fresh directory ending in `Workshop/NomadWheels`. Preserve the existing submission's ID and visibility. Compare all changed files before replacing the local submission. Avoid creating a second item.
 
-Steam serves [item 3862525947](https://steamcommunity.com/sharedfiles/filedetails/?id=3862525947) publicly. Its 89 files total 733,133 bytes before compression. The downloaded Mac subscription matched the release folder byte for byte. The public page showed Subscribe, the current description and ten additional previews. No private source, debug helper or test saves are in the package.
+The published 1.0.2 release remains on [item 3862525947](https://steamcommunity.com/sharedfiles/filedetails/?id=3862525947). Its 89 files total 733,133 bytes before compression. The downloaded Mac subscription matched the release folder byte for byte. The public page showed Subscribe, the current description and ten additional previews. No private source, debug helper or test saves are in the package.
 
-## Mac single-player checks
+## 1.0.3 camper glovebox check
+
+Staged offline in `.local/releases/1.0.3/Workshop/NomadWheels`. Compared with the published 1.0.2 payload, only the version and [camper integration](../src/common/media/lua/client/Nomad/CamperGloveBox.lua) changed. No update was submitted.
+
+Build 42.23 can send a vehicle key to a part named GloveBox without checking that the part has a container. KI5 Campers uses this part to display cabin models. Nomad Wheels adds the container definition in memory at boot and delegates access to the pack's own inner storage rule. It leaves key probability, locks and the existing model definitions alone. Review the integration if KI5 adds a native glovebox or changes that access rule.
+
+Tested in three isolated Mac sandbox worlds using the same six models from KI5 Campers (Workshop 3670064951) and its dependency. The test spawned each vehicle with `addVehicleDebug`. It did not wait for naturally generated campers or test saves from earlier builds.
+
+| Setup | Result |
+| --- | --- |
+| Easy Vehicle Use on, Nomad Wheels disabled | Six exceptions in `BaseVehicle.addKeyToGloveBox`. The vanilla Step Van control received its key. |
+| Easy Vehicle Use on, 1.0.3 runtime | Six matching keys verified by vehicle key ID, zero exceptions. Part, passenger and cabin model counts matched the control. The Step Van still received its key. |
+| Easy Vehicle Use off, 1.0.3 runtime | All six gloveboxes denied access from a distance and allowed it from a passenger seat. All six interior entries and returns completed. No glovebox exceptions. |
+
+The tested trailers were Flying Cloud 22, Bambi 16, Airflyte, Astrodome, Scamp 13 and Scamp 16. The normal-settings test repaired and unlocked each trailer after the initial spawn check for the seated travel test.
+
+## 1.0.2 Mac single-player checks
 
 Four disposable Build 42.23 worlds yielded 20 completed entry/exit cycles across 15 distinct script names during development. These checks used native spawned vehicles, the mod API and transition notifications. They exercise game code with a test harness. They do not measure manual input or verify all 189 models.
 

@@ -1,4 +1,2 @@
-Nomad Wheels 1.0.2 | Build 42.23 | Single-player
-Fixed an entry issue where a parked bus or truck could be flagged as moving. Entry now uses the game's own stop check for both the vehicle and its tow vehicle.
-Updated ten Kentucky Car Overhaul registrations and added its P30 and police alternatives plus three Build 42 W900 names. Armored F700 variants now use the patrol interior.
-Added gameplay screenshots, a vehicle guide and setup help. Start a new world with Nomad Wheels enabled.
+Nomad Wheels 1.0.3 | Build 42.23 | Single-player
+Fixed a key-spawn error on KI5's Flying Cloud 22, Bambi 16, Airflyte, Astrodome and Scamp 13 and 16. The glovebox now accepts keys and uses the camper's interior storage access rules. KI5 Campers remains optional.
