@@ -7,14 +7,21 @@ local player={getX=fixed(4),getY=fixed(5),getVehicle=none}
 local cargo={getId=fixed("CargoBay"),getArea=fixed("Cargo"),getItemContainer=fixed({})}
 local trailer={getX=fixed(6),getY=fixed(5),getUseablePart=none,getMaxPassengers=fixed(0),
     isTrunkLocked=no,isAnyDoorLocked=no,getPartCount=fixed(1),getPartByIndex=fixed(cargo),
-    getVehicleTowedBy=none,getCurrentSpeedKmHour=fixed(0),isInArea=function(_,area,p)
+    getVehicleTowedBy=none,isStopped=fixed(true),getCurrentSpeedKmHour=fixed(-0.125),isInArea=function(_,area,p)
         return p==player and area=="Cargo"
     end}
 assert(Access.check(trailer,player)=="CargoBay")
 trailer.isAnyDoorLocked=fixed(true)
 assert(not Access.check(trailer,player))
 trailer.isAnyDoorLocked=no
-trailer.getVehicleTowedBy=fixed({getCurrentSpeedKmHour=fixed(-8)})
+-- A parked truck can drift slightly. A gas pedal or a moving tow still blocks entry.
+trailer.isStopped=no
+local route,reason=Access.check(trailer,player)
+assert(not route and reason=="vehicle_moving")
+trailer.isStopped=fixed(true)
+trailer.getVehicleTowedBy=fixed({isStopped=fixed(true)})
+assert(Access.check(trailer,player)=="CargoBay")
+trailer.getVehicleTowedBy=fixed({isStopped=no})
 assert(not Access.check(trailer,player))
 trailer.getVehicleTowedBy=none
 trailer.isInArea=no

@@ -110,7 +110,7 @@ def generate(media):
         aliases = ",".join(json.dumps(s) for s in g["scripts"])
         index.append(f'    {{name="{g["id"]}",room="{room}",x={x},y={y},step={step},'
                      f'width={w},height={h},door={door},scripts={{{aliases}}}}},')
-    assert len(roofs) == 11 and len(ids) == 178 and len(locations) == 37
+    assert len(roofs) == 11 and len(ids) == 189 and len(locations) == 37
     (directory / "objects.lua").write_text("\n".join(zones + ["}", ""]))
     for cell, roof in roofs.items():
         for filename, content in cell_bytes(cell, roof, [], "unused").items():

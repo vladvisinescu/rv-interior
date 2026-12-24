@@ -47,8 +47,8 @@ function Access.check(vehicle,player,dismountedSeat)
     local dx, dy = player:getX()-vehicle:getX(), player:getY()-vehicle:getY()
     if dx*dx+dy*dy > 144 then return nil,"too_far" end
     local tow = vehicle:getVehicleTowedBy()
-    if math.abs(vehicle:getCurrentSpeedKmHour()) > 0.1
-        or (tow and math.abs(tow:getCurrentSpeedKmHour()) > 0.1) then return nil,"vehicle_moving" end
+    -- Match ISExitVehicle. Parked heavy vehicles can report slight physics drift.
+    if not vehicle:isStopped() or (tow and not tow:isStopped()) then return nil,"vehicle_moving" end
     for seat=0,vehicle:getMaxPassengers()-1 do
         local occupant = vehicle:getCharacter(seat)
         if occupant and occupant ~= player then return nil,"occupied" end

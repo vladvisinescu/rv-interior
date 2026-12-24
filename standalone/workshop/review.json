@@ -1,6 +1,6 @@
 {
-  "candidate": "1243f132a009654a",
-  "zip_sha256": "a154930400196b2440cb677dc233871bd1f98328eae8810ac5c1ff2d8a3e5386",
+  "candidate": "6ab172841adeacb3",
+  "zip_sha256": "2c7c9f8c97473f78627d7cc6a9c3c7cf0f85fe4b6c82d2076b85c8a5d813c558",
   "archived_files": 188,
   "archived_lua": 41,
   "files": 88,
@@ -126,9 +126,9 @@
   ],
   "exact_runs": {
     "Access.lua": [
-      12,
+      11,
       "rvInteriorClient.lua",
-      ") if math . abs ( vehicle : getCurrentSpeedKmHour ( ) )"
+      "end local part = vehicle : getUseablePart ( player ) if"
     ],
     "Power.lua": [
       10,
@@ -141,9 +141,9 @@
       "and player : getStats ( ) : getNumChasingZombies ( ) > 0 then return"
     ],
     "Registry.lua": [
-      12,
-      "VanShortServerDeal.lua",
-      ", Base.ATA_VanDeRumba , Base.SC_G30BoxVan , Base.SC_G30Mail , Base.SC_G30McCoy , Base.SC_G30VanNormal , Base.SC_G30VanWindowless"
+      11,
+      "VanChevyServerDeal.lua",
+      "Base.93vandura , Base.93vanduraKnoxDisti , Base.93vanduraScarlet , Base.93vandurafossoil , Base.93vanduramassgenfacvo , Base.93vanduraspiffo"
     ],
     "NomadWheels_API.lua": [
       19,
@@ -405,6 +405,6 @@
       "L018"
     ]
   },
-  "registered_ids": 178,
-  "shared_identifier_count": 107
+  "registered_ids": 189,
+  "shared_identifier_count": 97
 }

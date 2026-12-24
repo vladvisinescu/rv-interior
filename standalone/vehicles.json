@@ -65,7 +65,13 @@
       "Base.StepVan_SouthEasternHosp",
       "Base.StepVan_SouthEasternPaint",
       "Base.StepVan_USL",
-      "Base.StepVan_Zippee"
+      "Base.StepVan_Zippee",
+      "Base.SC_ChevroletP30",
+      "Base.SC_ChevroletP30_BunnyBread",
+      "Base.SC_ChevroletP30_Greenes",
+      "Base.SC_ChevroletP30_Heralds",
+      "Base.SC_ChevroletP30_Mail",
+      "Base.SC_ChevroletP30_Scarlet"
     ]
   },
   {
@@ -149,9 +155,7 @@
       "Base.86fordE150dnd",
       "Base.86fordE150mm",
       "Base.86fordE150pd",
-      "Base.86fordE150slide",
-      "Base.SC_FordF700ArmoredBank",
-      "Base.SC_FordF700ArmoredPolice"
+      "Base.86fordE150slide"
     ]
   },
   {
@@ -173,7 +177,9 @@
       "Base.87fordF700bank",
       "Base.87fordF700swat",
       "Base.87macktruckswat",
-      "Base.93FL70swat"
+      "Base.93FL70swat",
+      "Base.SC_FordF700Armored_Brinks",
+      "Base.SC_FordF700Armored_Transport"
     ]
   },
   {
@@ -252,7 +258,8 @@
       "Base.88w900fossoil",
       "Base.88w900massgenfacvo",
       "Base.88w900scarletdist",
-      "Rotators.SemiTrailerVan"
+      "Rotators.SemiTrailerVan",
+      "Base.SemiTrailerVan"
     ]
   },
   {
@@ -339,11 +346,11 @@
       "Base.93vandurashort",
       "Base.93vandurashortspiffo",
       "Base.ATA_VanDeRumba",
-      "Base.SC_G30BoxVan",
-      "Base.SC_G30Mail",
-      "Base.SC_G30McCoy",
-      "Base.SC_G30VanNormal",
-      "Base.SC_G30VanWindowless"
+      "Base.SC_ChevroletG30BoxVan",
+      "Base.SC_ChevroletG30_Mail",
+      "Base.SC_ChevroletG30_McCoy",
+      "Base.SC_ChevroletG30PassengerVan",
+      "Base.SC_ChevroletG30"
     ]
   },
   {
@@ -662,7 +669,8 @@
     "scripts": [
       "Base.TrailerM747lowbed",
       "Base.Trailersemi",
-      "Rotators.SemiTruckBox"
+      "Rotators.SemiTruckBox",
+      "Base.SemiTruckBox"
     ]
   },
   {
@@ -732,7 +740,9 @@
     "scripts": [
       "Base.85chevyStepVanSWAT",
       "Base.97bushmaster",
-      "Base.chevystepvanswat"
+      "Base.chevystepvanswat",
+      "Base.SC_ChevroletP30_SWAT",
+      "Base.SC_ChevroletG30_JeffersonPD"
     ]
   },
   {
@@ -758,9 +768,9 @@
       "Base.87macktruckbox",
       "Base.93fl70box",
       "Base.SC_FordF700BoxTruck",
-      "Base.SC_FordF700GigaMart",
-      "Base.SC_FordF700Greenes",
-      "Base.SC_FordF700MacTools",
+      "Base.SC_FordF700BoxTruck_GigaMart",
+      "Base.SC_FordF700BoxTruck_Greenes",
+      "Base.SC_FordF700BoxTruck_MacTools",
       "Base.f700box"
     ]
   },
@@ -870,7 +880,8 @@
     "scripts": [
       "Base.ATAPetyarbuiltSleeper",
       "Base.ATAPetyarbuiltSleeperLong",
-      "Rotators.SemiTruck"
+      "Rotators.SemiTruck",
+      "Base.SemiTruck"
     ]
   }
 ]

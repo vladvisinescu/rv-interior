@@ -16,7 +16,15 @@ for path,src in [(pz/'Game/PZ Testing.app/Contents/Java/media/scripts','Game'),(
   mod=None
   for a,b in re.findall(r'(?im)^\s*(module|vehicle)\s+([\w.\-]+)\s*\{',t):
    if a.lower()=='module': mod=b
-   elif mod and mod+'.'+b in scripts:decl[mod+'.'+b].add(src if src=='Game' else src+'/'+p.relative_to(path).parts[0])
+   elif mod and mod+'.'+b in scripts:
+    source=src
+    if src!='Game':
+     parts=p.relative_to(path).parts
+     location=parts[parts.index('media')-1]
+     # A common or versioned folder is packaging evidence, not proof it loads on 42.23.
+     versioned=location=='common' or re.fullmatch(r'42(?:[.]\d+)*',location)
+     source+='/'+parts[0]+('/unversioned' if not versioned else '')
+    decl[mod+'.'+b].add(source)
 print(len(decl),'of',len(scripts),'registered IDs found in local script declarations')
 import sys
 if len(sys.argv)>1:

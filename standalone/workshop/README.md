@@ -1,4 +1,4 @@
-# Nomad Wheels 1.0.1 · private Workshop update
+# Nomad Wheels 1.0.2 · single-player Workshop release
 
 [Listing](workshop.txt) · [Change notes](change-notes.txt) · [Compatibility](vehicles.md) · [Independence audit](AUDIT.md)
 
@@ -11,18 +11,25 @@ From the repository root on the development Mac, run the following.
 1. Run `python3 -B standalone/vehicle_sources.py /private/tmp/nomad-vehicles.json` to refresh declaration evidence outside the checkout.
 2. Run `python3 -B standalone/audit.py` to rebuild and print the source review. Compare to review.json and review all changes manually.
 3. Run `python3 -B standalone/prepare_workshop.py` for an offline draft under .local/Workshop/NomadWheels. It tests the standalone build and checks the exact candidate hash and audit results.
-4. To prepare the local in-game draft, use `python3 -B standalone/prepare_workshop.py --destination "$HOME/Zomboid/Workshop/NomadWheels"`. It refuses to replace a different folder or a draft that has acquired an ID.
+4. For updates, stage in a fresh directory ending in `Workshop/NomadWheels`. Preserve the existing submission's ID and visibility. Compare all changed files before replacing the local submission. Avoid creating a second item.
 
-The game reads workshop.txt and preview.png at the draft root. Contents/mods/NomadWheels has only 42 and common. The 256 px preview doubles as poster.png. The two optional 1600 × 900 layout plates and the full cover stay in this private source directory. Use the plates as diagrams, never as gameplay screenshots.
+Steam serves [item 3862525947](https://steamcommunity.com/sharedfiles/filedetails/?id=3862525947) publicly. Its 89 files total 733,133 bytes before compression. The downloaded Mac subscription matched the release folder byte for byte. The public page showed Subscribe, the current description and ten additional previews. No private source, debug helper or test saves are in the package.
 
-## Playtest record
+## Mac single-player checks
 
-The player confirmed saving and reloading inside a van on development build 293d655. The regular Deck then loaded Workshop 1.0.0 with the local copy disabled. Van entry succeeded. The locker change in 1.0.1 needs separate checks in Sandbox and in the Doe Valley challenge. Living World remains separate.
+Four disposable Build 42.23 worlds yielded 20 completed entry/exit cycles across 15 distinct script names during development. These checks used native spawned vehicles, the mod API and transition notifications. They exercise game code with a test harness. They do not measure manual input or verify all 189 models.
 
-The automated tests cover the registry, power and recovery with simulated game objects. A fresh ordinary Sandbox world with only Nomad Wheels and a vanilla Step Van is the most useful remaining check. Confirm the world loads vehicle_interior_basements without relying on a challenge or another mod, enter, leave supplies, reload and exit. Check two identical vans retain different contents, try a trailer on tow power and compare a charged battery to a flat one. Verify blocked returns and nearby room isolation. Record only results actually observed.
+| Stage | Observed |
+| --- | --- |
+| 1.0.1 baseline | Two vanilla Step Vans claimed slots 1 and 2. Each returned to the exterior. |
+| First registry update | Vanilla Step Van, Complete Repair, Chevy Step Van, armored F700, Flying Cloud 22 and Scamp 13 completed trips. The B700 school bus and F700 box truck were incorrectly rejected for slight idle drift. |
+| Native stop check | The B700 and box truck passed at roughly 0.12 km/h with the engine reporting stopped. G30 Mail, Brinks, Mac Tools, Flying Cloud and Complete Repair also passed. Kentucky Car Overhaul substituted a P30 for the vanilla Step Van, exposing a missing registration. |
+| Published files | The replaced Step Van and a second P30 used distinct rooms. P30 SWAT, G30 Jefferson PD and P30 Mail completed entry and exit. |
 
-## Gallery and submission
+Project Zomboid logged a glovebox exception while spawning camper trailers through addVehicleDebug, along with asset and map warnings. Both camper trips completed. No Nomad Wheels transition failures appeared in the captured logs. Test ordinary trailer spawns, tow power, flat batteries and blocked returns separately. The player previously confirmed a reload inside a van and tested the earlier private subscription on the regular Deck. Living World remains separate.
 
-For the real screenshot gallery, use the rewrite on a new world. Capture the parked Complete Repair van with its entry action, the full aisle and six crates, and one contrasting interior such as the Flying Cloud galley. Hide debug overlays and personal information. No old-fork screenshots are suitable evidence for this build.
+## Gallery
 
-Review the compatibility data in AUDIT.md and confirm the wording and artwork before authorizing any submission. Keep updates private until separately approved. Test a new world from a subscription with the local copy disabled before separately approving public visibility. The two builds share an ID and map name. Loading both obscures which one is working.
+The [ten screenshots](gallery/) show the standalone rooms in a Mac debug sandbox. The survivor carries a lantern. The images were resized and JPEG encoded for the measured Steam storage quota. The cover and two schematic plates are separate. The 256 px preview doubles as poster.png. Additional previews stay outside Contents.
+
+Use the existing gallery when updating the listing. Query its current count before attaching more images.

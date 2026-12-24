@@ -1,15 +1,15 @@
 # Nomad Wheels · independence audit
 
-**Reviewed build** 1.0.1, candidate `1243f132a009654a`, private rewrite branch, Build 42.23. The 88-file game package has SHA-256 `a154930400196b2440cb677dc233871bd1f98328eae8810ac5c1ff2d8a3e5386` when packed with the deployment manifest. The Workshop version changes only the mod metadata and adds a poster. Its preview and listing live outside Contents.
+**Reviewed build** 1.0.2, candidate `6ab172841adeacb3`, private rewrite branch, Build 42.23. The 88-file game package has SHA-256 `2c7c9f8c97473f78627d7cc6a9c3c7cf0f85fe4b6c82d2076b85c8a5d813c558` when packed with the deployment manifest. The Workshop version changes only the mod metadata and adds a poster. Its preview and listing live outside Contents.
 
-**Finding** The comparison found no copied upstream executable logic, room template, image, model, translation file or tile pack in the proposed payload. The rewrite has a documented relationship to the earlier repair project. It is inappropriate to call the project a clean-room recreation. There is a specific open provenance question about the breadth of the compatibility list below. Technical checks cannot determine rights or substitute for permission.
+**Finding** The comparison found no copied upstream executable logic, room template, image, model, translation file or tile pack in the proposed payload. The rewrite has a documented relationship to the earlier repair project. It is inappropriate to call the project a clean-room recreation. All registered identifiers were checked against game or vehicle-author declarations. Technical checks cannot determine rights or substitute for permission.
 
 ## Evidence
 
 | Area | Inspection and result |
 | --- | --- |
 | Archived files | Recomputed all 188 SHA-256 values against the private RV Interior 1.4.14 archive. Zero byte-identical files across the 88 candidate files. Checked the release art and metadata separately. |
-| Source code | Compared 13 Lua files including three generated files against 41 archived Lua files. After stripping comments and whitespace the longest matching sequence was 19 tokens in a player XYZ lookup. With names and string literals masked, 26 tokens matched in ordinary list iteration. Reviewed the repeated vehicle names, getter calls, speed checks, chase checks and loops. These tests flag similarities for inspection and cannot rule out changes in structure or logic. |
+| Source code | Compared 13 Lua files including three generated files against 41 archived Lua files. After stripping comments and whitespace the longest matching sequence was 19 tokens in a player XYZ lookup. With names and string literals masked, 26 tokens matched in ordinary list iteration. Reviewed the repeated vehicle names, getter calls, door interactions, chase checks and loops. These tests flag similarities for inspection and cannot rule out changes in structure or logic. |
 | Runtime | The new room ticket ledger, paired-template placement, transition recovery journal and power accounting run without an upstream module. The package references the game APIs and vanilla distributions. Knox Deck, Zom-Boy and Doe Valley Departure work through optional public interfaces or map names. None of their modules ship. |
 | Two custom rooms | Ford's dedicated design began in `dd616af` and was revised through `5081077`. Complete Repair began in `b3cb24c` and the six-crate revision is `f31b57c`. Both room templates remain pinned in the build tests. |
 | Project code carried forward | FordSupplies originated in `f7e85b8` and StepVanSupplies in `b3cb24c`. Neither module appears in the upstream archive. Both retain household supplies and leave the military lockers alone. Their similarity to the earlier private versions is 97.58% and 98.48% respectively by token sequence. |
@@ -20,9 +20,13 @@
 
 ## Compatibility data and remaining uncertainty
 
-The registry preserves the private project's group assignments. 107 of 178 script identifiers also occur as exact literals in the original Lua. The longest shared literal list found in one run contains six vehicle IDs. The identifiers serve to match third-party vehicles by their game names. They do not include vehicle definitions, models, textures or the original registration code.
+The registry retains historical group names to keep room assignments stable. Of 189 exact IDs, 97 also occur as literals in the upstream Lua, with a longest shared list of six names. Each has an independent declaration. No vehicle definitions, artwork, meshes or registration routines from those packs are distributed.
 
-An independent scan found 29 declarations in the isolated base game and 57 in local vehicle packs, including Cortado. Of the 107 shared names, 15 were confirmed this way. **92 names occur in the upstream reference and lack independent local declarations.** That is a gap in the evidence for the compatibility selection. It does not show that those models are broken. Preserve the test build while checking those entries against vehicle authors' own definitions before making broad support claims. If the underlying selection or grouping turns out to require permission, obtain it or replace that portion before upload. No permission is on file. The draft identifies the registration count, discloses experimental coverage and credits the earlier project.
+Of the original 92 unconfirmed names, 82 matched declarations directly. The remaining ten were obsolete or missing in Shark and Cytt's Kentucky Car Overhaul. Replaced them with five Chevrolet G30 variants, three branded F700 box trucks and two F700 armored vehicles from its 42.0 scripts. The Brinks and Transport variants use Patrol. These are substitutions, not a claim that Transport is a police model. Added three Base names declared by W900 for Build 42 alongside its older Rotators names.
+
+During native testing the Kentucky overhaul replaced the vanilla Step Van. Its vehicle replacement table also names two police options. Registered the seven P30 variants and the Jefferson PD G30, assigning delivery models to Courier and police models to Tactical.
+
+Totals are 29 vanilla, 130 with common or versioned Workshop declarations, six private Cortado variants and 24 found only in unversioned folders. Treat the last group as historical. The 1993 American Vehicle Pack includes early Build 42 definitions. Check each pack's own requirements before installation.
 
 See the [vehicle-by-vehicle table](vehicles.md), [declaration scan](vehicle-sources.json) and [technical results](review.json). The scan checks text declarations in locally available versions. It does not evaluate Lua-generated vehicles, prove every vehicle is available for this build or establish playability.
 

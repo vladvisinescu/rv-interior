@@ -9,6 +9,10 @@ from build import HERE, build
 def check(mods=None):
     stage = build()
     root = stage / "NomadWheels"
+    # Check the offline evidence snapshot independently of installed Workshop packs.
+    sources = json.loads((HERE/"workshop/vehicle-sources.json").read_text())
+    registered = {name for row in json.loads((HERE/"vehicles.json").read_text()) for name in row["scripts"]}
+    assert registered == set(sources) and all(sources.values()), "Missing or stale vehicle declarations"
     # The two established homes must keep their exact furniture stacks.
     for key, sha in {
         "repair": "11fba7421b5167a14ed0a24bbf5f8ba2986246a6ae842c632922b96c4c6899d3",

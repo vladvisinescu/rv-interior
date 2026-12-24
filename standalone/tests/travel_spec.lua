@@ -40,7 +40,16 @@ for _,g in ipairs(require "Nomad/Registry") do
     end
     assert(not rooms.claim(ledger,g,{}))
 end
-assert(count==178 and not rooms.family("Base.StepVanMadeUp"))
+assert(count==189 and not rooms.family("Base.StepVanMadeUp"))
+-- Model variants share the same room pool, even across a module rename.
+for _,name in ipairs({"SemiTruck","SemiTrailerVan","SemiTruckBox"}) do
+    assert(rooms.family("Base."..name) and rooms.family("Base."..name)==rooms.family("Rotators."..name))
+end
+assert(rooms.family("Base.SC_FordF700Armored_Brinks")==rooms.family("Base.87fordF700bank"))
+assert(rooms.family("Base.SC_FordF700Armored_Transport")==rooms.family("Base.87fordF700swat"))
+assert(not rooms.family("Base.SC_FordF700ArmoredPolice"))
+assert(rooms.family("Base.SC_ChevroletP30")==rooms.family("Base.StepVan"))
+assert(rooms.family("Base.SC_ChevroletP30_SWAT")==rooms.family("Base.85chevyStepVanSWAT"))
 local x,y,z=312.5,999.5,0
 local loaded, data,locked, speed, seat, chased, notices=true,{},false,0,nil,0,0
 local actorData,seatVehicle,queue,blocked={},nil,{queue={}},false
@@ -75,7 +84,7 @@ local vehicle={getMechanicalID=function()return mechanical end,getPassengerPosit
     getModData=fixed(data),getId=function()return id end,
     getScript=fixed({getFullName=fixed("Base.85chevyStepVanTheCompleteRepair")}),
     getUseablePart=fixed(part),isTrunkLocked=function()return locked end,
-    getCurrentSpeedKmHour=function()return speed end,getMaxPassengers=fixed(1),getCharacter=function()return seat end,
+    isStopped=function()return speed==0 end,getMaxPassengers=fixed(1),getCharacter=function()return seat end,
     getBatteryCharge=function()return charge end,getPartById=function(_,key)
         if key=="Battery" then return {getInventoryItem=fixed(item)} end
         if key=="GasTank" then return {getContainerCapacity=fixed(100),getContainerContentAmount=fixed(41)} end

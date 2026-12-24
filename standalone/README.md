@@ -36,7 +36,7 @@ deploy the old fork and must stay out of this workflow.
   spot after a short wait. The terminal event exit_failed means both trips failed.
 - NomadWheelsAPI v2 provides vehicle readings, occupied room reserve and transition
   events. The mod creates no generator object and advertises no generator identity.
-- 178 exact script IDs, 37 designs and 25 independent slots per group. These
+- 189 exact script IDs, 37 designs and 25 independent slots per group. These
   numbers count registrations and generated data, not playable vehicles tested.
   The double-decker has one floor in this prototype. The slot limit is permanent
   per group and new worlds do not import historical assignments.
